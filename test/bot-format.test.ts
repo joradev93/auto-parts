@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { codeCandidate, formatAmd, formatCard, isSingleWord } from '../src/bot/format.ts';
+import { codeCandidate, formatAmd, formatCard, hasDigit, isSingleWord } from '../src/bot/format.ts';
 
 test('codeCandidate returns normalized code for code-like text', () => {
   assert.equal(codeCandidate('300-343-5120'), '3003435120');
@@ -35,4 +35,11 @@ test('formatCard ru', () => {
 test('formatCard without title has no empty line', () => {
   const r = { offerId: 7, brand: 'SAKURA', codeRaw: 'A-1190', title: null, priceAmd: 1500 };
   assert.equal(formatCard(r, 'en'), 'SAKURA A-1190\n1 500 ֏ · in stock');
+});
+
+test('hasDigit tells codes from plain words for the search log', () => {
+  assert.equal(hasDigit('3003435120'), true);
+  assert.equal(hasDigit('O3002'), true);
+  assert.equal(hasDigit('BAREV'), false);
+  assert.equal(hasDigit('KALODKA'), false);
 });

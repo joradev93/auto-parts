@@ -13,9 +13,11 @@
     "migrate": "tsx --env-file-if-exists=.env scripts/migrate.ts",
     "import:dealer": "tsx --env-file-if-exists=.env scripts/import-dealer.ts",
     "typecheck": "tsc --noEmit",
-    "test": "tsx --env-file-if-exists=.env --test test/*.test.ts"
+    "test": "tsx --env-file-if-exists=.env --test --test-concurrency=1 test/*.test.ts",
+    "eval:ai": "tsx --env-file-if-exists=.env scripts/eval-ai.ts"
   },
   "dependencies": {
+    "@anthropic-ai/sdk": "^1.10.0",
     "exceljs": "^4.4.0",
     "grammy": "^1.46.0",
     "mysql2": "^3.24.6"

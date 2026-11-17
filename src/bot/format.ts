@@ -23,6 +23,11 @@ export function codeCandidate(text: string): string | null {
   return code.length >= MIN_CODE_LENGTH && code.length <= MAX_CODE_LENGTH ? code : null;
 }
 
+/** Codes almost always contain a digit; plain words ("barev") are not logged as code searches. */
+export function hasDigit(code: string): boolean {
+  return /\d/.test(code);
+}
+
 export function isSingleWord(text: string): boolean {
   return !/\s/.test(text.trim());
 }

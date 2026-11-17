@@ -42,4 +42,19 @@ export const TEXTS = {
     ru: 'Заказы скоро будут доступны.',
     en: 'Ordering is coming soon.',
   },
+  textOnly: {
+    hy: 'Խնդրում ենք գրել մասի կոդը կամ մեքենայի VIN-ը տեքստով։',
+    ru: 'Пожалуйста, напишите код детали или VIN машины текстом.',
+    en: 'Please write the part code or the car VIN as text.',
+  },
+  aiUnavailable: {
+    hy: 'Հիմա չեմ կարող պատասխանել։ Ուղարկեք մասի կոդը կամ փորձեք ավելի ուշ։',
+    ru: 'Сейчас не могу ответить. Пришлите код детали или попробуйте позже.',
+    en: "I can't answer right now. Please send the part code or try again later.",
+  },
+  aiLimit: {
+    hy: 'Այսօրվա հաղորդագրությունների սահմանաչափը սպառված է։ Կոդով որոնումը աշխատում է։',
+    ru: 'На сегодня лимит сообщений исчерпан. Поиск по коду детали работает.',
+    en: "Today's message limit is reached. Search by part code still works.",
+  },
 } satisfies Record<string, Record<Lang, string>>;

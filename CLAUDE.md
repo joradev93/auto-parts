@@ -74,6 +74,9 @@ from dealers. Delivery extras later.
 3. Claude API layer for free-text, multilingual queries.
 4. Order flow + dealer notification.
 5. Enrichment (cross-refs, fitment, photos), then more dealers.
+- TODO: understand customer photos (old part, label, VIN plate) — the AI must
+  tell what part it is and read any code or VIN on it. Step 3 only replies
+  "please write the code or VIN as text" to non-text messages.
 
 ## Open questions
 - Which catalog/API for cross-references, fitment and photos (TecDoc or alternative)?

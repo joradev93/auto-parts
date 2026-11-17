@@ -18,3 +18,20 @@ test('clientLang answers in Armenian for every other or missing language', () =>
   assert.equal(clientLang(ctxWith(undefined)), 'hy');
   assert.equal(clientLang({} as Context), 'hy');
 });
+
+test('every text exists in all three languages', async () => {
+  const { TEXTS } = await import('../src/bot/texts.ts');
+  for (const [key, byLang] of Object.entries(TEXTS)) {
+    for (const lang of ['hy', 'ru', 'en'] as const) {
+      assert.ok((byLang as Record<string, string>)[lang]?.trim(), `${key}.${lang} is empty`);
+    }
+  }
+});
+
+test('new AI texts exist and Armenian uses Armenian letters', async () => {
+  const { TEXTS } = await import('../src/bot/texts.ts');
+  const t = TEXTS as Record<string, Record<string, string>>;
+  for (const key of ['textOnly', 'aiUnavailable', 'aiLimit']) {
+    assert.match(t[key]?.hy ?? '', /[Ա-֏]/, `${key}.hy`);
+  }
+});

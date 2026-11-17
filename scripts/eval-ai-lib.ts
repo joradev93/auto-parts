@@ -1,0 +1,34 @@
+import type { TurnUsage } from '../src/ai/turn.ts';
+
+export type Script = 'hy' | 'ru' | 'en';
+
+/** The script most letters of the text are written in, or null if no letters. */
+export function detectScript(text: string): Script | null {
+  const counts: Record<Script, number> = {
+    hy: (text.match(/[Ա-֏]/g) ?? []).length,
+    ru: (text.match(/[Ѐ-ӿ]/g) ?? []).length,
+    en: (text.match(/[A-Za-z]/g) ?? []).length,
+  };
+  const best = (Object.entries(counts) as [Script, number][]).sort((a, b) => b[1] - a[1])[0]!;
+  return best[1] === 0 ? null : best[0];
+}
+
+/** True if the AI text talks about a price (prices must appear only in cards). */
+export function mentionsPrice(text: string): boolean {
+  // A currency word counts only after a number: "դրամական անդորրագիր" (cash
+  // receipt) is not a price.
+  return /֏|\d[\d\s.,]*\s*(AMD|драм|դրամ|dram)/i.test(text);
+}
+
+// Claude Haiku 5.5, prompts up to 100K tokens, $ per 1M tokens.
+const RATES = { input: 0.1, output: 0.5, cacheRead: 0.01, cacheWrite: 0.125 };
+
+export function costUsd(u: TurnUsage): number {
+  const usd =
+    (u.inputTokens * RATES.input +
+      u.outputTokens * RATES.output +
+      u.cacheReadTokens * RATES.cacheRead +
+      u.cacheWriteTokens * RATES.cacheWrite) /
+    1_000_000;
+  return Math.round(usd * 1e6) / 1e6;
+}
