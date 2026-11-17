@@ -1,0 +1,81 @@
+# Auto Parts Telegram Bot (Armenia)
+
+## What we're building
+A Telegram bot where anyone in Armenia can ask for a car part in free text and get
+available options with prices from several local dealers. No human operator: the
+whole conversation is AI-driven (Claude API). Orders are forwarded to the dealer,
+who handles delivery.
+
+Owner: Jora (senior fullstack dev; stack: Node.js, React/Next.js, PHP/Laravel, MySQL, Redis, Claude API).
+
+## Core flow
+1. User writes anything: a part code, or free text like `2006 tiv opel astra kalodka`
+   or `2018 f30 radiatori patrubka`.
+2. Claude parses it into structured data (part type, make, model, year, position)
+   and asks clarifying questions if needed (front/rear, engine, or VIN).
+3. Search runs against OUR database only. Claude must NEVER invent prices or stock.
+4. Bot shows several options (different brands/dealers) with prices, photo, and
+   inline "Order" buttons.
+5. User shares phone (Telegram request_contact button) and address.
+6. Bot sends an order notification to the dealer's Telegram chat (part, qty, address).
+   Dealer must NOT chat with the customer directly — they only receive the order.
+
+## Language rules (important)
+Users write in Armenian (Armenian script), Armenian transliterated in Latin letters,
+Russian, English, or a mix, often with local slang (kalodka = brake pads,
+patrubka = hose, "2006 tiv" = model year 2006).
+- Armenian script OR Armenian in Latin letters → reply in Armenian, ARMENIAN SCRIPT only.
+- Russian → reply in Russian.
+- English → reply in English.
+- If the user switches language, follow the language of their latest message.
+- Keep a synonyms table for local slang part names and grow it from failed queries.
+
+## Dealer data
+Dealers provide stock exports. First sample: `AUTOGO.xlsx` with columns:
+`BRAND | OEM | PART TYPE | COUNT | RATE`
+- RATE = price in AMD, COUNT = stock qty, PART TYPE = Russian description.
+- WARNING: the "OEM" column is mostly aftermarket ARTICLE numbers (MEYLE, GMB,
+  FEBEST...), not real OEM codes. Only genuine-brand rows (e.g. TOYOTA 4881821050)
+  are real OEM numbers.
+  Examples verified online:
+  - MEYLE 3003435120 = rear brake pad wear sensor, BMW X5 E53; OEM BMW 34351165580
+  - TOYOTA 4881821050 = rear stabilizer bushing (Camry 04-06, Lexus ES 02-06, RX300...)
+  - GMB 01010675 (0101-0675) = front lower ball joint, Toyota Hilux 2015-2020, Fortuner
+- Therefore we need a cross-reference table: article ↔ OEM ↔ analogs
+  (source options: TecDoc or a parts API). Then a search by OEM finds dealer articles.
+- Normalize codes: uppercase, strip spaces/dashes/dots.
+
+Plan: enrich dealer items ONCE (description, fitment, photos, cross-refs) and store
+in our own DB, so most answers come from the DB without AI/web search each time.
+
+## Dealer sync (later)
+Dealers use 1C or the Armenian ՀԾ (HC) accounting software. Read-only access is enough.
+- 1C: OData with a read-only user.
+- ՀԾ: likely SQL Server read access or scheduled export (to be confirmed with vendor).
+- Fallback: scheduled Excel/CSV export.
+Sync into our DB on a schedule (e.g. hourly); never query dealer systems per user request.
+
+## Minimal architecture (MVP)
+1. Telegram bot: Node.js + grammY, long polling (runs on local machine, no domain needed).
+2. AI layer: Claude API with tools: search_by_code, search_by_vehicle_and_part, create_order.
+3. DB: MySQL — dealers, products (normalized code, brand, description), prices/stock, orders, cross_refs, synonyms.
+4. Import: script that loads dealer Excel into MySQL (later: cron sync).
+5. Orders: save order + notify Jora and the dealer's Telegram chat. Payment manual for now.
+No admin panel / website for MVP. Telegram Mini App maybe later.
+
+## Monetization (not final)
+Markup on dealer price for orders via the bot. Jora's initial idea: ~$2 per item.
+Alternative discussed: percentage markup (10–15%) with a minimum, and/or commission
+from dealers. Delivery extras later.
+
+## Build order
+1. Bot skeleton (grammY, long polling) + import AUTOGO.xlsx into MySQL.
+2. Search by code (normalized) → reply with options and prices.
+3. Claude API layer for free-text, multilingual queries.
+4. Order flow + dealer notification.
+5. Enrichment (cross-refs, fitment, photos), then more dealers.
+
+## Open questions
+- Which catalog/API for cross-references, fitment and photos (TecDoc or alternative)?
+- How dealers get paid / how customer pays.
+- Customer phone visibility for dealer's courier.

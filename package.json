@@ -1,0 +1,28 @@
+{
+  "name": "zapchast",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Telegram bot for car parts search across Armenian dealers",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "bot": "tsx --env-file-if-exists=.env src/bot/main.ts",
+    "dev": "tsx watch --env-file-if-exists=.env src/bot/main.ts",
+    "migrate": "tsx --env-file-if-exists=.env scripts/migrate.ts",
+    "import:dealer": "tsx --env-file-if-exists=.env scripts/import-dealer.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --env-file-if-exists=.env --test test/*.test.ts"
+  },
+  "dependencies": {
+    "exceljs": "^4.4.0",
+    "grammy": "^1.46.0",
+    "mysql2": "^3.24.6"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
