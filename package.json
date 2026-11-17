@@ -11,6 +11,7 @@
     "bot": "tsx --env-file-if-exists=.env src/bot/main.ts",
     "dev": "tsx watch --env-file-if-exists=.env src/bot/main.ts",
     "migrate": "tsx --env-file-if-exists=.env scripts/migrate.ts",
+    "link": "tsx --env-file-if-exists=.env scripts/link.ts",
     "import:dealer": "tsx --env-file-if-exists=.env scripts/import-dealer.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx --env-file-if-exists=.env --test --test-concurrency=1 test/*.test.ts",

@@ -7,6 +7,8 @@ import type { AiTurnResult } from '../src/ai/turn.ts';
 import { createBot, type BotDeps } from '../src/bot/bot.ts';
 import { formatCard } from '../src/bot/format.ts';
 import { TEXTS } from '../src/bot/texts.ts';
+import { ORDER_TEXTS } from '../src/orders/messages.ts';
+import type { OrderService } from '../src/orders/service.ts';
 import type { CodeSearchResult } from '../src/search/search-by-code.ts';
 
 const OFFER: CodeSearchResult = { offerId: 7, brand: 'MEYLE', codeRaw: '3003435120', title: 'Сигнализатор', priceAmd: 840 };
@@ -25,9 +27,44 @@ interface ApiCall {
   payload: Record<string, unknown>;
 }
 
-function setup(over: Partial<BotDeps> = {}) {
+function fakeOrders(seen: { orders: unknown[][] }, over: Partial<OrderService> = {}): OrderService {
+  return {
+    startOrder: async (...a) => {
+      seen.orders.push(['startOrder', ...a]);
+    },
+    handleMessage: async (...a) => {
+      seen.orders.push(['handleMessage', ...a]);
+      return false;
+    },
+    handleButton: async (...a) => {
+      seen.orders.push(['handleButton', ...a]);
+      return undefined;
+    },
+    answer: async (...a) => {
+      seen.orders.push(['answer', ...a]);
+      return { callbackText: 'ok' };
+    },
+    cancelDrafts: async (...a) => {
+      seen.orders.push(['cancelDrafts', ...a]);
+    },
+    linkFromStart: async (...a) => {
+      seen.orders.push(['linkFromStart', ...a]);
+      return null;
+    },
+    sendReminders: async () => undefined,
+    ...over,
+  };
+}
+
+function setup(over: Partial<BotDeps> = {}, orders: Partial<OrderService> = {}) {
   const calls: ApiCall[] = [];
-  const seen = { searched: [] as string[], logged: [] as unknown[], ai: [] as string[], closed: [] as number[] };
+  const seen = {
+    searched: [] as string[],
+    logged: [] as unknown[],
+    ai: [] as string[],
+    closed: [] as number[],
+    orders: [] as unknown[][],
+  };
   const deps: BotDeps = {
     token: '123:TEST',
     searchByCode: async (code) => {
@@ -44,6 +81,7 @@ function setup(over: Partial<BotDeps> = {}) {
     closeConversations: async (chatId) => {
       seen.closed.push(chatId);
     },
+    orders: fakeOrders(seen, orders),
     ...over,
   };
   const bot = createBot(deps);
@@ -75,16 +113,30 @@ const stickerUpdate = (chatId = 100): Update =>
     update_id: ++updateId,
     message: { ...base(chatId, 'ru'), sticker: { file_id: 'x', file_unique_id: 'x', type: 'regular', width: 1, height: 1, is_animated: false, is_video: false } },
   }) as Update;
-const orderUpdate = (chatId = 100): Update =>
+const callbackUpdate = (data: string, chatId = 100, lang = 'ru'): Update =>
   ({
     update_id: ++updateId,
     callback_query: {
       id: 'cb1',
       chat_instance: 'ci',
-      data: 'order:7',
-      from: { id: chatId, is_bot: false, first_name: 'C', language_code: 'ru' },
-      message: { ...base(chatId, 'ru'), text: 'card' },
+      data,
+      from: { id: chatId, is_bot: false, first_name: 'C', last_name: 'D', username: 'cd', language_code: lang },
+      message: { ...base(chatId, lang), text: 'card' },
     },
+  }) as Update;
+const startWith = (payload: string, chatId = 100): Update =>
+  ({
+    update_id: ++updateId,
+    message: {
+      ...base(chatId, 'hy'),
+      text: `/start ${payload}`,
+      entities: [{ type: 'bot_command', offset: 0, length: 6 }],
+    },
+  }) as Update;
+const contactUpdate = (chatId = 100): Update =>
+  ({
+    update_id: ++updateId,
+    message: { ...base(chatId, 'ru'), contact: { phone_number: '37491123456', first_name: 'C', user_id: chatId } },
   }) as Update;
 
 test('bare code in stock: cards without AI', async () => {
@@ -93,7 +145,7 @@ test('bare code in stock: cards without AI', async () => {
   assert.deepEqual(seen.ai, []);
   const card = calls.find((c) => c.method === 'sendMessage')!;
   assert.equal(card.payload.text, formatCard(OFFER, 'hy'));
-  assert.match(JSON.stringify(card.payload.reply_markup), /order:7/);
+  assert.match(JSON.stringify(card.payload.reply_markup), /"order:7:hy"/);
   assert.deepEqual(seen.logged, [{ chatId: 100, source: 'direct', query: '300-343-5120', codeNorm: '3003435120', resultsCount: 1 }]);
 });
 
@@ -156,23 +208,186 @@ test('/start closes the conversation and greets, even if closing fails', async (
   const ok = setup();
   await ok.bot.handleUpdate(startUpdate());
   assert.deepEqual(ok.seen.closed, [100]);
+  assert.deepEqual(ok.seen.orders, [['cancelDrafts', 100]]);
   assert.deepEqual(ok.sent(), [TEXTS.start.hy]);
   assert.deepEqual(ok.seen.ai, []);
 
-  const failing = setup({
-    closeConversations: async () => {
-      throw new Error('db down');
+  const failing = setup(
+    {
+      closeConversations: async () => {
+        throw new Error('db down');
+      },
     },
-  });
+    {
+      cancelDrafts: async () => {
+        throw new Error('db down');
+      },
+    },
+  );
   await failing.bot.handleUpdate(startUpdate());
   assert.deepEqual(failing.sent(), [TEXTS.start.hy]);
 });
 
-test('order button answers with a notice', async () => {
-  const { bot, calls } = setup();
-  await bot.handleUpdate(orderUpdate());
-  const answer = calls.find((c) => c.method === 'answerCallbackQuery');
-  assert.equal(answer?.payload.text, TEXTS.orderSoon.ru);
+const CHAT_INFO = { chatId: 100, lang: 'ru', name: 'C D', username: 'cd' };
+const CHAT_INFO_NO_LAST = { chatId: 100, lang: 'ru', name: 'C', username: null };
+
+test('order button starts the order in the card language', async () => {
+  const { bot, calls, seen } = setup();
+  await bot.handleUpdate(callbackUpdate('order:7:hy'));
+  assert.deepEqual(seen.orders, [['startOrder', CHAT_INFO, 7, 'hy']]);
+  assert.ok(calls.some((c) => c.method === 'answerCallbackQuery'));
+});
+
+test('old order button without a language uses the client language', async () => {
+  const { bot, seen } = setup();
+  await bot.handleUpdate(callbackUpdate('order:7'));
+  assert.deepEqual(seen.orders, [['startOrder', CHAT_INFO, 7, 'ru']]);
+});
+
+test('active draft takes text before search and AI', async () => {
+  const { bot, seen } = setup({}, {
+    handleMessage: async (...a) => {
+      seen.orders.push(['handleMessage', ...a]);
+      return true;
+    },
+  });
+  await bot.handleUpdate(textUpdate('ZZT-001', 100, 'ru'));
+  assert.deepEqual(seen.orders, [['handleMessage', CHAT_INFO_NO_LAST, { kind: 'text', text: 'ZZT-001' }]]);
+  assert.deepEqual(seen.searched, []);
+  assert.deepEqual(seen.ai, []);
+});
+
+test('no draft: text goes to search and AI as before', async () => {
+  const { bot, seen } = setup();
+  await bot.handleUpdate(textUpdate('ZZT-001'));
+  assert.equal(seen.orders.length, 1);
+  assert.deepEqual(seen.searched, ['ZZT001']);
+  assert.deepEqual(seen.ai, ['ZZT-001']);
+});
+
+test('contact goes to the order flow; unhandled contact gets textOnly', async () => {
+  const { bot, seen, sent } = setup();
+  await bot.handleUpdate(contactUpdate());
+  assert.deepEqual(seen.orders, [['handleMessage', CHAT_INFO_NO_LAST, { kind: 'contact', phone: '37491123456' }]]);
+  assert.deepEqual(sent(), [TEXTS.textOnly.ru]);
+});
+
+test('sticker during a draft goes to the order flow', async () => {
+  const { bot, seen, sent } = setup({}, {
+    handleMessage: async (...a) => {
+      seen.orders.push(['handleMessage', ...a]);
+      return true;
+    },
+  });
+  await bot.handleUpdate(stickerUpdate());
+  assert.deepEqual(seen.orders[0]?.[2], { kind: 'nonText' });
+  assert.deepEqual(sent(), []);
+});
+
+test('customer button', async () => {
+  const { bot, calls, seen } = setup({}, {
+    handleButton: async (...a) => {
+      seen.orders.push(['handleButton', ...a]);
+      return 'stale';
+    },
+  });
+  await bot.handleUpdate(callbackUpdate('o:57:q2'));
+  assert.deepEqual(seen.orders, [['handleButton', CHAT_INFO, 57, 'q2', undefined]]);
+  assert.equal(calls.find((c) => c.method === 'answerCallbackQuery')?.payload.text, 'stale');
+});
+
+test('Confirm button passes the summary key', async () => {
+  const { bot, seen } = setup();
+  await bot.handleUpdate(callbackUpdate('o:57:ok:0a1b2c3d'));
+  assert.deepEqual(seen.orders, [['handleButton', CHAT_INFO, 57, 'ok', '0a1b2c3d']]);
+});
+
+test('dealer button edits the pressed message', async () => {
+  const { bot, calls, seen } = setup({}, {
+    answer: async (...a) => {
+      seen.orders.push(['answer', ...a]);
+      return { callbackText: '✅ Принят', pressedSuffix: '✅ Принят' };
+    },
+  });
+  await bot.handleUpdate(callbackUpdate('da:57'));
+  assert.deepEqual(seen.orders, [['answer', 100, 57, 'accepted']]);
+  const edit = calls.find((c) => c.method === 'editMessageText');
+  assert.equal(edit?.payload.text, 'card\n\n✅ Принят');
+  assert.equal(edit?.payload.reply_markup, undefined);
+  assert.equal(calls.find((c) => c.method === 'answerCallbackQuery')?.payload.text, '✅ Принят');
+
+  const noEdit = setup();
+  await noEdit.bot.handleUpdate(callbackUpdate('dr:57'));
+  assert.deepEqual(noEdit.seen.orders, [['answer', 100, 57, 'rejected']]);
+  assert.equal(noEdit.calls.some((c) => c.method === 'editMessageText'), false);
+});
+
+test('/start with a link payload', async () => {
+  const linked = setup({}, {
+    linkFromStart: async (...a) => {
+      linked.seen.orders.push(['linkFromStart', ...a]);
+      return 'linked';
+    },
+  });
+  await linked.bot.handleUpdate(startWith('admin_x'));
+  assert.deepEqual(linked.seen.orders, [['linkFromStart', 100, 'admin_x']]);
+  assert.deepEqual(linked.sent(), ['linked']);
+  assert.deepEqual(linked.seen.closed, []);
+
+  const plain = setup();
+  await plain.bot.handleUpdate(startWith('hello'));
+  assert.deepEqual(plain.seen.orders, [['linkFromStart', 100, 'hello'], ['cancelDrafts', 100]]);
+  assert.deepEqual(plain.sent(), [TEXTS.start.hy]);
+});
+
+test('/start link payload in a group is ignored', async () => {
+  const { bot, seen, sent } = setup();
+  await bot.handleUpdate({
+    update_id: ++updateId,
+    message: {
+      message_id: ++updateId,
+      date: 0,
+      chat: { id: -100, type: 'group', title: 'G' },
+      from: { id: 100, is_bot: false, first_name: 'C', language_code: 'hy' },
+      text: '/start admin_x',
+      entities: [{ type: 'bot_command', offset: 0, length: 6 }],
+    },
+  } as Update);
+  assert.ok(!seen.orders.some((c) => c[0] === 'linkFromStart'));
+  assert.deepEqual(sent(), [TEXTS.start.hy]);
+});
+
+test('order flow DB error on a text message: error text, no search or AI', async () => {
+  const { bot, seen, sent } = setup({}, {
+    handleMessage: async () => {
+      throw new Error('db down');
+    },
+  });
+  await bot.handleUpdate(textUpdate('Ереван, Комитас 5', 100, 'ru'));
+  assert.deepEqual(sent(), [ORDER_TEXTS.error.ru]);
+  assert.deepEqual(seen.searched, []);
+  assert.deepEqual(seen.ai, []);
+});
+
+test('order flow DB error on a sticker: error text', async () => {
+  const { bot, sent } = setup({}, {
+    handleMessage: async () => {
+      throw new Error('db down');
+    },
+  });
+  await bot.handleUpdate(stickerUpdate());
+  assert.deepEqual(sent(), [ORDER_TEXTS.error.ru]);
+});
+
+test('order flow error: the customer gets the error text and the callback is answered', async () => {
+  const { bot, calls, sent } = setup({}, {
+    handleButton: async () => {
+      throw new Error('db down');
+    },
+  });
+  await bot.handleUpdate(callbackUpdate('o:57:q2'));
+  assert.ok(calls.some((c) => c.method === 'answerCallbackQuery'));
+  assert.deepEqual(sent(), [ORDER_TEXTS.error.ru]);
 });
 
 test('messages of one chat run in order, other chats run in parallel', async () => {

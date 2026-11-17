@@ -1,4 +1,4 @@
-import mysql from 'mysql2/promise';
+import mysql, { type PoolConnection } from 'mysql2/promise';
 import { dbConfig } from './config.ts';
 
 export const pool = mysql.createPool({
@@ -13,3 +13,24 @@ export const pool = mysql.createPool({
 pool.on('connection', (conn) => {
   conn.query("SET time_zone = '+00:00'");
 });
+
+/**
+ * Runs `fn` in one transaction on its own pool connection: COMMIT when it
+ * resolves, ROLLBACK when it throws. Store functions never open transactions
+ * themselves; callers that need one pass this (tests pass their own
+ * connection, which is already inside a rolled-back transaction).
+ */
+export async function withTransaction<T>(fn: (db: PoolConnection) => Promise<T>): Promise<T> {
+  const conn = await pool.getConnection();
+  try {
+    await conn.beginTransaction();
+    const result = await fn(conn);
+    await conn.commit();
+    return result;
+  } catch (err) {
+    await conn.rollback().catch(() => undefined);
+    throw err;
+  } finally {
+    conn.release();
+  }
+}

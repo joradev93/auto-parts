@@ -16,9 +16,14 @@ Owner: Jora (senior fullstack dev; stack: Node.js, React/Next.js, PHP/Laravel, M
 3. Search runs against OUR database only. Claude must NEVER invent prices or stock.
 4. Bot shows several options (different brands/dealers) with prices, photo, and
    inline "Order" buttons.
-5. User shares phone (Telegram request_contact button) and address.
-6. Bot sends an order notification to the dealer's Telegram chat (part, qty, address).
-   Dealer must NOT chat with the customer directly — they only receive the order.
+5. User picks the quantity and shares phone (Telegram request_contact button) and
+   address; phone and address are remembered for repeat orders.
+6. Bot sends the order to the dealer's Telegram chat: part, quantity and the
+   dealer's own price only — no phone, no address, no customer price. The dealer
+   answers "accept" or "out of stock" with a button; the bot tells the customer.
+   Jora (admin chat) gets every order with all details and can answer for the
+   dealer. Dealer must NOT chat with the customer directly.
+   Payment and delivery: NOT DONE YET — Jora contacts the customer by hand.
 
 ## Language rules (important)
 Users write in Armenian (Armenian script), Armenian transliterated in Latin letters,
@@ -57,10 +62,12 @@ Sync into our DB on a schedule (e.g. hourly); never query dealer systems per use
 
 ## Minimal architecture (MVP)
 1. Telegram bot: Node.js + grammY, long polling (runs on local machine, no domain needed).
-2. AI layer: Claude API with tools: search_by_code, search_by_vehicle_and_part, create_order.
+2. AI layer: Claude API with tools: search_by_code, search_by_vehicle_and_part (orders are
+   a plain bot flow, not an AI tool).
 3. DB: MySQL — dealers, products (normalized code, brand, description), prices/stock, orders, cross_refs, synonyms.
 4. Import: script that loads dealer Excel into MySQL (later: cron sync).
-5. Orders: save order + notify Jora and the dealer's Telegram chat. Payment manual for now.
+5. Orders: save order + notify Jora and the dealer's Telegram chat (connected once with
+   `npm run link -- admin` / `npm run link -- dealer <CODE>`). Payment and delivery: not done yet.
 No admin panel / website for MVP. Telegram Mini App maybe later.
 
 ## Monetization (not final)
@@ -80,5 +87,6 @@ from dealers. Delivery extras later.
 
 ## Open questions
 - Which catalog/API for cross-references, fitment and photos (TecDoc or alternative)?
-- How dealers get paid / how customer pays.
-- Customer phone visibility for dealer's courier.
+- How dealers get paid / how customer pays (not done yet).
+- Delivery: who delivers and how (not done yet). Decided for now: the dealer does
+  not see the customer's phone or address.
