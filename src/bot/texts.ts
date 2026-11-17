@@ -3,12 +3,12 @@ import type { Context } from 'grammy';
 export type Lang = 'hy' | 'ru' | 'en';
 
 // Until the AI layer detects the language from message text, fall back to the
-// Telegram client language.
+// Telegram client language. This is an Armenian product: only Russian clients
+// get Russian, everyone else gets Armenian. English texts are kept for the
+// AI layer, which will pick the language from the message itself.
 export function clientLang(ctx: Context): Lang {
   const code = ctx.from?.language_code ?? '';
-  if (code.startsWith('hy')) return 'hy';
-  if (code.startsWith('ru')) return 'ru';
-  return 'en';
+  return code.startsWith('ru') ? 'ru' : 'hy';
 }
 
 export const TEXTS = {
