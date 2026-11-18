@@ -1,0 +1,1638 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0120MCU15F",
+    "code_norm": "0120MCU15F",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "ОПОРА ШАРОВАЯ"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T06:38:50Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/ball_joint_front_lower_arm-0120_mcu15f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T06:33:11Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/ball_joint_front_lower_arm-0120_mcu15f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T06:33:29Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0120MCU15F/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T06:34:13Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/ball-joint-febest-0120-mcu15f",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T06:36:20Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4333039435&product_list_limit=48",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T06:36:32Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4333039435",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T06:36:51Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Ball joint, front lower arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора шаровая переднего нижнего рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ստորին լծակի գնդային հենարան (շարավոյ)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle, lower arm",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43330-39435",
+      "code_norm": "4333039435",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "DAIHATSU",
+      "code": "43330-39435",
+      "code_norm": "4333039435",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43330-09050",
+      "code_norm": "4333009050",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43330-09051",
+      "code_norm": "4333009051",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43330-09140",
+      "code_norm": "4333009140",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43330-06021",
+      "code_norm": "4333006021",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43330-39285",
+      "code_norm": "4333039285",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CBT 39",
+      "code_norm": "CBT39",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "73-02-239",
+      "code_norm": "7302239",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "BJ-239",
+      "code_norm": "BJ239",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBJ-9018",
+      "code_norm": "SBJ9018",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "73239",
+      "code_norm": "73239",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "27-20359",
+      "code_norm": "2720359",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9040354",
+      "code_norm": "9040354",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CB0387",
+      "code_norm": "CB0387",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC1516",
+      "code_norm": "TC1516",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K9499",
+      "code_norm": "K9499",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S080234",
+      "code_norm": "S080234",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4862001",
+      "code_norm": "J4862001",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AISIN",
+      "code": "JBJTO-005",
+      "code_norm": "JBJTO005",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DJ PARTS",
+      "code": "DB1000",
+      "code_norm": "DB1000",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "47-04734",
+      "code_norm": "4704734",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "MBJ-8239",
+      "code_norm": "MBJ8239",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BSG",
+      "code": "BSG 85-310-044",
+      "code_norm": "BSG85310044",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS2970",
+      "code_norm": "DSS2970",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4U AUTOPARTS",
+      "code": "B62190",
+      "code_norm": "B62190",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4U AUTOPARTS",
+      "code": "B86436",
+      "code_norm": "B86436",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-S080234",
+      "code_norm": "GSPS080234",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MCHANIX",
+      "code": "TOBJT-028",
+      "code_norm": "TOBJT028",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AYD OE - EXCELLENCE",
+      "code": "92-00652",
+      "code_norm": "9200652",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "APLUS",
+      "code": "11763AP",
+      "code_norm": "11763AP",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "23589",
+      "code_norm": "23589",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "93-02565",
+      "code_norm": "9302565",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDS 811044",
+      "code_norm": "VKDS811044",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT38611",
+      "code_norm": "ADT38611",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KBJ1045",
+      "code_norm": "KBJ1045",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJA",
+      "code": "A70-9500",
+      "code_norm": "A709500",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZSD-TY-017",
+      "code_norm": "ZSDTY017",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45094",
+      "code_norm": "45094",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D110186",
+      "code_norm": "D110186",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "T-135",
+      "code_norm": "T135",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-2710",
+      "code_norm": "722710",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 92 3589",
+      "code_norm": "81923589",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "59567",
+      "code_norm": "59567",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SB2932",
+      "code_norm": "SB2932",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SB2992",
+      "code_norm": "SB2992",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "DAIHATSU",
+      "model": "ALTIS",
+      "year_from": 1996,
+      "year_to": 2001,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES300",
+      "chassis": "MCV20",
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 7,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES300",
+      "chassis": "VCV10",
+      "year_from": 1992,
+      "month_from": 3,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES300",
+      "chassis": "VCV10, MCV10",
+      "year_from": 1991,
+      "month_from": 7,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX300",
+      "chassis": "MCU1#",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 2,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX300",
+      "chassis": "MCU15",
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 2,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "MCX10",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "MCX10",
+      "year_from": 1995,
+      "month_from": 3,
+      "year_to": 2000,
+      "month_to": 2,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "MCX10",
+      "year_from": 1995,
+      "month_from": 8,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "MCX10",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "MCX20",
+      "year_from": 1999,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 1,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (AUSTRALIA)",
+      "chassis": "ACV36, MCV36",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 6,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (JPP)",
+      "chassis": "SXV10, VCV10, MCV10",
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (JPP)",
+      "chassis": "SXV2#, MCV2#",
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 7,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (JPP/SED)",
+      "chassis": "SXV1#, VCV10, MCV10",
+      "year_from": 1992,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 4,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (NAP)",
+      "chassis": "SXV10, VCV10, MCV10",
+      "year_from": 1991,
+      "month_from": 9,
+      "year_to": 1996,
+      "month_to": 7,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (NAP)",
+      "chassis": "SXV20, MCV20",
+      "year_from": 1996,
+      "month_from": 7,
+      "year_to": 2001,
+      "month_to": 7,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (NAP/SED/WG)",
+      "chassis": "SXV10, MCV10",
+      "year_from": 1992,
+      "month_from": 9,
+      "year_to": 1996,
+      "month_to": 7,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (SED)",
+      "chassis": "SXV1#, VCV1#",
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (WG)",
+      "chassis": "SXV10, VCV10",
+      "year_from": 1992,
+      "month_from": 3,
+      "year_to": 1996,
+      "month_to": 7,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY GRACIA",
+      "chassis": "MCV2#, SXV2#",
+      "year_from": 1996,
+      "month_from": 12,
+      "year_to": 2001,
+      "month_to": 9,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "MCV20, SXV20",
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 9,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HARRIER",
+      "chassis": "ACU1#, MCU1#, SXU1#",
+      "year_from": 1997,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 2,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK 2 WG",
+      "chassis": "MCV2#, SXV2#",
+      "year_from": 1997,
+      "month_from": 4,
+      "year_to": 2001,
+      "month_to": 12,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PRONARD",
+      "chassis": "MCX20",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2003,
+      "month_to": 1,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SCEPTER (SED)",
+      "chassis": "SXV10, VCV10",
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SCEPTER (WG,CP)",
+      "chassis": "SXV15, VCV15",
+      "year_from": 1992,
+      "month_from": 7,
+      "year_to": 1996,
+      "month_to": 7,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SIENNA",
+      "chassis": "MCL10",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 1,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SOLARA",
+      "chassis": "ACV20, MCV20, SXV20",
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "WINDOM",
+      "chassis": "MCV2#",
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 7,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "WINDOM",
+      "chassis": "VCV10, VCV11",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "front, lower arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "VCV10_, VZV21_",
+      "modification": "300 (VCV10_, VCV10R)",
+      "engine_code": "3VZ-FE",
+      "engine_cc": 2959,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1991,
+      "month_from": 9,
+      "year_to": 1997,
+      "month_to": 12,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "MCV_, VZV_",
+      "modification": "3.0 (MCV30_, MCV20_, MCV20R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 7,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX",
+      "chassis": "MCU15",
+      "modification": "300 AWD (MCU15)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 148,
+      "power_hp": 201,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 5,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX",
+      "chassis": "MCU15",
+      "modification": "300 AWD (MCU15_)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 164,
+      "power_hp": 223,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 2,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX",
+      "chassis": "MCU15",
+      "modification": "300 (MCU10_)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 164,
+      "power_hp": 223,
+      "fuel": "petrol",
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 2,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON Saloon",
+      "chassis": "_X1_",
+      "modification": "3.0 (MCX10_)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON Saloon",
+      "chassis": "_X2_",
+      "modification": "3.0 (MCX20)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 157,
+      "power_hp": 214,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V1_",
+      "modification": "2.2 (SXV10_, SXV10R)",
+      "engine_code": "5S-FE",
+      "engine_cc": 2164,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1996,
+      "month_to": 7,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V1_",
+      "modification": "3.0 (VCV10_, VCV10R)",
+      "engine_code": "3VZ-FE",
+      "engine_cc": 2959,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V1_",
+      "modification": "2.2 (SDV10, SXV10)",
+      "engine_code": "5S-FE",
+      "engine_cc": 2164,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 1997,
+      "month_to": 8,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY Estate",
+      "chassis": "_V1_",
+      "modification": "2.2 (SXV10_, SXV10R)",
+      "engine_code": "5S-FE",
+      "engine_cc": 2164,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "Estate",
+      "year_from": 1991,
+      "month_from": 9,
+      "year_to": 1996,
+      "month_to": 7,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY Estate",
+      "chassis": "_V1_",
+      "modification": "3.0 (VCV10_, VCV10R)",
+      "engine_code": "3VZ-FE",
+      "engine_cc": 2959,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "Estate",
+      "year_from": 1991,
+      "month_from": 9,
+      "year_to": 1996,
+      "month_to": 7,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V2_",
+      "modification": "2.2 (SXV20_, SXV20)",
+      "engine_code": "5S-FE",
+      "engine_cc": 2164,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 11,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V2_",
+      "modification": "2.2 (SXV20)",
+      "engine_code": "5S-FE",
+      "engine_cc": 2164,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V2_",
+      "modification": "3.0 24V (MCV20_, MCV20, MCV10)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 11,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V2_",
+      "modification": "3.0 V6 (MCV20_, MCV20R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "petrol",
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 11,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY Saloon",
+      "chassis": "_V3_",
+      "modification": "2.4 (ACV30, ACV36)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY Saloon",
+      "chassis": "_V3_",
+      "modification": "3.0 (MCV30_, MCV36R, MCV30R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 141,
+      "power_hp": 192,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HARRIER",
+      "chassis": "_U1_",
+      "modification": "3.0 4WD (MCU15)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 164,
+      "power_hp": 223,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1998,
+      "month_from": 3,
+      "year_to": 2003,
+      "month_to": 1,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HARRIER",
+      "chassis": "_U1_",
+      "modification": "3.0 (MCU10)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 164,
+      "power_hp": 223,
+      "fuel": "petrol",
+      "year_from": 1998,
+      "month_from": 3,
+      "year_to": 2003,
+      "month_to": 1,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SCEPTER Saloon",
+      "modification": "2.2 (SXV10)",
+      "engine_code": "5S-FE",
+      "engine_cc": 2164,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 9,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SIENNA",
+      "chassis": "_L1_",
+      "modification": "3.0 (MCL10_, MCL10L)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 143,
+      "power_hp": 194,
+      "fuel": "petrol",
+      "body": "Van",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SIENNA",
+      "chassis": "_L1_",
+      "modification": "3.0 (MCL10_, MCL10L)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 154,
+      "power_hp": 209,
+      "fuel": "petrol",
+      "body": "Van",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "lower front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SCEPTER Estate",
+      "modification": "2.2 (SXV15)",
+      "engine_code": "5S-FE",
+      "engine_cc": 2164,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "Estate",
+      "year_from": 1992,
+      "year_to": 1996,
+      "position": "lower front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II Estate",
+      "chassis": "_X1_, _V2_",
+      "modification": "2.5 (MCV21)",
+      "engine_code": "2MZ-FE",
+      "engine_cc": 2497,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "Estate",
+      "year_from": 1996,
+      "year_to": 2001,
+      "position": "lower front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0120MCU15F/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/9153324da84acdcc825a88af0e99806c17f6e696.jpg",
+      "source_id": "s3",
+      "sha256": "a225b62af9db78383fd4830ed3d481fb13be7a0d9afba62d653b73b4bb4bc76d",
+      "bytes": 7199
+    },
+    {
+      "file": "photos/FEBEST/0120MCU15F/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/c677cb8b67142f445b1aea2b9e80038a63112502.jpg",
+      "source_id": "s3",
+      "sha256": "d9868a67c2e3a0dfd91c57931e18c5db293c976b30deb2285fbb8c2323ecd23c",
+      "bytes": 17892
+    },
+    {
+      "file": "photos/FEBEST/0120MCU15F/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/88fd3f7a4d19e67cd5d5f884681087682c3de5ff.jpg",
+      "source_id": "s3",
+      "sha256": "12973d85288579478f1e962cbe11ade76ae1c74d8ea7a7f912409633f294fbf7",
+      "bytes": 25920
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1, s2), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA, LEXUS and every model row expanded, analogs list), trodo.com (s4 product page with all 7 vehicle groups and every model table expanded; s5 search by OE 4333039435, 21 results), amayama.com (s6, read with read_page). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0120-MCU15F \"BALL JOINT FRONT LOWER ARM\" / \"ОПОРА ШАРОВАЯ ПЕРЕДНЕГО НИЖНЕГО РЫЧАГА\" with OE 43330-39435. Dealer description \"ОПОРА ШАРОВАЯ\" matches. EAN 4056111075785 on both gutap.am (s3) and trodo.com (s4). amayama.com (s6) names 43330-39435 \"JOINT ASSY, LOWER BALL, FRONT\" (catalog: front LH and front RH), Genuine Toyota and Genuine Daihatsu, and lists FEBEST 0120MCU15F as an aftermarket alternative.",
+    "OE numbers: febest.de (s1) shows only 43330-39435 (no # or * mark). gutap.am (s3) and trodo.com (s4) both list DAIHATSU 43330-39435 and TOYOTA 43330-09050, 43330-09051, 43330-09140, 43330-06021, 43330-39285, 43330-39435.",
+    "Analogs: gutap.am (s3) = \"Аналоги и заменители\" list. s5 = the products trodo.com finds for OE 43330-39435 (all ball joints, mostly lower front axle); they share this OE number, so they are stored as analogs, but each may cover a different set of cars; check fitment before swapping. trodo.com s4 also lists CTR CB0387, CTR CBT 39, DELPHI TC1516 and MOOG K9499 under \"OE Numbers\" although they are aftermarket brands; they are stored as analogs. amayama.com (s6) lists CTR CBT39, 555 SB2932 and 555 SB2992 as aftermarket alternatives for 43330-39435. Analogs on one site only stay unverified. KAMOKA 9040354 on trodo.com shows trade number 4333006020 (not listed as an OE number of this article anywhere, not stored).",
+    "Fitment from two kinds of data. febest.de (s1) rows per market ([GR] general, [EU], [US], [JP]); rows with the same model, chassis and dates in two markets are merged into one row: LEXUS ES300 MCV20 [GR, US]; TOYOTA AVALON MCX20 [GR, US]; TOYOTA CAMRY (JPP) SXV10, VCV10, MCV10 [EU, US]; TOYOTA CAMRY (JPP) SXV2#, MCV2# [EU, US]. \"#\" in chassis codes is a wildcard digit as written by s1; s1 writes \"VCV10,11\" for WINDOM, expanded here to \"VCV10, VCV11\". DAIHATSU ALTIS 1996-2001 has no chassis code or months on s1. Model names such as \"CAMRY (JPP)\", \"CAMRY (NAP)\", \"CAMRY (AUSTRALIA)\" are kept as s1 writes them (production plant / market variants).",
+    "TecDoc-style rows (trodo.com s4, gutap.am s3): gutap.am shows only 11 modifications, trodo.com 23. Rows on both: CAMRY Saloon (_V3_) 2.4, HARRIER 3.0 4WD (MCU15), SIENNA 3.0 194 PS and 209 PS, AVALON Saloon (_X1_) 3.0, LEXUS ES 300 (VCV10), LEXUS RX 300 AWD 201 PS and 223 PS. Rows only on trodo.com stay unverified (LEXUS ES 3.0 MCV, RX 300 MCU10, AVALON _X2_, CAMRY _V1_ / Estate _V1_ / _V2_, CAMRY _V3_ 3.0, HARRIER MCU10, SCEPTER Saloon SXV10). Two rows only on gutap.am stay unverified: SCEPTER универсал 2.2 (SXV15) and MARK II универсал (_X1_, _V2_) 2.5 (MCV21), stored as body \"Estate\"; gutap.am says rear-wheel drive for the MARK II row. febest.de (s1) also lists SCEPTER (WG,CP) SXV15 and MARK 2 WG MCV2#, so these cars are supported by the brand catalog at chassis level. gutap.am gives hp and years only; kW and months come from trodo.com. Body for rows on both comes from gutap.am (седан = Saloon, SUV, вэн = Van); for trodo.com-only rows from the trodo model name (Saloon, Estate).",
+    "Year differences kept as is: gutap.am LEXUS ES 300 1991-1997 vs trodo.com 09/1991-12/1997 (agree); febest.de LEXUS ES300 VCV10 ends 1996.08 while TecDoc rows end 12/1997; febest.de AVALON MCX10 [GR] 2000.04-2005.06 row has no TecDoc counterpart; febest.de SIENNA to 2003.01, TecDoc to 12/2002; febest.de CAMRY (AUSTRALIA) ACV36,MCV36 2002.08-2006.06 vs TecDoc CAMRY Saloon (_V3_) 11/2001-11/2006. amayama.com (s6) \"may fit\" models: Lexus ES300, RX300, Toyota Avalon, Camry, Camry Gracia, Harrier, Mark II Wagon Qualis, Scepter, Windom; engines 1MZFE, 2AZFE, 2MZFE, 3SFE, 3VZFE, 4VZFE, 5SFE, 5SFNE (not stored as rows, no per-frame data read). Sienna, Solara, Pronard and Daihatsu Altis are on febest.de but not in the amayama.com list.",
+    "Position: s1 \"front lower arm\", s3 \"Передняя нижняя ось\", s4 \"Lower Front Axle\".",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0120-MCU15F\"), served from picture.new.by. 1 = first frame of the 50-frame 360° photo set (ball joint with FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0120-MCU15F on the lower arm with bushings TAB-048 and TAB-325. The trodo.com photo, febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483). Country of manufacture not found."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0120-MCU15F (Chrome; 1 result, OE 43330-39435)",
+      "at": "2026-11-18T06:32:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/ball_joint_front_lower_arm-0120_mcu15f (Chrome)",
+      "at": "2026-11-18T06:33:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/ball_joint_front_lower_arm-0120_mcu15f (Chrome)",
+      "at": "2026-11-18T06:33:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0120MCU15F/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA, LEXUS and all 8 model rows expanded, analogs list)",
+      "at": "2026-11-18T06:34:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200120-MCU15F (Chrome; 1 product)",
+      "at": "2026-11-18T06:34:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/ball-joint-febest-0120-mcu15f (Chrome; all 7 vehicle groups and 12 model tables expanded, OE Numbers)",
+      "at": "2026-11-18T06:36:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4333039435&product_list_limit=48 (Chrome; 21 results)",
+      "at": "2026-11-18T06:36:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4333039435 (Chrome, read_page)",
+      "at": "2026-11-18T06:36:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0120MCU15F/febest/ (curl, only to read the gallery image URLs; 52 images with alt FEBEST 0120-MCU15F, 50 are 360° frames)",
+      "at": "2026-11-18T06:36:51Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T06:36:59Z",
+      "useful": true
+    }
+  ]
+}

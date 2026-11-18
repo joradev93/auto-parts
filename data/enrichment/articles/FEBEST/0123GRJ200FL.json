@@ -1,0 +1,889 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0123GRJ200FL",
+    "code_norm": "0123GRJ200FL",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга стабилизатора перед лев"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:30:48Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_left_stabilizer_link_sway_bar_link-0123_grj200fl",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:27:50Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/front_left_stabilizer_link_sway_bar_link-0123_grj200fl",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:28:25Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0123GRJ200FL/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:26:11Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-grj200fl",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:26:50Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4881060060&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:27:35Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4881060060",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:28:25Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front left stabilizer link / sway bar link",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга стабилизатора передняя левая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ձախ կայունարարի ձող (ստաբիլիզատորի ստոյկա)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle, left",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48810-60060",
+      "code_norm": "4881060060",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "260864",
+      "code_norm": "260864",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "APLUS",
+      "code": "23875AP",
+      "code_norm": "23875AP",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AYD OE - EXCELLENCE",
+      "code": "96-12764",
+      "code_norm": "9612764",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT385119",
+      "code_norm": "ADT385119",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC5275",
+      "code_norm": "TC5275",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC5275-11B1",
+      "code_norm": "TC527511B1",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DLZ",
+      "code": "SL1338",
+      "code_norm": "SL1338",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS8910",
+      "code_norm": "SS8910",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "103631",
+      "code_norm": "103631",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FORMPART",
+      "code": "4208098",
+      "code_norm": "4208098",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "SI-2019",
+      "code_norm": "SI2019",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SLS-9119",
+      "code_norm": "SLS9119",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K700368",
+      "code_norm": "K700368",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "TO-LS-14605",
+      "code_norm": "TOLS14605",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G7-2032",
+      "code_norm": "G72032",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "LS-T-787",
+      "code_norm": "LST787",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45764",
+      "code_norm": "45764",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "50-05523",
+      "code_norm": "5005523",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "T-787",
+      "code_norm": "T787",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2584398",
+      "code_norm": "WG2584398",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "GRJ200",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "URJ20#",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "UZJ200",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "VDJ200",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER(CHINA)",
+      "chassis": "GRJ200",
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle, left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER(CHINA)",
+      "chassis": "URJ202",
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle, left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER(CHINA)",
+      "chassis": "UZJ200",
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle, left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.6 V8 (URJ202W)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 234,
+      "power_hp": 318,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.6 V8 (URJ202)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 227,
+      "power_hp": 309,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.7 V8 (UZJ200)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 212,
+      "power_hp": 288,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.7 V8 (UZJ200)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 202,
+      "power_hp": 275,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D4-D (VDJ200)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 173,
+      "power_hp": 235,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D4-D (VDJ200)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D V8 (VDJ200)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D4-D (VDJ200)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 195,
+      "power_hp": 265,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D4-D (VDJ200_)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.7 V8 (UZJ200)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 232,
+      "power_hp": 315,
+      "fuel": "petrol",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.0 (GRJ200_, GRJ200R)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 176,
+      "power_hp": 239,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.0 (GRJ200)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 199,
+      "power_hp": 271,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.6 V8 (URJ202_)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 224,
+      "power_hp": 305,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "5.7 V8 (URJ200_)",
+      "engine_code": "3UR-FE",
+      "engine_cc": 5663,
+      "power_kw": 270,
+      "power_hp": 367,
+      "fuel": "petrol",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 7,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "5.7 V8 (URJ200_)",
+      "engine_code": "3UR-FE",
+      "engine_cc": 5663,
+      "power_kw": 266,
+      "power_hp": 362,
+      "fuel": "petrol",
+      "year_from": 2015,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D4-D (VDJ200)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 171,
+      "power_hp": 232,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, left",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA (FAW)",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J20_",
+      "modification": "4.0 4WD (GRJ200)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_hp": 243,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "year_to": 2012,
+      "position": "front axle, left",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0123GRJ200FL/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/9591474a4b83b802b813c8311389d79fba99b7c4.jpg",
+      "source_id": "s3",
+      "sha256": "a195ea3551e97a697e1f36a9b8d4416cc4646998473feb0e75706d66db54fc90",
+      "bytes": 7858
+    },
+    {
+      "file": "photos/FEBEST/0123GRJ200FL/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/e6d05dd69ae04ea9ad6743ffdc203d8530c46c87.jpg",
+      "source_id": "s3",
+      "sha256": "9572497d067e60f5fa77f430cf458d399e04827d2fca27878cdd214d8b408d37",
+      "bytes": 16626
+    },
+    {
+      "file": "photos/FEBEST/0123GRJ200FL/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/33c8e790471153826e52d8ea41659bc688db6e3a.jpg",
+      "source_id": "s3",
+      "sha256": "255df2a5a13cb971c763e8268a664d6dbf538980af8739409b0c0346c78eef49",
+      "bytes": 27221
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA and TOYOTA (FAW) and both model rows expanded, analogs list), trodo.com (s4 product page with the one vehicle group and its model table expanded, OE Numbers; s5 search by OE 4881060060, 16 of 16 results on one page), amayama.com (s6, read with find/read_page). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0123-GRJ200FL \"FRONT LEFT STABILIZER LINK / SWAY BAR LINK\" / \"ТЯГА СТАБИЛИЗАТОРА ПЕРЕДНЯЯ ЛЕВАЯ\" with OE 48810-60060 (no # or * mark). Dealer description \"Тяга стабилизатора перед лев\" matches (front, left). EAN 4056111070506 on both gutap.am (s3) and trodo.com (s4). The febest.de /catalog?code= URL first showed another researcher's code (0123-480); after Clear and typing 0123-GRJ200FL into the form, the result was this article.",
+    "Side: left only. febest.de \"FRONT LEFT\", gutap.am \"передний мост слева\", trodo.com \"Front Axle Left\", amayama.com (s6) names 48810-60060 \"LINK ASSY, FRONT STABILIZER, LH\". The gutap.am FEBEST drawing (photo 3) shows the right-side link as 0123-UZJ200FR; it is not stored. Right-side links from the trodo.com OE search (YAMATO J62112YMT \"Right Front\", JAPANPARTS SI-2001R \"Right, Front Axle\") are not stored.",
+    "OE number: TOYOTA 48810-60060 on febest.de (s1), gutap.am (s3), trodo.com (s4) and amayama.com (s6). amayama.com: Genuine Toyota, weight 0.63 kg, model Toyota Land Cruiser, engines 1GRFE, 1URFE, 1VDFTV, 2UZFE, 3URFE; aftermarket alternatives FEBEST TAB503 (\"SILENTBLOCK\"), FEBEST TABUZJ200 and FEBEST 0123GRJ200FL (\"LINK\"). No replacement number shown.",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list (20 items); s4 = trodo.com \"OE Numbers\" block (MOOG K700368, TOYOTA 48810 60060); s5 = trodo.com search by OE 4881060060 (16 products). All stored s5 links show \"Front Axle Left\". Side of the gutap.am-only analogs (A.B.S., APLUS, AYD, DELPHI TC5275-11B1, DLZ, FAI, FORMPART, OPTIMAL, TEKNOROT, WILMINK) was not confirmed by a second source. Analogs on one site only stay unverified. Each analog may cover a different set of cars; check fitment before swapping. trodo.com lengths: SIDEM 45764 105 mm, MOOG TO-LS-14605 107 mm, JAPANPARTS SI-2019 105 mm, BLUE PRINT ADT385119 107 mm, TALOSA 50-05523 95 mm - check TALOSA dimensions before selling it as a replacement.",
+    "Not stored as analogs (not stabilizer links): FEBEST TAB-503 and TAB-UZJ200 (trodo.com \"Tie Bar Bush\", amayama.com TAB503 \"SILENTBLOCK\"; the FEBEST drawing shows them as the two bushings of this link, so they are spare bushings for it); PATRON PSE11035 and ZEKKERT GM-6939 (gutap.am category \"Подвеска, стойка вала\", the same category gutap.am gives the TAB bushings; not checked further); DYS 75-17828 and TALOSA 65-25459 (gutap.am \"Втулка стабилизатора\"); ASVA 0101-UZJ200F3 (trodo.com \"Mounting, control/trailing arm\") and STELLOX 77-00698-SX (trodo.com \"Bushing, stabiliser bar\"). FEBEST 0123-GRJ200FL itself in the s5 results is not stored.",
+    "Fitment from two kinds of data. febest.de (s1) rows: LAND CRUISER GRJ200,URJ20#,UZJ200,VDJ200 2007.08- [GR] and the same chassis 2007.09- [GR] (second row); URJ200 2007.09- [US]; UZJ200,URJ202 2007.09- [JP]; UZJ200,URJ202,VDJ200 2007.09- [EU]; LAND CRUISER(CHINA) GRJ200,URJ202,UZJ200 2007.12-2016.12 [GR]. Stored one row per chassis from the [GR] 2007.08 row (open end) and the China row; the 2007.09 market rows have the same or fewer chassis (URJ200 [US] is covered by URJ20#) and are not stored as extra rows. \"#\" is a wildcard digit as written by s1.",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): trodo.com shows 16 LAND CRUISER 200 (_J2_) modifications, gutap.am 8 for TOYOTA; all 8 gutap.am rows match a trodo.com row on modification name, hp, engine code, cc and start year, and are verified. gutap.am gives hp, engine, cc, drive, body and years only; kW and months come from trodo.com. Body \"вездеход закрытый\" stored as SUV. gutap.am end \"11.2026\" and trodo.com end \"0/0\" are stored as open. Rows on trodo.com only (unverified): 4.6 V8 (URJ202W) 318 PS, 4.7 V8 (UZJ200) 275 PS and 315 PS, 4.0 (GRJ200_, GRJ200R) 239 PS, 4.0 (GRJ200) 271 PS, 4.6 V8 (URJ202_) 305 PS, 5.7 V8 (URJ200_) 3UR-FE 367 PS and 362 PS. Their chassis codes are in the febest.de list (GRJ200, UZJ200, URJ20#), but kept unverified as there is no second row with the same modification. Row on gutap.am only (unverified): TOYOTA (FAW) LAND CRUISER 200 (_J20_) 4.0 4WD (GRJ200) 243 hp 2007-2012 (China-built; febest.de LAND CRUISER(CHINA) lists GRJ200 2007.12-2016.12, year end differs).",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0123-GRJ200FL\"), served from picture.new.by: 1 = first frame of the 50-frame 360° photo set (link with FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0123-GRJ200FL with bushings TAB-UZJ200 and TAB-503, and the right link 0123-UZJ200FR. The trodo.com photo, febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), Hahn Gebäude 860, phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0123GRJ200FL/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA and TOYOTA (FAW) and both model rows expanded, analogs list)",
+      "at": "2026-11-18T08:26:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200123-GRJ200FL (Chrome; product link found)",
+      "at": "2026-11-18T08:26:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-grj200fl (Chrome; vehicle group TOYOTA LAND CRUISER and model row LAND CRUISER 200 (_J2_) expanded, OE Numbers, read with read_page/find)",
+      "at": "2026-11-18T08:26:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4881060060&product_list_limit=48&product_list_order=price (Chrome; 16 results)",
+      "at": "2026-11-18T08:27:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0123-GRJ200FL (Chrome; form showed another session's code 0123-480)",
+      "at": "2026-11-18T08:27:50Z",
+      "useful": false
+    },
+    {
+      "what": "febest.de catalog form, Clear, Code \"0123-GRJ200FL\" typed (Chrome; Total 1, FRONT LEFT STABILIZER LINK / SWAY BAR LINK, 48810-60060)",
+      "at": "2026-11-18T08:27:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_left_stabilizer_link_sway_bar_link-0123_grj200fl (Chrome)",
+      "at": "2026-11-18T08:27:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/front_left_stabilizer_link_sway_bar_link-0123_grj200fl (Chrome)",
+      "at": "2026-11-18T08:28:25Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4881060060 (Chrome, find/read_page)",
+      "at": "2026-11-18T08:28:25Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0123GRJ200FL/febest/ (curl, only to read the gallery image URLs; 52 images with alt \"FEBEST 0123-GRJ200FL\", 50 are 360° frames)",
+      "at": "2026-11-18T08:29:18Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T08:29:25Z",
+      "useful": true
+    }
+  ]
+}

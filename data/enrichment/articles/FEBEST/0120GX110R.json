@@ -1,0 +1,1038 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0120GX110R",
+    "code_norm": "0120GX110R",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Опора шаровая передняя нижняя правая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T06:37:32Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_lower_ball_joint_right-0120_gx110r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T06:32:43Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/front_lower_ball_joint_right-0120_gx110r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T06:32:43Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0120GX110R/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T06:32:43Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/ball-joint-febest-0120-gx110r",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T06:33:28Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4333059135",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T06:34:20Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4333059135",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T06:34:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/toyota/4333059065",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T06:34:48Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/toyota/4333059066",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T06:34:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.amayama.com/en/part/toyota/0443653010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T06:34:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front lower ball joint right",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора шаровая передняя нижняя правая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ստորին աջ գնդային հենարան (շարավոյ)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle, lower, right",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43330-59135",
+      "code_norm": "4333059135",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43330-59065",
+      "code_norm": "4333059065",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43330-59066",
+      "code_norm": "4333059066",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "04436-53010",
+      "code_norm": "0443653010",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S080657",
+      "code_norm": "S080657",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT38656",
+      "code_norm": "ADT38656",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "43106",
+      "code_norm": "43106",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC2903",
+      "code_norm": "TC2903",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDS 811029",
+      "code_norm": "VKDS811029",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CBT 69",
+      "code_norm": "CBT69",
+      "source_ids": [
+        "s4",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SB-3986R-M",
+      "code_norm": "SB3986RM",
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SB 3986R",
+      "code_norm": "SB3986R",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CB0413",
+      "code_norm": "CB0413",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K500067",
+      "code_norm": "K500067",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "73252R",
+      "code_norm": "73252R",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J12044YMT",
+      "code_norm": "J12044YMT",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4872051",
+      "code_norm": "J4872051",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0120-GX110R",
+      "code_norm": "0120GX110R",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBJ-9042",
+      "code_norm": "SBJ9042",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45289",
+      "code_norm": "45289",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "73-02-252R",
+      "code_norm": "7302252R",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KBJ1176",
+      "code_norm": "KBJ1176",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "BJ-252R",
+      "code_norm": "BJ252R",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZSD-TY-044",
+      "code_norm": "ZSDTY044",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 94 3106",
+      "code_norm": "81943106",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS8144",
+      "code_norm": "SS8144",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "52-00196-SX",
+      "code_norm": "5200196SX",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS30017R",
+      "code_norm": "PS30017R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-4857",
+      "code_norm": "724857",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC2903-11B1",
+      "code_norm": "TC290311B1",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "APEC BRAKING",
+      "code": "AST0321",
+      "code_norm": "AST0321",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AYD",
+      "code": "9214052",
+      "code_norm": "9214052",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STARK",
+      "code": "SKSL-0260099",
+      "code_norm": "SKSL0260099",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RIDEX",
+      "code": "2462S0096",
+      "code_norm": "2462S0096",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NAPA",
+      "code": "NST0321",
+      "code_norm": "NST0321",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DLZ",
+      "code": "LB0599R",
+      "code_norm": "LB0599R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "IS200/300",
+      "chassis": "GXE10, JCE10",
+      "year_from": 1999,
+      "month_from": 1,
+      "year_to": 2005,
+      "month_to": 7,
+      "position": "front axle, lower, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "IS300",
+      "chassis": "JCE10",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 7,
+      "position": "front axle, lower, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA/ALTEZZA GITA",
+      "chassis": "GXE1#, JCE1#, SXE10",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 7,
+      "position": "front axle, lower, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK 2/MARK 2 BLIT",
+      "chassis": "GX11#, JZX11#",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "front axle, lower, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VEROSSA",
+      "chassis": "GX11#, JZX110",
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle, lower, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "IS I",
+      "chassis": "_E1_",
+      "modification": "200 (GXE10)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "year_from": 1999,
+      "month_from": 4,
+      "year_to": 2005,
+      "month_to": 7,
+      "position": "front axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "IS I",
+      "chassis": "_E1_",
+      "modification": "300 (JCE10)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 157,
+      "power_hp": 213,
+      "fuel": "petrol",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 7,
+      "position": "front axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "IS SportCross",
+      "chassis": "_E1_",
+      "modification": "200 (GXE10_, GXE10R)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "Estate",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 10,
+      "position": "front axle right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "IS SportCross",
+      "chassis": "_E1_",
+      "modification": "300 (JCE10_, JCE10R)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 157,
+      "power_hp": 213,
+      "fuel": "petrol",
+      "body": "Estate",
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 10,
+      "position": "front axle right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA",
+      "chassis": "_E1_",
+      "modification": "2.0 VVTi (SXE10)",
+      "engine_code": "3S-GE",
+      "engine_cc": 1998,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 11,
+      "position": "front axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA",
+      "chassis": "_E1_",
+      "modification": "2.0 VVTi (SXE10)",
+      "engine_code": "3S-GE",
+      "engine_cc": 1998,
+      "power_kw": 154,
+      "power_hp": 209,
+      "fuel": "petrol",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 11,
+      "position": "front axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA GITA Estate",
+      "chassis": "_XE1_",
+      "modification": "3.0 (JCE10)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "Estate",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2005,
+      "month_to": 11,
+      "position": "front axle right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA GITA Estate",
+      "chassis": "_XE1_",
+      "modification": "2.0 (GXE10)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "Estate",
+      "year_from": 2001,
+      "year_to": 2005,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II IX Saloon",
+      "chassis": "_X11_",
+      "modification": "2.5 (JZX110)",
+      "engine_code": "1JZ-GTE",
+      "engine_cc": 2491,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 11,
+      "position": "front axle right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II IX Saloon",
+      "chassis": "_X11_",
+      "modification": "2.5 (JZX110)",
+      "engine_code": "1JZ-FSE",
+      "engine_cc": 2491,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 11,
+      "position": "front axle right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II IX Saloon",
+      "chassis": "_X11_",
+      "modification": "2.0 (GX110)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2000,
+      "year_to": 2004,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II Estate",
+      "modification": "2.5 (JZX110)",
+      "engine_code": "1JZ-FSE",
+      "engine_cc": 2491,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "Estate",
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II Estate",
+      "modification": "2.0 VVTi (GX110)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "Estate",
+      "year_from": 2002,
+      "year_to": 2007,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VEROSSA",
+      "chassis": "_X11_",
+      "modification": "2.5 VVTi (JZX110)",
+      "engine_code": "1JZ-FSE",
+      "engine_cc": 2491,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2000,
+      "year_to": 2003,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VEROSSA",
+      "chassis": "_X11_",
+      "modification": "2.0 VVTi (GX110)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2000,
+      "year_to": 2003,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VEROSSA",
+      "chassis": "_X11_",
+      "modification": "2.5 VVTi (JZX110)",
+      "engine_code": "1JZ-GTE",
+      "engine_cc": 2491,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2000,
+      "year_to": 2003,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0120GX110R/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/1350ed50988f639d27c8112c6c64eb3274a367ef.jpg",
+      "source_id": "s3",
+      "sha256": "d865bf59bdfabede87ddc855d321d6afe2d4522012df5e9b1ee514758296e63f",
+      "bytes": 7682
+    },
+    {
+      "file": "photos/FEBEST/0120GX110R/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/3a2d0946ccd7f0335a7a0ac99d042ad6da369c3d.jpg",
+      "source_id": "s3",
+      "sha256": "6c91217ca6b6a4ca3953b899585fd56b40e1df0925ec6d2f2f5d2a73c90648b5",
+      "bytes": 17311
+    },
+    {
+      "file": "photos/FEBEST/0120GX110R/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/f25fe1878bcc573daad0af60b2995ab413496d71.jpg",
+      "source_id": "s3",
+      "sha256": "88d7bfe93af44cc51daaac7b8a45381b62386e0b8f025c2cf0a881a899300f36",
+      "bytes": 24791
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1, s2), gutap.am (s3; tabs Оригинальные номера and Применяемость with LEXUS, TOYOTA and every model row expanded; analogs list), trodo.com (s4 product page with all 3 vehicle groups and 6 model rows expanded, OE Numbers; s5 search by OE 4333059135, 18 results), amayama.com (s6-s9). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0120-GX110R \"FRONT LOWER BALL JOINT RIGHT\" / \"ОПОРА ШАРОВАЯ ПЕРЕДНЯЯ НИЖНЯЯ ПРАВАЯ\" with OE 43330-59135. Dealer description \"Опора шаровая передняя нижняя правая\" matches. EAN 4056111011066 on both gutap.am (s3) and trodo.com (s4). The left-hand part is FEBEST 0120-GX110L.",
+    "OE numbers: febest.de (s1) shows only 43330-59135. gutap.am (s3) and trodo.com (s4) list TOYOTA 43330-59135, 43330-59065, 43330-59066 and 04436-53010. amayama.com names 43330-59135 \"JOINT ASSY, LOWER BALL, FRONT RH\" (s6); 43330-59065 (s7) and 43330-59066 (s8) have the same name, are out of production and show 43330-59135 as original replacement; all three pages list FEBEST 0120GX110R, CTR CBT69 and 555 SB3986RM as aftermarket alternatives.",
+    "04436-53010: amayama.com (s9) names it \"BALL JOINT\", weight 2.05 kg, photo shows a left and a right ball joint, and lists both FEBEST 0120GX110L and 0120GX110R as alternatives. So 04436-53010 is most likely the genuine left+right kit; one 0120-GX110R covers only the right side of it.",
+    "Analogs verified by gutap.am (s3) plus trodo.com (s5 and/or s4): GSP S080657, BLUE PRINT ADT38656, FEBI BILSTEIN 43106, DELPHI TC2903, SKF VKDS 811029. Verified by trodo.com plus amayama.com: CTR CBT 69 and 555 SB-3986R-M. trodo.com s4 lists 555 \"SB 3986R\" under OE Numbers, while s5 and amayama show \"SB-3986R-M\"; both kept as separate rows. CTR CB0413 is on two trodo.com pages only (one site), so unverified.",
+    "Side of the analogs: trodo.com (s5) shows every result as right / front axle right, except SIDEM 45289 (\"Lower\" only, no side). The gutap.am analog list (s3) also contains LEFT-hand parts (FEBEST 0120-GX110L, PATRON PS30017L, MAXGEAR 72-4856 — gutap page 724856 says \"передний мост слева\"); these were NOT stored. MAXGEAR 72-4857 is stored: its gutap page says \"передний мост справа\". For the other gutap-only analogs (SWAG, FAI, STELLOX, DELPHI TC2903-11B1, APEC, AYD, STARK, RIDEX, NAPA, DLZ) the side was not checked; check before selling.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market: LEXUS IS200/300 GXE10,JCE10 [EU] and [GR] (same data, merged into one row); LEXUS IS300 JCE10 [US]; TOYOTA ALTEZZA/ALTEZZA GITA GXE1#,JCE1#,SXE10 [JP]; MARK 2/MARK 2 BLIT GX11#,JZX11# [JP]; VEROSSA GX11#,JZX110 [JP]. \"#\" in chassis codes is a wildcard digit as written by s1.",
+    "TecDoc-style rows (trodo.com s4 kW/PS and months; gutap.am s3 hp, years, body \"универсал\" stored as Estate, \"седан\" as Saloon). Agree on both: IS SportCross 200 and 300, ALTEZZA GITA 3.0 (JCE10), MARK II IX 2.5 1JZ-GTE and 2.5 1JZ-FSE, MARK II Estate 2.5 1JZ-FSE. trodo.com only (unverified): LEXUS IS I sedan 200 and 300, TOYOTA ALTEZZA 2.0 SXE10 3S-GE (200 PS and 209 PS). gutap.am only (unverified): ALTEZZA GITA 2.0 (GXE10), MARK II IX 2.0 (GX110), MARK II Estate 2.0 (GX110, to 2007), VEROSSA 2.5 1JZ-FSE, 2.0 1G-FE and 2.5 1JZ-GTE. febest.de (s1) supports these Japanese models at chassis level (ALTEZZA, MARK 2, VEROSSA rows).",
+    "Year differences kept as is: febest.de LEXUS IS200/300 1999.01-2005.07 vs trodo.com IS I 200 from 04/1999; febest.de MARK 2 to 2007.06 vs TecDoc MARK II IX saloon to 11/2004 and MARK II Estate 2.5 to 12/2004 (gutap.am Estate 2.0 to 2007); febest.de VEROSSA 2001.06-2004.04 vs gutap.am 2000-2003; febest.de ALTEZZA to 2005.07 vs trodo.com to 11/2005. trodo.com calls the estate model \"MARK II Estate (02-07)\" without chassis code; chassis left empty for those rows.",
+    "Position: s1 name \"front lower ... right\", s3 \"передний мост справа\", s4 \"Front Axle Right\".",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, 55483 Lautzenhausen. Country of manufacture not found.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0120-GX110R\"), served from picture.new.by. 1 = first frame of the 50-frame 360° set (ball joint with castle nut, cotter pin and FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0120-GX110R / 0120-GX110L on the lower arm. febest.de images (static.febest.de, robots \"Disallow: /\"), amayama.com images and the trodo.com photo were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]"
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0120-GX110R (Chrome; 1 result 0120-GX110R)",
+      "at": "2026-11-18T06:32:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_lower_ball_joint_right-0120_gx110r (Chrome)",
+      "at": "2026-11-18T06:32:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/front_lower_ball_joint_right-0120_gx110r (Chrome)",
+      "at": "2026-11-18T06:32:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0120GX110R/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with LEXUS > IS SportCross and TOYOTA > ALTEZZA GITA, VEROSSA, MARK II IX, MARK II универсал expanded, analogs list)",
+      "at": "2026-11-18T06:32:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200120-GX110R (Chrome; 1 result)",
+      "at": "2026-11-18T06:33:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/ball-joint-febest-0120-gx110r (Chrome; LEXUS IS, TOYOTA ALTEZZA, TOYOTA MARK groups and all 6 model rows expanded, OE Numbers)",
+      "at": "2026-11-18T06:33:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4333059135 (Chrome; 18 results)",
+      "at": "2026-11-18T06:34:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4333059135 (Chrome; screenshots, aftermarket alternatives, may-fit list)",
+      "at": "2026-11-18T06:34:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4333059065 (Chrome; screenshots)",
+      "at": "2026-11-18T06:34:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4333059066 and https://www.amayama.com/en/part/toyota/0443653010 (Chrome; screenshots)",
+      "at": "2026-11-18T06:34:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0120GX110R/febest/ (curl, only to read the gallery image URLs; 52 images with alt FEBEST 0120-GX110R)",
+      "at": "2026-11-18T06:35:11Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T06:35:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAXGEAR%2072-4856 and q=MAXGEAR%2072-4857 (Chrome; no matching ball joint found)",
+      "at": "2026-11-18T06:35:43Z",
+      "useful": false
+    },
+    {
+      "what": "https://gutap.am/detail/724856/maxgear/ and https://gutap.am/detail/724857/maxgear/ (Chrome; side: 72-4856 left, 72-4857 right)",
+      "at": "2026-11-18T06:35:43Z",
+      "useful": true
+    }
+  ]
+}

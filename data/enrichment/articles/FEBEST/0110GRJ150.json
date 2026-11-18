@@ -1,0 +1,1011 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0110GRJ150",
+    "code_norm": "0110GRJ150",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Шрус наружный"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T06:30:39Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/outer_cv_joint_30x72_5x30-0110_grj150",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T06:25:43Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/outer_cv_joint_30x72_5x30-0110_grj150",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T06:26:02Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0110GRJ150/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T06:26:02Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/joint-kit-drive-shaft-febest-0110-grj150",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T06:26:53Z",
+      "gave": [
+        "name.en",
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4343060080",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T06:28:05Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4343060080",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T06:28:33Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Outer CV joint 30x72.5x30",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "ШРУС наружный 30X72.5X30",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Արտաքին շրուս (անիվի կողմից) 30x72.5x30",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, wheel side",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43430-60080",
+      "code_norm": "4343060080",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43430-60081",
+      "code_norm": "4343060081",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43430-60082",
+      "code_norm": "4343060082",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43430-60090",
+      "code_norm": "4343060090",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43460-69185",
+      "code_norm": "4346069185",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43460-69195",
+      "code_norm": "4346069195",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43460-69215",
+      "code_norm": "4346069215",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "43460-69225",
+      "code_norm": "4346069225",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "TY-67",
+      "code_norm": "TY67",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "GX400/460",
+      "chassis": "GRJ158, URJ150",
+      "year_from": 2009,
+      "month_from": 11,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX460",
+      "chassis": "URJ150",
+      "year_from": 2009,
+      "month_from": 11,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4Runner",
+      "chassis": "GRN28#",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4Runner",
+      "chassis": "GRN28#, TRN28#",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ Cruiser",
+      "chassis": "GSJ1#",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ Cruiser",
+      "chassis": "GSJ15",
+      "year_from": 2007,
+      "month_from": 7,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ Cruiser",
+      "chassis": "GSJ15",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Land Cruiser",
+      "chassis": "GDJ15#, GRJ150, KDJ150, TRJ150",
+      "year_from": 2017,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Land Cruiser Prado",
+      "chassis": "GDJ15#, GRJ15#, TRJ150",
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2017,
+      "month_to": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Land Cruiser Prado",
+      "chassis": "GDJ15#, GRJ150, KDJ15#",
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2017,
+      "month_to": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Land Cruiser Prado",
+      "chassis": "GDJ15#, TRJ150",
+      "year_from": 2017,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Land Cruiser Prado",
+      "chassis": "GDJ150, GRJ150, KDJ150, LJ150, TRJ15#",
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2017,
+      "month_to": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Land Cruiser Prado",
+      "chassis": "GDJ150, GRJ150, KDJ150, LJ150, TRJ15#",
+      "year_from": 2017,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Land Cruiser Prado",
+      "chassis": "GRJ12#, KDJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Land Cruiser Prado",
+      "chassis": "GRJ12#, KDJ120, KZJ120, LJ12#, RZJ12#, TRJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Land Cruiser Prado",
+      "chassis": "GRJ150L-GKA*KC, GRJ152, TRJ150L-GK*EKC, TRJ152",
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": 2020,
+      "month_to": 6,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX",
+      "chassis": "URJ15_, GRJ15_",
+      "modification": "460 4WD (URJ150)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 218,
+      "power_hp": 296,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX",
+      "chassis": "URJ15_, GRJ15_",
+      "modification": "460 4WD (URJ150)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_, GSJ15R)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 12,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_, GSJ15W)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 203,
+      "power_hp": 276,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 178,
+      "power_hp": 242,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 (GSJ15)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 178,
+      "power_hp": 242,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 (GSJ15)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 176,
+      "power_hp": 239,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 10,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 194,
+      "power_hp": 264,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "4.0 (GRJ120, GRJ125, GRJ121)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "4.0 (GRJ120, GRJ125)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 179,
+      "power_hp": 243,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "2.7 (TRJ150_, TRJ155_, TRJ150R, TRJ150W)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "4.0 V6 VVT-i (GRJ150_, GRJ125_, GRJ150)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 207,
+      "power_hp": 282,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "4.0 V6 VVTi (GRJ150_, GRJ150R, GRJ150W)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 11,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "2.8 D-4D (GDJ150_, GDJ155_, GDJ150, GDJ151)",
+      "engine_code": "1GD-FTV",
+      "engine_cc": 2755,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "3.0 D-4D (KDJ155_, KDJ150_, KDJ150R, KDJ155R)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "3.0 D-4D (KDJ150_, KDJ150, KDJ155)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "3.5 (GRJ152_)",
+      "engine_code": "7GR-FKS",
+      "engine_cc": 3456,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 9,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "2.8 D-4D (GDJ155, GDJ150)",
+      "engine_code": "1GD-FTV",
+      "engine_cc": 2755,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "diesel",
+      "year_from": 2020,
+      "month_from": 7,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "4.0 V6 Dual VVTi (GRJ150_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 205,
+      "power_hp": 279,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "4.0 V6 VVTi (GRJ150)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 202,
+      "power_hp": 275,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "2.8 D-4D (GDJ150, GDJ155)",
+      "engine_code": "1GD-FTV",
+      "engine_cc": 2755,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2018,
+      "month_from": 10,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "3.0 TDi (KDJ150_)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER VAN",
+      "chassis": "_J15_",
+      "modification": "3.0 D4d 4WD (KDJ155, KDJ150)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "year_from": 2011,
+      "month_from": 1,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0110GRJ150/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/9e65cf2b9080a61a421af2fb82d3e22e5aa7c036.jpg",
+      "source_id": "s3",
+      "sha256": "e2d41639b9ad8c6bcbfec7e8ea9252195e5985c4986b0c6ca9ffdf97981cb209",
+      "bytes": 11104
+    },
+    {
+      "file": "photos/FEBEST/0110GRJ150/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/8c261dbd5259a4a5e59adfd4e085830aa11be337.jpg",
+      "source_id": "s3",
+      "sha256": "b31af2f61d825b02073b673b0b6ee0aad9ba8bb0a6efc8893c33f6a60c94aee0",
+      "bytes": 10997
+    },
+    {
+      "file": "photos/FEBEST/0110GRJ150/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/4aec3bf98e7d8f8667211790e219e0684a6f7da5.jpg",
+      "source_id": "s3",
+      "sha256": "29629f704a458bb69b7c4b1eb918e1bcaf0367bdcc65b773793b6811d374784b",
+      "bytes": 11239
+    }
+  ],
+  "notes": [
+    "Part identified as the outer (wheel-side) CV joint kit for the front drive shaft of Toyota Land Cruiser Prado 120/150, FJ Cruiser, 4Runner (GRN28#) and Lexus GX 460. febest.de (s1/s2) names it \"OUTER CV JOINT 30X72.5X30\" / \"ШРУС НАРУЖНЫЙ 30X72.5X30\"; trodo.com (s4) \"Joint Kit, drive shaft\", fitting position Front Axle, Wheel Side; gutap.am (s3) \"ШРУС\", со стороны колеса, передний мост. Matches the dealer description \"Шрус наружный\".",
+    "Toyota numbers 43430-60080/60081/60082/60090 and 43460-69185/69195/69215/69225 are OE numbers of the whole front drive shaft, not of the joint alone. febest.de (s1) shows only #43430-60080, where \"#\" means \"Assembled unit OE number\". gutap.am (s3, \"Оригинальные номера\") and trodo.com (s4, \"OE Numbers\") list all eight under TOYOTA. amayama.com (s6) names 43430-60080 as genuine Toyota \"SHAFT ASSY, FRONT DRIVE\" and lists FEBEST 0110GRJ150 among its aftermarket alternatives. So a customer with the drive shaft number can be offered this joint kit, but it does not replace the whole shaft.",
+    "Analogs: only ASVA TY-67 is stored. It is on the gutap.am analog list (s3) and in the trodo.com search by OE 4343060080 (s5) as \"Joint Kit, drive shaft\", fitting position Wheel Side, Front Axle (seal ring diameter 70 mm on trodo vs 72 mm for 0110-GRJ150). gutap.am and trodo.com probably both use TecDoc data.",
+    "Not stored as analogs: gutap.am (s3) also lists NPS T281A62, ZZVF ZVPV103 and NTY NPW-TY-045 as \"ШРУС\", but gutap.am (NPS T281A62 page: \"со стороны коробки передач\") and trodo.com (s5: ZVPV103 \"transmission sided\", NPW-TY-045 with differential-side toothing) show them as INNER joints, a different part. Also not stored: FEBEST 0111-GRJ150 (inner joint), CV boots (FEBEST 0115-GRJ150T, 0117P-GRJ150, ZZVF ZVP600T), tripod FEBEST 0116-GRJ120 and whole drive shafts (GSP 259015 / 259015OL, STELLOX 158 2043-SX, ZEKKERT AW-5618, NK 504522, TRAKMOTIVE 30-1543, VARTEX GERMANY 44-269015, ACKOJAP A70-9901, DYS 76-TO-8009, TALOSA 76-24437 / 76-TO-8009, MAGNETI MARELLI 302004190262, MAXGEAR 49-2504 and others in s5).",
+    "Fitment from two kinds of data. febest.de (s1) rows are per chassis with markets: LEXUS GX400/460 GRJ158,URJ150 [GR]; LEXUS GX460 URJ150 [EU] and [US] (same data, merged into one row); 4RUNNER GRN28# [GR]; 4RUNNER GRN28#,TRN28# [US]; FJ CRUISER GSJ1# [US], GSJ15 [GR], GSJ15 [JP]; LAND CRUISER GDJ15#,GRJ150,KDJ150,TRJ150 [EU]; LAND CRUISER PRADO rows [JP], [EU], [GR]. \"#\" in chassis codes is a wildcard digit and \"*\" a wildcard letter, as written by s1. Rows without year_to are open-ended in s1 (\"2009.11-\").",
+    "TecDoc-style rows (trodo.com s4, kW/PS and months; gutap.am s3, hp, years and body \"вездеход закрытый\"/\"SUV\", stored as SUV) agree for Lexus GX 460, FJ Cruiser (5 rows) and Land Cruiser Prado J15 (10 rows). Rows only on trodo.com (unverified): FJ Cruiser 4.0 (GSJ15) 239 PS 06/2005-10/2009 and 4.0 4WD (GSJ15_) 264 PS 01/2007-06/2014; Land Cruiser Prado J12 4.0 (GRJ12#) 249 PS and 243 PS; Prado J15 2.8 D-4D 204 PS from 07/2020 and 3.0 TDi 163 PS; Land Cruiser Van J15 3.0 D4d. gutap.am shows no J12 and no Van rows.",
+    "Year differences: gutap.am gives \"2012\" for Prado 4.0 249 hp where trodo.com gives 11/2012; gutap.am gives FJ Cruiser 272 hp as 2010-2018 where trodo.com gives 12/2010 open-ended (year_to left empty as on trodo). gutap.am shows \"11.2026\" (today) as the end of open-ended rows; stored as open. febest.de (s1) also lists Prado 120 with diesel chassis (KDJ12#, KZJ120, LJ12#, RZJ12#, TRJ12#), but TecDoc data (s4) shows only the 1GR-FE petrol J12; check the VIN or the old joint for Prado 120 diesels.",
+    "Technical data from trodo.com (s4) and gutap.am (s3): external toothing wheel side 30, internal toothing wheel side 30; trodo.com adds seal ring diameter 72 mm, outer diameter 106 mm, joint type CV joint. febest.de size in the name: 30X72.5X30. The gutap.am photos show the kit: joint, boot, clamps, grease sachets, hub nut and circlip.",
+    "Brand country Germany: trodo.com (s4) FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, 55483 Lautzenhausen, phone +49. Country of manufacture not found.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0110-GRJ150\"), served from picture.new.by; all three show the same kit from slightly different angles with a FEBEST ruler. The febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images (terms forbid reproduction) were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]"
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0110-GRJ150 (Chrome; one result 0110-GRJ150 OUTER CV JOINT 30X72.5X30)",
+      "at": "2026-11-18T06:25:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/outer_cv_joint_30x72_5x30-0110_grj150 (Chrome)",
+      "at": "2026-11-18T06:25:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/outer_cv_joint_30x72_5x30-0110_grj150 (Chrome)",
+      "at": "2026-11-18T06:26:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0110GRJ150/febest/ (Chrome; tabs Оригинальные номера, Применяемость with TOYOTA > LAND CRUISER PRADO (_J15_), FJ CRUISER (GSJ1_) and LEXUS > GX (URJ15_, GRJ15_) expanded, analogs)",
+      "at": "2026-11-18T06:26:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200110-GRJ150 (Chrome)",
+      "at": "2026-11-18T06:26:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/joint-kit-drive-shaft-febest-0110-grj150 (Chrome; LEXUS GX, TOYOTA FJ, TOYOTA LAND CRUISER groups and all model rows expanded, OE Numbers)",
+      "at": "2026-11-18T06:26:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4343060080 (Chrome; pages 1 and 2, 26 results)",
+      "at": "2026-11-18T06:28:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/T281A62/nps/ (Chrome; to check the side of NPS T281A62)",
+      "at": "2026-11-18T06:28:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4343060080 (Chrome; screenshot and aftermarket alternatives table)",
+      "at": "2026-11-18T06:28:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0110GRJ150/febest/ (curl, only to read the gallery image URLs)",
+      "at": "2026-11-18T06:28:50Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T06:28:55Z",
+      "useful": true
+    }
+  ]
+}

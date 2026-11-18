@@ -84,6 +84,11 @@ from dealers. Delivery extras later.
 - TODO: understand customer photos (old part, label, VIN plate) — the AI must
   tell what part it is and read any code or VIN on it. Step 3 only replies
   "please write the code or VIN as text" to non-text messages.
+- TODO: manual Telegram test of step 4 orders. Set `ADMIN_LINK_SECRET` in .env,
+  restart the bot, connect the admin (`npm run link -- admin`) and the dealer
+  from a second account (`npm run link -- dealer AUTOGO`), then place one order
+  the dealer accepts and one it rejects. The test changes stock; restore it with
+  `npm run import:dealer -- --dealer AUTOGO --file AUTOGO.xlsx`.
 
 ## Open questions
 - Which catalog/API for cross-references, fitment and photos (TecDoc or alternative)?

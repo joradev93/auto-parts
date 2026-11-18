@@ -1,0 +1,619 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0129010",
+    "code_norm": "0129010",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Болт с эксцентриком"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:36:28Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/camber_adjusting_eccentric_bolt-0129_010",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:33:11Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/camber_adjusting_eccentric_bolt-0129_010",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:33:54Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0129010/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:31:20Z",
+      "gave": [
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/camber-correction-screw-febest-0129-010",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:32:14Z",
+      "gave": [
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4819060010&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:32:45Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4819060011&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:32:45Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/screw-tedgum-ted75946",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:33:00Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/toyota/4819060011",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:34:02Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.amayama.com/en/part/toyota/4819060010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:34:19Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s10",
+      "url": "https://partsouq.com/en/search/all?q=4819060011",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:34:36Z",
+      "gave": [
+        "cross_refs",
+        "made_in"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Camber adjusting eccentric bolt",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Болт с эксцентриком",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Էքսցենտրիկով հեղույս (ռազվալի կարգավորման բոլտ)",
+      "translated_from": "ru"
+    }
+  },
+  "position": null,
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s10"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48190-60011",
+      "code_norm": "4819060011",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s8",
+        "s10"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48190-60010",
+      "code_norm": "4819060010",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED75946",
+      "code_norm": "TED75946",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BB21029",
+      "code_norm": "BB21029",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PBLT051",
+      "code_norm": "PBLT051",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MLS-575",
+      "code_norm": "MLS575",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV9611T",
+      "code_norm": "ZV9611T",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "BN00005",
+      "code_norm": "BN00005",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "LX470",
+      "chassis": "UZJ100",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "FZJ10#",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "HDJ100",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "HZJ105",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "UZJ100",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "HDJ101",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "UZJ100",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "UZJ100",
+      "body": "SUV",
+      "modification": "470 (UZJ100)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2008,
+      "month_to": 3,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "UZJ100",
+      "body": "SUV",
+      "modification": "470 (UZJ100)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 173,
+      "power_hp": 235,
+      "fuel": "petrol",
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2008,
+      "month_to": 3,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "UZJ100",
+      "body": "SUV",
+      "modification": "470 (UZJ100)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 202,
+      "power_hp": 275,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 3,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "UZJ100",
+      "body": "SUV",
+      "modification": "470 (UZJ100)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 197,
+      "power_hp": 268,
+      "fuel": "petrol",
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2008,
+      "month_to": 3,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "_J1_",
+      "body": "SUV",
+      "modification": "4.7 (UZJ100_, UZJ100R)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 173,
+      "power_hp": 235,
+      "fuel": "petrol",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "_J1_",
+      "body": "SUV",
+      "modification": "4.7 (UZJ100)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 2,
+      "year_to": 2007,
+      "month_to": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "_J1_",
+      "body": "SUV",
+      "modification": "4.2 TD (HDJ100_, HDJ100)",
+      "engine_code": "1HD-FTE",
+      "engine_cc": 4164,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "diesel",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "_J1_",
+      "body": "SUV",
+      "modification": "4.5 (FZJ100, FZJ105)",
+      "engine_code": "1FZ-FE",
+      "engine_cc": 4477,
+      "power_kw": 173,
+      "power_hp": 235,
+      "fuel": "petrol",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 7,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0129010/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/b5bf1db4d35d684f3eaf6cb329fd1009717adaed.jpg",
+      "source_id": "s3",
+      "sha256": "6b5d97820f4e970e8f59ec0cccca07995c8d875d8fff8b4424078b2fe92db529",
+      "bytes": 7634
+    },
+    {
+      "file": "photos/FEBEST/0129010/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/1afbeae9834a963156475c53dc9db39d9359091d.jpg",
+      "source_id": "s3",
+      "sha256": "6c9c99c545f71e8922bb33470de30f539b07fdd005209b7ab398a84fbd40393f",
+      "bytes": 15529
+    },
+    {
+      "file": "photos/FEBEST/0129010/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/b9e86f8864f04d22ddb6ba803b312aad16bdf547.jpg",
+      "source_id": "s3",
+      "sha256": "a11734f57a1b4e747b138b3577b4f46558a70cb8496dab021e331dfd88f39004",
+      "bytes": 19782
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA and LEXUS and both model rows expanded, analogs list), trodo.com (s4 product page with both vehicle groups and every model row expanded, OE Numbers; s5-s6 searches by OE 4819060010 / 4819060011; s7 TEDGUM TED75946 page), amayama.com (s8, s9), partsouq.com (s10). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0129-010 \"CAMBER ADJUSTING ECCENTRIC BOLT\" / \"БОЛТ С ЭКСЦЕНТРИКОМ\" with OE 48190-60011 (no # or * mark). Dealer description \"Болт с эксцентриком\" matches. gutap.am: \"Болт регулировки развала колёс\" (category Развальные болты с эксцентриком), weight 0.225 kg. trodo.com: \"Camber Correction Screw\", EAN 4056111059792. amayama.com lists it as \"FEBEST 0129010 - BOLT\", partsouq.com as \"CAM\". The febest.de code search first showed another session's code (0123-KSP90F); after Clear and typing 0129-010 the article was found.",
+    "OE numbers: gutap.am (s3) and trodo.com (s4) list TOYOTA 48190-60010 and 48190-60011; febest.de (s1) lists only 48190-60011. amayama.com: 48190-60011 \"CAM ASSY, CAMBER ADJUST\", Genuine Toyota, weight 0.21 kg, may fit Lexus LX470 and Toyota Land Cruiser, engines 1FZFE, 1HDFTE, 1HDT, 2UZFE (s8); 48190-60010 same name, its original replacement is 48190-60011 (s9). Both amayama pages list FEBEST 0129010 as the aftermarket alternative. partsouq.com (s10) shows 48190-60011 for Land Cruiser 100 with substitutions FEBEST 0129010, TOYOTA 48190-60010 and TOYOTA 48198-60010 \"CAM, CAMBER ADJUST, NO.2\"; 48198-60010 is a different Toyota part (separate cam plate) and is not stored.",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list (JIKIU BB21029, PATRON PBLT051, MASUMA MLS-575, ZZVF ZV9611T, FENOX BN00005 \"Комлект крепления\", TEDGUM TED75946 \"Болт\"). trodo.com searches by both OE numbers (s5, s6) return only TEDGUM TED75946, and its page (s7) lists FEBEST 0129 010 among its OE numbers. Doubt: TEDGUM TED75946 is a set \"with protect screen, with nut\", M14x1.5, 112 mm under head, grade 10.9, required quantity 4, 0.336 kg, and its OE list also has TOYOTA 48198-60010/-60011 (cam plate) and 90179-14069 (nut); FEBEST 0129-010 weighs 0.225 kg (gutap.am), so the content of the two packages may differ. FENOX BN00005 is called a mounting kit. Analogs shown by gutap.am only stay unverified.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market, expanded to one row per chassis (\"#\" is a wildcard digit as written by s1): LEXUS LX470 UZJ100 1998.01-2007.08 [GR], [US] (the [EU] row starts 2002.08); LAND CRUISER 100 FZJ10#,HDJ100,HZJ105,UZJ100 1998.01-2007.09 [GR] (the [EU] and [US] rows HDJ100,UZJ100 end 2007.08); LAND CRUISER HDJ101,UZJ100 1998.01-2007.08 [JP]. TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive (all-wheel drive), body and years only; kW and months come from trodo.com. Body \"вездеход закрытый\" and \"SUV\" stored as SUV. Row on trodo.com only (unverified): LAND CRUISER 100 4.5 (FZJ100, FZJ105) 1FZ-FE 235 PS 01/1998-07/2008; febest.de (s1) does list FZJ10# for Land Cruiser 100.",
+    "Year differences: gutap.am gives years only (Land Cruiser 100 1998-2007, Lexus LX 1998-2008 and 2002-2008); trodo.com Lexus LX rows run 05/1998-03/2008 (275 PS 08/2002-03/2008), febest.de LX470 ends 2007.08. Land Cruiser 100 ends 2007.08 or 2007.09 (febest.de) and 08/2007 on trodo.com.",
+    "Position: no source states the axle or arm. The FEBEST drawing (photo 3) shows 0129-010 at a suspension arm with bushings 0131-004; TEDGUM TED75946 on trodo.com (s7) has \"Fitting Position: Rear, Upper, Front Axle both sides, Front\". Position is left null; check on the car before selling.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0129-010\"), served from picture.new.by: 1 = first frame of the 50-frame 360° photo set (bolt with FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0129-010 (bolt and cam) on the suspension arm. The trodo.com photo, febest.de images (static.febest.de) and the amayama.com photo were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture China comes from partsouq.com only (s10, \"Made in China\" on the FEBEST 0129010 row).",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0129010/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA, LEXUS and both model rows expanded, analogs list)",
+      "at": "2026-11-18T08:31:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0129010/febest/ (curl, only to read the gallery image URLs; 52 images with alt \"FEBEST 0129-010\", 50 are 360° frames)",
+      "at": "2026-11-18T08:32:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200129-010 (Chrome; 1 result)",
+      "at": "2026-11-18T08:32:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/camber-correction-screw-febest-0129-010 (Chrome; both vehicle groups and every model row expanded, OE Numbers)",
+      "at": "2026-11-18T08:32:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4819060010&product_list_limit=48&product_list_order=price (Chrome; 1 result: TEDGUM TED75946)",
+      "at": "2026-11-18T08:32:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4819060011&product_list_limit=48&product_list_order=price (Chrome; 1 result: TEDGUM TED75946)",
+      "at": "2026-11-18T08:32:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/screw-tedgum-ted75946 (Chrome; specs and OE Numbers)",
+      "at": "2026-11-18T08:33:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0129-010 (Chrome; form kept another session's code 0123-KSP90F; pressed Clear, typed 0129-010, Total 1: 0129-010 CAMBER ADJUSTING ECCENTRIC BOLT)",
+      "at": "2026-11-18T08:33:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/camber_adjusting_eccentric_bolt-0129_010 (Chrome)",
+      "at": "2026-11-18T08:33:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/camber_adjusting_eccentric_bolt-0129_010 (Chrome)",
+      "at": "2026-11-18T08:33:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4819060011 (Chrome, read_page)",
+      "at": "2026-11-18T08:34:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4819060010 (Chrome, read_page and screenshot)",
+      "at": "2026-11-18T08:34:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=4819060011 (Chrome)",
+      "at": "2026-11-18T08:34:36Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T08:35:10Z",
+      "useful": true
+    }
+  ]
+}

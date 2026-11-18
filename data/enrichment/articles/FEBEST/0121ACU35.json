@@ -1,0 +1,595 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0121ACU35",
+    "code_norm": "0121ACU35",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "НАКОНЕЧНИК РУЛЕВОЙ"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:04:05Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod_end-0121_acu35",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:00:04Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/steering_tie_rod_end-0121_acu35",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:00:28Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0121ACU35/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:00:28Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/tie-rod-end-febest-0121-acu35",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:00:52Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/toyota/4546049035",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:01:39Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4546029435",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:02:08Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/toyota/4420048090",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:02:27Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4546049035&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:02:43Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod end",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Наконечник рулевой",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձողի ծայր (նակոնեչնիկ)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45460-49035",
+      "code_norm": "4546049035",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45460-29435",
+      "code_norm": "4546029435",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "44200-48090",
+      "code_norm": "4420048090",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SE 3903",
+      "code_norm": "SE3903",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CET 123",
+      "code_norm": "CET123",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CE0739",
+      "code_norm": "CE0739",
+      "source_ids": [
+        "s4",
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RAYBESTOS",
+      "code": "401 1963",
+      "code_norm": "4011963",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "ET26903",
+      "code_norm": "ET26903",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT387153",
+      "code_norm": "ADT387153",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "43184",
+      "code_norm": "43184",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "SKZ-TY-129",
+      "code_norm": "SKZTY129",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA3251",
+      "code_norm": "TA3251",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0121-GSU35",
+      "code_norm": "0121GSU35",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 94 3184",
+      "code_norm": "81943184",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJA",
+      "code": "A70-0308",
+      "code_norm": "A700308",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "51-00100A-SX",
+      "code_norm": "5100100ASX",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "51-00100-SX",
+      "code_norm": "5100100SX",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "RX300/330/350",
+      "chassis": "MCU3#, GSU35",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX330/350(JPP)",
+      "chassis": "MCU3#, GSU3#",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX330/350(NAP)",
+      "chassis": "MCU3#, GSU3#",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 1,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX400H",
+      "chassis": "MHU3#",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX400H",
+      "chassis": "MHU38",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HARRIER",
+      "chassis": "ACU3#, GSU3#, MCU3#",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 7,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HARRIER HV",
+      "chassis": "MHU38",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "ACU2#, MCU2#",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 5,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER HV",
+      "chassis": "MHU2#",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 5,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "KLUGER HV",
+      "chassis": "MHU28",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 5,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "KLUGER L/V",
+      "chassis": "ACU2#, MCU2#",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 5,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "KLUGER",
+      "chassis": "MCU28",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 5,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX",
+      "chassis": "_U3_",
+      "modification": "300 (MCU35_, MCU35R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0121ACU35/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/2a4b4420db38bcdd47181a0089cb2e89ebf875ec.jpg",
+      "source_id": "s3",
+      "sha256": "ba993d5e4934ac6372f72cb3eb2e6e7e9c13f5be2923273460b3bf064696191b",
+      "bytes": 7188
+    },
+    {
+      "file": "photos/FEBEST/0121ACU35/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/f3f3477fb775c1db9a9946d4b97560de1c8d5c53.jpg",
+      "source_id": "s3",
+      "sha256": "6670a47a2f947fe666fd5dbcd0d8786690b402c0b3e7bd431318ef8c59fa1387",
+      "bytes": 7243
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1, s2), gutap.am (s3, tabs Оригинальные номера and Применяемость with LEXUS and the RX (_U3_) row expanded, analogs list), trodo.com (s4 product page with the LEXUS RX group and RX (_U3_) table expanded; s8 search by OE 45460-49035, 11 results, all tie rod ends), amayama.com (s5, s6, s7, read with find/read_page). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0121-ACU35 \"STEERING TIE ROD END\" / \"НАКОНЕЧНИК РУЛЕВОЙ\". Dealer description \"НАКОНЕЧНИК РУЛЕВОЙ\" matches. EAN 4056111075167 on both gutap.am (s3) and trodo.com (s4); both give position front axle with no side. amayama.com (s6) catalog name for 45460-29435 is \"ROD ASSY, TIE; ROD ASSY, TIE, LH; ROD ASSY, TIE, RH\", so one part number is used on both sides.",
+    "OE numbers: febest.de (s1) shows only 44200-48090. amayama.com (s7) names 44200-48090 \"LINK ASSY, POWER STEERING\" (the whole steering gear / rack assembly, models Lexus RX300/330/350, Toyota Highlander) and lists FEBEST 0121ACU35 and FEBEST TAB031 (silentblock) as alternatives. It is an ASSEMBLY number: this tie rod end is only a component of it; a search by 44200-48090 finds steering racks too. gutap.am (s3) and trodo.com (s4) list TOYOTA 44200-48090, 45460-29435 and 45460-49035. amayama.com names 45460-49035 (s5) and 45460-29435 (s6) \"ROD ASSY, TIE\" (Toyota's name for the outer tie rod end on these cars); s5 shows 45460-29435 as its original replacement; both pages list FEBEST 0121ACU35 as an aftermarket alternative.",
+    "Analogs: gutap.am (s3) \"Аналоги и заменители\" list has 20 items, but most are steering racks, rack bushings, a rack boot and a tie rod (matched through the rack assembly number 44200-48090); they are NOT stored. Only JIKIU ET26903 (\"Рулевой наконечник\") is stored. 555 SE 3903 and CTR CET 123 are on trodo.com (s4, listed under \"OE Numbers\") and on amayama.com (s5, s6) as tie rod ends, so verified. CTR CE0739 and RAYBESTOS 401 1963 are only on trodo.com. s8 = tie rod ends trodo.com finds for OE 45460-49035; fitting positions shown: \"Front Axle\", \"Front Axle Left, Front Axle Right\", ASVA 0121-GSU35 \"Front Axle both sides\". amayama.com (s5, s6) also lists 555 SE3921L \"TIE ROD END, LEFT\"; not stored because it is a left-side part and this article has no side. Analogs on one site only stay unverified; check fitment before swapping.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market ([GR] general, [EU], [US], [JP]); rows identical in two markets are merged: LEXUS RX300/330/350 MCU3#,GSU35 2003.02-2008.12 [EU, GR]; LEXUS RX400H MHU38 2005.03-2008.12 [EU, GR]. Other rows: RX330/350(JPP) and RX330/350(NAP) [US], RX400H MHU3# [US], HARRIER and HARRIER HV [JP], HIGHLANDER and HIGHLANDER HV [US], KLUGER HV and KLUGER L/V [JP], KLUGER MCU28 [GR]. \"#\" in chassis codes is a wildcard digit as written by s1. Model names such as \"RX330/350(JPP)\" are kept as s1 writes them. febest.de gives no fitting position.",
+    "TecDoc-style rows: gutap.am (s3) and trodo.com (s4) both show only one car: LEXUS RX (_U3_) 300 (MCU35_, MCU35R), 1MZ-FE, 2995 cc, 204 hp; trodo.com adds 150 kW and 05/2003-12/2008, gutap.am shows 2003-2008, SUV, all-wheel drive. Verified. amayama.com model lists (s5, s6) also name Lexus RX300/330/350/400h, Toyota Harrier, Highlander, Kluger, Kluger V with engines 1MZFE, 2AZFE, 2GRFE, 3MZFE (not stored as rows, no per-frame data read).",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0121-ACU35\"), served from picture.new.by: two FEBEST product photos of the tie rod end with a FEBEST ruler. febest.de images (static.febest.de, robots \"Disallow: /\"), trodo.com and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483). Country of manufacture not found."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0121-ACU35 (Chrome; 1 result, STEERING TIE ROD END, OE 44200-48090)",
+      "at": "2026-11-18T08:00:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod_end-0121_acu35 (Chrome)",
+      "at": "2026-11-18T08:00:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/steering_tie_rod_end-0121_acu35 (Chrome)",
+      "at": "2026-11-18T08:00:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0121ACU35/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with LEXUS and RX (_U3_) expanded, analogs list)",
+      "at": "2026-11-18T08:00:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200121-ACU35 (Chrome; 1 product)",
+      "at": "2026-11-18T08:00:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-end-febest-0121-acu35 (Chrome; LEXUS RX group and RX (_U3_) table expanded, OE Numbers)",
+      "at": "2026-11-18T08:00:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4546049035 (Chrome, find/read_page)",
+      "at": "2026-11-18T08:01:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4546029435 (Chrome, find)",
+      "at": "2026-11-18T08:02:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4420048090 (Chrome, find)",
+      "at": "2026-11-18T08:02:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4546049035&product_list_limit=48&product_list_order=price (Chrome; 11 tie rod ends)",
+      "at": "2026-11-18T08:02:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0121ACU35/febest/ (curl, only to read the gallery image URLs; images with alt FEBEST 0121-ACU35)",
+      "at": "2026-11-18T08:02:54Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T08:03:01Z",
+      "useful": true
+    }
+  ]
+}

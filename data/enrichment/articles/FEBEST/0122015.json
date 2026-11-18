@@ -1,0 +1,844 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0122015",
+    "code_norm": "0122015",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга рулевая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:03:37Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod-0122_015",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T07:59:59Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/steering_tie_rod-0122_015",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T07:59:59Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0122015/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:00:56Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/tie-rod-axle-joint-febest-0122-015",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:00:56Z",
+      "gave": [
+        "name.en",
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4550369015&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:01:46Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4550369015",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:02:01Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга рулевая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձող (ռուլավոյ տյագա)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45503-69015",
+      "code_norm": "4550369015",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4842048",
+      "code_norm": "J4842048",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "28091",
+      "code_norm": "28091",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 92 8091",
+      "code_norm": "81928091",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RD-230",
+      "code_norm": "RD230",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JAR7556",
+      "code_norm": "JAR7556",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "103-02-230",
+      "code_norm": "10302230",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS4394",
+      "code_norm": "SS4394",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT387124",
+      "code_norm": "ADT387124",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FTR5195",
+      "code_norm": "FTR5195",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BTR5195",
+      "code_norm": "BTR5195",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "103230",
+      "code_norm": "103230",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "55-98039-SX",
+      "code_norm": "5598039SX",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S030307",
+      "code_norm": "S030307",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "SR9164",
+      "code_norm": "SR9164",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CTR3333",
+      "code_norm": "CTR3333",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GMB",
+      "code": "0801-0810",
+      "code_norm": "08010810",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "55-98039A-SX",
+      "code_norm": "5598039ASX",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "39289 01",
+      "code_norm": "3928901",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "24-28316",
+      "code_norm": "2428316",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4U AUTOPARTS",
+      "code": "E19544",
+      "code_norm": "E19544",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SR-3810",
+      "code_norm": "SR3810",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA2350",
+      "code_norm": "TA2350",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KRE1085",
+      "code_norm": "KRE1085",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "I32071YMT",
+      "code_norm": "I32071YMT",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "30K2055-OYO",
+      "code_norm": "30K2055OYO",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "I32066YMT",
+      "code_norm": "I32066YMT",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STR-9019",
+      "code_norm": "STR9019",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0122-001",
+      "code_norm": "0122001",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "I32055YMT",
+      "code_norm": "I32055YMT",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9020368",
+      "code_norm": "9020368",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "TO-AX-4987",
+      "code_norm": "TOAX4987",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "92-92576-026",
+      "code_norm": "9292576026",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S1585",
+      "code_norm": "MS1585",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "J4842048",
+      "code_norm": "J4842048",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G2-955",
+      "code_norm": "G2955",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "AJ-LX-313",
+      "code_norm": "AJLX313",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "LX470",
+      "chassis": "UZJ100",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "FZJ10#",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "HDJ100",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "HZJ105",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "UZJ100",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "HDJ101",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "_J1_",
+      "body": "SUV",
+      "modification": "4.7 (UZJ100_, UZJ100R)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 173,
+      "power_hp": 235,
+      "fuel": "petrol",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "_J1_",
+      "body": "SUV",
+      "modification": "4.7 (UZJ100)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 2,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "_J1_",
+      "body": "SUV",
+      "modification": "4.2 TD (HDJ100_, HDJ100)",
+      "engine_code": "1HD-FTE",
+      "engine_cc": 4164,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "diesel",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 100",
+      "chassis": "_J1_",
+      "modification": "4.5 (FZJ100, FZJ105)",
+      "engine_code": "1FZ-FE",
+      "engine_cc": 4477,
+      "power_kw": 173,
+      "power_hp": 235,
+      "fuel": "petrol",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "UZJ100",
+      "modification": "470 (UZJ100)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "fuel": "petrol",
+      "body": "SUV",
+      "power_kw": 170,
+      "power_hp": 231,
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2008,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "UZJ100",
+      "modification": "470 (UZJ100)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "fuel": "petrol",
+      "body": "SUV",
+      "power_kw": 173,
+      "power_hp": 235,
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2008,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "UZJ100",
+      "modification": "470 (UZJ100)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "fuel": "petrol",
+      "body": "SUV",
+      "power_kw": 202,
+      "power_hp": 275,
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "UZJ100",
+      "modification": "470 (UZJ100)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "fuel": "petrol",
+      "body": "SUV",
+      "power_kw": 197,
+      "power_hp": 268,
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2008,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0122015/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/8a7068b98755e0a2af74aa90f7734141ad80ee86.jpg",
+      "source_id": "s3",
+      "sha256": "c7452b95cc0957a1fb3966673d167f4f4f92918039bda126a2d4a87a1d1a217c",
+      "bytes": 10976
+    },
+    {
+      "file": "photos/FEBEST/0122015/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/7ae914d51d3ec82f92d5f63c1a2395bbfbd3fc87.jpg",
+      "source_id": "s3",
+      "sha256": "1bb063314f8376beec75400769a74c7dc8e1ffcb93e79cb19a3299cb1c0d5656",
+      "bytes": 21073
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA and LEXUS and both model rows expanded, analogs list), trodo.com (s4 product page with both vehicle groups and both model rows expanded; s5 search by OE 4550369015, 24 of 24 results on one page), amayama.com (s6). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0122-015 \"STEERING TIE ROD\" / \"ТЯГА РУЛЕВАЯ\" with OE 45503-69015 (no # or * mark). Dealer description \"Тяга рулевая\" matches. This is the inner tie rod (rack end), not the outer tie rod end: amayama.com (s6) names 45503-69015 \"END SUB-ASSY, STEERING RACK\", Genuine Toyota, may fit Lexus LX470 and Toyota Land Cruiser, and lists FEBEST 0122015 \"TIE ROD\" as an aftermarket alternative. gutap.am calls it \"Рулевая тяга\", trodo.com \"Tie Rod Axle Joint\". EAN 4056111081526 on both gutap.am (s3) and trodo.com (s4). Not side-specific: gutap.am \"передний мост\", trodo.com \"Front Axle\". The FEBEST drawing (photo 2) shows 0122-015 together with boot TRKB-100 and tie rod ends 0121-196 / 0121-669.",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list (20 items); s5 = trodo.com search by OE 4550369015 (24 products, 22 makers, incl. FEBEST itself, not stored). Analogs shown by both sites are verified only in the weak TecDoc sense. gutap.am shows HERTH+BUSS JAKOPARTS J4842048, trodo.com shows NIPPARTS J4842048: kept as two rows as each site writes it. Doubt: trodo.com OE search also returned YAMATO I32071YMT (thread M16), I32066YMT (length 250 mm) and I32055YMT, while most analogs are about 197-215 mm with M18x1.5 / M20x1.5 threads; check dimensions before selling a YAMATO part as a replacement. Each analog may cover a different set of cars; check fitment before swapping.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market: LEXUS LX470 UZJ100 1998.01-2007.08 [GR] and [US] merged; TOYOTA LAND CRUISER 100 \"FZJ10#,HDJ100,HZJ105,UZJ100\" 1998.01-2007.09 [GR] expanded to one row per chassis (\"#\" is a wildcard digit as written by s1); [EU] and [US] rows for HDJ100 / UZJ100 end 2007.08 (stored rows use the [GR] end 2007.09); TOYOTA LAND CRUISER HDJ101,UZJ100 1998.01-2007.08 [JP] stored as HDJ101 (UZJ100 already covered).",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive (all-wheel drive), body and years only; kW and months come from trodo.com. Body \"вездеход закрытый\" and \"SUV\" from gutap.am stored as SUV. Row on trodo.com only (unverified by the TecDoc pair): LAND CRUISER 100 4.5 (FZJ100, FZJ105) 1FZ-FE 173 kW/235 PS 01/1998-07/2008; febest.de (s1) also lists chassis FZJ10# for the [GR] market. Year differences: LEXUS LX 470 rows run to 03/2008 on trodo.com and 2008 on gutap.am, febest.de ends LX470 at 2007.08.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0122-015\"), served from picture.new.by: 1 = FEBEST product photo (inner tie rod with lock washer), 2 = FEBEST drawing with 0122-015 on the steering rack. The trodo.com photo, febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0122-015 (Chrome; 1 result, link to steering_tie_rod-0122_015)",
+      "at": "2026-11-18T07:59:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod-0122_015 (Chrome)",
+      "at": "2026-11-18T07:59:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/steering_tie_rod-0122_015 (Chrome)",
+      "at": "2026-11-18T07:59:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0122015/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA (1 model) and LEXUS (1 model) expanded, analogs list)",
+      "at": "2026-11-18T08:00:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0122015/febest/ (curl, only to read the gallery image URLs; 2 images with alt \"FEBEST 0122-015\")",
+      "at": "2026-11-18T08:00:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200122-015 (Chrome; 1 result)",
+      "at": "2026-11-18T08:00:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-axle-joint-febest-0122-015 (Chrome; both vehicle groups and both model rows expanded, OE Numbers)",
+      "at": "2026-11-18T08:00:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4550369015&product_list_limit=48&product_list_order=price (Chrome; 24 of 24 results)",
+      "at": "2026-11-18T08:01:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4550369015 (Chrome, screenshot/find/read_page)",
+      "at": "2026-11-18T08:02:01Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T08:02:22Z",
+      "useful": true
+    }
+  ]
+}

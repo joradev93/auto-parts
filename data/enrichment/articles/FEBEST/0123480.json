@@ -1,0 +1,2711 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0123480",
+    "code_norm": "0123480",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Стойка стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:32:54Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_link_sway_bar_link-0123_480",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:25:21Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/rear_stabilizer_link_sway_bar_link-0123_480",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:26:04Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0123480/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:26:12Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-480",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:27:36Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4883048010&cat=719&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:29:45Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4883048010&cat=719&product_list_limit=48&product_list_order=price&p=2",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:29:45Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/toyota/4883048010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:30:08Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/toyota/4883048030",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:30:22Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.amayama.com/en/part/toyota/4883006030",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:30:22Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s10",
+      "url": "https://www.amayama.com/en/part/toyota/4883006050",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:30:22Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer link / sway bar link",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга стабилизатора задняя",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի կայունարարի ձող (ստաբիլիզատորի ստոյկա)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "BYD",
+      "code": "11935499 00",
+      "code_norm": "1193549900",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BYD",
+      "code": "12755297 00",
+      "code_norm": "1275529700",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BYD",
+      "code": "S6 2916100 D1",
+      "code_norm": "S62916100D1",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "DAIHATSU",
+      "code": "48830-48010",
+      "code_norm": "4883048010",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48830-06030",
+      "code_norm": "4883006030",
+      "source_ids": [
+        "s4",
+        "s3",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48830-06050",
+      "code_norm": "4883006050",
+      "source_ids": [
+        "s4",
+        "s3",
+        "s10"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48830-48010",
+      "code_norm": "4883048010",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48830-48030",
+      "code_norm": "4883048030",
+      "source_ids": [
+        "s4",
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "4U",
+      "code": "TY-F-67439",
+      "code_norm": "TYF67439",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SL 3755",
+      "code_norm": "SL3755",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SL3755M",
+      "code_norm": "SL3755M",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "260481",
+      "code_norm": "260481",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AISIN",
+      "code": "JRSTO-004",
+      "code_norm": "JRSTO004",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ALTE AUTOMOTIVE",
+      "code": "83370AL",
+      "code_norm": "83370AL",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "106-02-219",
+      "code_norm": "10602219",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0123-480",
+      "code_norm": "0123480",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT38549",
+      "code_norm": "ADT38549",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CSL7258",
+      "code_norm": "CSL7258",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CL0555",
+      "code_norm": "CL0555",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CL0627",
+      "code_norm": "CL0627",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CLT 109",
+      "code_norm": "CLT109",
+      "source_ids": [
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CLT 17",
+      "code_norm": "CLT17",
+      "source_ids": [
+        "s4",
+        "s7",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "PL0555",
+      "code_norm": "PL0555",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC1518",
+      "code_norm": "TC1518",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D140385",
+      "code_norm": "D140385",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "30-87362",
+      "code_norm": "3087362",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "EGT",
+      "code": "131325EGT",
+      "code_norm": "131325EGT",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "818 0440 10",
+      "code_norm": "818044010",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FAST",
+      "code": "FT01674",
+      "code_norm": "FT01674",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "26520",
+      "code_norm": "26520",
+      "source_ids": [
+        "s4",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "LS11162",
+      "code_norm": "LS11162",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "LS11223",
+      "code_norm": "LS11223",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FRECCIA",
+      "code": "STS27-10104",
+      "code_norm": "STS2710104",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "G.U.D.",
+      "code": "GSP301206",
+      "code_norm": "GSP301206",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S052179",
+      "code_norm": "S052179",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "106219",
+      "code_norm": "106219",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JP GROUP",
+      "code": "4850500800",
+      "code_norm": "4850500800",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SLS-9043",
+      "code_norm": "SLS9043",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KRAFT AUTOMOTIVE",
+      "code": "4303995",
+      "code_norm": "4303995",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KSLR1031",
+      "code_norm": "KSLR1031",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "30738 01",
+      "code_norm": "3073801",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LORO",
+      "code": "233-06-143",
+      "code_norm": "23306143",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "51575HPS",
+      "code_norm": "51575HPS",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-2362",
+      "code_norm": "722362",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S1097",
+      "code_norm": "MS1097",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "30-16 060 0008",
+      "code_norm": "30160600008",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOBILAND",
+      "code": "127203360",
+      "code_norm": "127203360",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MONROE",
+      "code": "L13638",
+      "code_norm": "L13638",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "TO-LS-4157",
+      "code_norm": "TOLS4157",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "J4892025",
+      "code_norm": "J4892025",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZLT-TY-061",
+      "code_norm": "ZLTTY061",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZLT-TY-096",
+      "code_norm": "ZLTTY096",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G7-1065",
+      "code_norm": "G71065",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "LS-T-140",
+      "code_norm": "LST140",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "97-92569",
+      "code_norm": "9792569",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45266",
+      "code_norm": "45266",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SRLINE",
+      "code": "S6081013",
+      "code_norm": "S6081013",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "56-05593-SX",
+      "code_norm": "5605593SX",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "56-98027A-SX",
+      "code_norm": "5698027ASX",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 92 6520",
+      "code_norm": "81926520",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "T-140",
+      "code_norm": "T140",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JTS7537",
+      "code_norm": "JTS7537",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "BYD",
+      "model": "QIN PLUS DM-I",
+      "year_from": 2020,
+      "year_to": 2025,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BYD",
+      "model": "QIN PLUS EV",
+      "year_from": 2020,
+      "year_to": 2025,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BYD",
+      "model": "SONG PLUS DM-I",
+      "year_from": 2020,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BYD",
+      "model": "SONG PLUS EV",
+      "year_from": 2020,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "ALTIS",
+      "year_from": 2001,
+      "year_to": 2006,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES2##/350/300H",
+      "chassis": "ASV6#, AVV60, GSV60",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES300",
+      "chassis": "MCV30",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES300/330",
+      "chassis": "MCV3#",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES350 (NAP)",
+      "chassis": "GSV60",
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES350/300H (JPP)",
+      "chassis": "AVV60, GSV60",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX300/330/350",
+      "chassis": "MCU3#, GSU35",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX330/350 (JPP)",
+      "chassis": "MCU3#, GSU3#",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX330/350 (NAP)",
+      "chassis": "MCU3#, GSU3#",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX400H",
+      "chassis": "MHU3#",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX400H",
+      "chassis": "MHU38",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "AVX40, GSX40",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "GSX30",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "GSX40",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (CHINA)",
+      "chassis": "ACV4#, AHV41",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (JPP)",
+      "chassis": "ACV30, MCV3#",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY (NAP)",
+      "chassis": "ACV30, MCV3#",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "ACV3#",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "ACV3#, MCV30",
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "ACV30, ACV31, MCV30",
+      "year_from": 2002,
+      "month_from": 3,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "ASV50",
+      "year_from": 2015,
+      "month_from": 4,
+      "year_to": 2017,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "ASV50L-S*****",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY/HYBRID",
+      "chassis": "ACV51, ASV5#, AVV50, GSV50",
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY/HYBRID",
+      "chassis": "ASV50L-C*****, AVV50, GSV50",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HARRIER",
+      "chassis": "ACU3#, GSU3#, MCU3#",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HARRIER HV",
+      "chassis": "MHU38",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER (JPP)",
+      "chassis": "ASU40, GSU4#, GVU48, MHU48",
+      "year_from": 2007,
+      "month_from": 5,
+      "year_to": 2014,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER (NAP)",
+      "chassis": "ASU40, GSU4#",
+      "year_from": 2009,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "ACU2#, MCU2#",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER HV",
+      "chassis": "MHU2#",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER/KLUGER",
+      "chassis": "GSU4#",
+      "year_from": 2007,
+      "month_from": 5,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "KLUGER HV",
+      "chassis": "MHU28",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "KLUGER L/V",
+      "chassis": "ACU2#, MCU2#",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "KLUGER",
+      "chassis": "MCU28",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VENZA",
+      "chassis": "AGV1#",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VENZA",
+      "chassis": "AGV1#, GGV1#",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "WINDOM",
+      "chassis": "MCV30",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "MCV_, VZV_",
+      "modification": "3.0 (MCV30_, MCV20_, MCV20R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "MCV_, VZV_",
+      "modification": "3.0 (MCV30_, MCV30R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 157,
+      "power_hp": 213,
+      "fuel": "petrol",
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "MCV_, VZV_",
+      "modification": "3.3 (MCV31_)",
+      "engine_code": "3MZ-FE",
+      "engine_cc": 3311,
+      "power_kw": 168,
+      "power_hp": 228,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "MCV_, VZV_",
+      "modification": "3.0 (MCV20_, MCV30_, MCV30R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 158,
+      "power_hp": 215,
+      "fuel": "petrol",
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "_V4_",
+      "modification": "3.5 (GSV40_, GSV40)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 204,
+      "power_hp": 277,
+      "fuel": "petrol",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "_V6_",
+      "modification": "300h (ASV60_, AVV60_, AVV60R)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_kw": 151,
+      "power_hp": 205,
+      "fuel": "petrol/electric",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "_V6_",
+      "modification": "250 (AVV60_, ASV60_)",
+      "engine_code": "2AR-FE",
+      "engine_cc": 2494,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "_V6_",
+      "modification": "350 (GSV60_, GSV60R)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 204,
+      "power_hp": 277,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "_V6_",
+      "modification": "350 (GSV60_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "_V6_",
+      "modification": "200 (ASV61_)",
+      "engine_code": "6AR-FSE",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2015,
+      "month_from": 8,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "_V6_",
+      "modification": "350 (GSV60_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX",
+      "chassis": "_U3_",
+      "modification": "300 (MCU35_, MCU35R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX",
+      "chassis": "_U3_",
+      "modification": "330 AWD (MCU38)",
+      "engine_code": "3MZ-FE",
+      "engine_cc": 3311,
+      "power_kw": 171,
+      "power_hp": 232,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX",
+      "chassis": "_U3_",
+      "modification": "350 AWD (GSU35_, GSU35R)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 203,
+      "power_hp": 276,
+      "fuel": "petrol",
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX",
+      "chassis": "_U3_",
+      "modification": "400h AWD (MHU38_, MHU38R)",
+      "engine_code": "3MZ-FE",
+      "engine_cc": 3311,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol/electric",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "_X3_",
+      "modification": "3.5 (GSX30_, GSX30)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "_X3_",
+      "modification": "3.5 (GSX30_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "_X3_",
+      "modification": "3.5 (GSX30_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 198,
+      "power_hp": 269,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "_X4_",
+      "modification": "3.5 (GSX40_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "_X4_",
+      "modification": "2.5 Hybrid (AVX40_)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_kw": 149,
+      "power_hp": 203,
+      "fuel": "petrol/electric",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "_X4_",
+      "modification": "3.5 (GSX40_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 204,
+      "power_hp": 277,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V3_",
+      "modification": "2.0 (ACV31_, ACV31)",
+      "engine_code": "1AZ-FE",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V3_",
+      "modification": "2.4 (ACV30, ACV36)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V3_",
+      "modification": "3.0 (MCV30_, MCV30R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 137,
+      "power_hp": 186,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V3_",
+      "modification": "3.3 (MCV31_, MCV31)",
+      "engine_code": "3MZ-FE",
+      "engine_cc": 3311,
+      "power_kw": 165,
+      "power_hp": 224,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V3_",
+      "modification": "3.0 (MCV30_, MCV36R, MCV30R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 141,
+      "power_hp": 192,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V4_",
+      "modification": "2.4 (ACV40)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V4_",
+      "modification": "2.4 (ACV40_, ACV40R)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 123,
+      "power_hp": 167,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V4_",
+      "modification": "2.4 (ACV40_)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V4_",
+      "modification": "3.5 (GSV40_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 204,
+      "power_hp": 277,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V4_",
+      "modification": "3.5 (GSV40_, GSV40R)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V4_",
+      "modification": "2.0 (ACV41_)",
+      "engine_code": "1AZ-FE",
+      "engine_cc": 1998,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2011,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V5_",
+      "modification": "2.0 (ACV51_, ACV51)",
+      "engine_code": "1AZ-FE",
+      "engine_cc": 1998,
+      "power_kw": 109,
+      "power_hp": 148,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V5_",
+      "modification": "2.5 (ASV50_, ASV50R)",
+      "engine_code": "2AR-FE",
+      "engine_cc": 2494,
+      "power_kw": 133,
+      "power_hp": 181,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V5_",
+      "modification": "3.5 (GSV50_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 204,
+      "power_hp": 277,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V5_",
+      "modification": "3.5 (GSV50_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V5_",
+      "modification": "2.5 (ASV50_)",
+      "engine_code": "2AR-FE",
+      "engine_cc": 2494,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V5_",
+      "modification": "2.5 Hybrid (AVV50_, AVV50R)",
+      "engine_code": "2AR-FXE; 2JM",
+      "engine_cc": 2494,
+      "power_kw": 149,
+      "power_hp": 203,
+      "fuel": "petrol/electric",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V5_",
+      "modification": "2.5 (ASV50_, ASV50R)",
+      "engine_code": "2AR-FE",
+      "engine_cc": 2494,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "_V5_",
+      "modification": "3.5 (GSV50_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "_U2_",
+      "modification": "3.0 (MCU20_)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 164,
+      "power_hp": 223,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "_U2_",
+      "modification": "3.3 (MCU23_, MCU23R)",
+      "engine_code": "3MZ-FE",
+      "engine_cc": 3311,
+      "power_kw": 171,
+      "power_hp": 233,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "_U2_",
+      "modification": "3.3 4WD (MCU28_, MCU28R)",
+      "engine_code": "3MZ-FE",
+      "engine_cc": 3311,
+      "power_kw": 171,
+      "power_hp": 233,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "_U2_",
+      "modification": "3.3 Hybrid (MHU23_, MHU23R)",
+      "engine_code": "3MZ-FE",
+      "engine_cc": 3311,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol/electric",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "_U2_",
+      "modification": "3.3 Hybrid 4WD (MHU28_, MHU28R)",
+      "engine_code": "3MZ-FE",
+      "engine_cc": 3311,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol/electric",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "_U2_",
+      "modification": "2.4 (ACU20_)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "_U4_",
+      "modification": "2.7 (ASU40_)",
+      "engine_code": "1AR-FE",
+      "engine_cc": 2672,
+      "power_kw": 139,
+      "power_hp": 189,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "_U4_",
+      "modification": "3.5 (GSU40_, GSU40R)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 201,
+      "power_hp": 273,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 5,
+      "year_to": 2014,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "_U4_",
+      "modification": "3.5 4WD (GSU45_, GSU45R)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 201,
+      "power_hp": 273,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SOLARA",
+      "chassis": "_V3_",
+      "modification": "3.3 (MCV31_, MCV31)",
+      "engine_code": "3MZ-FE",
+      "engine_cc": 3311,
+      "power_kw": 165,
+      "power_hp": 224,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2003,
+      "month_from": 7,
+      "year_to": 2008,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VENZA",
+      "chassis": "_V1_",
+      "modification": "2.7 4WD (AGV15_)",
+      "engine_code": "1AR-FE",
+      "engine_cc": 2672,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VENZA",
+      "chassis": "_V1_",
+      "modification": "2.7 (AGV10_)",
+      "engine_code": "1AR-FE",
+      "engine_cc": 2672,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VENZA",
+      "chassis": "_V1_",
+      "modification": "3.5 4WD (GGV15_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VENZA",
+      "chassis": "_V1_",
+      "modification": "3.5 (GGV10_)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VENZA",
+      "chassis": "_V1_",
+      "modification": "2.7 4WD (AGV15_)",
+      "engine_code": "1AR-FE",
+      "engine_cc": 2672,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "petrol",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AVALON",
+      "chassis": "_X4_",
+      "modification": "2.5 Hybrid (AVX40_)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_hp": 160,
+      "fuel": "petrol/electric",
+      "body": "sedan",
+      "year_from": 2012,
+      "year_to": 2018,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES",
+      "chassis": "_V6_",
+      "modification": "300h (ASV60_, AVV60_, AVV60R)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_hp": 160,
+      "fuel": "petrol/electric",
+      "body": "sedan",
+      "year_from": 2012,
+      "year_to": 2018,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER (GAC)",
+      "chassis": "_U4_",
+      "modification": "2.7 (ASU40)",
+      "engine_code": "1AR-FE",
+      "engine_cc": 2672,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "year_to": 2012,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER (GAC)",
+      "chassis": "_U4_",
+      "modification": "3.5 4WD (GSU45)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_hp": 273,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "year_to": 2015,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0123480/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/7c595035997e77ac77539fe09fd75b7a7a33dccf.jpg",
+      "source_id": "s3",
+      "sha256": "9402aa1bc8fa0ffc3b63f2a2e72c04f7f52e24f5e331183550d37657d4f7749d",
+      "bytes": 6565
+    },
+    {
+      "file": "photos/FEBEST/0123480/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/63d0ccc7cfb86d9dac2e2f89c312fae7ab09fc38.jpg",
+      "source_id": "s3",
+      "sha256": "ddb9c1fd9337d1b6162bfb4888ce7c4c58a47f62e941ca425c0dac8f0ec0dd95",
+      "bytes": 16867
+    },
+    {
+      "file": "photos/FEBEST/0123480/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/c86e92c39c4dd93a72976a56c72fdbbfe1de3703.jpg",
+      "source_id": "s3",
+      "sha256": "3e67bb02277739ba8d42d98c00690c13552eb7356c0e3251dd848b3a07f92cf4",
+      "bytes": 18497
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA, LEXUS, TOYOTA (GAC) and all 8 model rows expanded, analogs list; one curl of the /detail/ page for photo URLs), trodo.com (s4 product page with all 7 vehicle groups and all 13 model rows expanded, OE Numbers; s5-s6 search by OE 4883048010 in category Sway bar links, 40 of 40 results on two pages), amayama.com (s7-s10). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0123-480 \"REAR STABILIZER LINK / SWAY BAR LINK\" / \"ТЯГА СТАБИЛИЗАТОРА ЗАДНЯЯ\" with OE 48830-48010 (no # or * mark). Dealer description \"Стойка стабилизатора\" matches (gutap.am uses the same words). EAN 4056111021317 and length 238 mm on both gutap.am (s3) and trodo.com (s4). The febest.de search form first showed another session's code (0123-009); after Clear and typing 0123-480 the result was this article.",
+    "Side: not side-specific, rear axle. febest.de \"REAR\" (no left/right), gutap.am \"Задний мост\", trodo.com \"Rear Axle\". amayama.com catalog names for 48830-48010 (s7), 48830-48030 (s8) and 48830-06030 (s9) are \"LINK ASSY, REAR STABILIZER, LH;LINK ASSY, REAR STABILIZER, RH\": one number for both sides. Exception: 48830-06050 is named \"LINK ASSY, REAR STABILIZER, RH\" on amayama.com (s10, may fit Toyota Camry, out of stock, no alternatives listed); it is in the OE lists of gutap.am and trodo.com, kept, but it may be a right-only number for some Camry versions. No front-link numbers stored.",
+    "OE numbers: febest.de (s1) shows only 48830-48010. gutap.am (s3) and trodo.com (s4) list TOYOTA 48830-48010, 48830-48030, 48830-06030, 48830-06050, DAIHATSU 48830-48010 and BYD 11935499 00, 12755297 00, S6 2916100 D1 (gutap.am writes them without spaces). amayama.com: 48830-48010 \"LINK ASSY, REAR STABILIZER\", Genuine Toyota and Genuine Daihatsu, weight 0.3 kg, may fit Lexus ES200/250/300/300-330/300H/350, RX300-330-350/330/350/400H, Toyota Camry, Harrier, Highlander, Kluger, Kluger V, Windom (s7). 48830-48030 and 48830-06030 have the same name (s8, s9). The BYD numbers are not checked in a BYD catalog.",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list (20 items); s4 = trodo.com \"OE Numbers\" block (555 SL 3755, CTR CL0627, CLT 109, CLT 17, CL0555, PL0555, FEBI BILSTEIN 26520, NIPPARTS J4892025); s5-s6 = trodo.com search by OE 4883048010 filtered to Sway bar links (40 products incl. FEBEST 0123-480 itself, not stored); s7-s9 = amayama.com aftermarket alternatives (FEBEST 0123480, CTR CLT17, 555 SL3755M on s7; CTR CLT109 on s8; CTR CLT17 on s9; amayama.com pages s8 and s9 were read with a page search, so their alternative lists may be incomplete). YAMATO J62096YMT from the trodo.com search is marked \"Front Axle Right, Front Axle Left\", so it is not stored. trodo.com shows 555 \"SL 3755\" (s4) and amayama.com \"SL3755M\" (s7): kept as two rows. Analogs shown by one site only stay unverified.",
+    "Doubt on analogs: most trodo.com analogs show length 235-238 mm, but NTY ZLT-TY-061 shows 250 mm and NTY ZLT-TY-096 195 mm; JAPKO 106219 and ASHIKA 106-02-219 are typed \"Sway Bar, suspension\" with overall length 267 mm; KRAFT AUTOMOTIVE 4303995 is marked \"outer\" only; EGT 131325EGT \"Rear Axle Right\" and FAST FT01674 \"Rear Axle Left\" only. Check dimensions and fitment before selling these as replacements.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market: identical [EU]/[GR] rows merged (LEXUS ES2##/350/300H, RX300/330/350, RX400H MHU38) and identical [GR]/[US] rows merged (AVALON GSX30). Market tags kept in the model name where s1 writes them: (JPP), (NAP), (CHINA). s1 writes the model \"ES350/300H(JPP\" cut off; stored as \"ES350/300H (JPP)\". \"#\" and \"*\" in chassis codes are wildcards as written by s1; \"ACV30,31,MCV30\" expanded to ACV30, ACV31, MCV30. BYD rows are written \"QIN PLUS DM-I I\", \"QIN PLUS EV I\", \"SONG PLUS DM-I I\", \"SONG PLUS EV I\" (generation I) with years only; SONG PLUS rows have no end year. DAIHATSU ALTIS has years only (2001-2006).",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive, body and years only; kW and months come from trodo.com. Body \"седан\" stored as sedan, \"купе\" as coupe, \"SUV\" and \"вездеход закрытый\" as SUV; for trodo-only rows body comes from the trodo.com model name (Saloon, Coupe). Rows on trodo.com only (unverified): all LEXUS ES (MCV_, VZV_) and ES (_V4_) rows, ES 350 272 PS, LEXUS RX 300, 350 AWD and 400h AWD, all AVALON (_X3_) rows and AVALON 3.5 277 PS, all CAMRY (_V3_) and (_V4_) rows, CAMRY (_V5_) 2.5 Hybrid, 2.5 184 PS and 3.5 272 PS, all HIGHLANDER / KLUGER (_U2_) rows, VENZA 2.7 4WD 184 PS. Rows on gutap.am only (unverified): AVALON 2.5 Hybrid 160 hp, LEXUS ES 300h 160 hp (trodo.com gives 205 PS for the same modification, so the two are kept as separate rows), and TOYOTA (GAC) HIGHLANDER 2.7 (ASU40) 190 hp 2009-2012 and 3.5 4WD (GSU45) 273 hp 2009-2015 (stored as model \"HIGHLANDER (GAC)\").",
+    "Doubt: TecDoc rows (s4) include LEXUS ES 3.0 (MCV30_, MCV20_, MCV20R) 10/1996-07/2001 (earlier ES generation MCV20) and ES (_V4_) 3.5 2006-2012, and CAMRY (_V4_) rows; febest.de (s1) lists for these only ES300/ES300-330 MCV30 from 2001.07, ES 2012-2018 and CAMRY (CHINA) ACV4#, AHV41. Check the VIN for ES 1996-2001, ES 2006-2012 and non-China CAMRY 2006-2011.",
+    "Year differences: gutap.am CAMRY (_V5_) 3.5 249 hp and 2.5 178 hp run \"2012 — 11.2026\" and \"2011 — 11.2026\" (open end); trodo.com ends both 03/2018; stored with the trodo.com dates. febest.de CAMRY rows end 2006.01-2006.11, trodo.com CAMRY (_V3_) 11/2006 or 02/2006. HARRIER, HARRIER HV, KLUGER L/V, KLUGER HV, WINDOM (Japan market), CAMRY (CHINA), DAIHATSU ALTIS and the BYD models come from febest.de only.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0123-480\"), served from picture.new.by: 1 = first frame of the 50-frame 360° photo set (link with two nuts and FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0123-480 on the stabilizer bar. The trodo.com photo, febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0123-480 (Chrome; form showed another session's code 0123-009, result 0123-009)",
+      "at": "2026-11-18T08:25:21Z",
+      "useful": false
+    },
+    {
+      "what": "febest.de catalog form: Clear, Code 0123-480, Find (Chrome; 1 result 0123-480 REAR STABILIZER LINK / SWAY BAR LINK, OE 48830-48010)",
+      "at": "2026-11-18T08:25:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_link_sway_bar_link-0123_480 (Chrome; name, OE, compatible models)",
+      "at": "2026-11-18T08:25:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/rear_stabilizer_link_sway_bar_link-0123_480 (Chrome; Russian name)",
+      "at": "2026-11-18T08:26:04Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0123480/febest/ (HTML for photo URLs, OE numbers and analogs list)",
+      "at": "2026-11-18T08:26:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0123480/febest/ (Chrome; tab Применяемость with TOYOTA, LEXUS, TOYOTA (GAC) and all 8 model rows expanded)",
+      "at": "2026-11-18T08:26:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200123-480 (Chrome; 1 result)",
+      "at": "2026-11-18T08:27:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-480 (Chrome; all 7 vehicle groups and all 13 model rows expanded, OE Numbers)",
+      "at": "2026-11-18T08:27:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4883048010&cat=719&product_list_limit=48&product_list_order=price pages 1 and 2 (Chrome; 40 results)",
+      "at": "2026-11-18T08:29:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4883048010 (Chrome, read_page)",
+      "at": "2026-11-18T08:30:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4883048030 (Chrome, page search)",
+      "at": "2026-11-18T08:30:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4883006030 (Chrome, page search)",
+      "at": "2026-11-18T08:30:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4883006050 (Chrome, page search and screenshot; RH only, Camry)",
+      "at": "2026-11-18T08:30:22Z",
+      "useful": true
+    }
+  ]
+}

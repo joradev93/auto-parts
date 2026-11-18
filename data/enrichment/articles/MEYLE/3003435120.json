@@ -1,0 +1,1278 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "MEYLE",
+    "code_raw": "3003435120",
+    "code_norm": "3003435120",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сигнализатор, износ тормозных колодок"
+  },
+  "status": "done",
+  "researched_at": "2026-11-17T22:15:09Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.winparts.co.uk/brake-system/abs-sensor-brake-wear-indicator/brake-pad-wear-indicator/c634/warning-contact-brake-lining-pad-wear/p1666148.html",
+      "site": "winparts.co.uk",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T21:27:25Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.exist.ru/Price/?pcode=3003435120",
+      "site": "exist.ru",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T21:26:52Z",
+      "gave": [
+        "name.ru",
+        "position"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.meyle.com/en/about-us/who-we-are",
+      "site": "meyle.com",
+      "kind": "brand_catalog",
+      "brand": "MEYLE",
+      "fetched_at": "2026-11-17T21:30:15Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://gutap.am/detail/3003435120/meyle/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-17T22:12:48Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/warning-contact-brake-pad-wear-meyle-300-343-5120",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:13:39Z",
+      "gave": [
+        "name.en",
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Warning contact, brake lining/pad wear",
+      "source_ids": [
+        "s1",
+        "s5"
+      ]
+    },
+    "ru": {
+      "value": "Датчик износа тормозных колодок задний",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Արգելակային կոճղակների մաշվածության տվիչ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s2",
+      "s4",
+      "s5"
+    ]
+  },
+  "brand": {
+    "name": "MEYLE",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s5"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "34 35 1 165 580",
+      "code_norm": "34351165580",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "1 165 580",
+      "code_norm": "1165580",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "3RG",
+      "code": "94109",
+      "code_norm": "94109",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "39585",
+      "code_norm": "39585",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.Z. Meisterteile",
+      "code": "AZMT-44-020-1238",
+      "code_norm": "AZMT440201238",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AIC",
+      "code": "55241",
+      "code_norm": "55241",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASPART",
+      "code": "2WIN1019",
+      "code_norm": "2WIN1019",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "Alfa e-Parts",
+      "code": "AF07936",
+      "code_norm": "AF07936",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BBR Automotive",
+      "code": "003-10-00598",
+      "code_norm": "0031000598",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BELACO",
+      "code": "BBI1065",
+      "code_norm": "BBI1065",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BOGAP",
+      "code": "B7118172",
+      "code_norm": "B7118172",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BWL3019",
+      "code_norm": "BWL3019",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BREMSI",
+      "code": "WI0585",
+      "code_norm": "WI0585",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BSG",
+      "code": "BSG 15-201-012",
+      "code_norm": "BSG15201012",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "755113",
+      "code_norm": "755113",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "LZ0157",
+      "code_norm": "LZ0157",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "B170024",
+      "code_norm": "B170024",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "9781",
+      "code_norm": "9781",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "18560",
+      "code_norm": "18560",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FREY",
+      "code": "880710401",
+      "code_norm": "880710401",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FTE",
+      "code": "9410059",
+      "code_norm": "9410059",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GIRLING",
+      "code": "6317602",
+      "code_norm": "6317602",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HELLA",
+      "code": "8DK 355 250-451",
+      "code_norm": "8DK355250451",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HOFFER",
+      "code": "212008",
+      "code_norm": "212008",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JPN",
+      "code": "12H0087-JPN",
+      "code_norm": "12H0087JPN",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "105034",
+      "code_norm": "105034",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MALÒ",
+      "code": "124007",
+      "code_norm": "124007",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "56612",
+      "code_norm": "56612",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MATRIX PRO",
+      "code": "MX01540049",
+      "code_norm": "MX01540049",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEAT & DORIA",
+      "code": "212008",
+      "code_norm": "212008",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METZGER",
+      "code": "1190052",
+      "code_norm": "1190052",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MINTEX",
+      "code": "MWI0200",
+      "code_norm": "MWI0200",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MTR",
+      "code": "12176221",
+      "code_norm": "12176221",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "Metalcaucho",
+      "code": "02131",
+      "code_norm": "02131",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "280088",
+      "code_norm": "280088",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "WKT-50420K",
+      "code_norm": "WKT50420K",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PAGID",
+      "code": "P8043N",
+      "code_norm": "P8043N",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P755113",
+      "code_norm": "P755113",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PREXAparts",
+      "code": "P203066",
+      "code_norm": "P203066",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "QUINTON HAZELL",
+      "code": "BWI1041",
+      "code_norm": "BWI1041",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RAP BRAKES",
+      "code": "R-G0042",
+      "code_norm": "RG0042",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RIDEX",
+      "code": "407W0039",
+      "code_norm": "407W0039",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SASIC",
+      "code": "6236032",
+      "code_norm": "6236032",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STARK",
+      "code": "SKWW-0190038",
+      "code_norm": "SKWW0190038",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T402131",
+      "code_norm": "T402131",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "20 91 8560",
+      "code_norm": "20918560",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEXTAR",
+      "code": "98026800",
+      "code_norm": "98026800",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TOMEX Brakes",
+      "code": "TX 30-42",
+      "code_norm": "TX3042",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TOPRAN",
+      "code": "501 403",
+      "code_norm": "501403",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRICLO",
+      "code": "881947",
+      "code_norm": "881947",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRISCAN",
+      "code": "8115 11020",
+      "code_norm": "811511020",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRUCKTEC AUTOMOTIVE",
+      "code": "08.34.086",
+      "code_norm": "0834086",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "GIC176",
+      "code_norm": "GIC176",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "VEMO",
+      "code": "V20-72-5115",
+      "code_norm": "V20725115",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "vika",
+      "code": "61270301",
+      "code_norm": "61270301",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ÜRO Parts",
+      "code": "34351165580",
+      "code_norm": "34351165580",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BREMBO",
+      "code": "A 00 244",
+      "code_norm": "A00244",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "PAGID",
+      "code": "P8043",
+      "code_norm": "P8043",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEXTAR",
+      "code": "98026810",
+      "code_norm": "98026810",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VILLAR",
+      "code": "V 00 244",
+      "code_norm": "V00244",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HELLA PAGID",
+      "code": "8DK 355 250-451",
+      "code_norm": "8DK355250451",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ÜRO PARTS",
+      "code": "34351165579",
+      "code_norm": "34351165579",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOBILETRON",
+      "code": "BS-EU006",
+      "code_norm": "BSEU006",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "BPS103",
+      "code_norm": "BPS103",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4U AUTOPARTS",
+      "code": "12411BW",
+      "code_norm": "12411BW",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AP XENERGY",
+      "code": "X70176",
+      "code_norm": "X70176",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BRAXIS",
+      "code": "AF1118",
+      "code_norm": "AF1118",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "APEC",
+      "code": "WIR5162",
+      "code_norm": "WIR5162",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ATE",
+      "code": "24 8190 0226 2",
+      "code_norm": "24819002262",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BOSCH",
+      "code": "1 987 474 946",
+      "code_norm": "1987474946",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BREMBO",
+      "code": "A 00 243",
+      "code_norm": "A00243",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FERODO",
+      "code": "FWI265",
+      "code_norm": "FWI265",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FTE",
+      "code": "BZ1090W SET",
+      "code_norm": "BZ1090WSET",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MINTEX",
+      "code": "MWI0201",
+      "code_norm": "MWI0201",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PAGID",
+      "code": "P8042",
+      "code_norm": "P8042",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEXTAR",
+      "code": "98026700",
+      "code_norm": "98026700",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEXTAR",
+      "code": "96990 0267 0 1",
+      "code_norm": "96990026701",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "3.0 i",
+      "engine_code": "M54 B30 (306S3)",
+      "engine_cc": 2979,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "4.4 i",
+      "engine_code": "M62 B44 (448S2)",
+      "engine_cc": 4398,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "4.4 i",
+      "engine_code": "N62 B44 A",
+      "engine_cc": 4398,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "4.6 is",
+      "engine_code": "M62 B46 (468S1)",
+      "engine_cc": 4619,
+      "power_kw": 255,
+      "power_hp": 347,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "4.8 is",
+      "engine_code": "N62 B48 A",
+      "engine_cc": 4799,
+      "power_kw": 265,
+      "power_hp": 360,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "3.0 d",
+      "engine_code": "M57 D30 (306D1)",
+      "engine_cc": 2925,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "3.0 d",
+      "engine_code": "M57 D30 (306D2)",
+      "engine_cc": 2993,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/MEYLE/3003435120/1.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/1440x1440%2FVendor%2Fmeyle%2F300_343_5120%2Ffc_3003435120_1.jpg?1",
+      "source_id": "s5",
+      "sha256": "ed804807ab60efd356de36bd897ee06ef791686b1493ddb29d6e3d4010aacfb3",
+      "bytes": 106939
+    },
+    {
+      "file": "photos/MEYLE/3003435120/2.jpg",
+      "image_url": "https://picture.new.by/images/144/e972d16cda3eb71631a22a57fd457b660fddc96d.jpg",
+      "source_id": "s4",
+      "sha256": "49e157178bb249a29d24d52c2ec3e9135f8ea7a0caa0392f4cd0e11efd660f06",
+      "bytes": 10520
+    }
+  ],
+  "notes": [
+    "Part type matches the dealer description (brake pad wear warning contact); s1 and s2 place it on the rear axle.",
+    "tachka.ru also lists this article with BMW 34351165580 / 1165580 and BMW X5 E53 fitment, but its user agreement forbids automated data collection, so none of its data is used here.",
+    "BMW 1 165 580 is the short form of BMW 34 35 1 165 580; both are listed by s1 under original part numbers.",
+    "s1 also shows: EAN 4040074306703, brake type disc brake, warning contact length 715 mm, required quantity 1.",
+    "ÜRO Parts analog 34351165580 uses the BMW OEM number as its own article number.",
+    "Redone 2026-11-17 in Jora's Chrome: gutap.am (s4) and trodo.com (s5) read in the browser, applicability and OE-number lists expanded. gutap.am and trodo.com probably both use TecDoc data (winparts.co.uk too), so their agreement is weaker than two truly independent catalogs.",
+    "Verified = cited by gutap.am (shop) plus one aggregator (winparts.co.uk or trodo.com). Rows cited only by winparts.co.uk and/or trodo.com stay unverified (two aggregators count as one). MEYLE's own catalog (web2.carparts-cat.com) is still not used (robots.txt Disallow: /).",
+    "Fitment years/months are trodo.com's per-engine dates; gutap.am gives the same years per engine (no months). winparts.co.uk (s1) gives 01.2000-10.2006 for every X5 E53 engine, which looks like the model range, not per-engine dates; it overlaps every row.",
+    "gutap.am shows \"SUV\" in each modification name and \"Привод на все колеса\" (all-wheel drive) for every row; trodo.com gives fuel and months.",
+    "trodo.com: \"Warning Contact, brake pad wear MEYLE 300 343 5120\", Fitting Position Rear Axle, EAN 4040074306703, Model \"MEYLE-ORIGINAL: True to OE.\", disc brake, warning contact length 715 mm, required quantity 1, trade number MWS0049; manufacturer block MEYLE AG, Hamburg (Germany).",
+    "gutap.am: \"Датчик износа тормозных колодок\", Сторона установки: задний мост, length 715 mm; its manufacturer block shows MEYLE France S.A.R.L., Toulouse (a MEYLE sales company address, not used for brand.country).",
+    "trodo.com's \"OE Numbers\" list (stored as analogs, source s5) contains numbers that differ from the analogs gutap.am and winparts.co.uk give: BREMBO A 00 243 (vs A 00 244), PAGID P8042 (vs P8043 / P8043N), TEXTAR 98026700 (vs 98026800), MINTEX MWI0201 (vs MWI0200), FTE BZ1090W SET (vs 9410059). They may be sensors for a different axle or kit numbers; all are unverified - check before selling one as a replacement.",
+    "PAGID: gutap.am lists P8043, winparts.co.uk lists P8043N; kept as separate rows.",
+    "BELACO BBI1065 (gutap.am, winparts.co.uk); trodo.com search shows the same code BBI1065 under \"BENDIX Braking\". Not stored for BENDIX.",
+    "trodo.com search for 3003435120 also returned (not stored as cross-refs, search hits only): VIKA 61270301, JP GROUP 1497301900, MAXGEAR 20-0146, BOGAP B7118172, MAPCO 56612, DENCKERMANN B170024, MEAT & DORIA 212008, A.B.S. 39585, JPN 12H0087-JPN, TOPRAN 501 403, METZGER 1190052, TOMEX Brakes TX 30-42, HOFFER 212008 - most of these are already in the winparts.co.uk analog list.",
+    "Photo 1 is trodo.com's own product photo (path Vendor/meyle/300_343_5120); the part in it carries the print \"MEYLE 300 343 5120\". gutap.am shows a different picture with a MEYLE watermark and \"ORIGINAL\" badge (MEYLE catalog image, host picture.new.by); not downloaded because MEYLE's terms forbid storing its catalog images. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Photos added 2026-11-18 by Jora's decision to download photos even where site terms/robots forbid copying."
+  ],
+  "searched": [
+    {
+      "what": "web search: \"MEYLE 300 343 5120 brake pad wear sensor\"",
+      "at": "2026-11-17T21:25:01Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"3003435120\" OR \"300 343 5120\" meyle",
+      "at": "2026-11-17T21:25:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.meyle.com/robots.txt (allows all except marketing pages)",
+      "at": "2026-11-17T21:25:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://leebmann24.com/robots.txt (Cloudflare 'Sorry, you have been blocked' page; site not used)",
+      "at": "2026-11-17T21:25:20Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.meyle.com/en",
+      "at": "2026-11-17T21:25:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.meyle.com/en/terms-of-use (catalogue product images may not be stored or reproduced)",
+      "at": "2026-11-17T21:25:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.meyle.com/en/parts-catalog (catalogue app is web2.carparts-cat.com)",
+      "at": "2026-11-17T21:25:50Z",
+      "useful": false
+    },
+    {
+      "what": "https://web2.carparts-cat.com/robots.txt (Disallow: / for all robots; MEYLE parts catalogue not used)",
+      "at": "2026-11-17T21:26:00Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"MEYLE 3003435120 34351165580\"",
+      "at": "2026-11-17T21:26:05Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"300 343 5120\\\"\"",
+      "at": "2026-11-17T21:26:10Z",
+      "useful": false
+    },
+    {
+      "what": "robots.txt of spareto.com, exist.ru, autodoc.co.uk, winparts.co.uk, turnermotorsport.com, fcpeuro.com, realoem.com, partsouq.com, emex.ru, ecstuning.com",
+      "at": "2026-11-17T21:26:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://spareto.com/search?q=3003435120 (404)",
+      "at": "2026-11-17T21:26:33Z",
+      "useful": false
+    },
+    {
+      "what": "https://spareto.com/products?keywords=3003435120 (403)",
+      "at": "2026-11-17T21:26:47Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.exist.ru/Price/?pcode=3003435120",
+      "at": "2026-11-17T21:26:52Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"exist.ru пользовательское соглашение автоматизированный сбор данных роботы\"",
+      "at": "2026-11-17T21:27:00Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"winparts meyle 300 343 5120 warning contact brake pad wear\"",
+      "at": "2026-11-17T21:27:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.winparts.co.uk/brake-system/abs-sensor-brake-wear-indicator/brake-pad-wear-indicator/c634/warning-contact-brake-lining-pad-wear/p1666148.html",
+      "at": "2026-11-17T21:27:25Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.winparts.co.uk/about-winparts/terms-conditions (no ban on bots)",
+      "at": "2026-11-17T21:28:10Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"Meyle 34351165580 rear brake pad wear sensor X5 E53\"",
+      "at": "2026-11-17T21:28:20Z",
+      "useful": false
+    },
+    {
+      "what": "web search (extended): \"\\\"3003435120\\\"\"",
+      "at": "2026-11-17T21:28:30Z",
+      "useful": false
+    },
+    {
+      "what": "https://tachka.ru/datchik-iznosa-tormoznyh-kolodok/bmw/x5/1/meyle-3003435120-2205 (data not used: tachka.ru user agreement forbids automated data collection)",
+      "at": "2026-11-17T21:28:41Z",
+      "useful": false
+    },
+    {
+      "what": "https://tachka.ru/polzovatelskoe-soglashenie",
+      "at": "2026-11-17T21:29:08Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.exist.ru/Help/ (looked for terms of use; none found)",
+      "at": "2026-11-17T21:29:20Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"site:exist.ru пользовательское соглашение\"",
+      "at": "2026-11-17T21:29:30Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"Meyle brake pad wear sensor rear 34351165580 pelicanparts OR bimmerworld OR rockauto\"",
+      "at": "2026-11-17T21:29:50Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.meyle.com/en/about-us/who-we-are",
+      "at": "2026-11-17T21:30:15Z",
+      "useful": true
+    },
+    {
+      "what": "Chrome: https://gutap.am/detail/3003435120/meyle/ (characteristics, original numbers, applicability BMW > X5 (E53) expanded, analogs)",
+      "at": "2026-11-17T22:12:48Z",
+      "useful": true
+    },
+    {
+      "what": "Chrome: https://www.trodo.com/catalogsearch/result?q=3003435120 (24 results)",
+      "at": "2026-11-17T22:13:39Z",
+      "useful": true
+    },
+    {
+      "what": "Chrome: https://www.trodo.com/warning-contact-brake-pad-wear-meyle-300-343-5120 (BMW X5 > X5 (E53) expanded, OE numbers)",
+      "at": "2026-11-17T22:13:39Z",
+      "useful": true
+    },
+    {
+      "what": "npm run enrich:photo (trodo.com product image)",
+      "at": "2026-11-17T22:13:44Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/3003435120/meyle/ (main product image URL)",
+      "at": "2026-11-18T08:36:02Z",
+      "useful": true
+    },
+    {
+      "what": "Chrome: https://www.meyle.com/en/search?q=3003435120 (page not found; no product page on meyle.com)",
+      "at": "2026-11-18T08:36:02Z",
+      "useful": false
+    },
+    {
+      "what": "npm run enrich:photo (gutap.am MEYLE catalog image)",
+      "at": "2026-11-18T08:36:05Z",
+      "useful": true
+    }
+  ]
+}

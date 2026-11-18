@@ -15,7 +15,10 @@
     "import:dealer": "tsx --env-file-if-exists=.env scripts/import-dealer.ts",
     "typecheck": "tsc --noEmit",
     "test": "tsx --env-file-if-exists=.env --test --test-concurrency=1 test/*.test.ts",
-    "eval:ai": "tsx --env-file-if-exists=.env scripts/eval-ai.ts"
+    "eval:ai": "tsx --env-file-if-exists=.env scripts/eval-ai.ts",
+    "enrich:check": "tsx scripts/enrich-check.ts",
+    "enrich:todo": "tsx --env-file-if-exists=.env scripts/enrich-todo.ts",
+    "enrich:photo": "tsx scripts/enrich-photo.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.10.0",

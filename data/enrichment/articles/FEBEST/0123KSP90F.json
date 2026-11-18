@@ -1,0 +1,3127 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0123KSP90F",
+    "code_norm": "0123KSP90F",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга стабилизатора передняя"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:36:31Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_link_sway_bar_link-0123_ksp90f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:32:50Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/front_stabilizer_link_sway_bar_link-0123_ksp90f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:32:50Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0123KSP90F/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:29:26Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-ksp90f",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:29:55Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4882052030&cat=719&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:31:50Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4882052030&cat=719&product_list_limit=48&product_list_order=price&p=2",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:31:50Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4882052030&cat=719&product_list_limit=48&product_list_order=price&p=3",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:31:50Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/toyota/488200d010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:33:23Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.amayama.com/en/part/toyota/4882052030",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:33:54Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer link / sway bar link",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга стабилизатора передняя",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունարարի ձող (ստաբիլիզատորի ստոյկա)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48820-0D010",
+      "code_norm": "488200D010",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48820-52030",
+      "code_norm": "4882052030",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48820-K0010",
+      "code_norm": "48820K0010",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48820-0D060",
+      "code_norm": "488200D060",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48820-K0020",
+      "code_norm": "48820K0020",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "DAIHATSU",
+      "code": "48820-0D010",
+      "code_norm": "488200D010",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "CHERY",
+      "code": "J522906030",
+      "code_norm": "J522906030",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "LIFAN",
+      "code": "A2906210",
+      "code_norm": "A2906210",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CLT 69",
+      "code_norm": "CLT69",
+      "source_ids": [
+        "s4",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CL0591",
+      "code_norm": "CL0591",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC8743",
+      "code_norm": "TC8743",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "260584",
+      "code_norm": "260584",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "5114542",
+      "code_norm": "5114542",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "30-16 060 0075",
+      "code_norm": "30160600075",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "818 0425 10",
+      "code_norm": "818042510",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "30-16 060 0000/HD",
+      "code_norm": "30160600000HD",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "35004 01",
+      "code_norm": "3500401",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC1939",
+      "code_norm": "TC1939",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JTS7710",
+      "code_norm": "JTS7710",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SLS-9080",
+      "code_norm": "SLS9080",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SASIC",
+      "code": "2306054",
+      "code_norm": "2306054",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "LS11119",
+      "code_norm": "LS11119",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "T405A52",
+      "code_norm": "T405A52",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9030153",
+      "code_norm": "9030153",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASAM",
+      "code": "74549",
+      "code_norm": "74549",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "MSC015680",
+      "code_norm": "MSC015680",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "MSC010120",
+      "code_norm": "MSC010120",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZLP-TY-104",
+      "code_norm": "ZLPTY104",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS4551",
+      "code_norm": "PS4551",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJA",
+      "code": "A70-1125",
+      "code_norm": "A701125",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BOSCH",
+      "code": "0 986 141 474",
+      "code_norm": "0986141474",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "97-92525",
+      "code_norm": "9792525",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 92 8090",
+      "code_norm": "81928090",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "51599HPS",
+      "code_norm": "51599HPS",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT38583",
+      "code_norm": "ADT38583",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "28090",
+      "code_norm": "28090",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "50-01072",
+      "code_norm": "5001072",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDS 841007",
+      "code_norm": "VKDS841007",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "TO-LS-5090",
+      "code_norm": "TOLS5090",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MONROE",
+      "code": "L13629",
+      "code_norm": "L13629",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45369",
+      "code_norm": "45369",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G7-1316",
+      "code_norm": "G71316",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "72042",
+      "code_norm": "72042",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KRAFT AUTOMOTIVE",
+      "code": "4303876",
+      "code_norm": "4303876",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METZGER",
+      "code": "53055318",
+      "code_norm": "53055318",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "QUARO",
+      "code": "QS3556/HQ",
+      "code_norm": "QS3556HQ",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-2381",
+      "code_norm": "722381",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J62104YMT",
+      "code_norm": "J62104YMT",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "60Z2060-OYO",
+      "code_norm": "60Z2060OYO",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0123-NCP9",
+      "code_norm": "0123NCP9",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "LS9127",
+      "code_norm": "LS9127",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S050438",
+      "code_norm": "S050438",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D140326",
+      "code_norm": "D140326",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S0808",
+      "code_norm": "MS0808",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "430 893",
+      "code_norm": "430893",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SL-T020-M",
+      "code_norm": "SLT020M",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KSLF1014",
+      "code_norm": "KSLF1014",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CORTECO",
+      "code": "49399883",
+      "code_norm": "49399883",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJA",
+      "code": "A70-1209",
+      "code_norm": "A701209",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ALTE AUTOMOTIVE",
+      "code": "89825AL",
+      "code_norm": "89825AL",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "EGT",
+      "code": "131257EGT",
+      "code_norm": "131257EGT",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "J4962052",
+      "code_norm": "J4962052",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OMG SRL",
+      "code": "G20.5865",
+      "code_norm": "G205865",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "30-87558",
+      "code_norm": "3087558",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "LS-T-336",
+      "code_norm": "LST336",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "T-336",
+      "code_norm": "T336",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OCAP",
+      "code": "0502783",
+      "code_norm": "0502783",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "56-00389-SX",
+      "code_norm": "5600389SX",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SRLINE",
+      "code": "S6081017",
+      "code_norm": "S6081017",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KLOKKERHOLM",
+      "code": "8164370",
+      "code_norm": "8164370",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "CHERY",
+      "model": "BONUS 3",
+      "chassis": null,
+      "year_from": 2013,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "CHARADE",
+      "chassis": "NSP90",
+      "year_from": 2011,
+      "year_to": 2011,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "SIRION",
+      "chassis": "M300",
+      "year_from": 2004,
+      "year_to": 2010,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "F700",
+      "year_from": 2006,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "F710",
+      "year_from": 2006,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "J200",
+      "year_from": 2006,
+      "year_to": 2013,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "J210",
+      "year_from": 2006,
+      "year_to": 2013,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "J211",
+      "year_from": 2006,
+      "year_to": 2013,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LIFAN",
+      "model": "X50",
+      "chassis": null,
+      "year_from": 2014,
+      "year_to": 2019,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SCION",
+      "model": "XD",
+      "chassis": "ZSP110",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AQUA",
+      "chassis": "MXPK1#",
+      "year_from": 2021,
+      "month_from": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "AQUA",
+      "chassis": "NHP10",
+      "year_from": 2011,
+      "month_from": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "BELTA",
+      "chassis": "KSP92",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "BELTA",
+      "chassis": "NCP96",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "BELTA",
+      "chassis": "SCP92",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA AXIO/FIELDER",
+      "chassis": "NKE165",
+      "year_from": 2012,
+      "month_from": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA AXIO/FIELDER",
+      "chassis": "NRE16#",
+      "year_from": 2012,
+      "month_from": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA AXIO/FIELDER",
+      "chassis": "NZE16#",
+      "year_from": 2012,
+      "month_from": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA AXIO/FIELDER",
+      "chassis": "ZRE162",
+      "year_from": 2012,
+      "month_from": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA/AXIO",
+      "chassis": "NRE161",
+      "year_from": 2012,
+      "month_from": 4,
+      "year_to": 2019,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA/AXIO",
+      "chassis": "NZE161",
+      "year_from": 2012,
+      "month_from": 4,
+      "year_to": 2019,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA/AXIO",
+      "chassis": "NZE161",
+      "year_from": 2012,
+      "month_from": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "COROLLA/AXIO",
+      "chassis": "NRE161",
+      "year_from": 2012,
+      "month_from": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "IST",
+      "chassis": "NCP11#",
+      "year_from": 2007,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "IST",
+      "chassis": "ZSP110",
+      "year_from": 2007,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PORTE/SPADE",
+      "chassis": "NCP14#",
+      "year_from": 2012,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PORTE/SPADE",
+      "chassis": "NSP14#",
+      "year_from": 2012,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PRIUS C",
+      "chassis": "NHP10",
+      "year_from": 2011,
+      "month_from": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROBOX/SUCCEED",
+      "chassis": "NCP16#",
+      "year_from": 2014,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROBOX/SUCCEED",
+      "chassis": "NSP160",
+      "year_from": 2014,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROBOX/SUCCEED",
+      "chassis": "NHP160",
+      "year_from": 2014,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RACTIS",
+      "chassis": "NCP10#",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RACTIS",
+      "chassis": "SCP100",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RACTIS",
+      "chassis": "NCP12#",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RACTIS",
+      "chassis": "NSP12#",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RACTIS",
+      "chassis": "NCP120",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RACTIS",
+      "chassis": "SCP100",
+      "year_from": 2009,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SIENTA (JPP)",
+      "chassis": "NHP170",
+      "year_from": 2015,
+      "month_from": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SIENTA (JPP)",
+      "chassis": "NSP170",
+      "year_from": 2015,
+      "month_from": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SIENTA",
+      "chassis": "NCP175",
+      "year_from": 2015,
+      "month_from": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SIENTA",
+      "chassis": "NHP170",
+      "year_from": 2015,
+      "month_from": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SIENTA",
+      "chassis": "NSP17#",
+      "year_from": 2015,
+      "month_from": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SPADE",
+      "chassis": "NSP141",
+      "year_from": 2015,
+      "month_from": 7,
+      "year_to": 2020,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "URBAN CRUISER",
+      "chassis": "NLP11#",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "URBAN CRUISER",
+      "chassis": "NSP110",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VERSO-S",
+      "chassis": "NLP121",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VERSO-S",
+      "chassis": "NSP120",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VIOS",
+      "chassis": "NCP9#",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VITZ",
+      "chassis": "KSP130",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2020,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VITZ",
+      "chassis": "NCP131",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2020,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VITZ",
+      "chassis": "NHP130",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2020,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VITZ",
+      "chassis": "NSP13#",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2020,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VITZ",
+      "chassis": "KSP90",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VITZ",
+      "chassis": "NCP9#",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VITZ",
+      "chassis": "SCP90",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (ASIA)",
+      "chassis": "NCP91",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (FRP)",
+      "chassis": "KSP90",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (FRP)",
+      "chassis": "NLP90",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (FRP)",
+      "chassis": "NSP90",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (FRP)",
+      "chassis": "SCP90",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (FRP)",
+      "chassis": "NCP131",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (JPP)",
+      "chassis": "KSP130",
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (JPP)",
+      "chassis": "NSP130",
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (JPP)",
+      "chassis": "KSP90",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (JPP)",
+      "chassis": "ZSP90",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS (JPP)",
+      "chassis": "NCP131",
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS CROSS",
+      "chassis": "MXPB1#",
+      "year_from": 2020,
+      "month_from": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS CROSS",
+      "chassis": "MXPJ1#",
+      "year_from": 2020,
+      "month_from": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS CROSS",
+      "chassis": "MXPB10",
+      "year_from": 2020,
+      "month_from": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS GR",
+      "chassis": "GXPA16",
+      "year_from": 2020,
+      "month_from": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS GR",
+      "chassis": "MXPA12",
+      "year_from": 2020,
+      "month_from": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "KSP210",
+      "year_from": 2020,
+      "month_from": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "MXPA1#",
+      "year_from": 2020,
+      "month_from": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "MXPH1#",
+      "year_from": 2020,
+      "month_from": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "MXPA10",
+      "year_from": 2020,
+      "month_from": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "MXPH10",
+      "year_from": 2020,
+      "month_from": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "NCP13#",
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2020,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "NCP15#",
+      "year_from": 2013,
+      "month_from": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "NSP15#",
+      "year_from": 2013,
+      "month_from": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "NCP9#",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "NCP9#",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "NCP91",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "NCP93",
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2016,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS(FRP)",
+      "chassis": "KSP211",
+      "year_from": 2020,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS(FRP)",
+      "chassis": "MXPA11",
+      "year_from": 2020,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS(FRP)",
+      "chassis": "MXPH11",
+      "year_from": 2020,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS/HYBRID (FRP)",
+      "chassis": "KSP130",
+      "year_from": 2011,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS/HYBRID (FRP)",
+      "chassis": "NHP130",
+      "year_from": 2011,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS/HYBRID (FRP)",
+      "chassis": "NLP130",
+      "year_from": 2011,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS/HYBRID (FRP)",
+      "chassis": "NSP130",
+      "year_from": 2011,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS/HYBRID",
+      "chassis": "MXPB10",
+      "year_from": 2021,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS/HYBRID",
+      "chassis": "MXPJ1#",
+      "year_from": 2021,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS/VIOS/LIMO",
+      "chassis": "NCP15#",
+      "year_from": 2013,
+      "month_from": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS/VIOS/LIMO",
+      "chassis": "NSP15#",
+      "year_from": 2013,
+      "month_from": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PRIUS C",
+      "chassis": "NHP10_",
+      "modification": "1.5 Hybrid (NHP10)",
+      "engine_code": "1NZ-FXE",
+      "engine_cc": 1497,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol/electric",
+      "year_from": 2011,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RACTIS",
+      "chassis": "_P10_",
+      "modification": "1.5 (NCP100_, NCP100)",
+      "engine_code": "1NZ-FE",
+      "engine_cc": 1497,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RACTIS",
+      "chassis": "_P10_",
+      "modification": "1.5 4WD (NCP105_, NCP105)",
+      "engine_code": "1NZ-FE",
+      "engine_cc": 1497,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RACTIS",
+      "chassis": "_P10_",
+      "modification": "1.3 (SCP100_, SCP100)",
+      "engine_code": "2SZ-FE",
+      "engine_cc": 1298,
+      "power_kw": 64,
+      "power_hp": 87,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "URBAN CRUISER",
+      "chassis": "_P1_",
+      "modification": "1.33 (NSP110_, NSP110R)",
+      "engine_code": "1NR-FE",
+      "engine_cc": 1329,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "URBAN CRUISER",
+      "chassis": "_P1_",
+      "modification": "1.33 (NSP110_, NSP110)",
+      "engine_code": "1NR-FE",
+      "engine_cc": 1329,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 4,
+      "year_to": 2016,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "URBAN CRUISER",
+      "chassis": "_P1_",
+      "modification": "1.4 D-4D (NLP110_, NLP110R)",
+      "engine_code": "1ND-TV",
+      "engine_cc": 1364,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "URBAN CRUISER",
+      "chassis": "_P1_",
+      "modification": "1.4 D-4D 4WD (NLP115_, NLP115R)",
+      "engine_code": "1ND-TV",
+      "engine_cc": 1364,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VERSO S",
+      "chassis": "_P12_",
+      "modification": "1.33 (NSP120_)",
+      "engine_code": "1NR-FE",
+      "engine_cc": 1329,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VERSO S",
+      "chassis": "_P12_",
+      "modification": "1.4 D4-D (NLP121_, NLP121R)",
+      "engine_code": "1ND-TV",
+      "engine_cc": 1364,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VERSO S",
+      "chassis": "_P12_",
+      "modification": "1.5 (NCP120_, NCP122_, NCP120R, NCP122R)",
+      "engine_code": "1NZ-FE",
+      "engine_cc": 1497,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VERSO S",
+      "chassis": "_P12_",
+      "modification": "1.5 4WD (NCP125_, NCP125R)",
+      "engine_code": "1NZ-FE",
+      "engine_cc": 1497,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS / VIOS Saloon",
+      "chassis": "_P9_",
+      "modification": "1.3 (NCP92_, NCP92R)",
+      "engine_code": "2NZ-FE",
+      "engine_cc": 1299,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS / VIOS Saloon",
+      "chassis": "_P9_",
+      "modification": "1.5 (NCP93)",
+      "engine_code": "1NZ-FE",
+      "engine_cc": 1497,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS / VIOS Saloon",
+      "chassis": "_P9_",
+      "modification": "1.3 (NCP92_, SCP92_, NCP92R)",
+      "engine_code": "2NZ-FE; 2SZ-FE",
+      "engine_cc": 1298,
+      "power_kw": 64,
+      "power_hp": 87,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P9_",
+      "modification": "1.0 VVT-i (KSP90_, KSP90R)",
+      "engine_code": "1KR-FE",
+      "engine_cc": 998,
+      "power_kw": 51,
+      "power_hp": 69,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P9_",
+      "modification": "1.3 4WD (NCP95)",
+      "engine_code": "2NZ-FE",
+      "engine_cc": 1298,
+      "power_kw": 64,
+      "power_hp": 87,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P9_",
+      "modification": "1.3 VVT-i (NCP90_, NCP90R)",
+      "engine_code": "2NZ-FE; 2SZ-FE",
+      "engine_cc": 1299,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P9_",
+      "modification": "1.3 VVT-i (SCP90_, SCP90R)",
+      "engine_code": "2SZ-FE",
+      "engine_cc": 1298,
+      "power_kw": 64,
+      "power_hp": 87,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P9_",
+      "modification": "1.33 VVT-i (NSP90_, NSP90R)",
+      "engine_code": "1NR-FE",
+      "engine_cc": 1329,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": 2011,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P9_",
+      "modification": "1.33 VVT-i (NSP90_, NSP90R)",
+      "engine_code": "1NR-FE",
+      "engine_cc": 1329,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "petrol",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P9_",
+      "modification": "1.8 VVTi (ZSP90_, ZSP90R)",
+      "engine_code": "2ZR-FE",
+      "engine_cc": 1798,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P9_",
+      "modification": "1.4 D-4D (NLP90_, NLP90R)",
+      "engine_code": "1ND-TV",
+      "engine_cc": 1364,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P9_",
+      "modification": "1.5 (NCP91_, NCP91R)",
+      "engine_code": "1NZ-FE",
+      "engine_cc": 1497,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P9_",
+      "modification": "1.0 GPL (KSP90_)",
+      "engine_code": "1KR-FE",
+      "engine_cc": 998,
+      "power_kw": 51,
+      "power_hp": 69,
+      "fuel": "petrol/LPG",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P13_",
+      "modification": "1.0 (KSP130_, KSP130)",
+      "engine_code": "1KR-FE",
+      "engine_cc": 998,
+      "power_kw": 51,
+      "power_hp": 69,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2020,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P13_",
+      "modification": "1.3 4WD (NSP135_, NSP135)",
+      "engine_code": "1NR-FE",
+      "engine_cc": 1329,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2020,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P13_",
+      "modification": "1.3 (NSP130_, NSP130)",
+      "engine_code": "1NR-FE; 1NR-FKE",
+      "engine_cc": 1329,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P13_",
+      "modification": "1.4 D (NLP130_, NLP130)",
+      "engine_code": "1ND-TV",
+      "engine_cc": 1364,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P13_",
+      "modification": "1.5 Hybrid (NHP130_, NHP130)",
+      "engine_code": "1NZ-FXE",
+      "engine_cc": 1497,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol/electric",
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2020,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P13_",
+      "modification": "1.5 Hybrid (NHP130_)",
+      "engine_code": "1NZ-FXE",
+      "engine_cc": 1497,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol/electric",
+      "year_from": 2015,
+      "month_from": 4,
+      "year_to": 2017,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P13_",
+      "modification": "1.0 (KSP130)",
+      "engine_code": "1KR-FE",
+      "engine_cc": 998,
+      "power_kw": 53,
+      "power_hp": 72,
+      "fuel": "petrol",
+      "year_from": 2018,
+      "month_from": 6,
+      "year_to": 2020,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P13_",
+      "modification": "1.3 (NCP130_, NCP130R)",
+      "engine_code": "2NZ-FE",
+      "engine_cc": 1299,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol",
+      "year_from": 2011,
+      "month_from": 12,
+      "year_to": 2017,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P13_",
+      "modification": "1.5 (NCP131_, NCP131R)",
+      "engine_code": "1NZ-FE",
+      "engine_cc": 1497,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2020,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS Hatchback Van",
+      "chassis": "_P13_",
+      "modification": "1.0 VVTi (KSP130)",
+      "engine_code": "1KR-FE",
+      "engine_cc": 998,
+      "power_kw": 51,
+      "power_hp": 69,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2020,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS Hatchback Van",
+      "chassis": "_P13_",
+      "modification": "1.4 D4d (NLP130)",
+      "engine_code": "1ND-TV",
+      "engine_cc": 1364,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2018,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS Hatchback Van",
+      "chassis": "_P13_",
+      "modification": "1.3 VVTi (NSP130)",
+      "engine_code": "1NR-FE",
+      "engine_cc": 1329,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P21_, _PA1_, _PH1_",
+      "modification": "1.0 (KSP211)",
+      "engine_code": "1KR-FE",
+      "engine_cc": 998,
+      "power_kw": 53,
+      "power_hp": 72,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2020,
+      "month_from": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P21_, _PA1_, _PH1_",
+      "modification": "1.5 (MXPA11)",
+      "engine_code": "M15A-FKS",
+      "engine_cc": 1490,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "year_from": 2020,
+      "month_from": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P21_, _PA1_, _PH1_",
+      "modification": "1.5 (MXPA10, MXPA11, MXPA12)",
+      "engine_code": "M15A-FKS",
+      "engine_cc": 1490,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "year_from": 2020,
+      "month_from": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS",
+      "chassis": "_P21_, _PA1_, _PH1_",
+      "modification": "1.5 Hybrid (MXPH10, MXPH11)",
+      "engine_code": "M15A-FXE",
+      "engine_cc": 1490,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol/electric",
+      "year_from": 2020,
+      "month_from": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS CROSS",
+      "chassis": "MXP_",
+      "modification": "1.5 Hybrid (MXPJ10)",
+      "engine_code": "M15A-FXE",
+      "engine_cc": 1490,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol/electric",
+      "year_from": 2020,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS CROSS",
+      "chassis": "MXP_",
+      "modification": "1.5 Hybrid All-wheel Drive (MXPJ15)",
+      "engine_code": "M15A-FXE",
+      "engine_cc": 1490,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol/electric",
+      "year_from": 2020,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "YARIS CROSS",
+      "chassis": "MXP_",
+      "modification": "1.5 (MXPB10)",
+      "engine_code": "M15A-FKS",
+      "engine_cc": 1490,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "year_from": 2020,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "URBAN CRUISER",
+      "chassis": "_P1_",
+      "modification": "1.8 (ZSP110_)",
+      "engine_code": "2ZR-FE",
+      "engine_cc": 1797,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "year_to": 2010,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VERSO S",
+      "chassis": "_P12_",
+      "modification": "1.33 (NSP120_)",
+      "engine_code": "1NR-FE",
+      "engine_cc": 1329,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2010,
+      "year_to": 2016,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0123KSP90F/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/287068c931f8b9a5d752863ec33f80334787d576.jpg",
+      "source_id": "s3",
+      "sha256": "b74b69cc1239d3b62f1e96e89b7f669b80e5f8f5a13bda6864ae9be9c102e91f",
+      "bytes": 5015
+    },
+    {
+      "file": "photos/FEBEST/0123KSP90F/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/e94b2fd121f74d99fd3f014eba3b4dd3986a7873.jpg",
+      "source_id": "s3",
+      "sha256": "7a8f8d3ffea813affd3f6a293c3d07937747ad39ec24befc72f6d3821fa92e86",
+      "bytes": 13870
+    },
+    {
+      "file": "photos/FEBEST/0123KSP90F/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/581cbb954c301f7e35217beb096ad8631dda8431.jpg",
+      "source_id": "s3",
+      "sha256": "adb26db1fa06c1668dcd25131115895cde2473cf9f72599d1f9e64be0c28fde4",
+      "bytes": 26307
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA and all 4 model rows expanded, analogs list), trodo.com (s4 product page with all 6 vehicle groups and all 10 model tables expanded, OE Numbers; s5-s7 search by OE 4882052030, 3 pages, 61 results), amayama.com (s8, s9, read with find/read_page). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0123-KSP90F \"FRONT STABILIZER LINK / SWAY BAR LINK\" / \"ТЯГА СТАБИЛИЗАТОРА ПЕРЕДНЯЯ\" with OE 48820-0D010 (no # or * mark). Dealer description \"Тяга стабилизатора передняя\" matches. EAN 4056111044897 on both gutap.am (s3) and trodo.com (s4). The febest.de code search URL (/catalog?code=0123-KSP90F) first showed another researcher's code (0123-GRJ200FL); after Clear and typing 0123-KSP90F into the form it found this article.",
+    "Side: not side-specific. febest.de \"FRONT\", gutap.am \"передний мост\", trodo.com \"Front Axle\". amayama.com lists catalog names \"LINK ASSY, FRONT STABILIZER, LH\" and \"... RH\" for both 48820-0D010 (s8) and 48820-52030 (s9): one number for both sides. Front axle only.",
+    "OE numbers: febest.de (s1) shows only 48820-0D010. gutap.am (s3) and trodo.com (s4) both list TOYOTA 48820-52030, 48820-0D010, 48820-K0010, 48820-0D060, 48820-K0020, DAIHATSU 48820-0D010, CHERY J522906030 and LIFAN A2906210. amayama.com: 48820-0D010 \"LINK ASSY, FRONT STABILIZER\", Genuine Toyota, may fit Toyota Yaris (s8); 48820-52030 same name, weight 0.47 kg (s9). Both amayama pages list FEBEST 0123KSP90F and CTR CLT69 as aftermarket alternatives. CHERY and LIFAN numbers are for Chinese cars that use this Toyota-type link (febest.de lists CHERY BONUS 3 and LIFAN X50).",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list; ASHIKA 158-02-200 (control arm kit) and GSP S990028SK (control arm repair kit) from that list are not stored. s4 = trodo.com \"OE Numbers\" block (CTR CLT 69, CTR CL0591, DELPHI TC8743, stored as analogs). s5-s7 = trodo.com search by OE 4882052030 (61 results); not stored from it: FEBEST 0123-KSP90F itself, control arm kits JAPANPARTS SKS-200, JAPKO 158200, ASHIKA 158-02-200, repair kit MAPCO 53546HPS, and the \"Sway Bar, suspension\" items JAPANPARTS SI-240, ASHIKA 106-02-240, JAPKO 106240 (overall length 390 mm; TecDoc type is not a link). Analogs shown by one site only stay unverified. Each analog may cover a different set of cars; check fitment before swapping.",
+    "Doubt: most analogs on trodo.com show length 360 mm (e.g. FAG, NK, KAMOKA, CTR CL0591, BLUE PRINT, SWAG, FEBI), but BOSCH 0 986 141 474 shows 390,5 mm; check before selling it as a replacement. EGT 131257EGT is marked \"Front Axle Right\" only on trodo.com (s7). DYS 30-87558 and TALOSA 50-01072 show the same EAN 8435229544905; RODRUNNER LS-T-336 and TEKNOROT T-336 show the same EAN 8698110066621 (same product under two brands).",
+    "Fitment from two kinds of data. febest.de (s1) rows per market ([GR] general, [EU], [US], [JP]) expanded to one row per chassis code; identical rows (same model, chassis and dates) from two markets are stored once. \"#\" in chassis codes is a wildcard digit as written by s1. Model names such as \"YARIS (FRP)\", \"YARIS (JPP)\", \"SIENTA (JPP)\", \"YARIS (ASIA)\" are kept as s1 writes them (production plant / market variants). CHERY BONUS 3 and LIFAN X50 have no chassis code on s1. DAIHATSU TERIOS F700/F710 and J200/J210/J211 are split into one row per chassis.",
+    "TecDoc-style rows (trodo.com s4, gutap.am s3): trodo.com shows 41 modifications, gutap.am 14 (only YARIS P21 1.0, RACTIS, URBAN CRUISER, VERSO S); 12 rows match on model, modification and hp and are verified. Rows only on trodo.com stay unverified (PRIUS C, YARIS / VIOS Saloon P9, YARIS P9, YARIS P13, YARIS Hatchback Van P13, YARIS P21 1.5 rows, YARIS CROSS), but febest.de (s1) supports most of these cars at chassis level. Rows only on gutap.am stay unverified: URBAN CRUISER 1.8 (ZSP110_) 132 hp 2007-2010 and VERSO S 1.33 (NSP120_) 95 hp 2010-2016. gutap.am gives hp and years only; kW and months come from trodo.com. Body from gutap.am (\"Наклонная задняя часть\" = hatchback, \"вэн\" = van); for trodo-only rows body only from the model name (Saloon, Hatchback Van). trodo.com end date \"0/0\" and gutap.am end \"11.2026\" are stored as open.",
+    "Year differences: febest.de URBAN CRUISER 2009.01-2016.04 vs trodo.com 01/2009-03/2016; febest.de VERSO-S 2010.11-2015.04 vs trodo.com rows to 10/2016 and 04/2014; febest.de PRIUS C from 2011.12 vs trodo.com 09/2011. Cars only on febest.de (no TecDoc rows read): SCION XD, TOYOTA AQUA, BELTA, COROLLA AXIO/FIELDER, IST, PORTE/SPADE, PROBOX/SUCCEED, SIENTA, VITZ, VIOS, YARIS GR, YARIS NCP15#/NSP15#, DAIHATSU CHARADE, SIRION, TERIOS, CHERY BONUS 3, LIFAN X50. Doubt: DAIHATSU TERIOS and SIRION rows come from febest.de only; check the car before selling.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0123-KSP90F\"), served from picture.new.by: 1 = first frame of the 50-frame 360° photo set (link with two nuts and FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0123-KSP90F with stabilizer bush TSB-KSP90F. The trodo.com photo, febest.de images (static.febest.de) and the amayama.com photo of FEBEST 0123KSP90F were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0123KSP90F/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA and all 4 model rows expanded, analogs list)",
+      "at": "2026-11-18T08:29:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200123-KSP90F (Chrome; 1 result)",
+      "at": "2026-11-18T08:29:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-ksp90f (Chrome; all 6 vehicle groups and all 10 model rows expanded, OE Numbers)",
+      "at": "2026-11-18T08:29:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4882052030 pages 1-3 (Chrome; 61 results)",
+      "at": "2026-11-18T08:31:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0123-KSP90F (Chrome; showed another session's code 0123-GRJ200FL)",
+      "at": "2026-11-18T08:32:22Z",
+      "useful": false
+    },
+    {
+      "what": "febest.de catalog form, Code \"0123-KSP90F\" typed after Clear (Chrome; 1 result, link to front_stabilizer_link_sway_bar_link-0123_ksp90f)",
+      "at": "2026-11-18T08:32:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_link_sway_bar_link-0123_ksp90f (Chrome)",
+      "at": "2026-11-18T08:32:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/front_stabilizer_link_sway_bar_link-0123_ksp90f (Chrome)",
+      "at": "2026-11-18T08:32:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/488200d010 (Chrome; read with find/read_page)",
+      "at": "2026-11-18T08:33:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4882052030 (Chrome; read with find)",
+      "at": "2026-11-18T08:33:54Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0123KSP90F/febest/ (to find picture.new.by photo URLs)",
+      "at": "2026-11-18T08:33:54Z",
+      "useful": true
+    }
+  ]
+}

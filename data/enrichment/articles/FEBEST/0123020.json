@@ -1,0 +1,1123 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0123020",
+    "code_norm": "0123020",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга стабилизатора передняя правая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:25:33Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_right_stabilizer_link_sway_bar_link-0123_020",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:22:20Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/front_right_stabilizer_link_sway_bar_link-0123_020",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:22:20Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0123020/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:20:31Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-020",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:21:11Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4882030030&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:23:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4882030040&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:23:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/toyota/4882030030",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:22:20Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/toyota/4882030040",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:23:08Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front right stabilizer link / sway bar link",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга стабилизатора передняя правая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի աջ կայունարարի ձող (ստաբիլիզատորի ստոյկա)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle right",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48820-30030",
+      "code_norm": "4882030030",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48820-30040",
+      "code_norm": "4882030040",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "260709",
+      "code_norm": "260709",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "106-02-294R",
+      "code_norm": "10602294R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "LS4407",
+      "code_norm": "LS4407",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT38564",
+      "code_norm": "ADT38564",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BDL6729",
+      "code_norm": "BDL6729",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC1770",
+      "code_norm": "TC1770",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "42968",
+      "code_norm": "42968",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FDL6729",
+      "code_norm": "FDL6729",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FORMPART",
+      "code": "4208118",
+      "code_norm": "4208118",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S050856",
+      "code_norm": "S050856",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "SI-294R",
+      "code_norm": "SI294R",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "106294R",
+      "code_norm": "106294R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SLS-9047",
+      "code_norm": "SLS9047",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-4072",
+      "code_norm": "724072",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "AMGK90679",
+      "code_norm": "AMGK90679",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "T405A49",
+      "code_norm": "T405A49",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZLP-TY-063",
+      "code_norm": "ZLPTY063",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OCAP",
+      "code": "0585500",
+      "code_norm": "0585500",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G7-1353",
+      "code_norm": "G71353",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SRLine",
+      "code": "S6080005",
+      "code_norm": "S6080005",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "56-05582-SX",
+      "code_norm": "5605582SX",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 94 2968",
+      "code_norm": "81942968",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "54986",
+      "code_norm": "54986",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J62063YMT",
+      "code_norm": "J62063YMT",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "GS300",
+      "chassis": "JZS147",
+      "year_from": 1993,
+      "month_from": 1,
+      "year_to": 1997,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS300/400/430",
+      "chassis": "JZS160",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 1,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS300/400/430",
+      "chassis": "UZS16#",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 1,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "SC430",
+      "chassis": "UZZ40",
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 7,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "JZS147",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "UZS143",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "JZS16#",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 1,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "JZS14#",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1995,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "LS141",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1995,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "UZS14#",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1995,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "GS141",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1995,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "GS151",
+      "year_from": 1995,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "JZS15#",
+      "year_from": 1995,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "LS151",
+      "year_from": 1995,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "UZS15#",
+      "year_from": 1995,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "GS171",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "JKS175",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "JZS17#",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "UZS17#",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SOARER/LEXUS SC430",
+      "chassis": "UZZ40",
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2010,
+      "month_to": 7,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "JZS147_",
+      "modification": "300 (JZS147_, JZS147R)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 156,
+      "power_hp": 212,
+      "fuel": "petrol",
+      "year_from": 1993,
+      "month_from": 1,
+      "year_to": 1997,
+      "month_to": 8,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle right",
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "_S16_",
+      "body": "sedan",
+      "modification": "300 (JZS160_, JZS160R)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 163,
+      "power_hp": 222,
+      "fuel": "petrol",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2000,
+      "month_to": 10,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "_S16_",
+      "body": "sedan",
+      "modification": "300 (JZS160_, JZS160R)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 161,
+      "power_hp": 219,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "_S16_",
+      "body": "sedan",
+      "modification": "400 (UZS160_, UZS160R)",
+      "engine_code": "1UZ-FE",
+      "engine_cc": 3969,
+      "power_kw": 216,
+      "power_hp": 294,
+      "fuel": "petrol",
+      "year_from": 1997,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "_S16_",
+      "body": "sedan",
+      "modification": "430 (UZS161_, UZS161R)",
+      "engine_code": "3UZ-FE",
+      "engine_cc": 4293,
+      "power_kw": 208,
+      "power_hp": 283,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2004,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "SC Convertible",
+      "chassis": "UZZ40_",
+      "body": "convertible",
+      "modification": "430 (UZZ40_, UZZ40R)",
+      "engine_code": "3UZ-FE",
+      "engine_cc": 4293,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "petrol",
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 7,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "SC Convertible",
+      "chassis": "UZZ40_",
+      "modification": "430 (UZZ40_)",
+      "engine_code": "3UZ-FE",
+      "engine_cc": 4293,
+      "power_kw": 215,
+      "power_hp": 292,
+      "fuel": "petrol",
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 7,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle right",
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "SC Convertible",
+      "chassis": "UZZ40_",
+      "body": "convertible",
+      "modification": "430 (UZZ40_)",
+      "engine_code": "3UZ-FE",
+      "engine_cc": 4293,
+      "power_kw": 244,
+      "power_hp": 332,
+      "fuel": "petrol",
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 7,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "_S14_",
+      "modification": "3.0 (JZS147)",
+      "engine_code": "2JZ-GTE",
+      "engine_cc": 2997,
+      "power_kw": 205,
+      "power_hp": 279,
+      "fuel": "petrol",
+      "year_from": 1990,
+      "month_from": 10,
+      "year_to": 1996,
+      "month_to": 9,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle right",
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "_S14_",
+      "modification": "3.0 (JZS147)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "year_from": 1990,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 7,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle right",
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "_S16_",
+      "body": "sedan",
+      "modification": "3.0 (JZS160)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "_S16_",
+      "body": "sedan",
+      "modification": "3.0 (JZS161)",
+      "engine_code": "2JZ-GTE",
+      "engine_cc": 2997,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN",
+      "chassis": "_S14_, _S13_",
+      "modification": "4.0 (UZS141)",
+      "engine_code": "1UZ-FE",
+      "engine_cc": 3969,
+      "power_kw": 195,
+      "power_hp": 265,
+      "fuel": "petrol",
+      "year_from": 1991,
+      "month_from": 8,
+      "year_to": 1995,
+      "month_to": 8,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle right",
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN",
+      "chassis": "_S14_, _S13_",
+      "body": "sedan",
+      "modification": "3.0 (JZS133, JZS147, JZS149)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "year_from": 1991,
+      "year_to": 1995,
+      "source_ids": [
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN",
+      "chassis": "_S15_",
+      "modification": "3.0 (JZS155)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 12,
+      "year_to": 1999,
+      "month_to": 8,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle right",
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0123020/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/9b4510c0bf5f93169ab9a43736808bbe24ec8675.jpg",
+      "source_id": "s3",
+      "sha256": "b846478cdc18e878fc88c8c55f3a18dac3d1e6a761eae6fe96c2b5539ce29119",
+      "bytes": 6669
+    },
+    {
+      "file": "photos/FEBEST/0123020/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/a6c3489d7b7c8d3bdc1110ed650e4f4733a355be.jpg",
+      "source_id": "s3",
+      "sha256": "f97af120c45ea1492c8a0252b6db5121f4272de45636f9a372f32fc89559db6e",
+      "bytes": 17799
+    },
+    {
+      "file": "photos/FEBEST/0123020/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/441ab3d9b5639b378d21881b15908ee41832a6d1.jpg",
+      "source_id": "s3",
+      "sha256": "8168a6b4223a81541d3e214feb1b83bea9c12c90e19a4cf923df4a66f84e672e",
+      "bytes": 20564
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Характеристики, Оригинальные номера, Применяемость with LEXUS and TOYOTA and all 4 model rows expanded, analogs list of 20), trodo.com (s4 product page with all 4 vehicle groups and all 7 model rows expanded, OE Numbers; s5 search by OE 4882030030, 12 of 12 results; s6 search by OE 4882030040, 8 of 8 results, all also in s5), amayama.com (s7, s8). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0123-020 \"FRONT RIGHT STABILIZER LINK / SWAY BAR LINK\" / \"ТЯГА СТАБИЛИЗАТОРА ПЕРЕДНЯЯ ПРАВАЯ\" with OE 48820-30030 (no # or * mark). Dealer description \"Тяга стабилизатора передняя правая\" matches. EAN 4056111029245 on both gutap.am (s3) and trodo.com (s4). The febest.de /catalog?code= URL first showed another researcher's code (0123-027); after Clear and typing 0123-020 into the form, the result row showed code 0123-020.",
+    "Side: front axle RIGHT. febest.de \"FRONT RIGHT\", gutap.am \"передний мост справа\", trodo.com \"Front Axle Right\", amayama.com \"LINK ASSY, FRONT STABILIZER, RH\" for both 48820-30030 (s7, weight 0.38 kg) and 48820-30040 (s8, weight 0.36 kg). The left-side pair is FEBEST 0123-021 (shown together on the FEBEST drawing, photo 3); left-side numbers are not stored.",
+    "OE numbers: gutap.am (s3) and trodo.com (s4) list TOYOTA 48820-30030 and 48820-30040; febest.de lists only 48820-30030. amayama.com (s8) shows 48820-30030 as the original replacement for 48820-30040. amayama may-fit models: 48820-30030 Lexus GS300, GS300/400/430, GS300/430, SC430, Soarer, Toyota Aristo, Crown/Majesta (engines 1UZFE, 2JZFSE, 2JZGE, 2JZGTE, 3UZFE); 48820-30040 Lexus GS300, Toyota Aristo, Crown/Majesta (1UZFE, 2JZGE, 2JZGTE). Both amayama pages list FEBEST 0123020 as an aftermarket alternative.",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" (20 items, no side shown); s4 = trodo.com \"OE Numbers\" block (MOOG AMGK90679); s5-s6 = trodo.com search by the OE numbers, every result has Fitting Position \"Front Axle Right\" (A.B.S. 260709 \"Front Axle Right, outer\", NTY ZLP-TY-063 \"Front Axle, Front Axle Right\"). Paired left-side articles shown by trodo.com (FEBI BILSTEIN 42967, BLUE PRINT ADT38563, NTY ZLP-TY-062, KAVO PARTS SLS-9052) are NOT stored. The 12 gutap.am-only analogs (GSP, OPTIMAL, OCAP, FIRST LINE, NPS, BORG & BECK, STELLOX, FORMPART, BGA, WXQP, ASHIKA, JAPKO) have no side shown by any source I read; ASHIKA and JAPKO codes end in R. Check side before selling them.",
+    "Doubt: lengths differ between analogs on trodo.com: BLUE PRINT ADT38564 \"Length [mm]: 116\", A.B.S. 260709 \"Length [mm]: 79\", JAPANPARTS SI-294R \"Length 1 [mm]: 79\". Check dimensions before swapping an analog.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market, expanded to one row per chassis (\"#\" is a wildcard digit as written by s1); stored with the earliest start of the markets: LEXUS GS300 JZS147 [US] 1993.01-1997.08 ([EU]/[GR] start 1993.03); LEXUS GS300/400/430 JZS160,UZS16# [US] 1997.08-2005.01 ([EU]/[GR] GS300/430 JZS160,UZS161 same dates); LEXUS SC430 UZZ40 [US] 2001.01-2010.07 ([EU]/[GR] start 2001.05); TOYOTA ARISTO JZS147,UZS143 1991.10-1997.08 and JZS16# 1997.08-2005.01 [JP]; TOYOTA CROWN/CROWN MAJESTA JZS14#,LS141,UZS14#,GS141 1991.10-1995.08, GS151,JZS15#,LS151,UZS15# 1995.08-2001.08, GS171,JKS175,JZS17#,UZS17# 1999.09-2007.06 [JP]; TOYOTA SOARER/LEXUS SC430 UZZ40 2001.04-2010.07 [JP].",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive (rear-wheel drive on all rows), body and years only; kW and months come from trodo.com. Body \"седан\" stored as sedan, \"Кабриолет\" as convertible. Rows on trodo.com only (unverified): LEXUS GS (JZS147_) 300 212 PS 01/1993-08/1997 (trodo model group \"GS (JZS147_)\"); LEXUS SC 430 (UZZ40_) 215 kW/292 PS; TOYOTA ARISTO (_S14_) both 3.0 (JZS147) rows; TOYOTA CROWN (_S14_, _S13_) 4.0 (UZS141) 1UZ-FE; TOYOTA CROWN (_S15_) 3.0 (JZS155) 2JZ-GE 220 PS 12/1995-08/1999.",
+    "Conflict: for CROWN (_S14_, _S13_) gutap.am (s3) shows only \"3.0 (JZS133, JZS147, JZS149) седан\" 2JZ-GE 220 hp 1991-1995, while trodo.com (s4) shows only \"4.0 (UZS141)\" 1UZ-FE for that model group and a 220 PS 2JZ-GE row (JZS155) under CROWN (_S15_). Kept as separate unverified rows. febest.de (s1) covers chassis JZS14#, UZS14# (1991.10-1995.08) and JZS15#, UZS15# (1995.08-2001.08), so all three rows fall inside the febest.de range; JZS133 is not in the febest.de list.",
+    "Year differences: febest.de LEXUS GS and ARISTO S16 end 2005.01; TecDoc rows end 12/2004 (GS) and 09/2004 (ARISTO). febest.de ARISTO JZS147 starts 1991.10; trodo.com ARISTO (_S14_) starts 10/1990. CROWN/CROWN MAJESTA S17 (1999.09-2007.06) and SOARER come from febest.de only.",
+    "Photos are from the gutap.am product page (s3, img alt \"FEBEST 0123-020\"), served from picture.new.by: 1 = first frame of the 50-frame 360° photo set (link with nut and FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0123-020 / 0123-021 on the stabilizer bar. The trodo.com photo, febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0123020/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with LEXUS, TOYOTA and all 4 model rows expanded, analogs list)",
+      "at": "2026-11-18T08:20:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200123-020 (Chrome; 1 result)",
+      "at": "2026-11-18T08:21:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-020 (Chrome; all 4 vehicle groups and all 7 model rows expanded, OE Numbers)",
+      "at": "2026-11-18T08:21:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0123-020 (Chrome; showed another session's code 0123-027)",
+      "at": "2026-11-18T08:22:20Z",
+      "useful": false
+    },
+    {
+      "what": "febest.de catalog form, Clear, then Code \"0123-020\" typed (Chrome; Total 1, code 0123-020, FRONT RIGHT STABILIZER LINK / SWAY BAR LINK, 48820-30030)",
+      "at": "2026-11-18T08:22:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_right_stabilizer_link_sway_bar_link-0123_020 and /ru/ (Chrome)",
+      "at": "2026-11-18T08:22:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4882030030 (Chrome, read_page)",
+      "at": "2026-11-18T08:22:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4882030040 (Chrome, find and read_page)",
+      "at": "2026-11-18T08:23:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4882030030&product_list_limit=48&product_list_order=price (Chrome; 12 results)",
+      "at": "2026-11-18T08:23:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4882030040&product_list_limit=48&product_list_order=price (Chrome; 8 results)",
+      "at": "2026-11-18T08:23:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0123020/febest/ (curl, only to read the gallery image URLs; 52 images with alt \"FEBEST 0123-020\")",
+      "at": "2026-11-18T08:23:52Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T08:24:02Z",
+      "useful": true
+    }
+  ]
+}

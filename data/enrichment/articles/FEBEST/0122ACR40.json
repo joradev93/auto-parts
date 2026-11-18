@@ -1,0 +1,664 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0122ACR40",
+    "code_norm": "0122ACR40",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга рулевая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:07:14Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod-0122_acr40",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:04:36Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/steering_tie_rod-0122_acr40",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:04:53Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0122ACR40/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:04:53Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/tie-rod-axle-joint-febest-0122-acr40",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:05:23Z",
+      "gave": [
+        "name.en",
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4550349085&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:06:00Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/toyota/4550329775",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:06:07Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/toyota/4550349085",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:06:19Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга рулевая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձող (ռուլավոյ տյագա)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45503-29775",
+      "code_norm": "4550329775",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45503-49085",
+      "code_norm": "4550349085",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "DAIHATSU",
+      "code": "45503-49085",
+      "code_norm": "4550349085",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CRT-78",
+      "code_norm": "CRT78",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STR-9077",
+      "code_norm": "STR9077",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4842061",
+      "code_norm": "N4842061",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "92-92594",
+      "code_norm": "9292594",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "55-00511-SX",
+      "code_norm": "5500511SX",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0122-392",
+      "code_norm": "0122392",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TENACITY",
+      "code": "ATRTO1059",
+      "code_norm": "ATRTO1059",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CRT-117",
+      "code_norm": "CRT117",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CR0650",
+      "code_norm": "CR0650",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GMB",
+      "code": "0801-0710",
+      "code_norm": "08010710",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MR-3900",
+      "code_norm": "MR3900",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "54683",
+      "code_norm": "54683",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "ER26900",
+      "code_norm": "ER26900",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BSG",
+      "code": "BSG 85-310-059",
+      "code_norm": "BSG85310059",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CR0687",
+      "code_norm": "CR0687",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "52513",
+      "code_norm": "52513",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS2627",
+      "code_norm": "PS2627",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ETS",
+      "code": "29.RE.948",
+      "code_norm": "29RE948",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ALTE AUTOMOTIVE",
+      "code": "93069AL",
+      "code_norm": "93069AL",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTE",
+      "code": "CRE02151",
+      "code_norm": "CRE02151",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA5340",
+      "code_norm": "TA5340",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "EV449",
+      "code_norm": "EV449",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KRE1080",
+      "code_norm": "KRE1080",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CRT61",
+      "code_norm": "CRT61",
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "ACV3#",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CAMRY",
+      "chassis": "ACV3#, MCV30",
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ESTIMA T/L",
+      "chassis": "ACR30, ACR40, MCR30, MCR40",
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER",
+      "chassis": "ACU2#, MCU2#",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "KLUGER L/V",
+      "chassis": "ACU2#, MCU2#",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER / KLUGER",
+      "chassis": "_U2_",
+      "modification": "3.0 (MCU20_)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 164,
+      "power_hp": 223,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER / KLUGER",
+      "chassis": "_U2_",
+      "modification": "3.0 4WD (MCU25_, MCU25R)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 164,
+      "power_hp": 223,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2003,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HIGHLANDER / KLUGER",
+      "chassis": "_U2_",
+      "modification": "2.4 (ACU20_)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PREVIA II",
+      "chassis": "_R3_",
+      "modification": "3.0 4WD (MCR40W)",
+      "engine_code": "1MZ-FE",
+      "engine_cc": 2995,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0122ACR40/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/c051ebf4049a6d5124b519e3530c38a99d84d4ee.jpg",
+      "source_id": "s3",
+      "sha256": "8426e363da7f64b9035ed53828a643b9393f91d7936a7f4f8b824cb87caa05ab",
+      "bytes": 6244
+    },
+    {
+      "file": "photos/FEBEST/0122ACR40/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/337c6aa4d8c3a821c661445cb36608162fbb349d.jpg",
+      "source_id": "s3",
+      "sha256": "04a78f2b61792e6a6d14c66b3da4fb11c97aea2d4cdf9fe7353a3f0503c2a018",
+      "bytes": 15454
+    },
+    {
+      "file": "photos/FEBEST/0122ACR40/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/866b124408e2301a09ff4a931b1806f1dc05b283.jpg",
+      "source_id": "s3",
+      "sha256": "13c1f61532abf13acbb47b8aed6a32ca7bd2328c2ecee6c05018426925cc5295",
+      "bytes": 20326
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Характеристики and Оригинальные номера, analogs list; this gutap.am page has no Применяемость tab, so it gives no fitment), trodo.com (s4 product page with both vehicle groups and both model rows expanded; search by OE 4550329775 gave only FEBEST 0122-ACR40 itself, not stored as a source; s6 search by OE 4550349085, 5 results), amayama.com (s7, s8, read with read_page). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0122-ACR40 \"STEERING TIE ROD\" / \"ТЯГА РУЛЕВАЯ\" with OE 45503-29775 (no # or * mark, so not an assembly number). Dealer description \"Тяга рулевая\" matches. This is the inner tie rod (rack end), not the outer tie rod end: amayama.com names 45503-29775 and 45503-49085 \"END SUB-ASSY, STEERING RACK\" and lists FEBEST 0122ACR40 \"TIE ROD\" as an aftermarket alternative on both pages. gutap.am calls it \"Рулевая тяга\", trodo.com \"Tie Rod Axle Joint\". EAN 4056111064017 on both gutap.am (s3) and trodo.com (s4). Not side-specific: gutap.am \"передний мост\", trodo.com \"Front Axle\".",
+    "OE numbers: febest.de (s1) shows only TOYOTA 45503-29775. gutap.am (s3) and trodo.com (s4) list TOYOTA 45503-49085 / 45503-29775 and DAIHATSU 45503-49085. amayama.com: 45503-29775 is Genuine Toyota, 0.53 kg, marked discontinued / out of production (\"replacements below most likely will fit\", but no replacement number was readable), may fit Toyota Estima, engines 1MZFE, 2AZFE (s7); 45503-49085 is Genuine Toyota and Genuine Daihatsu, 0.52 kg, may fit Toyota Camry, Highlander, Kluger V, engines 1MZFE, 2AZFE (s8). 45503-49085 is probably the later number for the same part, but no source says so directly.",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list (20 items incl. the CTR CRT-78 offer at the top). trodo.com s4 lists CTR CR0650, CR0687, CRT 117, CRT 78, DELPHI TA5340, MOOG EV449 under \"OE Numbers\"; stored as analogs. s6 = trodo.com search by OE 4550349085: RTS 92-92594 (Front Axle both sides, M14x1,5 / M15x1,5), KAVO PARTS STR-9077 (length 245 mm, M14x1.5), CTR CR0650 (Inner Tie Rod, total length 239,6 mm), KYB KRE1080 (M14X1.5 / M15X1.5) and FEBEST 0122-ACR40 itself (not stored). amayama.com lists CTR CRT61 (s7, s8) and CTR CRT78 (s8) as alternatives. Analogs shown by one site only stay unverified. Each analog may cover a different set of cars; check fitment before swapping.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market, stored as written (\"#\" is a wildcard digit; s1 writes \"ACR30,40,MCR30,40\", expanded to full codes): CAMRY ACV3# 2001.09-2006.01 [JP]; CAMRY ACV3#,MCV30 2001.08-2006.01 [EU]; ESTIMA T/L 1999.12-2006.01 [JP]; HIGHLANDER ACU2#,MCU2# 2000.11-2007.05 [US]; KLUGER L/V ACU2#,MCU2# 2000.11-2007.05 [JP].",
+    "TecDoc-style rows come from trodo.com (s4) only (gutap.am shows no applicability for this article), so they stay unverified: HIGHLANDER / KLUGER (_U2_) 3.0 MCU20, 3.0 4WD MCU25, 2.4 ACU20 and PREVIA II (_R3_) 3.0 4WD MCR40W. They match the febest.de chassis families (ACU2#/MCU2#, MCR40) but the stored verified rule needs the same chassis notation, so they are not marked verified. trodo.com shows no CAMRY rows, while febest.de and amayama.com (s8) list Camry. Year difference: trodo.com PREVIA II MCR40W 02/2000-12/2005, febest.de ESTIMA T/L (Japanese name of the same car family) 1999.12-2006.01.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0122-ACR40\"), served from picture.new.by: 1 = first frame of the 50-frame 360° photo set (inner tie rod with nut, lock washer and FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing with 0122-ACR40 on the steering rack. The trodo.com photo, febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0122-ACR40 (Chrome; result list did not show in page text after 3 s)",
+      "at": "2026-11-18T08:04:36Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod-0122_acr40 (Chrome)",
+      "at": "2026-11-18T08:04:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/steering_tie_rod-0122_acr40 (Chrome)",
+      "at": "2026-11-18T08:04:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0122ACR40/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера; no Применяемость tab)",
+      "at": "2026-11-18T08:04:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST+0122-ACR40 (Chrome; 1 result)",
+      "at": "2026-11-18T08:05:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-axle-joint-febest-0122-acr40 (Chrome; both vehicle groups and model rows expanded)",
+      "at": "2026-11-18T08:05:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4550329775&product_list_limit=48&product_list_order=price (Chrome; only FEBEST 0122-ACR40)",
+      "at": "2026-11-18T08:05:52Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4550349085&product_list_limit=48&product_list_order=price (Chrome; 5 results)",
+      "at": "2026-11-18T08:06:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4550329775 (Chrome, read_page)",
+      "at": "2026-11-18T08:06:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4550349085 (Chrome, read_page)",
+      "at": "2026-11-18T08:06:19Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0122ACR40/febest/ (find picture.new.by image URLs; 52 images with alt FEBEST 0122-ACR40)",
+      "at": "2026-11-18T08:06:36Z",
+      "useful": true
+    }
+  ]
+}

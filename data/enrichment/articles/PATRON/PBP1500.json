@@ -1,0 +1,795 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "PATRON",
+    "code_raw": "PBP1500",
+    "code_norm": "PBP1500",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Колодки тормозные дисковые"
+  },
+  "status": "done",
+  "researched_at": "2026-11-17T22:34:50Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.exist.ru/Price/?pcode=PBP1500",
+      "site": "exist.ru",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T21:38:39Z",
+      "gave": [
+        "name.ru",
+        "position"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://apex.ru/autoparts/PATRON/PBP1500",
+      "site": "apex.ru",
+      "kind": "shop",
+      "fetched_at": "2026-11-17T21:43:51Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://metaco.parts/en/catalog/3000226",
+      "site": "metaco.parts",
+      "kind": "brand_catalog",
+      "brand": "METACO",
+      "fetched_at": "2026-11-17T21:44:48Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://gutap.am/detail/PBP1500/patron/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-17T22:29:45Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://patron.ru/ru/catalog/%D0%9F%D0%BE%D0%B8%D1%81%D0%BA%20%D0%BF%D0%BE%20%D0%BD%D0%BE%D0%BC%D0%B5%D1%80%D1%83/PBP1500/part/PBP1500?searchText=PBP1500&brand=PATRON&pageNumber=1&alt=%D0%9A%D0%BE%D0%BB%D0%BE%D0%B4%D0%BA%D0%B8%20%D1%82%D0%BE%D1%80%D0%BC%D0%BE%D0%B7%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5&image=24225%2F242257426_1.jpg&name=%D0%9A%D0%BE%D0%BB%D0%BE%D0%B4%D0%BA%D0%B8%20%D1%82%D0%BE%D1%80%D0%BC%D0%BE%D0%B7%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D1%8B%D0%B5&id=19905472&number=PBP1500&comment=%D0%BF%D0%B5%D1%80%D0%B5%D0%B4.%20VW:%20TOUAREG%2002-&alternateImg=&originalNumbers=%5Bobject%20Object%5D",
+      "site": "patron.ru",
+      "kind": "brand_catalog",
+      "brand": "PATRON",
+      "fetched_at": "2026-11-17T22:32:55Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://emex.ru/products/PBP1500/PATRON/",
+      "site": "emex.ru",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:31:11Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://patron.ru/en/page/static/about_patron",
+      "site": "patron.ru",
+      "kind": "brand_catalog",
+      "brand": "PATRON",
+      "fetched_at": "2026-11-17T22:33:55Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.21vek.by/brake_pads/pbp1500_patron.html",
+      "site": "21vek.by",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:55:34Z",
+      "gave": [
+        "photos"
+      ]
+    }
+  ],
+  "name": {
+    "en": null,
+    "ru": {
+      "value": "Колодки тормозные дисковые передние, комплект",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի սկավառակային արգելակի կոճղակներ, հավաքածու",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s2",
+      "s4",
+      "s5",
+      "s6"
+    ]
+  },
+  "brand": {
+    "name": "PATRON",
+    "is_car_maker": false,
+    "country": {
+      "value": "Belarus",
+      "source_ids": [
+        "s4",
+        "s7"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "VAG",
+      "code": "7L6698151B",
+      "code_norm": "7L6698151B",
+      "source_ids": [
+        "s5",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "VAG",
+      "code": "7L6698151F",
+      "code_norm": "7L6698151F",
+      "source_ids": [
+        "s5",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "METACO",
+      "code": "3000-226",
+      "code_norm": "3000226",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BOSCH",
+      "code": "0 986 494 164",
+      "code_norm": "0986494164",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HELLA",
+      "code": "8DB 355 011-621",
+      "code_norm": "8DB355011621",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PAGID",
+      "code": "T1478",
+      "code_norm": "T1478",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEXTAR",
+      "code": "2374901",
+      "code_norm": "2374901",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BREMBO",
+      "code": "P 85 090",
+      "code_norm": "P85090",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MINTEX",
+      "code": "MDB2745",
+      "code_norm": "MDB2745",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAGNETI MARELLI",
+      "code": "363700201478",
+      "code_norm": "363700201478",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAGNETI MARELLI",
+      "code": "363916060625",
+      "code_norm": "363916060625",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VAICO",
+      "code": "V10-8186",
+      "code_norm": "V108186",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VAICO",
+      "code": "V10-8186-1",
+      "code_norm": "V1081861",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "P85090",
+      "code_norm": "P85090",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BSG",
+      "code": "BSG 90-200-008",
+      "code_norm": "BSG90200008",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HELLA PAGID",
+      "code": "8DB 355 011-621",
+      "code_norm": "8DB355011621",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAGNETI MARELLI",
+      "code": "363700485090",
+      "code_norm": "363700485090",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "REMY",
+      "code": "RAP1694",
+      "code_norm": "RAP1694",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TOMEX BRAKES",
+      "code": "TX 15-23",
+      "code_norm": "TX1523",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "BP43457",
+      "code_norm": "BP43457",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DON",
+      "code": "PCP2236",
+      "code_norm": "PCP2236",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BREMBO",
+      "code": "P85090N",
+      "code_norm": "P85090N",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BELACO",
+      "code": "BPD2032",
+      "code_norm": "BPD2032",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "VW",
+      "model": "TOUAREG",
+      "chassis": "7LA, 7L6, 7L7",
+      "modification": "2.5 R5 TDI",
+      "engine_code": "BAC, BPE",
+      "engine_cc": 2461,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s5",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VW",
+      "model": "TOUAREG",
+      "chassis": "7LA, 7L6, 7L7",
+      "modification": "3.6 V6 FSI",
+      "engine_code": "BHK, BHL",
+      "engine_cc": 3597,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s5",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VW",
+      "model": "TOUAREG",
+      "chassis": "7LA, 7L6, 7L7",
+      "modification": "4.2 V8",
+      "engine_code": "AXQ",
+      "engine_cc": 4172,
+      "power_kw": 228,
+      "power_hp": 310,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s5",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VW",
+      "model": "TOUAREG",
+      "chassis": "7LA, 7L6, 7L7",
+      "modification": "4.2 V8 FSI",
+      "engine_code": "BAR",
+      "engine_cc": 4163,
+      "power_kw": 257,
+      "power_hp": 350,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s5",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VW",
+      "model": "TOUAREG",
+      "chassis": "7LA, 7L6, 7L7",
+      "modification": "6.0 W12",
+      "engine_code": "BJN, CFRA",
+      "engine_cc": 5998,
+      "power_kw": 331,
+      "power_hp": 450,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 8,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s5",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VW",
+      "model": "TOUAREG",
+      "year_from": 2002,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/PATRON/PBP1500/2.jpg",
+      "image_url": "https://cdn21vek.by/img/galleries/5704/63/pbp1500_patron_6041eb17a1a57.jpeg",
+      "source_id": "s8",
+      "sha256": "13c6bc37c46dfb2830abb161443ddec247c55f68f4a52b305975b4cc311d1e5d",
+      "bytes": 738677
+    }
+  ],
+  "notes": [
+    "apex.ru (s2) lists: height 74.8 mm, length 156.4 mm, thickness 19.8 mm, wear warning contact included (2 sensors per axle, contact length 313 mm), manufacturer restriction ATE, test mark E9-90R-01107/903, not for carbon-ceramic discs. Fitment shown only as 'VW: TOUAREG 02-' without chassis or engine.",
+    "metaco.parts (s3) lists 'Patron PBP1500' among about 170 analogues of METACO 3000-226. That page also gives OE numbers VAG 7L6698151B and 7L6698151F and other analogues (e.g. Pagid, Mintex), but these belong to the METACO part; they were NOT added as cross-refs of PBP1500 because no page links them to PBP1500 directly. Its applicability list (VW Touareg, Porsche Cayenne, VW Transporter, Nissan Patrol, Jaguar S-Type, Fiat Talento) looks merged across analogues and was not used.",
+    "Search snippets mentioned euroauto.ru giving 'made in China' and port3.ru giving Touareg engines 2.5 TDI to 6.0 W12, 2002-2010; euroauto.ru is robots-blocked for Claude and port3.ru was unreachable, so neither is used.",
+    "Fetch and search times in 'searched' are the next real date -u reading taken after the action (readings were taken in batches).",
+    "Redone 2026-11-17 in Jora's Chrome. PATRON is the private brand of Shate-M Plus (Belarus); its own catalog is patron.ru (s5, brand_catalog): name \"Колодки тормозные дисковые\", note \"перед. VW: TOUAREG 02-\", OE VAG 7L6698151B and 7L6698151F, and applicability VW TOUAREG (7LA, 7L6, 7L7) with five modifications (months, kW, hp, cc, engine codes).",
+    "Settled: the earlier search-snippet hint of CITROEN C1 / PEUGEOT 107 / TOYOTA AYGO is wrong for PBP1500. patron.ru, gutap.am, emex.ru and apex.ru all show only VW TOUAREG (7LA, 7L6, 7L7) front axle.",
+    "gutap.am (s4) shows the same five Touareg modifications (years only, hp, fuel/engine code, cc, all-wheel drive, body \"SUV\"), OE numbers VAG 7L6698151B / 7L6698151F and VW 7L6698151B (stored once as VAG), EAN 4814255282007, manufacturer SHATE-M PLUS, Minsk region (Belarus). No photo of PBP1500 on gutap (placeholder only).",
+    "Body \"SUV\" in fitment rows comes from gutap.am; kW and months come from patron.ru; the two sources agree on engine codes, cc, hp and years.",
+    "The last fitment row (VW TOUAREG from 2002, front axle) is the short summary given by apex.ru, the patron.ru note and the emex.ru title (\"Колодки тормозные дисковые перед. VW: TOUAREG 02-\"); the detailed rows above cover it.",
+    "The 20 analogs come from gutap.am only (\"Аналоги и заменители\"), so they stay unverified. patron.ru search by an analog code (PAGID T1478) returned PBP1500 among unrelated fuzzy matches (PBP037, PS50443R), so it was not used to confirm analogs.",
+    "trodo.com has no PATRON items: searches \"PATRON PBP1500\" and \"PBP1500\" gave only other brands (Blue Print ADV184268, FEBI 16733, Topran) as \"relevant results\", not linked to PBP1500; nothing used.",
+    "exist.ru item card (Parts/Float.aspx) repeats the dimensions and adds weight 2591 g; its \"original\" offer shows VAG \"7L...... B\" with the number masked, not used.",
+    "name.en left null: no English-language page for PATRON PBP1500 was found (patron.ru/en has no product search).",
+    "made_in left null: the patron.ru brand page says PATRON products come from 65 plants in China, Malaysia, Turkey, Lithuania and Russia, but not which plant makes PBP1500.",
+    "gutap.am and emex.ru probably use TecDoc data; patron.ru is the brand owner's own catalog.",
+    "Redo times in \"searched\" and sources are the next real date -u reading taken after the action.",
+    "Photo pass 2026-11-18 (Jora's decision to download photos even where site terms/robots forbid copying): no photo of PATRON PBP1500 exists on the sites checked. patron.ru (s5) shows only the PATRON logo placeholder (its search result names an image file 24225/242257426_1.jpg, but cdn.patron.ru/Pictures/ does not serve it); apex.ru (s2) shows 'Товар на фотосессии'; emex.ru (s6), exist.ru (s1) and gutap.am (s4) show no image. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Photos added 2026-11-18 (photo hunt) by Jora's decision to download photos even where site terms/robots forbid copying.",
+    "Photo hunt 2026-11-18: s8 is the 21vek.by product page 'Тормозные колодки Patron PBP1500'; its one photo is a real photo of four front pads with two wear sensors (21vek.by watermark; E9 test mark visible on the backing plates, the code PBP1500 itself is not visible). Wildberries card 208457048 (manufacturer article PBP1500) shows a lower-quality copy of the same picture, so it was not stored. Other Wildberries and Ozon cards for PBP1500 show only 'photo coming soon' placeholders or PATRON marketing banners. Only photos were added; the other facts on these pages were not used."
+  ],
+  "searched": [
+    {
+      "what": "web search: \"PATRON PBP1500 brake pads\"",
+      "at": "2026-11-17T21:37:21Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"PBP1500\\\" PATRON колодки\"",
+      "at": "2026-11-17T21:37:21Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.exist.ru/Price/?pcode=PBP1500",
+      "at": "2026-11-17T21:38:39Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"PATRON autoparts official catalog PBP brake pads manufacturer\"",
+      "at": "2026-11-17T21:38:39Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.winparts.co.uk/search?q=PBP1500 (0 results)",
+      "at": "2026-11-17T21:38:39Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"PATRON PBP1500 cross reference OEM fits\"",
+      "at": "2026-11-17T21:38:39Z",
+      "useful": false
+    },
+    {
+      "what": "web search (extended): \"\\\"PBP1500\\\" Patron\"",
+      "at": "2026-11-17T21:38:39Z",
+      "useful": true
+    },
+    {
+      "what": "robots.txt checks: euroauto.ru (Disallow / for anthropic-ai, Claude-Web), apex.ru (allows /autoparts), port3.ru and autocode.ru (no connection)",
+      "at": "2026-11-17T21:38:39Z",
+      "useful": false
+    },
+    {
+      "what": "https://apex.ru/autoparts/PATRON/PBP1500",
+      "at": "2026-11-17T21:43:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://apex.ru/oferta (terms check: no bot ban)",
+      "at": "2026-11-17T21:43:51Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.port3.ru/info/PATRON/PBP1500 (WebFetch timeout; browser error page)",
+      "at": "2026-11-17T21:43:51Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"PATRON PBP1500 Touareg 7L0698151 аналоги применимость\"",
+      "at": "2026-11-17T21:43:51Z",
+      "useful": false
+    },
+    {
+      "what": "https://autocode.ru/robots.txt and https://emex.pro/robots.txt (connection refused; browser error page for autocode.ru)",
+      "at": "2026-11-17T21:43:51Z",
+      "useful": false
+    },
+    {
+      "what": "web search (extended): \"\\\"PBP1500\\\" колодки Touareg Patron OE\"",
+      "at": "2026-11-17T21:43:51Z",
+      "useful": false
+    },
+    {
+      "what": "web search (extended): \"PBP1500 PATRON колодки гальмівні OR klocki OR shate\"",
+      "at": "2026-11-17T21:43:51Z",
+      "useful": true
+    },
+    {
+      "what": "robots.txt checks: alpha-carparts.com (product pages allowed), metaco.parts (404, no robots.txt)",
+      "at": "2026-11-17T21:43:51Z",
+      "useful": false
+    },
+    {
+      "what": "https://alpha-carparts.com/en/parts/PATRON/PBP1500 (HTTP 403)",
+      "at": "2026-11-17T21:44:48Z",
+      "useful": false
+    },
+    {
+      "what": "https://metaco.parts/en/catalog/3000226",
+      "at": "2026-11-17T21:44:48Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"PATRON бренд Шате-М официальный сайт каталог patron\"",
+      "at": "2026-11-17T21:44:48Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"PBP1500 Patron колодки 21vek.by OR shop.by OR kolesa.kz OR autodoc\"",
+      "at": "2026-11-17T21:44:48Z",
+      "useful": false
+    },
+    {
+      "what": "https://gutap.am/detail/PBP1500/patron/ (Chrome; tabs Оригинальные номера, Применяемость + VW + TOUAREG, Подробнее)",
+      "at": "2026-11-17T22:29:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=PATRON+PBP1500 (Chrome; no exact match)",
+      "at": "2026-11-17T22:31:11Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=PBP1500 (Chrome; only other brands)",
+      "at": "2026-11-17T22:31:11Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.exist.ru/Price/?pcode=PBP1500 (Chrome)",
+      "at": "2026-11-17T22:31:11Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.exist.ru/robots.txt (Parts.axd not disallowed)",
+      "at": "2026-11-17T22:31:11Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.exist.ru/Parts.axd?pid=C450D65C&flag=16960 (Chrome; item card, dimensions only)",
+      "at": "2026-11-17T22:31:11Z",
+      "useful": false
+    },
+    {
+      "what": "https://emex.ru/products/PBP1500/PATRON/ (Chrome; title only)",
+      "at": "2026-11-17T22:31:11Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"\\\"PBP1500\\\" Patron Citroen C1 Peugeot 107 Aygo\" (nothing)",
+      "at": "2026-11-17T22:31:11Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"shate-m PATRON PBP1500\" (nothing)",
+      "at": "2026-11-17T22:31:11Z",
+      "useful": false
+    },
+    {
+      "what": "robots.txt: shate-m.by (403 to curl, error page in Chrome), port3.ru (no connection), shate-m.ru (DDoS-Guard geoblock)",
+      "at": "2026-11-17T22:31:46Z",
+      "useful": false
+    },
+    {
+      "what": "https://shate-m.by/ (Chrome; home page links PATRON to patron.ru)",
+      "at": "2026-11-17T22:31:46Z",
+      "useful": false
+    },
+    {
+      "what": "https://patron.ru/robots.txt (Chrome; \"Disallow:\" empty, all allowed; curl got 403)",
+      "at": "2026-11-17T22:32:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://patron.ru/ru search PBP1500 -> product page (Chrome; tabs Описание, Оригинальные номера, Применение в автомобилях + VW + TOUAREG)",
+      "at": "2026-11-17T22:32:55Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/PBP1500/patron/ for picture.new.by image URLs (only analog/related items; PBP1500 has no photo)",
+      "at": "2026-11-17T22:32:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://patron.ru/ru/catalog/Поиск по номеру/T1478 (Chrome; fuzzy results, not used)",
+      "at": "2026-11-17T22:33:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://patron.ru/en (no product search) and https://patron.ru/en/page/static/about_patron",
+      "at": "2026-11-17T22:33:55Z",
+      "useful": true
+    },
+    {
+      "what": "patron.ru footer: only privacy and cookie policies, no terms of use page found",
+      "at": "2026-11-17T22:33:55Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"PBP1500\\\" brake pad set\" (nothing for PATRON)",
+      "at": "2026-11-17T22:34:50Z",
+      "useful": false
+    },
+    {
+      "what": "photo pass: curl https://gutap.am/detail/PBP1500/patron/ (no-image placeholder)",
+      "at": "2026-11-18T08:38:08Z",
+      "useful": false
+    },
+    {
+      "what": "browser photo pass: patron.ru PBP1500 part page (logo placeholder; one 'too many requests' error on first try)",
+      "at": "2026-11-18T08:44:18Z",
+      "useful": false
+    },
+    {
+      "what": "browser photo pass: https://apex.ru/autoparts/PATRON/PBP1500, https://emex.ru/products/PBP1500/PATRON/, https://www.exist.ru/Price/?pcode=PBP1500 (no photo)",
+      "at": "2026-11-18T08:44:18Z",
+      "useful": false
+    },
+    {
+      "what": "web search photo pass: \"PATRON PBP1500 колодки фото\", \"\\\"PBP1500\\\" Patron\" (nothing for this article)",
+      "at": "2026-11-18T08:44:18Z",
+      "useful": false
+    },
+    {
+      "what": "photo hunt, browser: Yandex Images https://yandex.ru/images/search?text=PATRON%20PBP1500 (results are other PATRON codes, e.g. PBP1411; none titled PBP1500)",
+      "at": "2026-11-18T08:49:30Z",
+      "useful": false
+    },
+    {
+      "what": "photo hunt, browser: https://shate-m.by/search/?q=PBP1500 (error page, unreachable), https://shate-m.ru/ (DDoS-Guard: access restricted from this network), https://exist.ua/uk/?q=PBP1500 (Cloudflare check, not passed)",
+      "at": "2026-11-18T08:50:10Z",
+      "useful": false
+    },
+    {
+      "what": "photo hunt: web search \"\\\"PBP1500\\\" PATRON\" (nothing relevant)",
+      "at": "2026-11-18T08:50:30Z",
+      "useful": false
+    },
+    {
+      "what": "photo hunt, browser: https://autopiter.ru/goods/PBP1500/patron/ (404) and autopiter search 'PBP1500' (no goods)",
+      "at": "2026-11-18T08:52:10Z",
+      "useful": false
+    },
+    {
+      "what": "photo hunt, browser: Ozon search 'PATRON PBP1500' and https://am.ozon.com/product/kolodki-tormoznye-diskovye-pered-vw-touareg-02-patron-pbp1500-oem-7l6698151f-1685759410/ ('photo coming soon' placeholder); https://www.ozon.ru/product/patron-pbp1500-kolodki-tormoznye-diskovye-pered-vw-touareg-02-696817064/ (not delivered to region, redirected to search)",
+      "at": "2026-11-18T08:52:40Z",
+      "useful": false
+    },
+    {
+      "what": "photo hunt, browser: Wildberries search 'PBP1500' and cards 497040489, 491870989, 170377298 (placeholders), 257112620 (PATRON brake-disc banner), 134619780 (seller/brand banners only), 184903514 (banner), 208457048 (manufacturer article PBP1500; copy of the 21vek.by photo, not stored)",
+      "at": "2026-11-18T08:54:14Z",
+      "useful": false
+    },
+    {
+      "what": "photo hunt, browser: Google Images https://www.google.com/search?q=%22PBP1500%22+patron&udm=2 (led to 21vek.by, avto.pro, remzona.by, automogilev.by, usm.by, evro-doc.ru, market.yandex.ru, megamarket.ru, partem.com.ua, autodoc.ru)",
+      "at": "2026-11-18T08:55:00Z",
+      "useful": true
+    },
+    {
+      "what": "photo hunt, browser: https://www.21vek.by/brake_pads/pbp1500_patron.html (s8, photo)",
+      "at": "2026-11-18T08:55:34Z",
+      "useful": true
+    },
+    {
+      "what": "photo hunt, browser: https://avto.pro/part-PBP1500-PATRON-677/ (Azure WAF bot check), https://remzona.by/patron/pbp1500 (429 + CAPTCHA, left), https://automogilev.by/detail/pbp1500/patron/ and https://www.usm.by/detail/pbp1500/patron/ (error pages), https://evro-doc.ru/parts/PATRON/PBP1500 (generic icon only)",
+      "at": "2026-11-18T08:56:40Z",
+      "useful": false
+    },
+    {
+      "what": "photo hunt, browser: market.yandex.ru cards 102896539178 and 102611326296 (seller removed item), https://partem.com.ua/part/product/PATRON/PBP1500/ (no photo), https://megamarket.ru/catalog/details/komplekt-tormoznyh-kolodok-diskovyy-tormoz-patron-pbp1500-600000265782/ (CAPTCHA, left), https://www.autodoc.ru/man/6548/part/pbp1500 (placeholder)",
+      "at": "2026-11-18T08:58:17Z",
+      "useful": false
+    }
+  ]
+}

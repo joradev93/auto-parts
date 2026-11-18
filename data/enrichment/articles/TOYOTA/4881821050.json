@@ -1,0 +1,1481 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "TOYOTA",
+    "code_raw": "4881821050",
+    "code_norm": "4881821050",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "ВТУЛКА СТАБИЛИЗАТОРА"
+  },
+  "status": "done",
+  "researched_at": "2026-11-17T22:18:45Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.toyotapartsdeal.com/oem/toyota~bush~stabilizer~rear~48818-21050.html",
+      "site": "toyotapartsdeal.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-17T21:29:00Z",
+      "gave": [
+        "name.en",
+        "position",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.mylparts.com/oem-parts/lexus-2000-2008-lexus-stabilizer-bar-bushing-4881821050",
+      "site": "mylparts.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-17T21:28:00Z",
+      "gave": [
+        "name.en",
+        "position",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/4881821050/toyota/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-17T22:12:31Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4881821050",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:12:31Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/toyota/4881821050",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-17T22:13:32Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4881821050/diagrams",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-17T22:13:32Z",
+      "gave": [
+        "fitment"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://partsouq.com/en/shop/product/4881821050-toyota-bush-stabilizer-rear/18048940",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-17T22:16:15Z",
+      "gave": [
+        "name.en",
+        "position",
+        "made_in",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/stabiliser-mounting-febi-bilstein-42824",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:16:15Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.exist.ru/Price/?pid=8F1014B8",
+      "site": "exist.ru",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:17:45Z",
+      "gave": [
+        "name.ru",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bushing",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5",
+        "s7"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s9"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստաբիլիզատորի վտուլկա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear",
+    "source_ids": [
+      "s1",
+      "s2",
+      "s5",
+      "s7"
+    ]
+  },
+  "brand": {
+    "name": "TOYOTA",
+    "is_car_maker": true,
+    "country": null
+  },
+  "made_in": {
+    "value": "Japan",
+    "source_ids": [
+      "s7"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "LEXUS",
+      "code": "48818-21050",
+      "code_norm": "4881821050",
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "TSB-762",
+      "code_norm": "TSB762",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "TSB-735",
+      "code_norm": "TSB735",
+      "source_ids": [
+        "s5",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVT47",
+      "code_norm": "CVT47",
+      "source_ids": [
+        "s5",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0482",
+      "code_norm": "GV0482",
+      "source_ids": [
+        "s4",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "RBI",
+      "code": "T21C031E",
+      "code_norm": "T21C031E",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-2042",
+      "code_norm": "GOM2042",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT380106C",
+      "code_norm": "ADT380106C",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "42824",
+      "code_norm": "42824",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4272012",
+      "code_norm": "J4272012",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 94 2824",
+      "code_norm": "81942824",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-2042",
+      "code_norm": "RU2042",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-9122",
+      "code_norm": "SBS9122",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ2042",
+      "code_norm": "GOJ2042",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00787-SX",
+      "code_norm": "7900787SX",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "F8-8058",
+      "code_norm": "F88058",
+      "source_ids": [
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "MEM-82042",
+      "code_norm": "MEM82042",
+      "source_ids": [
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "274067",
+      "code_norm": "274067",
+      "source_ids": [
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZGS-TY-029",
+      "code_norm": "ZGSTY029",
+      "source_ids": [
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "75-28308",
+      "code_norm": "7528308",
+      "source_ids": [
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "65-13921",
+      "code_norm": "6513921",
+      "source_ids": [
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ZENTPARTS",
+      "code": "Z02740",
+      "code_norm": "Z02740",
+      "source_ids": [
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV235TZ",
+      "code_norm": "ZV235TZ",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2037043",
+      "code_norm": "WG2037043",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2255730",
+      "code_norm": "WG2255730",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "512940",
+      "code_norm": "512940",
+      "source_ids": [
+        "s4",
+        "s8",
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0107-735",
+      "code_norm": "0107735",
+      "source_ids": [
+        "s4",
+        "s8",
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J72048YMT",
+      "code_norm": "J72048YMT",
+      "source_ids": [
+        "s4",
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-1243",
+      "code_norm": "GM1243",
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-1382",
+      "code_norm": "GM1382",
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4X4 ESTANFI",
+      "code": "EST GOM 2042",
+      "code_norm": "ESTGOM2042",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BAPMIC",
+      "code": "BF0319250094",
+      "code_norm": "BF0319250094",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BENDIX",
+      "code": "047824B",
+      "code_norm": "047824B",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DLZ",
+      "code": "ST1588",
+      "code_norm": "ST1588",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "75 13355",
+      "code_norm": "7513355",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL21172",
+      "code_norm": "BL21172",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JPN",
+      "code": "70Z2049 JPN",
+      "code_norm": "70Z2049JPN",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "LX BS014",
+      "code_norm": "LXBS014",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C8908",
+      "code_norm": "C8908",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MP 700",
+      "code_norm": "MP700",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MCHANIX",
+      "code": "TOSBB 126",
+      "code_norm": "TOSBB126",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4292010",
+      "code_norm": "N4292010",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "70Z2049 OYO",
+      "code_norm": "70Z2049OYO",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE2439",
+      "code_norm": "PSE2439",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PEMEBLA",
+      "code": "JAPRU 2042",
+      "code_norm": "JAPRU2042",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RECOFICIAL",
+      "code": "RO512940",
+      "code_norm": "RO512940",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RRT",
+      "code": "RTO 010093",
+      "code_norm": "RTO010093",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RRT",
+      "code": "RTO 010295",
+      "code_norm": "RTO010295",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SCHMACO",
+      "code": "STY 01323",
+      "code_norm": "STY01323",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "65 21588",
+      "code_norm": "6521588",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF1806",
+      "code_norm": "TEF1806",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "90449",
+      "code_norm": "90449",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0107-762",
+      "code_norm": "0107762",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SAT",
+      "code": "ST-48818-21050",
+      "code_norm": "ST4881821050",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HANSE",
+      "code": "HR 822 082",
+      "code_norm": "HR822082",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HANSE",
+      "code": "HR 822 415",
+      "code_norm": "HR822415",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "513124",
+      "code_norm": "513124",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "X5 RESOURCE",
+      "code": "45-0081",
+      "code_norm": "450081",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "X5 RESOURCE",
+      "code": "45-0081-BLACK",
+      "code_norm": "450081BLACK",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "ES300",
+      "chassis": "MCV30L",
+      "modification": "MCV30L-BEAGKV",
+      "engine_code": "1MZFE",
+      "year_from": 2004,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES300",
+      "chassis": "MCV30R",
+      "modification": "MCV30R-BEAGKQ",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES300/330",
+      "chassis": "MCV31L",
+      "modification": "MCV31L-BEAGKA",
+      "engine_code": "3MZFE",
+      "year_from": 2004,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX300",
+      "chassis": "MCU15L",
+      "modification": "MCU15L-AWPGKW",
+      "engine_code": "1MZFE",
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 2,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX300",
+      "chassis": "MCU15L",
+      "modification": "MCU15L-AWPGKA",
+      "engine_code": "1MZFE",
+      "year_from": 2000,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 7,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX300",
+      "chassis": "MCU15L",
+      "modification": "MCU15L-AWPGKA",
+      "engine_code": "1MZFE",
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2001,
+      "month_to": 6,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX300",
+      "chassis": "MCU15R",
+      "modification": "MCU15R-AWPGKW",
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 2,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX400H",
+      "chassis": "MHU38L",
+      "modification": "MHU38L-AWXGKA",
+      "engine_code": "3MZFE",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Caldina",
+      "chassis": "CT216G",
+      "modification": "CT216G-DWPET",
+      "engine_code": "3CTE",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Caldina",
+      "chassis": "ST215G",
+      "modification": "ST215G-DWMEK",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Caldina",
+      "chassis": "ST215G",
+      "modification": "ST215G-DWMGK",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Caldina",
+      "chassis": "ST215G",
+      "modification": "ST215G-DWPEK",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Caldina",
+      "chassis": "ST215G",
+      "modification": "ST215G-DWPGK",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Camry",
+      "chassis": "ACV30L",
+      "modification": "ACV30L-AEASKA",
+      "engine_code": "2AZFE",
+      "year_from": 2004,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Camry",
+      "chassis": "ACV30L",
+      "modification": "ACV30L-AEMSKA",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Camry",
+      "chassis": "MCV31L",
+      "modification": "MCV31L-AEASKA",
+      "year_from": 2003,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Carina",
+      "chassis": "CT216",
+      "modification": "CT216-CEPMT",
+      "engine_code": "3CTE",
+      "year_from": 1998,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 12,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Carina",
+      "chassis": "ST215",
+      "modification": "ST215-CEMMK",
+      "year_from": 1998,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 12,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Carina",
+      "chassis": "ST215",
+      "modification": "ST215-CEPMK",
+      "year_from": 1998,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 12,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Harrier",
+      "chassis": "ACU15W",
+      "modification": "ACU15W-AWPGK",
+      "engine_code": "2AZFE",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2003,
+      "month_to": 2,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Harrier",
+      "chassis": "MCU15W",
+      "modification": "MCU15W-AWPGK",
+      "year_from": 1998,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 2,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Harrier",
+      "chassis": "MHU38W",
+      "modification": "MHU38W-AWXGK",
+      "engine_code": "3MZFE",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2012,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Windom",
+      "chassis": "MCV30",
+      "modification": "MCV30-BEAGK",
+      "engine_code": "1MZFE",
+      "year_from": 2004,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Windom",
+      "chassis": "MCV30",
+      "modification": "MCV30-BEANK",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Camry",
+      "chassis": "ACV30L",
+      "year_from": 2004,
+      "year_to": 2006,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Camry",
+      "chassis": "MCV30L",
+      "year_from": 2004,
+      "year_to": 2006,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Camry",
+      "chassis": "MCV31L",
+      "year_from": 2004,
+      "year_to": 2006,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX300",
+      "modification": "Base 3.0L V6",
+      "fuel": "petrol",
+      "year_from": 2000,
+      "year_to": 2001,
+      "position": "rear",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "ES330",
+      "modification": "Base 3.3L V6",
+      "fuel": "petrol",
+      "year_from": 2004,
+      "year_to": 2006,
+      "position": "rear",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "RX400h",
+      "modification": "Base 3.3L V6 hybrid",
+      "fuel": "hybrid",
+      "year_from": 2006,
+      "year_to": 2008,
+      "position": "rear",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/TOYOTA/4881821050/1.png",
+      "image_url": "https://www.toyotapartsdeal.com/resources/encry/part-picture/tpd/large/5c4e608ef6d1ff78cde8d76638d1c991/40207a55b36fc012a00e38a77cf060ae.png",
+      "source_id": "s1",
+      "sha256": "88494f51da2de91e8a68f1a751dcb373801b508f0da40213ba2eefa2a8844cb0",
+      "bytes": 2294
+    },
+    {
+      "file": "photos/TOYOTA/4881821050/2.jpg",
+      "image_url": "https://partsouq.com/assets/tesseract/assets/partsimages/Toyota/4881821050.jpg",
+      "source_id": "s7",
+      "sha256": "22db75cb83d869504f3f665fbf365d77c805cf7a25f4f0627e5a6cc1cc2c3900",
+      "bytes": 143128
+    },
+    {
+      "file": "photos/TOYOTA/4881821050/3.jpg",
+      "image_url": "https://static.amayama.com/schema/toyota-4881821050-1563629009884-big.jpg",
+      "source_id": "s5",
+      "sha256": "f6462f68c25c0d94e6691abf8325500447faa9627288fdcb6a75a61966d3ccfe",
+      "bytes": 68918
+    }
+  ],
+  "notes": [
+    "Redo 2026-11-17 in a real browser (Claude in Chrome). Fitment now comes from two OEM catalogs: amayama.com diagrams list (s6, frame code + catalog configuration + production range) and partsouq.com compatibility tables (s7, configuration + engine + part-level start date). Both are oem_catalog sources for a Toyota genuine part, so those rows are verified. The six older rows from US dealer shops (s1, s2) stay unverified.",
+    "Year conflict: s6 gives the production range of each catalog configuration in which the part appears on the \"Rear Spring & Shock Absorber\" diagram, while s7 gives the part-level date from which the part applies. Where both exist, year_from/month_from is taken from s7 and year_to/month_to from s6. Conflicts: Lexus ES300 MCV30L-BEAGKV s6 07.2001-03.2006 vs s7 from 2004-06; Lexus ES300/330 MCV31L-BEAGKA s6 07.2003-03.2006 vs s7 from 2004-06; Toyota Windom MCV30-BEAGK s6 07.2001-03.2006 vs s7 from 2004-06; Lexus RX300 MCU15L-AWPGKA s6 01.1998-02.2003 vs s7 only 2000-06..2000-07 and 2001-03..2001-06 (the second period is \"MCU15 SILVER SPORTS PACKAGE (USA/HAWAII/P.RICO/TAIWAN)\"); Toyota Harrier MHU38W-AWXGK s6 03.2005-06.2012 vs s7 2005-03..2012-05 (month_to left empty).",
+    "Rows only in s6 (Camry ACV30L-AEMSKA and MCV31L-AEASKA, ES300 MCV30R, RX300 MCU15R, Windom MCV30-BEANK, Caldina/Carina ST215, Harrier MCU15W) carry the configuration production range, not a part-level date; for Camry/ES/Windom s7 suggests the part applies only from 06/2004 (likely a later replacement number), so these early dates may be too wide. Check by VIN/frame before selling.",
+    "amayama.com part page lists engines 1MZFE, 2AZFE, 3CTE, 3MZFE, 3SFE for this part but does not pair them with frames; engine_code is filled only where s7 gives it. s7 marks every compatibility row \"Fitment: Unknown\" and shows \"Qty: 02\" for Caldina; s1 says Require Quantity 2. s7 shows Camry as \"CAMRY-JPP ... ACV30,MCV31..JPP..SE\", Harrier MHU38W as \"HARRIER-HV\" (hybrid), and Lexus ES300 MCV30L-BEAGKV as LHD, market GCC. Amayama weight: 0.025 kg.",
+    "Analog cross-refs: s3 (gutap.am OE page \"Аналоги и заменители\") and s4 (trodo.com search by this OE number; STELLOX 79-00787-SX explicitly says \"For OE number: 4881821050\") probably both come from TecDoc data. s8 is the trodo.com page of FEBI BILSTEIN 42824, whose \"OE Numbers\" list has only TOYOTA and LEXUS 48818 21050 as genuine numbers plus many aftermarket numbers; analogs cited only by s8 are crosses of FEBI 42824, i.e. indirect, and unverified. s5/s7 (amayama \"Aftermarket alternatives\", partsouq \"Substitutions\") are OEM-catalog shops and make their analogs verified by the rule.",
+    "exist.ru (s9) analog list is loose and many codes are masked (e.g. \"BL......72\", \"MP......00\"); only fully shown codes were taken. Left out from s9: ASVA \"TSB-735\" (described as a steering rack bushing), SAT ST-48818-20290 and ST-48818-32090 (their codes name other Toyota OE numbers). Left out from s8: MDR \"GSP 512940\" and \"GSP 513124\" (MDR listed with GSP codes, looks like a data error). Left out from s3: BGA BU95045 (gutap names it \"Сайлентблок рычага\", a control arm bush, not a stabilizer bush).",
+    "Inner diameter 15 mm per trodo (FEBI, BLUE PRINT, GSP, FEBEST, KAVO, JAPKO, ASHIKA, STELLOX...), but YAMATO J72048YMT shows 16 mm on s4: check before selling as a substitute.",
+    "emex.ru names it \"Втулка стаб заднего, LEXUS RX300 (MCU1#) 98-01\" (not used as name.ru; exist.ru gives the plain name).",
+    "Photos: amayama.com terms (Copyright) forbid reproduction of site content, so its EPC diagram images were not downloaded. No real product photo was found; the kept photo is the s1 line drawing. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "s1 lists one fitment row for 2004-2006 Toyota Camry (LE, SE, XLE; 4 Cyl 2.4L, 6 Cyl 3.0L, 6 Cyl 3.3L; engines 1MZFE, 2AZFE, 3MZFE) with frame codes ACV30L-*, MCV30L-*, MCV31L-*; the page does not pair engines with frame codes, so engine fields are left empty. s1 also gives Require Quantity 2.",
+    "s2 description text is unclear and partly conflicts with its own table: 'RX400h. 4wd. Awd. ES330. From 06/04. From 06/2000. To 07/00. Sport Package.' The 'To 07/00' limit and 'Sport Package' / '4wd, Awd' conditions are not reflected in the fitment rows; RX300 fitment (2000-2001) is doubtful and needs an EPC check.",
+    "s2 position is 'Left, Right, Rear'; s1 position is 'Rear'.",
+    "The photo is the part line drawing that s1 shows as the main image for 48818-21050, not a real photo.",
+    "Genuine-parts dealer shops (toyotapartsdeal, mylparts, nissanpartsdeal, autopartsprime, hyundaipartsdeal, kiapartsnow) reclassified from shop to oem_catalog on 2026-11-18 by Jora's decision; verified flags recomputed.",
+    "Photos added 2026-11-18 by Jora's decision to download photos even where site terms/robots forbid copying.",
+    "Photo pass: 2.jpg is a real photo of the genuine part with a Toyota 4881821050 label (partsouq.com, s7). 3.jpg is the EPC diagram that amayama.com (s5) shows for this part, with 48818 highlighted; amayama shows only diagrams, no product photo. Tried for more real photos: exist.ru and emex.ru (no image), mylparts.com (Cloudflare bot check, left), gutap.am (no image)."
+  ],
+  "searched": [
+    {
+      "what": "web search: \"Toyota 48818-21050 stabilizer bushing\"",
+      "at": "2026-11-17T21:25:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://autoparts.toyota.com/robots.txt and https://autoparts.toyota.com/products/product/bush-stabilizer-rr-4881821050 (403 blocked)",
+      "at": "2026-11-17T21:25:30Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"4881821050\" OR \"48818-21050\" Toyota",
+      "at": "2026-11-17T21:25:50Z",
+      "useful": true
+    },
+    {
+      "what": "robots.txt of toyotapartsdeal.com, amayama.com, partsouq.com",
+      "at": "2026-11-17T21:26:00Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/page/terms-and-conditions (403)",
+      "at": "2026-11-17T21:26:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/terms (403)",
+      "at": "2026-11-17T21:26:20Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"4881821050 stabilizer bushing rear Camry\"",
+      "at": "2026-11-17T21:26:30Z",
+      "useful": false
+    },
+    {
+      "what": "robots.txt of parts.olathetoyota.com, parts.northparktoyota.com, toyotapartsnow.com",
+      "at": "2026-11-17T21:26:40Z",
+      "useful": false
+    },
+    {
+      "what": "https://parts.olathetoyota.com/oem-parts/toyota-stabilizer-bar-bushing-4881821050 (403 / bot check)",
+      "at": "2026-11-17T21:26:50Z",
+      "useful": false
+    },
+    {
+      "what": "web search: 4881821050 втулка стабилизатора задняя Toyota",
+      "at": "2026-11-17T21:27:00Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"48818-21050\" \"BUSH, STABILIZER\"",
+      "at": "2026-11-17T21:27:10Z",
+      "useful": true
+    },
+    {
+      "what": "web search: 4881821050 Toyota Camry ACV30 Lexus ES300 MCV30 rear stabilizer bush catalog",
+      "at": "2026-11-17T21:27:20Z",
+      "useful": false
+    },
+    {
+      "what": "https://masuma.com/product_detail/stabilizer-bush-mp-1155 and https://masuma.com/product_detail/stabilizer-bush-mp-1018 (no 48818-21050)",
+      "at": "2026-11-17T21:27:33Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"4881821050\"",
+      "at": "2026-11-17T21:27:45Z",
+      "useful": false
+    },
+    {
+      "what": "web search: 48818-21050 epc-data OR megazip OR amayama Camry rear stabilizer bush",
+      "at": "2026-11-17T21:27:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.mylparts.com/oem-parts/lexus-2000-2008-lexus-stabilizer-bar-bushing-4881821050",
+      "at": "2026-11-17T21:28:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.mylparts.com/policies/terms-and-conditions",
+      "at": "2026-11-17T21:28:20Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.toyotapartsdeal.com/oem/toyota~bush~stabilizer~rear~48818-21050.html",
+      "at": "2026-11-17T21:29:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.toyotapartsdeal.com/service/toyota-sales_policy.html",
+      "at": "2026-11-17T21:29:10Z",
+      "useful": false
+    },
+    {
+      "what": "browser: https://gutap.am/detail/4881821050/toyota/ (OE page: analogs list, no applicability tab)",
+      "at": "2026-11-17T22:12:31Z",
+      "useful": true
+    },
+    {
+      "what": "browser: https://www.trodo.com/catalogsearch/result?q=4881821050 (14 analog products)",
+      "at": "2026-11-17T22:12:31Z",
+      "useful": true
+    },
+    {
+      "what": "browser: https://www.amayama.com/en/part/toyota/4881821050 (security check passed by itself, no click)",
+      "at": "2026-11-17T22:13:32Z",
+      "useful": true
+    },
+    {
+      "what": "browser: https://www.amayama.com/en/txt.terms-of-use and https://www.amayama.com/robots.txt (no bot ban; copyright clause forbids reproduction; robots allows /en/part/)",
+      "at": "2026-11-17T22:13:32Z",
+      "useful": false
+    },
+    {
+      "what": "browser: https://www.amayama.com/en/part/toyota/4881821050/diagrams",
+      "at": "2026-11-17T22:13:32Z",
+      "useful": true
+    },
+    {
+      "what": "browser: https://www.amayama.com/en/genuine-catalogs/epc/toyota-usa/camry/acv30l/139/chassis/4804 (CAPTCHA, left)",
+      "at": "2026-11-17T22:13:32Z",
+      "useful": false
+    },
+    {
+      "what": "browser: https://partsouq.com/robots.txt, /en/terms-2.html, /Policies-11.html (robots open, no bot ban)",
+      "at": "2026-11-17T22:16:15Z",
+      "useful": false
+    },
+    {
+      "what": "browser: https://partsouq.com/en/search/all?q=4881821050",
+      "at": "2026-11-17T22:16:15Z",
+      "useful": true
+    },
+    {
+      "what": "browser: https://partsouq.com/en/shop/product/4881821050-toyota-bush-stabilizer-rear/18048940 (all compatibility tabs read)",
+      "at": "2026-11-17T22:16:15Z",
+      "useful": true
+    },
+    {
+      "what": "browser: https://www.trodo.com/catalogsearch/result?q=42824 and https://www.trodo.com/stabiliser-mounting-febi-bilstein-42824 (OE Numbers list)",
+      "at": "2026-11-17T22:16:15Z",
+      "useful": true
+    },
+    {
+      "what": "browser: https://emex.ru/products/4881821050/TOYOTA/",
+      "at": "2026-11-17T22:17:45Z",
+      "useful": false
+    },
+    {
+      "what": "browser: https://www.exist.ru/Price/?pcode=4881821050 and https://www.exist.ru/Price/?pid=8F1014B8",
+      "at": "2026-11-17T22:17:45Z",
+      "useful": true
+    },
+    {
+      "what": "browser photo pass: https://www.amayama.com/en/part/toyota/4881821050 (only EPC diagram images)",
+      "at": "2026-11-18T08:37:30Z",
+      "useful": true
+    },
+    {
+      "what": "browser photo pass: https://partsouq.com/en/shop/product/4881821050-toyota-bush-stabilizer-rear/18048940 (real photo)",
+      "at": "2026-11-18T08:37:38Z",
+      "useful": true
+    },
+    {
+      "what": "photo pass: curl https://gutap.am/detail/4881821050/toyota/ (no main photo)",
+      "at": "2026-11-18T08:38:08Z",
+      "useful": false
+    },
+    {
+      "what": "browser photo pass: https://www.exist.ru/Price/?pid=8F1014B8 and https://emex.ru/products/4881821050/Toyota (no photo)",
+      "at": "2026-11-18T08:44:18Z",
+      "useful": false
+    },
+    {
+      "what": "browser photo pass: https://www.mylparts.com/oem-parts/lexus-2000-2008-lexus-stabilizer-bar-bushing-4881821050 (Cloudflare bot check, left)",
+      "at": "2026-11-18T08:44:18Z",
+      "useful": false
+    }
+  ]
+}

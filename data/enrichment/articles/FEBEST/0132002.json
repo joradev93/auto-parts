@@ -1,0 +1,947 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0132002",
+    "code_norm": "0132002",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка с эксцентриком"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:37:55Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/cam_sub_assembly-0132_002",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:34:20Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/cam_sub_assembly-0132_002",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:34:20Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0132002/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:32:48Z",
+      "gave": [
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/caster-shim-axle-beam-febest-0132-002",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:34:20Z",
+      "gave": [
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4840935050&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:36:05Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4840935050",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:35:43Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/febest/0132002",
+      "site": "amayama.com",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:36:14Z",
+      "gave": [
+        "photos"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Cam sub-assembly",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка с эксцентриком",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Էքսցենտրիկով վտուլկա (առջևի կախոցի կարգավորման պտուտակ)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s6"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48409-35050",
+      "code_norm": "4840935050",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BB21019",
+      "code_norm": "BB21019",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MLS-553",
+      "code_norm": "MLS553",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "49-5443",
+      "code_norm": "495443",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZWG-TY-009S",
+      "code_norm": "ZWGTY009S",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZWG-TY-009SK",
+      "code_norm": "ZWGTY009SK",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PBLT037",
+      "code_norm": "PBLT037",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-1563",
+      "code_norm": "23071563",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TJA1010",
+      "code_norm": "TJA1010",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED39615",
+      "code_norm": "TED39615",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "562997",
+      "code_norm": "562997",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "KZN185",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "RZN18#",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "VZN18#",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "KDN185",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "KZN185",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "RZN18#",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "VZN18#",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "KDJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "KZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "LJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "RZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "VZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "KDJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "KZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "RZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "VZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "RZN140",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "RZN150",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "RZN19#",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "VZN150",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "VZN195",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "RZN161",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "RZN171",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "VZN160",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "VZN170",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "body": "SUV",
+      "modification": "3.0 TD (KZN185)",
+      "engine_code": "1KZ-T",
+      "engine_cc": 2982,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "body": "SUV",
+      "modification": "2.7 (RZN180)",
+      "engine_code": "3RZ-FE",
+      "engine_cc": 2694,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 7,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "body": "SUV",
+      "modification": "2.7 EFI 4WD (RZN185_, RZN185W)",
+      "engine_code": "3RZ-FE",
+      "engine_cc": 2694,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "body": "SUV",
+      "modification": "3.4 (VZN180)",
+      "engine_code": "5VZ-FE",
+      "engine_cc": 3378,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "body": "SUV",
+      "modification": "3.4 4WD (VZN185)",
+      "engine_code": "5VZ-FE",
+      "engine_cc": 3378,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "modification": "3.0 TDi (KZN185, KZN185W)",
+      "engine_code": "1KZ-TE",
+      "engine_cc": 2982,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 7,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VI Pickup",
+      "chassis": "_N1_",
+      "body": "pickup",
+      "modification": "2.4 i 4WD (RZN14_, RZN16_, RZN19_)",
+      "engine_code": "2RZ-FE",
+      "engine_cc": 2438,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 10,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "_J9_",
+      "modification": "2.7 (RZJ95, RZJ90)",
+      "engine_code": "3RZ-FE",
+      "engine_cc": 2694,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 8,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "_J9_",
+      "body": "SUV",
+      "modification": "3.4 i 24V (VZJ90_, VZJ95_, VZJ90R, VZJ95R, VZJ90W, ...)",
+      "engine_code": "5VZ-FE",
+      "engine_cc": 3378,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "petrol",
+      "year_from": 1996,
+      "month_from": 3,
+      "year_to": 2002,
+      "month_to": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "_J9_",
+      "body": "SUV",
+      "modification": "3.0 TD (KZJ90_, KZJ95_, KZJ90R, KZJ95R, KZJ90W, KZJ95W)",
+      "engine_code": "1KZ-TE",
+      "engine_cc": 2982,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "_J9_",
+      "body": "SUV",
+      "modification": "3.0 D-4D 4WD (KDJ90_, KDJ95_, KDJ90W, KDJ95W)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "_J9_",
+      "modification": "3.0 TD (KZJ90, KZJ95)",
+      "engine_code": "1KZ-TE",
+      "engine_cc": 2982,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "year_from": 1995,
+      "month_from": 4,
+      "year_to": 2000,
+      "month_to": 7,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA Pickup",
+      "chassis": "_N1_",
+      "body": "pickup",
+      "modification": "3.4 4WD (VZN160_)",
+      "engine_code": "5VZ-FE",
+      "engine_cc": 3378,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0132002/1.jpg",
+      "image_url": "https://static.febest.de/images/big/p/p4gyhr6_p0.jpg",
+      "source_id": "s1",
+      "sha256": "e87104c2d57ee31894b9002eb0461d53b8e5dc8a1289d8a1ad967a5eefc4a2a8",
+      "bytes": 223441
+    },
+    {
+      "file": "photos/FEBEST/0132002/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/4bb077a10c9e52eac27291b6f2c5e42a98cd9417.jpg",
+      "source_id": "s3",
+      "sha256": "8e0842cde0c56b06ec718d08217cb63890e18f97ba8764a8b1722a58da0d6745",
+      "bytes": 3961
+    },
+    {
+      "file": "photos/FEBEST/0132002/3.jpg",
+      "image_url": "https://static.amayama.com/amayama2/1676014627127_big.jpg",
+      "source_id": "s7",
+      "sha256": "2b252256f51bee341d9bbc3adf50ba30271d2636bd42d704d230e230b9997aef",
+      "bytes": 23544
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA and all 4 model rows expanded, analogs list), trodo.com (s4 product page with all 4 vehicle groups and every model row expanded, OE Numbers; s5 search by OE 4840935050, 4 of 4 results), amayama.com (s6 Toyota OE page, s7 FEBEST page). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0132-002 \"CAM SUB-ASSEMBLY\" / \"ВТУЛКА С ЭКСЦЕНТРИКОМ\" with OE 48409-35050 (no # or * mark). The dealer description \"Втулка с эксцентриком\" matches the febest.de Russian name. Other names for the same article: gutap.am \"Шайба развальная\" (category \"Шайбы развальные эксцентриковые\"), trodo.com \"Caster Shim, axle beam\" (TecDoc category names), amayama.com \"BOLT\" (s7). The OE part 48409-35050 is \"CAM SUB-ASSY, FRONT SUSPENSION TOE ADJUST\" on amayama.com (s6). The photos show an eccentric bolt/sleeve with a flat cam washer head. EAN 4056111016559 on gutap.am (s3) and trodo.com (s4). The febest.de /catalog?code= URL first showed another session's code (0129-010); after Clear and typing 0132-002 into the form it found this article.",
+    "Position: front axle (\"FRONT SUSPENSION\"), from the Toyota OE name on amayama.com (s6) only. febest.de, gutap.am and trodo.com give no fitting position for 0132-002, so fitment rows carry no position.",
+    "OE number: TOYOTA 48409-35050 on febest.de (s1), gutap.am (s3), trodo.com (s4) and amayama.com (s6, Genuine Toyota, weight 0.15 kg, lists FEBEST 0132002 \"BOLT\" as aftermarket alternative). amayama.com says it may fit 4Runner, Hilux Surf, Land Cruiser Prado and Tacoma, engines 1KDFTV, 1KZT, 1KZTE, 3RZF, 3RZFE, 5VZFE (not stored as fitment rows: no per-frame data).",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list (10 items); s5 = trodo.com search by OE 4840935050 (NTY ZWG-TY-009SK, TEDGUM TED39615, MAXGEAR 49-5443, plus FEBEST 0132-002 itself, not stored). Doubt: trodo.com lists TEDGUM TED39615 and NTY ZWG-TY-009SK as \"Camber Correction Screw\" and MAXGEAR 49-5443 as \"Caster Shim, axle beam\"; TEDGUM shows \"Required quantity: 4\" and \"Fitting Position: Lower, Front Axle both sides, Front, Rear\". gutap.am names several analogs \"Болт регулировки развала колёс\" (camber adjusting bolt). The NTY \"SK\" variant may be a kit with nut/washer. Check contents and dimensions before selling an analog as a replacement.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market, expanded to one row per chassis (\"#\" is a wildcard digit as written by s1): 4RUNNER KZN185,RZN18#,VZN18# 1995.11-2002.11 [GR] (the [EU] and [US] rows RZN18#,VZN18# end 2002.08); HILUX SURF KDN185,KZN185,RZN18#,VZN18# 1995.11-2002.11 [JP]; LAND CRUISER 90 KDJ9#,KZJ9#,VZJ9# 1996.04-2002.09 [EU] and KZJ9#,LJ9#,RZJ9#,VZJ9# 1996.04-2008.12 [GR] (stored KDJ9# with the [EU] end, the others with the [GR] end); LAND CRUISER PRADO KDJ9#,KZJ9#,RZJ9#,VZJ9# 1996.04-2002.11 [JP]; TACOMA \"RZN140,150,19#,VZN150,195\" and \"RZN161,171,VZN160,170\" 1995.01-2004.09 [US] (expanded to RZN140, RZN150, RZN19#, VZN150, VZN195, RZN161, RZN171, VZN160, VZN170).",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive, body and years only; kW and months come from trodo.com. Body \"вездеход закрытый\" and \"SUV\" from gutap.am stored as SUV, \"Пикап\" as pickup. gutap.am writes \"2.7 EFI 4WD (RZN185_, RZN185W)\", trodo.com \"2.7 EFI 4WD (RZN185_)\" (same engine, power and years; stored once). The LAND CRUISER 90 3.4 modification name is cut (\"VZJ90W,...\") on both sites. Rows on trodo.com only (unverified): 4 RUNNER III 3.0 TDi (KZN185, KZN185W) 140 PS; LAND CRUISER 90 2.7 (RZJ95, RZJ90) and 3.0 TD (KZJ90, KZJ95) 140 PS 04/1995-07/2000. HILUX SURF and LAND CRUISER PRADO (Japan market) come from febest.de only.",
+    "Year differences: febest.de LAND CRUISER 90 [GR] runs to 2008.12, TecDoc rows (s3, s4) end 2002. TACOMA: febest.de 1995.01-2004.09, trodo.com 01/1995-08/2004, gutap.am 1995-2004. HILUX VI Pickup 2.4 i 4WD (RZN14_, RZN16_, RZN19_) on gutap.am and trodo.com is not on febest.de, which lists no HILUX; its chassis codes RZN14_/RZN16_/RZN19_ overlap the febest.de TACOMA rows (RZN140, RZN161, RZN19#).",
+    "Photos: 1 = febest.de product photo (s1, static.febest.de, watermarked), 2 = first frame of the 52-frame 360° photo set on gutap.am (s3, alt text \"FEBEST 0132-002\", served from picture.new.by, with FEBEST ruler), 3 = amayama.com photo for FEBEST 0132002 (s7, same picture as 1 without watermark). Not downloaded: febest.de scheme drawing and 3D frames. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0132002/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA and all 4 model rows expanded, analogs list)",
+      "at": "2026-11-18T08:32:48Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0132002/febest/ (photo URLs, EAN)",
+      "at": "2026-11-18T08:33:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0132-002 (Chrome; form kept another session code 0129-010)",
+      "at": "2026-11-18T08:33:33Z",
+      "useful": false
+    },
+    {
+      "what": "febest.de catalog form: Clear, Code 0132-002, Find (Chrome; 1 result 0132-002 CAM SUB-ASSEMBLY)",
+      "at": "2026-11-18T08:33:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/cam_sub_assembly-0132_002 (Chrome)",
+      "at": "2026-11-18T08:34:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/cam_sub_assembly-0132_002 (Chrome)",
+      "at": "2026-11-18T08:34:20Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://febest.de/en/details/cam_sub_assembly-0132_002 (image URLs)",
+      "at": "2026-11-18T08:34:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200132-002 (Chrome; 1 result)",
+      "at": "2026-11-18T08:34:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/caster-shim-axle-beam-febest-0132-002 (Chrome; all 4 vehicle groups and every model row expanded, OE Numbers)",
+      "at": "2026-11-18T08:34:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4840935050 (Chrome, read_page)",
+      "at": "2026-11-18T08:35:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4840935050&product_list_limit=48&product_list_order=price (Chrome; 4 results)",
+      "at": "2026-11-18T08:36:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/febest/0132002 (Chrome)",
+      "at": "2026-11-18T08:36:14Z",
+      "useful": true
+    },
+    {
+      "what": "npm run enrich:photo x3 (static.febest.de, picture.new.by, static.amayama.com)",
+      "at": "2026-11-18T08:36:28Z",
+      "useful": true
+    }
+  ]
+}

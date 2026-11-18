@@ -1,0 +1,2356 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "LEMFORDER",
+    "code_raw": "1072502",
+    "code_norm": "1072502",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга рулевая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-17T22:08:45Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://www.exist.ru/Price/?pid=AEA0361D",
+      "site": "exist.ru",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T21:37:50Z",
+      "gave": [
+        "name.ru",
+        "position"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://emex.ru/products/1072502/LEMFORDER/",
+      "site": "emex.ru",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T21:40:50Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/1072502/lemf%C3%B6rder/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-17T22:08:45Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/rod-assembly-lemforder-10725-02",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:08:45Z",
+      "gave": [
+        "name.en",
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Tie rod assembly",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    "ru": {
+      "value": "Тяга рулевая передняя",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ղեկային ձող",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "LEMFORDER",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MERCEDES-BENZ",
+      "code": "A 124 330 09 03",
+      "code_norm": "A1243300903",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MERCEDES-BENZ",
+      "code": "124 330 09 03",
+      "code_norm": "1243300903",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MERCEDES-BENZ",
+      "code": "A 124 330 08 03",
+      "code_norm": "A1243300803",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MERCEDES-BENZ",
+      "code": "124 330 08 03",
+      "code_norm": "1243300803",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "016 030 6309",
+      "code_norm": "0160306309",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "ME-DS-6308",
+      "code_norm": "MEDS6308",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FDL6099",
+      "code_norm": "FDL6099",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KOIVUNEN OY",
+      "code": "022 MB22",
+      "code_norm": "022MB22",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "94 00823",
+      "code_norm": "9400823",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JRA367",
+      "code_norm": "JRA367",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "88507387",
+      "code_norm": "88507387",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "022 390 097 524",
+      "code_norm": "022390097524",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "69507387",
+      "code_norm": "69507387",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "250079",
+      "code_norm": "250079",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TL398",
+      "code_norm": "TL398",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METZGER",
+      "code": "56012708",
+      "code_norm": "56012708",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METZGER",
+      "code": "86012708",
+      "code_norm": "86012708",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "5003309",
+      "code_norm": "5003309",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "19830/1",
+      "code_norm": "198301",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OCAP",
+      "code": "0503901",
+      "code_norm": "0503901",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OCAP",
+      "code": "0503902",
+      "code_norm": "0503902",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FDL6160",
+      "code_norm": "FDL6160",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BDL6160",
+      "code_norm": "BDL6160",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KRAFT AUTOMOTIVE",
+      "code": "4301030",
+      "code_norm": "4301030",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KRAFT AUTOMOTIVE",
+      "code": "4301035",
+      "code_norm": "4301035",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C3023LR",
+      "code_norm": "C3023LR",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASMETAL",
+      "code": "21MR1000",
+      "code_norm": "21MR1000",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "SR5640",
+      "code_norm": "SR5640",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CORTECO",
+      "code": "49400504",
+      "code_norm": "49400504",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FRAP",
+      "code": "FT/502",
+      "code_norm": "FT502",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OSSCA",
+      "code": "10682",
+      "code_norm": "10682",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "A124",
+      "modification": "300 CE-24 (124.061)",
+      "engine_code": "M 104.980",
+      "engine_cc": 2960,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "Convertible",
+      "year_from": 1992,
+      "month_from": 4,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "A124",
+      "modification": "300 CE-24 (124.061)",
+      "engine_code": "M 104.980",
+      "engine_cc": 2960,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "Convertible",
+      "year_from": 1992,
+      "month_from": 4,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "C124",
+      "modification": "220 CE (124.042)",
+      "engine_code": "M 111.960",
+      "engine_cc": 2199,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "C124",
+      "modification": "230 CE (124.043)",
+      "engine_code": "M 102.982",
+      "engine_cc": 2298,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1987,
+      "month_from": 3,
+      "year_to": 1992,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "C124",
+      "modification": "230 CE Cat (124.043)",
+      "engine_code": "M 102.982",
+      "engine_cc": 2298,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1989,
+      "month_from": 6,
+      "year_to": 1992,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "C124",
+      "modification": "230 CE (124.043)",
+      "engine_code": "M 102.982",
+      "engine_cc": 2298,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1987,
+      "month_from": 3,
+      "year_to": 1992,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "C124",
+      "modification": "300 CE",
+      "engine_code": "M 103.983",
+      "engine_cc": 2960,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1987,
+      "month_from": 3,
+      "year_to": 1989,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "C124",
+      "modification": "300 CE-24 (124.051)",
+      "engine_code": "M 104.980",
+      "engine_cc": 2960,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1989,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "C124",
+      "modification": "300 CE (124.050)",
+      "engine_code": "M 103.983",
+      "engine_cc": 2960,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1987,
+      "month_from": 3,
+      "year_to": 1993,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "C124",
+      "modification": "300 CE-24 (124.051)",
+      "engine_code": "M 104.980",
+      "engine_cc": 2960,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1989,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "C124",
+      "modification": "320 CE (124.052)",
+      "engine_code": "M 104.992",
+      "engine_cc": 3199,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "200 T (124.080)",
+      "engine_code": "M 102.922",
+      "engine_cc": 1996,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 1990,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "200 T (124.080)",
+      "engine_code": "M 102.922",
+      "engine_cc": 1996,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1985,
+      "month_from": 9,
+      "year_to": 1989,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "200 TE (124.081)",
+      "engine_code": "M 102.963",
+      "engine_cc": 1996,
+      "power_kw": 87,
+      "power_hp": 118,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1988,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "200 TE",
+      "engine_code": "M 102.963",
+      "engine_cc": 1996,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1988,
+      "month_from": 9,
+      "year_to": 1989,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "200 TE (124.079)",
+      "engine_code": "M 111.940",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1986,
+      "month_from": 5,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "220 TE (124.082)",
+      "engine_code": "M 111.960",
+      "engine_cc": 2199,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "230 TE Cat (124.083)",
+      "engine_code": "M 102.982",
+      "engine_cc": 2298,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1989,
+      "month_from": 6,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "230 TE (124.083)",
+      "engine_code": "M 102.982",
+      "engine_cc": 2298,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1985,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "230 TE (124.083)",
+      "engine_code": "M 102.982",
+      "engine_cc": 2298,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1985,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "260 TE FGST.",
+      "engine_code": "M 103.940",
+      "engine_cc": 2597,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1989,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "260 TE FGST.",
+      "engine_code": "M 103.940",
+      "engine_cc": 2597,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1985,
+      "month_from": 9,
+      "year_to": 1989,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "280 TE (124.088)",
+      "engine_code": "M 104.942",
+      "engine_cc": 2799,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "300 TE (124.090)",
+      "engine_code": "M 103.983",
+      "engine_cc": 2960,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "300 TE (124.090)",
+      "engine_code": "M 103.983",
+      "engine_cc": 2960,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 1989,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "300 TE-24 (124.091)",
+      "engine_code": "M 104.980",
+      "engine_cc": 2960,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1989,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "320 TE (124.092)",
+      "engine_code": "M 104.992",
+      "engine_cc": 3199,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "200 T D (124.180)",
+      "engine_code": "OM 601.912",
+      "engine_cc": 1997,
+      "power_kw": 53,
+      "power_hp": 72,
+      "fuel": "diesel",
+      "body": "Estate (T-Model)",
+      "year_from": 1985,
+      "month_from": 9,
+      "year_to": 1991,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "200 T D (124.180)",
+      "engine_code": "OM 601.912",
+      "engine_cc": 1997,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "Estate (T-Model)",
+      "year_from": 1988,
+      "month_from": 9,
+      "year_to": 1991,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "250 T D (124.185)",
+      "engine_code": "OM 602.912",
+      "engine_cc": 2497,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "Estate (T-Model)",
+      "year_from": 1985,
+      "month_from": 9,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "250 T D (124.185)",
+      "engine_code": "OM 602.912",
+      "engine_cc": 2497,
+      "power_kw": 69,
+      "power_hp": 94,
+      "fuel": "diesel",
+      "body": "Estate (T-Model)",
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "250 TD Turbo (124.188)",
+      "engine_code": "OM 602.962",
+      "engine_cc": 2497,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "diesel",
+      "body": "Estate (T-Model)",
+      "year_from": 1988,
+      "month_from": 3,
+      "year_to": 1993,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "300 T D (124.190)",
+      "engine_code": "OM 603.912",
+      "engine_cc": 2996,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "Estate (T-Model)",
+      "year_from": 1986,
+      "month_from": 9,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "300 T D (124.190)",
+      "engine_code": "OM 603.912",
+      "engine_cc": 2996,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "Estate (T-Model)",
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "300 T D (124.190)",
+      "engine_code": "OM 603.912",
+      "engine_cc": 2996,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "diesel",
+      "body": "Estate (T-Model)",
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "300 T Turbo-D",
+      "engine_code": "OM 603.960; OM 603.963",
+      "engine_cc": 2996,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "Estate (T-Model)",
+      "year_from": 1986,
+      "month_from": 9,
+      "year_to": 1989,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "300 T Turbo-D (124.193)",
+      "engine_code": "OM 603.960",
+      "engine_cc": 2996,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "diesel",
+      "body": "Estate (T-Model)",
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "S124",
+      "modification": "300 TE-24 (124.091)",
+      "engine_code": "M 104.980",
+      "engine_cc": 2960,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "Estate (T-Model)",
+      "year_from": 1989,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "200 (124.020)",
+      "engine_code": "M 102.922",
+      "engine_cc": 1996,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 1990,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "200 (124.020)",
+      "engine_code": "M 102.922",
+      "engine_cc": 1996,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1985,
+      "month_from": 12,
+      "year_to": 1990,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "200 E (124.021)",
+      "engine_code": "M 102.963",
+      "engine_cc": 1996,
+      "power_kw": 87,
+      "power_hp": 118,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1988,
+      "month_from": 9,
+      "year_to": 1993,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "200 E (124.021)",
+      "engine_code": "M 102.963",
+      "engine_cc": 1996,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1988,
+      "month_from": 9,
+      "year_to": 1989,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "200",
+      "engine_code": "M 102.922",
+      "engine_cc": 1996,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 1992,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "200 E (124.019)",
+      "engine_code": "M 111.940",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "220 E (124.022)",
+      "engine_code": "M 111.960",
+      "engine_cc": 2199,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "230 E (124.023)",
+      "engine_code": "M 102.982",
+      "engine_cc": 2298,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1984,
+      "month_from": 12,
+      "year_to": 1992,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "230 E (124.023)",
+      "engine_code": "M 102.982",
+      "engine_cc": 2298,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1985,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "230 E Cat (124.023)",
+      "engine_code": "M 102.982",
+      "engine_cc": 2298,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1989,
+      "month_from": 6,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "260 E 4-matic (124.226)",
+      "engine_code": "M 103.943",
+      "engine_cc": 2597,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1986,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "260 E (124.026)",
+      "engine_code": "M 103.940",
+      "engine_cc": 2597,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1985,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "260 E (124.026)",
+      "engine_code": "M 103.940",
+      "engine_cc": 2597,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1985,
+      "month_from": 9,
+      "year_to": 1989,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "260 E 4-matic (124.226)",
+      "engine_code": "M 103.940",
+      "engine_cc": 2597,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1986,
+      "month_from": 12,
+      "year_to": 1989,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "280 E (124.028)",
+      "engine_code": "M 104.942",
+      "engine_cc": 2799,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 E",
+      "engine_code": "M 103.980",
+      "engine_cc": 2960,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1985,
+      "month_from": 1,
+      "year_to": 1985,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 E (124.030)",
+      "engine_code": "M 103.983",
+      "engine_cc": 2960,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1985,
+      "month_from": 8,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 E 4-matic (124.230)",
+      "engine_code": "M 103.985",
+      "engine_cc": 2960,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1986,
+      "month_from": 9,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 E 4-matic",
+      "engine_code": "M 103.983",
+      "engine_cc": 2960,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1986,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 E",
+      "engine_code": "M 103.983",
+      "engine_cc": 2960,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1985,
+      "month_from": 6,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 E-24 (124.031)",
+      "engine_code": "M 104.980",
+      "engine_cc": 2960,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1988,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "320 E (124.032)",
+      "engine_code": "M 104.992",
+      "engine_cc": 3199,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "400 E 4.2 (124.034)",
+      "engine_code": "M 119.975",
+      "engine_cc": 4196,
+      "power_kw": 205,
+      "power_hp": 279,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "500 E (124.036)",
+      "engine_code": "M 119.974",
+      "engine_cc": 4973,
+      "power_kw": 240,
+      "power_hp": 326,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1991,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "200 D (124.120)",
+      "engine_code": "OM 601.912",
+      "engine_cc": 1997,
+      "power_kw": 53,
+      "power_hp": 72,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1984,
+      "month_from": 12,
+      "year_to": 1989,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "200 D (124.120)",
+      "engine_code": "OM 601.912",
+      "engine_cc": 1997,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1989,
+      "month_from": 8,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "250 D (124.125)",
+      "engine_code": "OM 602.912",
+      "engine_cc": 2497,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1985,
+      "month_from": 4,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "250 D (124.125)",
+      "engine_code": "OM 602.912",
+      "engine_cc": 2497,
+      "power_kw": 69,
+      "power_hp": 94,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "250 Turbo-D (124.128)",
+      "engine_code": "OM 602.962",
+      "engine_cc": 2497,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1988,
+      "month_from": 9,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 D (124.130)",
+      "engine_code": "OM 603.912",
+      "engine_cc": 2996,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1984,
+      "month_from": 12,
+      "year_to": 1989,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 D 4-matic (124.330)",
+      "engine_code": "OM 603.913",
+      "engine_cc": 2996,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1986,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 D (124.130)",
+      "engine_code": "OM 603.912",
+      "engine_cc": 2996,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1990,
+      "month_from": 6,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 D 4-matic (124.330)",
+      "engine_code": "OM 603.913",
+      "engine_cc": 2996,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1989,
+      "month_from": 8,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 D (124.130)",
+      "engine_code": "OM 603.912",
+      "engine_cc": 2996,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1989,
+      "month_from": 8,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 Turbo-D 4-matic (124.333)",
+      "engine_code": "OM 603.960; OM 603.963",
+      "engine_cc": 2996,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1986,
+      "month_from": 9,
+      "year_to": 1988,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 Turbo-D 4-matic (124.333)",
+      "engine_code": "OM 603.963",
+      "engine_cc": 2996,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1988,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 Turbo-D (124.133)",
+      "engine_code": "OM 603.960",
+      "engine_cc": 2996,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1988,
+      "month_from": 9,
+      "year_to": 1993,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 Turbo-D (124.133)",
+      "engine_code": "OM 603.960; OM 603.963",
+      "engine_cc": 2996,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 1986,
+      "month_from": 9,
+      "year_to": 1988,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "200 E",
+      "engine_code": "M 102.922",
+      "engine_cc": 1997,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1993,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "124",
+      "chassis": "W124",
+      "modification": "300 E-24 (124.031)",
+      "engine_code": "M 104.980",
+      "engine_cc": 2960,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1988,
+      "month_from": 9,
+      "year_to": 1992,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "E-Class",
+      "chassis": "A124",
+      "modification": "E 200 (124.060)",
+      "engine_code": "M 111.940",
+      "engine_cc": 1998,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "Convertible",
+      "year_from": 1993,
+      "year_to": 1998,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "E-Class",
+      "chassis": "A124",
+      "modification": "E 220 (124.062)",
+      "engine_code": "M 111.960",
+      "engine_cc": 2199,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "Convertible",
+      "year_from": 1993,
+      "year_to": 1998,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "E-Class",
+      "chassis": "A124",
+      "modification": "E 320 (124.066)",
+      "engine_code": "M 104.992",
+      "engine_cc": 3199,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "Convertible",
+      "year_from": 1993,
+      "year_to": 1998,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MERCEDES-BENZ",
+      "model": "E-Class",
+      "chassis": "A124",
+      "modification": "E 36 AMG (124.066)",
+      "engine_code": "M 104.992 (AMG 3.6)",
+      "engine_cc": 3606,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "Convertible",
+      "year_from": 1994,
+      "year_to": 1998,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/LEMFORDER/1072502/1.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/1440x1440%2FTecDoc%2F35%2F164%2F24%2F00351072502.jpg?1",
+      "source_id": "s4",
+      "sha256": "bdbc1a0baf6df4498b18d9bf77fa09424cf3d086c9540e9bb9c9f11b5e5008fb",
+      "bytes": 30240
+    },
+    {
+      "file": "photos/LEMFORDER/1072502/2.jpg",
+      "image_url": "https://picture.new.by/images/35/b7ab6f61363fb44915465ed76fc1576b13dfa4cb.jpg",
+      "source_id": "s3",
+      "sha256": "bc77dccffdcb8ce4505ab8132c69bbeff364042b64e17a349b80b81b30e7a4d1",
+      "bytes": 5453
+    }
+  ],
+  "notes": [
+    "exist.ru lists LEMFORDER 10725 02 as 'Тяга рулевая передняя' (front steering rod); no cross-refs, fitment or photo on the page.",
+    "emex.ru titles the item 'Тяга рулевая L=R MB W124 LEMFORDER 1072502' (same rod left and right, Mercedes-Benz W124) but shows no cross-refs or applicability list. Not stored as a fitment row: a shop title only, no model/modification/years.",
+    "Web-search snippets (eBay, finditparts, partsavatar) mention Mercedes W124 fitment, MB OE numbers 124 330 08 03 / 124 330 09 03 and analogs (CORTECO, MEYLE, VAICO), but those pages were not used (blocked or unreachable), so nothing from them is stored. Worth checking in an allowed TecDoc-style catalog later.",
+    "Brand catalog (aftermarket.zf.com, ZF Aftermarket portal for LEMFÖRDER) not used: its terms of use forbid access by bots, spiders, crawlers or other automated systems.",
+    "brand.country left null: no allowed page opened that states it.",
+    "Redone 2026-11-17 in Jora's Chrome: trodo.com (TecDoc Inside) and gutap.am pages read in the browser; WebFetch/curl had been blocked.",
+    "trodo.com lists the item as \"Rod Assembly LEMFÖRDER 10725 02\", Fitting Position: Front Axle, EAN 4047437003804, 4047437476127; manufacturer ZF Friedrichshafen AG, ZF Aftermarket, Bremen, Germany (brand.country from this).",
+    "gutap.am lists it as \"Поперечная рулевая тяга\", Сторона установки: передний мост, EAN 4047437003804; its manufacturer block shows a ZF service address in Wien.",
+    "gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Analogs differ: trodo lists FIRST LINE FDL6099, gutap lists FIRST LINE FDL6160; both kept with their own sources.",
+    "trodo.com also lists LEMFÖRDER 88507387, 022 390 097 524, 69507387 among OE numbers; stored as LEMFÖRDER analog numbers.",
+    "E-CLASS Convertible (A124) E 200/E 220/E 320/E 36 AMG 1993-1998 rows come from gutap.am only; trodo shows \"E-CLASS Convertible (A124)\" in its summary but its E-CLASS group was not expanded.",
+    "gutap.am shows W124 rows with years only (no months) and power in hp only; matched to trodo rows by chassis, engine code, hp and overlapping years.",
+    "Photos added 2026-11-18 by Jora's decision to download photos even where site terms/robots forbid copying."
+  ],
+  "searched": [
+    {
+      "what": "web search: \"LEMFORDER 10725 02 tie rod\"",
+      "at": "2026-11-17T21:37:15Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"10725 02\\\" Lemförder Mercedes W124\" (results mostly eBay, not used)",
+      "at": "2026-11-17T21:37:24Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"winparts LEMFÖRDER 10725 02\" (winparts domains; no product page found)",
+      "at": "2026-11-17T21:37:34Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.exist.ru/Price/?pcode=1072502",
+      "at": "2026-11-17T21:37:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.exist.ru/Price/?pid=AEA0361D",
+      "at": "2026-11-17T21:37:50Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"ZF aftermarket catalog Lemförder \\\"10725 02\\\"\"",
+      "at": "2026-11-17T21:38:05Z",
+      "useful": false
+    },
+    {
+      "what": "https://aftermarket.zf.com/robots.txt",
+      "at": "2026-11-17T21:38:05Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.winparts.co.uk/search.html?q=10725+02 (404; search is robots-disallowed anyway)",
+      "at": "2026-11-17T21:38:11Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"Lemförder 10725 02 A1243300803 Spurstange\" (results eBay, not used)",
+      "at": "2026-11-17T21:38:31Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"ZF Aftermarket online catalogue passenger car Lemförder part number search\"",
+      "at": "2026-11-17T21:38:43Z",
+      "useful": false
+    },
+    {
+      "what": "https://aftermarket.zf.com/en/aftermarket-portal/our-catalog/search-by-vehicle",
+      "at": "2026-11-17T21:38:54Z",
+      "useful": false
+    },
+    {
+      "what": "https://aftermarket.zf.com/en/aftermarket-portal/legal-information/terms-of-use/ (bots forbidden) and digital-content-and-data-use-agreement (reproduction of content forbidden)",
+      "at": "2026-11-17T21:39:31Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsavatar.ca/robots.txt and https://partsavatar.ca/autoparts-purchase-sale-terms (terms forbid robots and data extraction; product page not used)",
+      "at": "2026-11-17T21:39:49Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.autodoc.co.uk/robots.txt (Cloudflare bot check, 403)",
+      "at": "2026-11-17T21:39:39Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"Lemforder 1072502 тяга рулевая Mercedes W124 применимость\"",
+      "at": "2026-11-17T21:39:56Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.winparts.co.uk/drivetrain-suspension/steering-parts/tie-rod/c1727/rod-assembly/p1216691.html (different article LEMFORDER 12644 02)",
+      "at": "2026-11-17T21:40:10Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"10725 02\\\" LEMFÖRDER tie rod EAN 4047437\"",
+      "at": "2026-11-17T21:40:23Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.spareza.com/robots.txt (ClaudeBot Disallow: /; not used)",
+      "at": "2026-11-17T21:40:32Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"1072502\\\" lemforder\"",
+      "at": "2026-11-17T21:40:35Z",
+      "useful": false
+    },
+    {
+      "what": "https://emex.ru/robots.txt (product pages allowed)",
+      "at": "2026-11-17T21:40:45Z",
+      "useful": false
+    },
+    {
+      "what": "https://emex.ru/products/1072502/LEMFORDER/",
+      "at": "2026-11-17T21:40:50Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"emex.ru пользовательское соглашение автоматизированный сбор данных\"",
+      "at": "2026-11-17T21:41:00Z",
+      "useful": false
+    },
+    {
+      "what": "https://emex.ru/agreement (buyer offer PDF; no bot ban)",
+      "at": "2026-11-17T21:41:14Z",
+      "useful": false
+    },
+    {
+      "what": "https://emex.ru/products/1072502/LEMFORDER/ in browser (no analogs or applicability rendered)",
+      "at": "2026-11-17T21:41:40Z",
+      "useful": false
+    },
+    {
+      "what": "Chrome: https://gutap.am/detail/1072502/lemf%C3%B6rder/ (original numbers, applicability, analogs tabs)",
+      "at": "2026-11-17T22:08:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/robots.txt (allows /detail/)",
+      "at": "2026-11-17T22:08:45Z",
+      "useful": true
+    },
+    {
+      "what": "Chrome: https://www.trodo.com/rod-assembly-lemforder-10725-02 (compatible vehicles expanded, OE numbers)",
+      "at": "2026-11-17T22:08:45Z",
+      "useful": true
+    },
+    {
+      "what": "Chrome: https://www.trodo.com/rod-assembly-lemforder-10725-02 (product image URL)",
+      "at": "2026-11-18T08:36:02Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/1072502/lemf%C3%B6rder/ (main product image URL)",
+      "at": "2026-11-18T08:36:02Z",
+      "useful": true
+    },
+    {
+      "what": "npm run enrich:photo (trodo.com and gutap.am product images)",
+      "at": "2026-11-18T08:36:05Z",
+      "useful": true
+    }
+  ]
+}

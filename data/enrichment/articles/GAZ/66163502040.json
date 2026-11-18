@@ -1,0 +1,486 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "GAZ",
+    "code_raw": "66-16-3502040",
+    "code_norm": "66163502040",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "цилиндр колесный заднего тормоза, 66-16-3502040"
+  },
+  "status": "done",
+  "researched_at": "2026-11-17T22:36:02Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://exist.ru/Price/?pcode=66163502040",
+      "site": "exist.ru",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T21:38:08Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://agroteh26.ru/15704-rabochij_tormoznoj_czilindr_gaz_66-3308-33081_sadko_zadnij_66-16-3502040_d35mm/",
+      "site": "agroteh26.ru",
+      "kind": "shop",
+      "fetched_at": "2026-11-17T21:40:28Z",
+      "gave": [
+        "position",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://inter-agro.com.ua/47084-cilindr-tormoznoy-rabochiy-gaz-3308-66-zadniy-pr-vo-gaz.html",
+      "site": "inter-agro.com.ua",
+      "kind": "shop",
+      "fetched_at": "2026-11-17T21:39:53Z",
+      "gave": [
+        "position",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://gutap.am/search/details/?article=66163502040&brand=GAZ",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-17T22:29:44Z",
+      "gave": [
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://emex.ru/products/66163502040/%D0%93%D0%90%D0%97",
+      "site": "emex.ru",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:31:22Z",
+      "gave": [
+        "fitment"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.avtoall.ru/cilindr_tormoznoiy_zadniiy_gaz_3308_33081_66__oao_gaz_-074120/",
+      "site": "avtoall.ru",
+      "kind": "shop",
+      "fetched_at": "2026-11-17T22:34:18Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.avtoall.ru/catalog/gaz-4/legkovye_avtomobili-30/gaz_3308-316/tormoz_zadniiy-124/",
+      "site": "avtoall.ru",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-17T22:34:18Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.avtoall.ru/catalog/gaz-4/gruzoviki_i_pricepy-33/gaz_3308-2267/tormoz_zadniiy-83/",
+      "site": "avtoall.ru",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-17T22:34:18Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "fitment"
+      ]
+    }
+  ],
+  "name": {
+    "en": null,
+    "ru": {
+      "value": "Цилиндр колесный заднего тормоза",
+      "source_ids": [
+        "s1",
+        "s7",
+        "s8"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի արգելակի անվային գլան",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "rear",
+    "source_ids": [
+      "s2",
+      "s3",
+      "s6",
+      "s7",
+      "s8"
+    ]
+  },
+  "brand": {
+    "name": "GAZ",
+    "is_car_maker": true,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "GAZ",
+      "code": "0066-16-3502040-000",
+      "code_norm": "0066163502040000",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PRAVT",
+      "code": "PR66163502040",
+      "code_norm": "PR66163502040",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "GAZ",
+      "model": "66",
+      "position": "rear",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "GAZ",
+      "model": "3308",
+      "position": "rear",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "GAZ",
+      "model": "33081",
+      "position": "rear",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "GAZ",
+      "model": "3308",
+      "modification": "3308-020",
+      "position": "rear",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "make": "GAZ",
+      "model": "3308",
+      "modification": "3308-214",
+      "position": "rear",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "make": "GAZ",
+      "model": "33081",
+      "modification": "33081-043",
+      "position": "rear",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/GAZ/66163502040/1.jpg",
+      "image_url": "https://agroteh26.ru/img/parts/11827.jpg",
+      "source_id": "s2",
+      "sha256": "a5d5a3305aa009cc379c421b07fc30bb812238a052a9e469a0f279ffeaf9b743",
+      "bytes": 49518
+    },
+    {
+      "file": "photos/GAZ/66163502040/2.jpg",
+      "image_url": "https://www.avtoall.ru/product_pictures/big/3af/074120.jpg",
+      "source_id": "s6",
+      "sha256": "bd4d71fe178d47654921619445afecd75ffe9e57765ebde4add8786a681f9142",
+      "bytes": 117495
+    },
+    {
+      "file": "photos/GAZ/66163502040/3.jpg",
+      "image_url": "https://www.avtoall.ru/product_pictures/big/a14/074120_2.jpg",
+      "source_id": "s6",
+      "sha256": "5a47a23c890efd379386d1fbddc150ae2152b250d14e9315bd368866819c4146",
+      "bytes": 122960
+    }
+  ],
+  "notes": [
+    "Redone 2026-11-17 in Jora's Chrome: gutap.am, trodo.com, exist.ru, emex.ru and avtoall.ru read in the browser. Facts and the photo from the first attempt (s1-s3) are kept.",
+    "Main new source: avtoall.ru reproduces GAZ factory parts catalogs (treated as oem_catalog). GAZ-3308 catalog 2000 (models 3308, 33081), drawing 124 'Тормоз задний', position 2 = 66-16-3502040 'Цилиндр колесный заднего тормоза' (s7). GAZ-3308 catalog 2002 (modifications 3308-020, 3308-214, 33081-043), drawing 83 'Тормоз задний', position 1 = 66-16-3502040, quantity 1 per rear brake; the rear brake 66-16-3502011 is 2 per vehicle (s8). Neither catalog gives years or engines.",
+    "GAZ-66: the GAZ-66 factory catalogs on avtoall.ru (catalog 1983, modifications 66-01, 66-05, drawing 85; catalog 1996, modifications 66-01 ... 66-15, drawing 103) do NOT list 66-16-3502040. They list 52-3501040 (1983) and 52-3501040-01 (1996) as the rear wheel cylinder. GAZ-66 fitment comes only from shop titles (agroteh26.ru s2, inter-agro.com.ua s3, gutap.am s4 offers 'ГАЗ 3308 66' and 'для 66, 3308, 33081', avtoall.ru product title 'ГАЗ-3308,33081,66' s6), so it stays unverified. It is likely a later replacement for the GAZ-66 cylinder, but no source says so; check before selling for a GAZ-66.",
+    "GAZ-3308 is the 'Sadko' (agroteh26.ru title 'ГАЗ 66/3308/33081 Садко').",
+    "Name: GAZ catalogs (s7, s8) and exist.ru (s1) say 'Цилиндр колесный заднего тормоза'. emex.ru (s5) names it 'Цилиндр тормозной задний для а/м ГАЗ-3308, 33081'; avtoall.ru product page (s6) 'Цилиндр тормозной задний ГАЗ-3308,33081,66 (ОАО ГАЗ)'. No English name found in any source; name.en stays null.",
+    "Other codings of the same GAZ part: avtoall.ru (s6) lists articles 66-16-3502040, 6616-3502040, 0066-16-3502040-000 (stored as GAZ oem cross-ref, unverified, shop only). exist.ru writes 6616.3502040 and shows one more 'другая кодировка' with a masked number. gutap.am (s4) shows GAZ offers coded 00066163502040000 and 6616350204000000 (supplier price-list codes, not stored).",
+    "Analogs: gutap.am search by the GAZ number (s4) shows a PRAVT offer PR66163502040 'ЦИЛИНДР ТОРМОЗНОЙ ЗАДНИЙ 66 (PRAVT)' (stored, unverified). The same search shows offers under CHINA, NONAME, SDV MOTORS and UAZ with the same number 66163502040; exist.ru shows G-Part 66-16-3502040 and mtz.in.ua shows DETALKA under the same number. These are same-number listings of unknown makers, not stored as cross-refs. A web search for PR66163502040 found nothing else.",
+    "The first gutap.am offer (GAZ 66163502040, 'цилиндр колесный заднего тормоза, 66-16-3502040', 7 pcs, 4 000 AMD) has the dealer description text word for word; it is probably the AUTOGO stock itself, so it is not used as evidence.",
+    "Dimensions (not facts, check before relying on them): agroteh26.ru (s2) diameter 35 mm, weight 0.784 kg; avtoall.ru (s6) package 0.12 x 0.10 x 0.07 m, weight 0.802 kg, HS code 8412212009; exist.ru describes the G-Part item as 'ф46 l=105, 1вых м12х1,25 / 2вых м8х1,25'. An avtoall.ru customer review says a thread adapter was needed when fitting it to another car (Volga 24, M12 to M10).",
+    "trodo.com (searches 66-16-3502040, 66163502040, 6616-3502040) has no exact match: GAZ trucks are not in its TecDoc data. gutap.am /detail/66163502040/gaz/ is an empty card (no OE numbers, applicability or analogs tabs); its search page s4 lists offers only.",
+    "Not used: autoopt.ru (same operator as avtoall.ru; earlier showed a captcha and asks to use its official MCP instead of scraping - listed as blocked in the skill, not opened again); sparox.ru (robots.txt gave no response to curl and the page did not load in Chrome); arsen-tpk.com (Cloudflare block on robots.txt, not opened); eBay results (terms forbid bots).",
+    "avtoall.ru footer forbids copying materials without written consent, so its photos were not downloaded; only facts (numbers, names, models) are stored. Its robots.txt allows product and /catalog/ pages; no bot ban found on the rightholder page. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "searched[].at values are the next real 'date -u' reading taken after each step; steps done between two readings share one reading.",
+    "Photos added 2026-11-18 by Jora's decision to download photos even where site terms/robots forbid copying."
+  ],
+  "searched": [
+    {
+      "what": "web search: \"66-16-3502040 цилиндр тормозной задний ГАЗ-66\"",
+      "at": "2026-11-17T21:37:15Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"66-16-3502040\\\"\"",
+      "at": "2026-11-17T21:38:08Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"6616-3502040\\\" OR \\\"66163502040\\\" цилиндр\"",
+      "at": "2026-11-17T21:38:08Z",
+      "useful": false
+    },
+    {
+      "what": "https://exist.ru/Price/?pcode=66163502040",
+      "at": "2026-11-17T21:38:08Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"ГАЗ 66-16-3502040 цилиндр колесный\"",
+      "at": "2026-11-17T21:38:08Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"6616.3502040\\\" OR \\\"6616-3502040\\\"\"",
+      "at": "2026-11-17T21:38:08Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"G-Part 66-16-3502040 цилиндр колесный ф46\"",
+      "at": "2026-11-17T21:38:08Z",
+      "useful": false
+    },
+    {
+      "what": "web search (extended): \"\\\"66-16-3502040\\\" ГАЗ\"",
+      "at": "2026-11-17T21:38:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.autoopt.ru/robots.txt",
+      "at": "2026-11-17T21:38:08Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"autoopt.ru пользовательское соглашение\"",
+      "at": "2026-11-17T21:38:51Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.autoopt.ru/catalog/074120-cilindr_tormoznoj_zadnij_gaz_3308_33081_66_oao_gaz (captcha page)",
+      "at": "2026-11-17T21:38:51Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.autoopt.ru/auto/catalog/truck/gaz/gaz-3308/124 (captcha page)",
+      "at": "2026-11-17T21:38:51Z",
+      "useful": false
+    },
+    {
+      "what": "robots.txt of sparox.ru (no response), chipdip.by, mtz.in.ua, inter-agro.com.ua, technolux.dp.ua (HTTP 429)",
+      "at": "2026-11-17T21:38:51Z",
+      "useful": false
+    },
+    {
+      "what": "https://mtz.in.ua/193992.html",
+      "at": "2026-11-17T21:39:53Z",
+      "useful": false
+    },
+    {
+      "what": "https://inter-agro.com.ua/47084-cilindr-tormoznoy-rabochiy-gaz-3308-66-zadniy-pr-vo-gaz.html",
+      "at": "2026-11-17T21:39:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://inter-agro.com.ua/pages/public-offer (terms check)",
+      "at": "2026-11-17T21:39:53Z",
+      "useful": false
+    },
+    {
+      "what": "web search (extended): \"каталог деталей ГАЗ-66 тормоз задний 66-16-3502040 цилиндр колесный заднего тормоза 66-3502040\"",
+      "at": "2026-11-17T21:39:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://agroteh26.ru/robots.txt",
+      "at": "2026-11-17T21:39:53Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.chipdip.by/product/66-16-3502040-tsilindr-tormoznoy-zadniy-gaz-66-33081-8016527242 (verification page)",
+      "at": "2026-11-17T21:39:53Z",
+      "useful": false
+    },
+    {
+      "what": "https://agroteh26.ru/15704-rabochij_tormoznoj_czilindr_gaz_66-3308-33081_sadko_zadnij_66-16-3502040_d35mm/",
+      "at": "2026-11-17T21:40:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/66163502040/gaz/ (Chrome; empty card)",
+      "at": "2026-11-17T22:29:44Z",
+      "useful": false
+    },
+    {
+      "what": "https://gutap.am/search/number/?article=66-16-3502040 -> https://gutap.am/search/details/?article=66163502040&brand=GAZ (Chrome; offers list)",
+      "at": "2026-11-17T22:29:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=66-16-3502040, ?q=66163502040, ?q=6616-3502040 (Chrome; no exact match)",
+      "at": "2026-11-17T22:31:22Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.exist.ru/Price/?pcode=66163502040 and https://www.exist.ru/Price/?pid=88B0C333 (Chrome; no analogs or applicability)",
+      "at": "2026-11-17T22:31:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://emex.ru/products/66163502040/GAZ/29 -> /products/66163502040/ГАЗ and https://emex.ru/products/66163502040 (Chrome)",
+      "at": "2026-11-17T22:31:22Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"\\\"66-16-3502040\\\" каталог деталей ГАЗ-66 тормоз задний\"",
+      "at": "2026-11-17T22:31:22Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"66-16-3502040\\\" ГАЗ-3308 каталог\"",
+      "at": "2026-11-17T22:31:22Z",
+      "useful": false
+    },
+    {
+      "what": "web search (extended): \"\\\"6616-3502040\\\" OR \\\"66-16-3502040\\\" цилиндр колесный\"",
+      "at": "2026-11-17T22:31:22Z",
+      "useful": true
+    },
+    {
+      "what": "robots.txt: www.avtoall.ru (allows product and /catalog/ pages), sparox.ru (no response), arsen-tpk.com (Cloudflare block)",
+      "at": "2026-11-17T22:31:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.avtoall.ru/cilindr_tormoznoiy_zadniiy_gaz_3308_33081_66__oao_gaz_-074120/ (Chrome)",
+      "at": "2026-11-17T22:34:18Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"avtoall.ru пользовательское соглашение\" and https://www.avtoall.ru/about/rightholder/ (terms check)",
+      "at": "2026-11-17T22:34:18Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.avtoall.ru/catalog/gaz-4/legkovye_avtomobili-30/gaz_3308-316/tormoz_zadniiy-124/ (Chrome; GAZ-3308 catalog 2000)",
+      "at": "2026-11-17T22:34:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.avtoall.ru/catalog/gaz-4/ (list of GAZ catalogs)",
+      "at": "2026-11-17T22:34:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.avtoall.ru/catalog/gaz-4/gruzoviki_i_pricepy-33/gaz_66__katalog_1996_g__-105/tormoza_rabochie_zadnie_66_02_3502011-103/ (Chrome; part not listed)",
+      "at": "2026-11-17T22:34:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.avtoall.ru/catalog/gaz-4/gruzoviki_i_pricepy-33/gaz_33081-2384/ (catalog 2008 has only engine, transmission, electrics)",
+      "at": "2026-11-17T22:34:18Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.avtoall.ru/catalog/gaz-4/gruzoviki_i_pricepy-33/gaz_3308-2267/tormoz_zadniiy-83/ (Chrome; GAZ-3308 catalog 2002)",
+      "at": "2026-11-17T22:34:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.avtoall.ru/catalog/gaz-4/gruzoviki_i_pricepy-33/gaz_3308__dop__s_dv__zmz_e_3_-859/ (supplement 2009; no brake section)",
+      "at": "2026-11-17T22:36:02Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.avtoall.ru/catalog/gaz-4/gruzoviki_i_pricepy-33/gaz_66__katalog_1983_g__-115/zadnie_rabochie_tormoza-85/ (Chrome; part not listed)",
+      "at": "2026-11-17T22:36:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://sparox.ru/robots.txt (Chrome; did not load)",
+      "at": "2026-11-17T22:36:02Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"PR66163502040\\\" OR \\\"PR-66163502040\\\" PRAVT цилиндр\"",
+      "at": "2026-11-17T22:36:02Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"\\\"66-16-3502040\\\" wheel cylinder GAZ\" (looking for an English name)",
+      "at": "2026-11-17T22:36:02Z",
+      "useful": false
+    },
+    {
+      "what": "browser photo pass: https://www.avtoall.ru/cilindr_tormoznoiy_zadniiy_gaz_3308_33081_66__oao_gaz_-074120/ (6 product photos, 2 taken)",
+      "at": "2026-11-18T08:40:05Z",
+      "useful": true
+    },
+    {
+      "what": "web search photo pass: \"\\\"66-16-3502040\\\" цилиндр тормозной задний ГАЗ\" (no new page for this number)",
+      "at": "2026-11-18T08:44:18Z",
+      "useful": false
+    }
+  ]
+}

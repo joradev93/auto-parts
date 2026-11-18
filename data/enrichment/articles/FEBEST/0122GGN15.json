@@ -1,0 +1,1778 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0122GGN15",
+    "code_norm": "0122GGN15",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга рулевая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:12:15Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod-0122_ggn15",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:07:09Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/steering_tie_rod-0122_ggn15",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:07:26Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0122GGN15/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:07:26Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/tie-rod-axle-joint-febest-0122-ggn15",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:07:58Z",
+      "gave": [
+        "name.en",
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/toyota/4550309331",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:09:05Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4551028120",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:09:14Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4550309331&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:09:26Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4550309331&product_list_limit=48&product_list_order=price&p=2",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:09:34Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга рулевая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձող (ռուլավոյ տյագա)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45503-09331",
+      "code_norm": "4550309331",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45503-09320",
+      "code_norm": "4550309320",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45503-09321",
+      "code_norm": "4550309321",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45503-09330",
+      "code_norm": "4550309330",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45503-0K110",
+      "code_norm": "455030K110",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "49503-09340",
+      "code_norm": "4950309340",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45510-28120",
+      "code_norm": "4551028120",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45510-28121",
+      "code_norm": "4551028121",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45510-28122",
+      "code_norm": "4551028122",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45510-28210",
+      "code_norm": "4551028210",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45510-28230",
+      "code_norm": "4551028230",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CR0659",
+      "code_norm": "CR0659",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SR-3880",
+      "code_norm": "SR3880",
+      "source_ids": [
+        "s4",
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CRT 89",
+      "code_norm": "CRT89",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT387167",
+      "code_norm": "ADT387167",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "43195",
+      "code_norm": "43195",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 94 3195",
+      "code_norm": "81943195",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JAR7539",
+      "code_norm": "JAR7539",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "92-02589",
+      "code_norm": "9202589",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S030446",
+      "code_norm": "S030446",
+      "source_ids": [
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "55502",
+      "code_norm": "55502",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CORTECO",
+      "code": "49396985",
+      "code_norm": "49396985",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDY 821027",
+      "code_norm": "VKDY821027",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "AISIN",
+      "code": "JAJTO-014",
+      "code_norm": "JAJTO014",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OCAP",
+      "code": "0605199",
+      "code_norm": "0605199",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "J4842058",
+      "code_norm": "J4842058",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JP GROUP",
+      "code": "4844501000",
+      "code_norm": "4844501000",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "T410A156",
+      "code_norm": "T410A156",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TENACITY",
+      "code": "ATRTO1058",
+      "code_norm": "ATRTO1058",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS2331",
+      "code_norm": "PS2331",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OSSCA",
+      "code": "09741",
+      "code_norm": "09741",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CWORKS",
+      "code": "F240R0031",
+      "code_norm": "F240R0031",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TOPRAN",
+      "code": "627 670",
+      "code_norm": "627670",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G2-1267",
+      "code_norm": "G21267",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "TO-AX-8836",
+      "code_norm": "TOAX8836",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MONROE",
+      "code": "L13240",
+      "code_norm": "L13240",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "44-07531",
+      "code_norm": "4407531",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45013",
+      "code_norm": "45013",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "30-16 031 0028/HD",
+      "code_norm": "30160310028HD",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STR-9067",
+      "code_norm": "STR9067",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RD-247",
+      "code_norm": "RD247",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KRE1001",
+      "code_norm": "KRE1001",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA2839",
+      "code_norm": "TA2839",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "5034528",
+      "code_norm": "5034528",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D180205",
+      "code_norm": "D180205",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9020082",
+      "code_norm": "9020082",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "240621",
+      "code_norm": "240621",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "103-02-247",
+      "code_norm": "10302247",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "AJ-T-253",
+      "code_norm": "AJT253",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "103247",
+      "code_norm": "103247",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "69-0889",
+      "code_norm": "690889",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SRLINE",
+      "code": "S6081108",
+      "code_norm": "S6081108",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "GGN50, GGN60, KUN5#, KUN6#, LAN50, TGN51, TGN61",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 4,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "GGN50, GGN60, KUN5#, KUN6#, LAN50, TGN51, TGN61",
+      "year_from": 2011,
+      "month_from": 7,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX (DOUBLE CAB)",
+      "chassis": "GGN125, GUN12#, GUN13#, LAN125, TGN12#, TGN13#",
+      "year_from": 2021,
+      "month_from": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX (SCB/XTR)",
+      "chassis": "GUN11#, GUN12#, GUN13#, LAN125, TGN11#, TGN12#, TGN136",
+      "year_from": 2021,
+      "month_from": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX",
+      "chassis": "GGN1##, GUN1##, KUN1##, LAN125, TGN1##",
+      "year_from": 2015,
+      "month_from": 5,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX",
+      "chassis": "GGN125, GUN1##, LAN125, TGN1##",
+      "year_from": 2020,
+      "month_from": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX",
+      "chassis": "GGN15, GGN25, GGN35, KUN1#, KUN2#, KUN3#, LAN15, LAN25, LAN35, TGN1#, TGN26, TGN36",
+      "year_from": 2004,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 4,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX",
+      "chassis": "GGN15, GGN25, GGN35, KUN1#, KUN2#, KUN3#, LAN15, LAN25, LAN35, TGN1#, TGN26, TGN36",
+      "year_from": 2011,
+      "month_from": 7,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX",
+      "chassis": "KUN15, KUN2#",
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 4,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX",
+      "chassis": "KUN2#, KUN35",
+      "year_from": 2011,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "INNOVA",
+      "chassis": "GUN14#, TGN14#",
+      "year_from": 2015,
+      "month_from": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "INNOVA/KIJANG INNOVA",
+      "chassis": "KUN40, TGN4#",
+      "year_from": 2004,
+      "month_from": 8,
+      "year_to": 2016,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "INNOVA/KIJANG INNOVA",
+      "chassis": "KUN40, TGN4#",
+      "year_from": 2011,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "NOAH",
+      "chassis": "ZRR70",
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2016,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "NOAH/VOXY",
+      "chassis": "ZRR7#",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 1,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "NOAH/VOXY",
+      "chassis": "ZRR80",
+      "year_from": 2014,
+      "month_from": 1,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "NOAH/VOXY/ESQUIRE",
+      "chassis": "ZRR8#, ZWR80",
+      "year_from": 2014,
+      "month_from": 1,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "2.7 (TGN61_, TGN61R)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "2.7 4WD (TGN51_, TGN51R)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "3.0 D 4WD (KUN51)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "3.0 D 4WD (KUN51_)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "2.5 D-4D (KUN60)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "2.7 (TGN61_)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "year_from": 2009,
+      "month_from": 3,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "2.7 4WD (TGN51_)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "4.0 (GGN50_, GGN60_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "4.0 4WD (GGN60)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "2.5 D-4D 4WD (KUN50)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_hp": 102,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "year_to": 2015,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "2.5 D-4D 4WD (RZN215, KUN50)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_hp": 144,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "year_to": 2015,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "3.0 D (KUN61_)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_hp": 171,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "year_to": 2015,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "2.5 D-4D (KUN60, RZN205)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_hp": 102,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2004,
+      "year_to": 2015,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FORTUNER",
+      "chassis": "_N5_, _N6_",
+      "modification": "3.0 D 4WD (KUN51)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_hp": 170,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "year_to": 2015,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.5 D-4D (KUN15, KUN35)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.5 D 4WD (KUN25)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.5 D-4D 4WD (KUN25_, KUN25R)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.5 D-4D (KUN15_, KUN15R)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.5 D-4D (KUN15, KUN10)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.5 D-4D 4WD (KUN25)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.5 D-4D 4WD (KUN25_)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "3.0 D-4D 4WD (KUN26)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "3.0 D-4D 4WD (KUN26)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "3.0 D-4D (KUN16)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "3.0 D-4D 4WD (KUN26)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "year_from": 2008,
+      "month_from": 5,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.5 D-4D (KUN15)",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.0 VVTi (KGN15_, TGN15_, TGN15R)",
+      "engine_code": "1TR-FE",
+      "engine_cc": 1998,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.0 VVTi (TGN10, TGN15, TGN16)",
+      "engine_code": "1TR-FE",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.7 VVTi (TGN16)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Pickup",
+      "chassis": "_N1_, _N2_, _N3_",
+      "modification": "2.7 VVTi 4WD (TGN26)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VII Platform/Chassis",
+      "chassis": "_N1_, _N2_",
+      "modification": "3.0 D 4WD (KUN26)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VIII Pickup",
+      "chassis": "_N1_",
+      "modification": "2.4 D (GUN112_, GUN122_, GUN135_, GUN120_, GUN135R,...",
+      "engine_code": "2GD-FTV",
+      "engine_cc": 2393,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "year_from": 2015,
+      "month_from": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VIII Pickup",
+      "chassis": "_N1_",
+      "modification": "2.8 D-4D (GUN123_, GUN136_, GUN136)",
+      "engine_code": "1GD-FTV",
+      "engine_cc": 2755,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "year_from": 2015,
+      "month_from": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VIII Pickup",
+      "chassis": "_N1_",
+      "modification": "2.0 (TGN110_, TGN120_)",
+      "engine_code": "1TR-FE",
+      "engine_cc": 1998,
+      "power_kw": 101,
+      "power_hp": 137,
+      "fuel": "petrol",
+      "year_from": 2015,
+      "month_from": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VIII Pickup",
+      "chassis": "_N1_",
+      "modification": "2.7 VVTi (TGN111_, TGN121_, TGN136_, TGN111R, TGN121R,...",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "petrol",
+      "year_from": 2015,
+      "month_from": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VIII Pickup",
+      "chassis": "_N1_",
+      "modification": "2.7 (TGN111_, TGN121_, TGN136_, TGN138_)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "year_from": 2015,
+      "month_from": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX VIII Platform/Chassis",
+      "chassis": "_N1_",
+      "modification": "2.4 D (GUN112_, GUN122_, GUN135_, GUN125_)",
+      "engine_code": "2GD-FTV",
+      "engine_cc": 2393,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "year_from": 2015,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "INNOVA / KIJANG INNOVA I",
+      "chassis": "_N4_",
+      "modification": "2.7 (TGN41_)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "NOAH/VOXY",
+      "chassis": "_R7_",
+      "modification": "2.0 (ZRR70)",
+      "engine_code": "3ZR-FE",
+      "engine_cc": 1987,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2007,
+      "year_to": 2013,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0122GGN15/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/62592aaffa01ed6a34611808d40683632d5538c8.jpg",
+      "source_id": "s3",
+      "sha256": "db6ea886619b2c0b221de5cc5c6f96f85364dca6347d7606d53ad1ffe80b7693",
+      "bytes": 5873
+    },
+    {
+      "file": "photos/FEBEST/0122GGN15/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/8dd386e9962fb2c3c337e5f56e706027d419f4ca.jpg",
+      "source_id": "s3",
+      "sha256": "56dc24f7be236abd0d8923a82351d3998ef1cab03389115ed5d365a3b534be52",
+      "bytes": 14030
+    },
+    {
+      "file": "photos/FEBEST/0122GGN15/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/209995e505fffa486965ba5d19a1a6fd1098aea4.jpg",
+      "source_id": "s3",
+      "sha256": "30c2b652ef9447fcbffdebb2614cf0fbd413874ec72659c0fe2d0e02d8e7fab5",
+      "bytes": 27596
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1, s2), gutap.am (s3; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA and all 3 model rows expanded, analogs list), trodo.com (s4 product page with all 3 vehicle groups and all 6 model rows expanded, OE Numbers; s7-s8 search by OE 4550309331, 34 results on 2 pages, all read), amayama.com (s5, s6). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0122-GGN15 \"STEERING TIE ROD\" / \"ТЯГА РУЛЕВАЯ\" with OE 45503-09331 (no # or * mark). gutap.am: \"Рулевая тяга\"; trodo.com: \"Tie Rod Axle Joint\" (inner tie rod). Dealer description \"Тяга рулевая\" matches. EAN 4056111063997 and threads M14x1,5 / M15x1,5 on both gutap.am and trodo.com. No left/right side: s3 \"передний мост\", s4 \"Front Axle\".",
+    "OE numbers: gutap.am (s3) and trodo.com (s4) list the same 11 TOYOTA numbers. amayama.com (s5): 45503-09331 = \"END SUB-ASSY, STEERING RACK\", may fit Toyota Fortuner, Hilux, Innova / Kijang (engines 1GRFE, 1KDFTV, 1TRFE, 2KDFTV, 2TRFE, 5LE), and lists FEBEST 0122GGN15 as an aftermarket alternative. 49503-09340 is written so (with 49503) on both s3 and s4; it may be a typo for 45503-09340 in the TecDoc data, but no source shows 45503-09340, so it is stored as written.",
+    "ASSEMBLY NUMBERS: TOYOTA 45510-28120, 45510-28121, 45510-28122, 45510-28210, 45510-28230 (from s3, s4) are steering gear (rack) assembly numbers, not the tie rod alone. amayama.com (s6): 45510-28120 = \"GEAR ASSY, STEERING\", may fit Toyota Noah and Voxy (3ZRFE), original replacement 45510-28122; it lists FEBEST 0122GGN15, FEBEST 0122ZRR70 and FEBEST TAB033 as aftermarket alternatives. Do not sell 0122-GGN15 as a replacement for the whole rack.",
+    "Analogs: gutap.am (s3) \"Аналоги и заменители\" list (20 items); trodo.com s4 \"OE Numbers\" lists 555 SR 3880, CTR CRT 89, CTR CR0659 (stored as analogs); trodo.com search by OE 4550309331 (s7-s8). Left out of the s7-s8 results: MAPCO 53536 (repair kit, tie rod), MAPCO 59269 (\"Tie Rod\", a complete rod) and YAMATO I32090YMT (\"Rod Assembly\"), because they are kits or assemblies, not the inner tie rod alone. 555 SR-3880 is shown only by trodo.com (s4, s7, same site), so it stays unverified. Analogs shown by one site only stay unverified. Each analog may cover a different set of cars; check fitment before swapping.",
+    "Fitment from two kinds of data. febest.de (s1) rows: rows that differ only by market tag were merged; markets shown by s1: FORTUNER [GR]; HILUX (DOUBLE CAB), HILUX (SCB/XTR), HILUX GGN1## 2015.05-, HILUX GGN125 2020.06-, HILUX GGN15... 2004.08-2012.04 and 2011.07- [GR] and [US]; HILUX KUN15,2# and KUN2#,35 [EU]; INNOVA rows [GR]; NOAH ZRR70 [GR]; NOAH/VOXY ZRR7# [JP]; NOAH/VOXY ZRR80 [GR]; NOAH/VOXY/ESQUIRE [JP]. \"#\" in chassis codes is a wildcard digit as written by s1; s1 writes short lists like \"GGN50,60\", expanded here to full codes (GGN50, GGN60). Rows without an end date are open-ended (\"2011.07-\").",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive, body and years only; kW and months come from trodo.com. Body from gutap.am: \"Пикап\" stored as pickup, \"SUV\" as SUV, \"вэн\" as van. trodo.com shows two HILUX VIII Pickup modification names cut with \"...\" on the page itself; stored as shown. trodo.com shows \"0/0\" as end date for HILUX VII Platform/Chassis, HILUX VIII and INNOVA rows; stored without year_to. Rows on trodo.com only (unverified): FORTUNER 2.7 (TGN61_) and 2.7 4WD (TGN51_) 158 PS; HILUX VII 2.5 D-4D (KUN15, KUN10) 102 PS, 3.0 D-4D 4WD (KUN26) 197 PS, 2.0 VVTi and 2.7 VVTi petrol rows; HILUX VII Platform/Chassis; all HILUX VIII rows; INNOVA 2.7 (TGN41_). Rows on gutap.am only (unverified): FORTUNER 2.5 D-4D 4WD (KUN50) 102 hp, 2.5 D-4D 4WD (RZN215, KUN50) 144 hp, 3.0 D (KUN61_) 171 hp, 2.5 D-4D (KUN60, RZN205) 102 hp, 3.0 D 4WD (KUN51) 170 hp; NOAH/VOXY 2.0 (ZRR70) 140 hp 2007-2013.",
+    "Conflicts: FORTUNER 4.0 (GGN50_, GGN60_): gutap.am 235 hp, trodo.com 175 kW / 238 PS; stored with trodo.com values. gutap.am FORTUNER 2.7 (TGN61_) 160 hp is matched to the trodo.com row 2.7 (TGN61_, TGN61R) 160 PS. Year ends differ a little: trodo.com HILUX VII 3.0 D-4D 4WD (KUN26) 171 PS ends 09/2015, gutap.am 2015.",
+    "Doubt: NOAH/VOXY (ZRR70/ZRR7#/ZRR8#, front-wheel drive minivan) is listed by febest.de (s1) and gutap.am (s3), and amayama.com (s6) lists 0122GGN15 as an alternative to the Noah/Voxy steering rack 45510-28120, but trodo.com (s4) has no Noah/Voxy rows, and amayama.com (s5) lists only Fortuner, Hilux and Innova for 45503-09331. FEBEST also has 0122-ZRR70 (shown by s6). Check by VIN or compare with the old part before selling for Noah/Voxy/Esquire.",
+    "Position: s3 \"передний мост\", s4 \"Front Axle\". febest.de shows no position.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0122-GGN15\"), served from picture.new.by. 1 = first frame of the 50-frame 360° photo set (tie rod with nut, lock washer and FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0122-GGN15 on the steering rack (with TRKB-GGN15, 0121-GGN15, TAB-KUN25-KIT). trodo.com, febest.de (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0122-GGN15 (Chrome; 1 result, link to steering_tie_rod-0122_ggn15)",
+      "at": "2026-11-18T08:07:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod-0122_ggn15 (Chrome)",
+      "at": "2026-11-18T08:07:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/steering_tie_rod-0122_ggn15 (Chrome)",
+      "at": "2026-11-18T08:07:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0122GGN15/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA and 3 model rows expanded, analogs list)",
+      "at": "2026-11-18T08:07:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200122-GGN15 (Chrome; 1 result)",
+      "at": "2026-11-18T08:07:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-axle-joint-febest-0122-ggn15 (Chrome; 3 vehicle groups and 6 model rows expanded, OE Numbers)",
+      "at": "2026-11-18T08:07:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4550309331 (Chrome, read_page)",
+      "at": "2026-11-18T08:09:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4551028120 (Chrome, find)",
+      "at": "2026-11-18T08:09:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4550309331 sorted by price, pages 1 and 2 (Chrome; 34 results)",
+      "at": "2026-11-18T08:09:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0122GGN15/febest/ (curl, only to read the gallery image URLs; 52 images with alt \"FEBEST 0122-GGN15\", 50 are 360° frames)",
+      "at": "2026-11-18T08:10:21Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T08:10:30Z",
+      "useful": true
+    }
+  ]
+}

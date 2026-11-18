@@ -1,0 +1,1531 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0123008",
+    "code_norm": "0123008",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Стойка стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:14:18Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_link_sway_bar_link-0123_008",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:12:50Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/front_stabilizer_link_sway_bar_link-0123_008",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:12:50Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0123008/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:10:53Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-008",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:11:38Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4882035030&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:11:38Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4882035030&product_list_limit=48&product_list_order=price&p=2",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:11:38Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/toyota/4882035030",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:12:57Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/toyota/48820ad010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:13:12Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer link / sway bar link",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга стабилизатора передняя",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունարարի ձող (ստաբիլիզատորի ստոյկա)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48820-35030",
+      "code_norm": "4882035030",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48820-AD010",
+      "code_norm": "48820AD010",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SL 3560",
+      "code_norm": "SL3560",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SL-3560-M",
+      "code_norm": "SL3560M",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "260517",
+      "code_norm": "260517",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "AISIN",
+      "code": "JRSTO-020",
+      "code_norm": "JRSTO020",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "106-02-225",
+      "code_norm": "10602225",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHUKI BY PALIDIUM",
+      "code": "1488-2202",
+      "code_norm": "14882202",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0123-008",
+      "code_norm": "0123008",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "LS9131",
+      "code_norm": "LS9131",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT38554",
+      "code_norm": "ADT38554",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BOSCH",
+      "code": "0 986 141 440",
+      "code_norm": "0986141440",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CORTECO",
+      "code": "49400522",
+      "code_norm": "49400522",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CLT-40",
+      "code_norm": "CLT40",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CL0571",
+      "code_norm": "CL0571",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC1764",
+      "code_norm": "TC1764",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "30-87952",
+      "code_norm": "3087952",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "818 0491 10",
+      "code_norm": "818049110",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS5979",
+      "code_norm": "SS5979",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "28591",
+      "code_norm": "28591",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "LS10020",
+      "code_norm": "LS10020",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FLENNOR",
+      "code": "FL0028-H",
+      "code_norm": "FL0028H",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S050435",
+      "code_norm": "S050435",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4962022",
+      "code_norm": "J4962022",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "IAP QUALITY PARTS",
+      "code": "509-17051",
+      "code_norm": "50917051",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "SI-225",
+      "code_norm": "SI225",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "106225",
+      "code_norm": "106225",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9030541",
+      "code_norm": "9030541",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SLS-9037",
+      "code_norm": "SLS9037",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KSLF1074",
+      "code_norm": "KSLF1074",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "38303 01",
+      "code_norm": "3830301",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "51569",
+      "code_norm": "51569",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-4097",
+      "code_norm": "724097",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S0842",
+      "code_norm": "MS0842",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METZGER",
+      "code": "53054318",
+      "code_norm": "53054318",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "30-16 060 0031",
+      "code_norm": "30160600031",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K80900",
+      "code_norm": "K80900",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "J4962022",
+      "code_norm": "J4962022",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZLP-TY-044",
+      "code_norm": "ZLPTY044",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OCAP",
+      "code": "0502623",
+      "code_norm": "0502623",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G7-1139",
+      "code_norm": "G71139",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "72045",
+      "code_norm": "72045",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "Oyodo",
+      "code": "60Z2032-OYO",
+      "code_norm": "60Z2032OYO",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RED-LINE",
+      "code": "40TO075",
+      "code_norm": "40TO075",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "LS-T-730",
+      "code_norm": "LST730",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "97-92515",
+      "code_norm": "9792515",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SAKURA",
+      "code": "430-20-3946",
+      "code_norm": "430203946",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45361",
+      "code_norm": "45361",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDS 841012",
+      "code_norm": "VKDS841012",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SRLine",
+      "code": "S6081135",
+      "code_norm": "S6081135",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 92 8591",
+      "code_norm": "81928591",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JTS181",
+      "code_norm": "JTS181",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VEMA",
+      "code": "27227",
+      "code_norm": "27227",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J62044YMT",
+      "code_norm": "J62044YMT",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "KZN185",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "RZN18#",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "VZN18#",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "KDN185",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "KZN185",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "RZN18#",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "VZN18#",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "KDJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "KZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "LJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "RZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "VZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "KDJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "KZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "RZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "VZJ9#",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "GRN2##",
+      "year_from": 2004,
+      "month_from": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "GRN3##",
+      "year_from": 2004,
+      "month_from": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "TRN2##",
+      "year_from": 2004,
+      "month_from": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA",
+      "chassis": "GSK30",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 10,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA",
+      "chassis": "UCK3#",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 10,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA",
+      "chassis": "UCK4#",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 10,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA",
+      "chassis": "VCK30",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 10,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA",
+      "chassis": "VCK40",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 10,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "body": "SUV",
+      "modification": "3.0 TD (KZN185)",
+      "engine_code": "1KZ-T",
+      "engine_cc": 2982,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "body": "SUV",
+      "modification": "2.7 (RZN180)",
+      "engine_code": "3RZ-FE",
+      "engine_cc": 2694,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 7,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "body": "SUV",
+      "modification": "2.7 EFI 4WD (RZN185_, RZN185W)",
+      "engine_code": "3RZ-FE",
+      "engine_cc": 2694,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "body": "SUV",
+      "modification": "3.4 (VZN180)",
+      "engine_code": "5VZ-FE",
+      "engine_cc": 3378,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "body": "SUV",
+      "modification": "3.4 4WD (VZN185)",
+      "engine_code": "5VZ-FE",
+      "engine_cc": 3378,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER III",
+      "chassis": "_N18_",
+      "modification": "3.0 TDi (KZN185, KZN185W)",
+      "engine_code": "1KZ-TE",
+      "engine_cc": 2982,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 7,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle",
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "_J9_",
+      "modification": "2.7 (RZJ95, RZJ90)",
+      "engine_code": "3RZ-FE",
+      "engine_cc": 2694,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "year_from": 1995,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 8,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle",
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "_J9_",
+      "body": "SUV",
+      "modification": "3.4 i 24V (VZJ90_, VZJ95_, VZJ90R, VZJ95R, VZJ90W, ...)",
+      "engine_code": "5VZ-FE",
+      "engine_cc": 3378,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "petrol",
+      "year_from": 1996,
+      "month_from": 3,
+      "year_to": 2002,
+      "month_to": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "_J9_",
+      "body": "SUV",
+      "modification": "3.0 TD (KZJ90_, KZJ95_, KZJ90R, KZJ95R, KZJ90W, KZJ95W)",
+      "engine_code": "1KZ-TE",
+      "engine_cc": 2982,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "_J9_",
+      "body": "SUV",
+      "modification": "3.0 D-4D 4WD (KDJ90_, KDJ95_, KDJ90W, KDJ95W)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 90",
+      "chassis": "_J9_",
+      "modification": "3.0 TD (KZJ90, KZJ95)",
+      "engine_code": "1KZ-TE",
+      "engine_cc": 2982,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "year_from": 1995,
+      "month_from": 4,
+      "year_to": 2000,
+      "month_to": 7,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle",
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA Pickup",
+      "chassis": "_N2_",
+      "modification": "2.7 (TRN225_)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 12,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle",
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA Pickup",
+      "chassis": "_N2_",
+      "body": "pickup",
+      "modification": "4.0 (GRN225_, GRN265_, GRN270_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 174,
+      "power_hp": 237,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K3_, _K4_",
+      "body": "pickup",
+      "modification": "3.4 4WD (VCK30_, VCK40_, VCK30L, VCK40L)",
+      "engine_code": "5VZ-FE",
+      "engine_cc": 3378,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "year_from": 1999,
+      "month_from": 4,
+      "year_to": 2004,
+      "month_to": 7,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K3_, _K4_",
+      "body": "pickup",
+      "modification": "3.4 (VCK30_, VCK40_, VCK30L, VCK40L)",
+      "engine_code": "5VZ-FE",
+      "engine_cc": 3378,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "year_from": 1999,
+      "month_from": 4,
+      "year_to": 2004,
+      "month_to": 7,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K3_, _K4_",
+      "body": "pickup",
+      "modification": "4.7 4WD (UCK40_, UCK41_)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K3_, _K4_",
+      "body": "pickup",
+      "modification": "4.7 (UCK30_, UCK40_)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K3_, _K4_",
+      "body": "pickup",
+      "modification": "4.7 (UCK30_, UCK40_)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle",
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0123008/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/16dafd0f8fac603025459a16ae81699ae17a2f7d.jpg",
+      "source_id": "s3",
+      "sha256": "4ebbbdb4a3dff9061a26eaf86ddc8d00fbb379c885efc91e752a959162e8b9cf",
+      "bytes": 7808
+    },
+    {
+      "file": "photos/FEBEST/0123008/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/497af8825152a4c4dfad7d5fc6c40a01ed468157.jpg",
+      "source_id": "s3",
+      "sha256": "8f1670c4776beb1a4f7dcb46ea613ebea0febd1f8a88e41bb13e0cb2b856c7dd",
+      "bytes": 16283
+    },
+    {
+      "file": "photos/FEBEST/0123008/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/3a398fbc9327b711e7661e368390b308a5698c16.jpg",
+      "source_id": "s3",
+      "sha256": "d91d5e855218ffaf838eb6c7f0d64fb2677b1fc1bcf8fec8d03319db81c85b39",
+      "bytes": 19763
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA and all 4 model rows expanded, analogs list), trodo.com (s4 product page with all 4 vehicle groups and every model row expanded, OE Numbers; s5-s6 search by OE 4882035030, 41 of 41 results on two pages), amayama.com (s7, s8). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0123-008 \"FRONT STABILIZER LINK / SWAY BAR LINK\" / \"ТЯГА СТАБИЛИЗАТОРА ПЕРЕДНЯЯ\" with OE 48820-35030 (no # or * mark). Dealer description \"Стойка стабилизатора\" matches. EAN 4056111019413 on both gutap.am (s3) and trodo.com (s4). The febest.de code search URL (/catalog?code=0123-008) first returned \"Total 0\" because the search form kept another session's value; typing the code into the form found the article.",
+    "Side: not side-specific. gutap.am \"передний мост\", trodo.com \"Front Axle\", febest.de \"FRONT\". amayama.com (s7) lists catalog names \"LINK ASSY, FRONT STABILIZER\", \"... LH\" and \"... RH\" for 48820-35030, and (s8) \"LH\" and \"RH\" for 48820-AD010: one number for both sides. Front axle only; no rear-link numbers stored.",
+    "OE numbers: gutap.am (s3) and trodo.com (s4) list TOYOTA 48820-35030 and 48820-AD010. amayama.com: 48820-35030 \"LINK ASSY, FRONT STABILIZER\", Genuine Toyota, weight 0.26 kg, marked discontinued with original replacement 48820-AD010 (s7); 48820-AD010 same name, may fit 4Runner, Hilux Surf, Land Cruiser Prado, Tacoma, Tundra (s8). Both amayama pages list FEBEST 0123008 and CTR CLT40 as aftermarket alternatives.",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list (20 items); s4 = trodo.com \"OE Numbers\" block (555 SL 3560, CTR CL0571 and CLT 40, DELPHI TC1764, MOOG K80900, NIPPARTS J4962022); s5-s6 = trodo.com search by OE 4882035030 (41 products incl. FEBEST 0123-008 itself, not stored). MAGNETI MARELLI 301191625620 from that search is a \"Repair Kit, stabiliser bush\", not a link, so it is not stored. trodo.com shows 555 \"SL 3560\" (s4) and \"SL-3560-M\" (s5) as different codes; kept as two rows. gutap.am calls VEMA 27227 \"Подруливающий рычаг\" (steering arm) although it is in the stabilizer-link analog list; kept, unverified - check before selling. Analogs shown by one site only stay unverified.",
+    "Doubt: trodo.com shows lengths 177-193 mm for most analogs, but DYS 30-87952 has \"Length [mm]: 128\"; check dimensions before selling it as a replacement. Several analogs are marked by TecDoc \"Front Axle Left\" or \"Front Axle Right\" only (e.g. DELPHI TC1764, KAVO PARTS SLS-9037 \"Front Axle, Front Axle Left\"). Each analog may cover a different set of cars; check fitment before swapping.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market, expanded to one row per chassis (\"#\" is a wildcard digit as written by s1): 4RUNNER KZN185,RZN18#,VZN18# 1995.11-2002.11 [GR] (the [EU] and [US] rows RZN18#,VZN18# end 2002.08); HILUX SURF KDN185,KZN185,RZN18#,VZN18# 1995.11-2002.11 [JP]; LAND CRUISER 90 KDJ9#,KZJ9#,VZJ9# 1996.04-2002.09 [EU] and KZJ9#,LJ9#,RZJ9#,VZJ9# 1996.04-2008.12 [GR] (stored KDJ9# with the [EU] end, the others with the [GR] end); LAND CRUISER PRADO KDJ9#,KZJ9#,RZJ9#,VZJ9# 1996.04-2002.11 [JP]; TACOMA \"GRN2##,3##,TRN2##\" 2004.09- [US] (open end; \"3##\" expanded to GRN3##); TUNDRA \"GSK30,UCK3#,4#,VCK30,40\" 1999.02-2006.10 [US] (expanded to UCK4# and VCK40).",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive, body and years only; kW and months come from trodo.com. Body \"вездеход закрытый\" and \"SUV\" from gutap.am stored as SUV, \"Пикап\" as pickup. The LAND CRUISER 90 3.4 modification name is cut (\"VZJ90W,...\") on both sites. Rows on trodo.com only (unverified): 4 RUNNER III 3.0 TDi (KZN185, KZN185W) 140 PS; LAND CRUISER 90 2.7 (RZJ95, RZJ90) and 3.0 TD (KZJ90, KZJ95) 140 PS 04/1995-07/2000; TACOMA 2.7 (TRN225_) 2TR-FE.",
+    "Year differences: febest.de LAND CRUISER 90 [GR] runs to 2008.12, TecDoc rows (s3, s4) end 2002. febest.de TUNDRA starts 1999.02 and ends 2006.10; trodo.com Tundra rows run 02/1999-11/2006 or 04/1999-07/2004 or 09/1999-12/2004. TACOMA: trodo.com ends 12/2015, febest.de gives no end. HILUX SURF and LAND CRUISER PRADO (Japan market) come from febest.de only.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0123-008\"), served from picture.new.by: 1 = first frame of the 50-frame 360° photo set (link with nuts, washers, bushings and FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0123-008 with bushing TSB-732 on the stabilizer bar. The trodo.com photo, febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0123-008 (Chrome; \"Total 0\" - form kept another session's code)",
+      "at": "2026-11-18T08:09:54Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0123008 (Chrome; \"Total 0\")",
+      "at": "2026-11-18T08:09:54Z",
+      "useful": false
+    },
+    {
+      "what": "https://gutap.am/detail/0123008/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA and all 4 model rows expanded, analogs list)",
+      "at": "2026-11-18T08:10:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200123-008 (Chrome; 1 result)",
+      "at": "2026-11-18T08:10:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-008 (Chrome; all 4 vehicle groups and every model row expanded, OE Numbers)",
+      "at": "2026-11-18T08:10:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4882035030 pages 1 and 2 (Chrome; 41 results)",
+      "at": "2026-11-18T08:11:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?oem=48820-35030 (Chrome; \"Total 0\")",
+      "at": "2026-11-18T08:12:02Z",
+      "useful": false
+    },
+    {
+      "what": "febest.de catalog form, Code \"0123-008\" typed after Clear (Chrome; 1 result, link to front_stabilizer_link_sway_bar_link-0123_008)",
+      "at": "2026-11-18T08:12:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_link_sway_bar_link-0123_008 and /ru/ (Chrome)",
+      "at": "2026-11-18T08:12:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4882035030 (Chrome, read_page)",
+      "at": "2026-11-18T08:12:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/48820ad010 (Chrome, find)",
+      "at": "2026-11-18T08:13:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0123008/febest/ (curl, only to read the gallery image URLs; 52 images with alt \"FEBEST 0123-008\", 50 are 360° frames)",
+      "at": "2026-11-18T08:13:31Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T08:13:31Z",
+      "useful": true
+    }
+  ]
+}

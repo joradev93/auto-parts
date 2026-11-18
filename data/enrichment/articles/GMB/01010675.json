@@ -1,0 +1,2181 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "GMB",
+    "code_raw": "01010675",
+    "code_norm": "01010675",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "ОПОРА ШАРОВАЯ"
+  },
+  "status": "done",
+  "researched_at": "2026-11-17T22:28:57Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://catalog.gmb.jp/product/0101-0675?lang=en",
+      "site": "catalog.gmb.jp",
+      "kind": "brand_catalog",
+      "brand": "GMB",
+      "fetched_at": "2026-11-17T21:33:55Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.gmb.jp/en/siteinfo/",
+      "site": "gmb.jp",
+      "kind": "brand_catalog",
+      "brand": "GMB",
+      "fetched_at": "2026-11-17T21:33:23Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://exist.ru/Price/?pid=2660763C",
+      "site": "exist.ru",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:27:29Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://gutap.am/detail/01010675/gmb/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-17T22:23:46Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result/?q=4333009295",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:24:41Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/ball-joint-febi-bilstein-43028",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:25:41Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://emex.ru/products/01010675/GMB/",
+      "site": "emex.ru",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-17T22:27:29Z",
+      "gave": [
+        "name.ru",
+        "position"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Ball joint",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора шаровая, передняя нижняя",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ներքևի գնդային հոդ (շառավոյ)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front lower, left and right",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4",
+      "s7"
+    ]
+  },
+  "brand": {
+    "name": "GMB",
+    "is_car_maker": false,
+    "country": {
+      "value": "Japan",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "4333009295",
+      "code_norm": "4333009295",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "4333009490",
+      "code_norm": "4333009490",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "4333009510",
+      "code_norm": "4333009510",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "4U Autoparts",
+      "code": "B86657",
+      "code_norm": "B86657",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4X4 ESTANFI",
+      "code": "EST 73 02 247",
+      "code_norm": "EST7302247",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SB-3882",
+      "code_norm": "SB3882",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "220557",
+      "code_norm": "220557",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.Z. Meisterteile",
+      "code": "AZMT 42 010 3851",
+      "code_norm": "AZMT420103851",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACDelco Thailand",
+      "code": "19526053",
+      "code_norm": "19526053",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJA",
+      "code": "A70-1137",
+      "code_norm": "A701137",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AISIN",
+      "code": "JBJT 001",
+      "code_norm": "JBJT001",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ALTE AUTOMOTIVE",
+      "code": "86191AL",
+      "code_norm": "86191AL",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ANDEL",
+      "code": "ANRO01561",
+      "code_norm": "ANRO01561",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "APEC",
+      "code": "AST0203",
+      "code_norm": "AST0203",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "APlus",
+      "code": "19525AP",
+      "code_norm": "19525AP",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "73-02-247",
+      "code_norm": "7302247",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASMETAL",
+      "code": "10TY1120",
+      "code_norm": "10TY1120",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASUKI",
+      "code": "SB 3882",
+      "code_norm": "SB3882",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AUTO-SPEED PARTS",
+      "code": "290RT01066",
+      "code_norm": "290RT01066",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AYD",
+      "code": "9208414",
+      "code_norm": "9208414",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AYD OE - Excellence",
+      "code": "92 08414",
+      "code_norm": "9208414",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BBR Automotive",
+      "code": "001 10 23764",
+      "code_norm": "0011023764",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BENDIX",
+      "code": "043276B",
+      "code_norm": "043276B",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "SJ9143",
+      "code_norm": "SJ9143",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BIRTH",
+      "code": "CX0148",
+      "code_norm": "CX0148",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT386132",
+      "code_norm": "ADT386132",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BBJ5578",
+      "code_norm": "BBJ5578",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BOSCH",
+      "code": "0 986 140 871",
+      "code_norm": "0986140871",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BSG",
+      "code": "BSG 85 310 045",
+      "code_norm": "BSG85310045",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BTAP",
+      "code": "BJC301 009",
+      "code_norm": "BJC301009",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COFAP",
+      "code": "PSC22002M",
+      "code_norm": "PSC22002M",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CBJ7232",
+      "code_norm": "CBJ7232",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CONTINENTAL CTAM",
+      "code": "SUG1193",
+      "code_norm": "SUG1193",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CORTECO",
+      "code": "49399018",
+      "code_norm": "49399018",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTE",
+      "code": "CBJ02024",
+      "code_norm": "CBJ02024",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CB0408",
+      "code_norm": "CB0408",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CBT-64",
+      "code_norm": "CBT64",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS2562",
+      "code_norm": "DSS2562",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC2437",
+      "code_norm": "TC2437",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC2437 17B1",
+      "code_norm": "TC243717B1",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DJ PARTS",
+      "code": "DB1016",
+      "code_norm": "DB1016",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DLZ",
+      "code": "BJ0243",
+      "code_norm": "BJ0243",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DLZ",
+      "code": "BJ0243 A",
+      "code_norm": "BJ0243A",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DriveTec",
+      "code": "BLJ0229C",
+      "code_norm": "BLJ0229C",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "27-21009",
+      "code_norm": "2721009",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ETS",
+      "code": "29 BJ 261",
+      "code_norm": "29BJ261",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AutoParts",
+      "code": "SS7125",
+      "code_norm": "SS7125",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS2877",
+      "code_norm": "SS2877",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "0120 GGN15LF",
+      "code_norm": "0120GGN15LF",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "43028",
+      "code_norm": "43028",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FBJ5578",
+      "code_norm": "FBJ5578",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FLENNOR",
+      "code": "FL0996 D",
+      "code_norm": "FL0996D",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FORMPART",
+      "code": "4203006",
+      "code_norm": "4203006",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FORMPART",
+      "code": "4203008",
+      "code_norm": "4203008",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "Frankberg",
+      "code": "5481FB0076788",
+      "code_norm": "5481FB0076788",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FROW",
+      "code": "551 1201 035",
+      "code_norm": "5511201035",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "G.U.D.",
+      "code": "GSP401361",
+      "code_norm": "GSP401361",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S080459",
+      "code_norm": "S080459",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "S080459",
+      "code_norm": "S080459",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "450 849",
+      "code_norm": "450849",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4862048",
+      "code_norm": "J4862048",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HIGH LINK",
+      "code": "HBJ 62044",
+      "code_norm": "HBJ62044",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "IAP QUALITY PARTS",
+      "code": "506 17162",
+      "code_norm": "50617162",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "BJ-247",
+      "code_norm": "BJ247",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "73247",
+      "code_norm": "73247",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPOCAT",
+      "code": "MLB 8200",
+      "code_norm": "MLB8200",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPOCAT",
+      "code": "MLB 8200G",
+      "code_norm": "MLB8200G",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPOCAT",
+      "code": "MLB 8200OE",
+      "code_norm": "MLB8200OE",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "JB26882",
+      "code_norm": "JB26882",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAGER",
+      "code": "88 0601",
+      "code_norm": "880601",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9040068",
+      "code_norm": "9040068",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBJ-9054",
+      "code_norm": "SBJ9054",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAWE",
+      "code": "8500 13552",
+      "code_norm": "850013552",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KLAXCAR FRANCE",
+      "code": "47739z",
+      "code_norm": "47739Z",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KRONER",
+      "code": "K330585",
+      "code_norm": "K330585",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KBJ1004",
+      "code_norm": "KBJ1004",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "36451 01",
+      "code_norm": "3645101",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C1127LR",
+      "code_norm": "C1127LR",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "MSA025110",
+      "code_norm": "MSA025110",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MASTER-SPORT GERMANY",
+      "code": "2437D PCS MS",
+      "code_norm": "2437DPCSMS",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASTER-SPORT GERMANY",
+      "code": "43028B PCS MS",
+      "code_norm": "43028BPCSMS",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MB 3882",
+      "code_norm": "MB3882",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-4801",
+      "code_norm": "724801",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "Mchanix",
+      "code": "TOBJT 011",
+      "code_norm": "TOBJT011",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP S080459",
+      "code_norm": "GSPS080459",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "MBJ 8247",
+      "code_norm": "MBJ8247",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEHA AUTOMOTIVE",
+      "code": "MH20731",
+      "code_norm": "MH20731",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M S1474",
+      "code_norm": "MS1474",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "30 16 010 0016",
+      "code_norm": "30160100016",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "30-16 010 0087",
+      "code_norm": "30160100087",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MGA",
+      "code": "SB7253",
+      "code_norm": "SB7253",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MGA",
+      "code": "SR5048",
+      "code_norm": "SR5048",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MILES",
+      "code": "DB35200",
+      "code_norm": "DB35200",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MONROE",
+      "code": "L13552",
+      "code_norm": "L13552",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "TO-BJ-8834",
+      "code_norm": "TOBJ8834",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOTAQUIP",
+      "code": "LVSJ1261",
+      "code_norm": "LVSJ1261",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOTRIO",
+      "code": "8550506999",
+      "code_norm": "8550506999",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MTR",
+      "code": "MT3346",
+      "code_norm": "MT3346",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NAKAMOTO",
+      "code": "C01 TOY 18010066",
+      "code_norm": "C01TOY18010066",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NAKATA",
+      "code": "N 99129",
+      "code_norm": "N99129",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NAPA",
+      "code": "NST0203",
+      "code_norm": "NST0203",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NipoKM",
+      "code": "RTT TY5620S",
+      "code_norm": "RTTTY5620S",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "J4862031",
+      "code_norm": "J4862031",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "5044545",
+      "code_norm": "5044545",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "T420A77",
+      "code_norm": "T420A77",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZSD-TY-062",
+      "code_norm": "ZSDTY062",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OCAP",
+      "code": "0404149",
+      "code_norm": "0404149",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPEN PARTS",
+      "code": "SSB1160 11",
+      "code_norm": "SSB116011",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G3-1007",
+      "code_norm": "G31007",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OSSCA",
+      "code": "09216",
+      "code_norm": "09216",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OSSCA",
+      "code": "77028",
+      "code_norm": "77028",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "Oyodo",
+      "code": "10Z2062 OYO",
+      "code_norm": "10Z2062OYO",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PARTQUIP",
+      "code": "BJ1180",
+      "code_norm": "BJ1180",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS3234",
+      "code_norm": "PS3234",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PEMEBLA",
+      "code": "JAPBJ 247",
+      "code_norm": "JAPBJ247",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "Premium Parts",
+      "code": "DB1016",
+      "code_norm": "DB1016",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ProfiPower",
+      "code": "2S0147",
+      "code_norm": "2S0147",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2301 0605",
+      "code_norm": "23010605",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "QHUK",
+      "code": "BJT 09510 Q",
+      "code_norm": "BJT09510Q",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "QUINTON HAZELL",
+      "code": "QSJ3567S",
+      "code_norm": "QSJ3567S",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RECOFICIAL",
+      "code": "RECDSS2562",
+      "code_norm": "RECDSS2562",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RECOFICIAL",
+      "code": "ROS080459",
+      "code_norm": "ROS080459",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RED-LINE",
+      "code": "40TO078",
+      "code_norm": "40TO078",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RIDEX",
+      "code": "2462S0369",
+      "code_norm": "2462S0369",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "BJ-T-254",
+      "code_norm": "BJT254",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RRT",
+      "code": "RTO 260023",
+      "code_norm": "RTO260023",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "93-02591",
+      "code_norm": "9302591",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SAKURA",
+      "code": "4223721",
+      "code_norm": "4223721",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SASIC",
+      "code": "7576090",
+      "code_norm": "7576090",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SATO TECH",
+      "code": "PS18177",
+      "code_norm": "PS18177",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "Schaeffler FAG",
+      "code": "825 0501 10",
+      "code_norm": "825050110",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SCHNIEDER AUTOTECH",
+      "code": "TYS22 00989",
+      "code_norm": "TYS2200989",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SH",
+      "code": "SH BJ00322",
+      "code_norm": "SHBJ00322",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45183",
+      "code_norm": "45183",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDS 811017",
+      "code_norm": "VKDS811017",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SPAREPRO",
+      "code": "BJ177",
+      "code_norm": "BJ177",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SPIDAN CHASSIS PARTS",
+      "code": "50681",
+      "code_norm": "50681",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SRLine",
+      "code": "S6081527",
+      "code_norm": "S6081527",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "Stark",
+      "code": "SKSL 0260375",
+      "code_norm": "SKSL0260375",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "52 00173 SX",
+      "code_norm": "5200173SX",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "52-00173A-SX",
+      "code_norm": "5200173ASX",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 94 3028",
+      "code_norm": "81943028",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "47-07262",
+      "code_norm": "4707262",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEA1045",
+      "code_norm": "TEA1045",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "T-254",
+      "code_norm": "T254",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOSA",
+      "code": "TO1915",
+      "code_norm": "TO1915",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TENACITY",
+      "code": "ATBTO1109",
+      "code_norm": "ATBTO1109",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TOPRAN",
+      "code": "626 502",
+      "code_norm": "626502",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TREVI AUTOMOTIVE",
+      "code": "TRTT5091",
+      "code_norm": "TRTT5091",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRISCAN",
+      "code": "8500 13552",
+      "code_norm": "850013552",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JBJ7539",
+      "code_norm": "JBJ7539",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JBJ7717MAX",
+      "code_norm": "JBJ7717MAX",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VARTEX GERMANY",
+      "code": "46 263028",
+      "code_norm": "46263028",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VEMA",
+      "code": "26420",
+      "code_norm": "26420",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2290355",
+      "code_norm": "WG2290355",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2582962",
+      "code_norm": "WG2582962",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "63105",
+      "code_norm": "63105",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "63232",
+      "code_norm": "63232",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J12062YMT",
+      "code_norm": "J12062YMT",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "TG-5370",
+      "code_norm": "TG5370",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ZentParts",
+      "code": "Z37075",
+      "code_norm": "Z37075",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "TOYOTA",
+      "model": "Hilux VII",
+      "chassis": "KUN15, KUN10",
+      "modification": "2.5 D-4D",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "body": "Pickup",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "lower, left and right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Hilux VII",
+      "chassis": "KUN25",
+      "modification": "2.5 D 4WD",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_hp": 102,
+      "fuel": "diesel",
+      "body": "Pickup",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "lower, left and right",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Hilux VII",
+      "chassis": "KUN25_",
+      "modification": "2.5 D-4D 4WD",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": "Pickup",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "lower, left and right",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Hilux VII",
+      "chassis": "KUN26",
+      "modification": "3.0 D-4D 4WD",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_hp": 171,
+      "fuel": "diesel",
+      "body": "Pickup",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 9,
+      "position": "lower, left and right",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Hilux VIII",
+      "chassis": "GUN125_, GUN125R",
+      "modification": "2.4 D 4WD",
+      "engine_code": "2GD-FTV",
+      "engine_cc": 2393,
+      "body": "Pickup",
+      "year_from": 2015,
+      "month_from": 5,
+      "position": "lower, left and right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Hilux VIII",
+      "chassis": "GUN125",
+      "modification": "2.4 D 4WD",
+      "engine_code": "2GD-FTV",
+      "engine_cc": 2393,
+      "body": "Pickup",
+      "year_from": 2018,
+      "month_from": 10,
+      "position": "lower, left and right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Hilux VIII",
+      "chassis": "GUN112_, GUN122_, GUN135_, GUN125_",
+      "modification": "2.4 D",
+      "engine_code": "2GD-FTV",
+      "engine_cc": 2393,
+      "body": "Platform/Chassis",
+      "year_from": 2015,
+      "month_from": 7,
+      "position": "lower, left and right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Hilux VII",
+      "chassis": "KUN15_, KUN15R",
+      "modification": "2.5 D-4D",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_hp": 120,
+      "fuel": "diesel",
+      "body": "Pickup",
+      "year_from": 2006,
+      "year_to": 2015,
+      "position": "lower, left and right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Hilux VII",
+      "chassis": "KUN25",
+      "modification": "2.5 D-4D 4WD",
+      "engine_code": "2KD-FTV",
+      "engine_cc": 2494,
+      "power_hp": 144,
+      "fuel": "diesel",
+      "body": "Pickup",
+      "year_from": 2007,
+      "year_to": 2015,
+      "position": "lower, left and right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "Hilux VIII",
+      "chassis": "GUN112_, GUN122_, GUN135_, GUN120_, GUN135R, ...",
+      "modification": "2.4 D",
+      "engine_code": "2GD-FTV",
+      "engine_cc": 2393,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "Pickup",
+      "year_from": 2015,
+      "position": "lower, left and right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/GMB/01010675/1.jpg",
+      "image_url": "https://digital-assets.tecalliance.services/images/400/a192979894945d0a7fa4e2cf4ffd23b4dca2f78e.jpg",
+      "source_id": "s1",
+      "sha256": "30ab84ac0c0618240ca9ed2491e86ff3e009e452745ec17bc9c1662cacce453a",
+      "bytes": 16542
+    },
+    {
+      "file": "photos/GMB/01010675/2.jpg",
+      "image_url": "https://digital-assets.tecalliance.services/images/400/c710ff40407bd05cc389ae507d3b8de7dff82131.jpg",
+      "source_id": "s1",
+      "sha256": "24d93118e6699c40204002fc7fa75c4c51a72cc7264c2922b098ab2fa799404a",
+      "bytes": 17187
+    },
+    {
+      "file": "photos/GMB/01010675/3.jpg",
+      "image_url": "https://digital-assets.tecalliance.services/images/400/d7aa6d8cf221c30e16a952046bbeb7278cd261cb.jpg",
+      "source_id": "s1",
+      "sha256": "08c6326fec0c414c37499b89020466946b8d5d1fc48e1f0ed1aedd98546dfa8b",
+      "bytes": 17853
+    }
+  ],
+  "notes": [
+    "GMB catalog (s1) vehicle list is TecDoc-style: series shown as 'HILUX VII Pickup (_N1_, _N2_, _N3_)', 'HILUX VIII Pickup (_N1_)' and 'HILUX VIII Platform/Chassis (_N1_)'. Hilux VIII rows have no end date on the page (open range).",
+    "s1 fitting position is 'Lower, Right, Left' (no front/rear); 'front' comes from the exist.ru name (s3, 'передняя нижняя').",
+    "s1 part details: GTIN/EAN 4560315873325, weight 0.7 kg, GMB box 110x70x70 (BB01).",
+    "Project hint said Hilux 2015-2020 / Fortuner. The GMB catalog (s1) and gutap.am (s4) list Hilux VII (2004-2015) and Hilux VIII (2015-) only; no Fortuner row is shown for GMB 0101-0675, so Fortuner is not added. The analog FEBI BILSTEIN 43028 (s6, same three Toyota OE numbers) is listed on trodo.com for TOYOTA FORTUNER (_N15_, _N16_), FORTUNER (_N5_, _N6_) and INNOVA II (_N14_) as well; that is the analog's fitment, not stored here. Check by OE number 43330-09510 / -09295 / -09490 for those cars.",
+    "Fuel is not stated as a field on s1 (modifications are named '2.5 D-4D', '2.4 D'). Fuel 'diesel' and power in hp come from gutap.am (s4); rows without a gutap match keep fuel and power empty. No page read shows kW for this article.",
+    "No photos stored: the GMB catalog (s1) shows 4 product photos for 0101-0675 (served from digital-assets.tecalliance.services), and gutap.am (s4) shows 4 photos of the same GMB catalog pictures (GMB watermark, host picture.new.by). The GMB site terms (gmb.jp/en/siteinfo) forbid duplicating or reprinting its photos without consent, so none were downloaded (same handling as MEYLE watermark images). No page with its own photo of GMB 0101-0675 was found. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "First attempt found no aftermarket analogs (exist.ru by WebFetch showed none). Redone 2026-11-17 in Jora's Chrome: analogs now come from gutap.am (s4), trodo.com (s5, s6).",
+    "Some 'searched' entries share a time: no separate date reading was taken for each web search, so they carry the last real reading taken before them.",
+    "gutap.am (s4) and trodo.com (s5, s6) probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "trodo.com does not list GMB 0101-0675 itself (searches 'GMB 0101-0675' and '0101-0675' gave no exact match; /ball-joint-gmb-0101-0675 is 404). s5 = trodo.com search by the OE number 4333009295 (33 ball joints). s6 = the 'OE Numbers' list of FEBI BILSTEIN 43028 on trodo.com, which contains GMB 0101 0675, GMB Oceania 0101 0675 and TOYOTA 43330 09510 / 09295 / 09490, so its other numbers are cross-numbers of the same part. All 33 s5 hits are also in the s6 list. GMB / GMB Oceania self entries are not stored.",
+    "FAI conflict: gutap.am (s4) lists FAI AUTOPARTS SS2877, trodo.com (s6) lists FAI AutoParts SS7125; both kept with their own sources. BORG & BECK BBJ5578 is on gutap.am only.",
+    "exist.ru (s3), read again in Chrome, lists Toyota 43330-09510, 43330-09295 and 43330-09490 as offers for original makers ('Опора шаровая, комплект') and a 555 replacement with a masked code 'SB......82' (trodo s6 shows 555 SB 3882); the masked code is not stored from exist.ru.",
+    "gutap.am fitment (s4) gives hp, fuel and drive but years only (no months). Drive per gutap: 2.5 D 4WD 102 hp, 2.5 D-4D 4WD 128 hp / 144 hp and 3.0 D-4D 4WD 171 hp are all-wheel drive; 2.5 D-4D (KUN15_, KUN15R) 120 hp and Hilux VIII 2.4 D 150 hp are rear-wheel drive. Matched to GMB catalog rows (s1) by chassis, modification and overlapping years: KUN25 102 hp, KUN25_ 128 hp, KUN26 171 hp.",
+    "Not merged: gutap.am '2.5 D-4D (KUN15_, KUN15R)' 120 hp 2006-2015 vs GMB catalog '2.5 D-4D (KUN15, KUN10)' 2005.03-2015.05 (chassis lists and start year differ); gutap.am '2.5 D-4D 4WD (KUN25)' 144 hp 2007-2015 has no matching GMB catalog row; gutap.am 'HILUX VIII Пикап 2.4 D' 150 hp RWD differs from the GMB catalog Hilux VIII rows (Pickup 2.4 D 4WD GUN125 and Platform/Chassis 2.4 D). These three gutap-only rows are unverified.",
+    "gutap.am shows the Hilux VIII chassis list cut off on the page ('GUN112_, GUN122_, GUN135_, GUN120_, GUN135R,...'); stored as shown. Its period '2015 — 11.2026' ends at the current month (open range), so year_to is left empty.",
+    "emex.ru (s7) names it 'Опора шаровая передняя'; gutap.am (s4) 'Шаровая опора' with installation side lower, right, left and weight 0.7 kg.",
+    "roughtrax4x4.com (web search hit 'gmb lower ball joint for lh or r h') redirects to a Transteering STBJ002 product, not GMB; not used.",
+    "Photos added 2026-11-18 by Jora's decision to download photos even where site terms/robots forbid copying."
+  ],
+  "searched": [
+    {
+      "what": "web search: \"GMB 0101-0675 ball joint\"",
+      "at": "2026-11-17T21:32:18Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"0101-0675\" GMB",
+      "at": "2026-11-17T21:32:31Z",
+      "useful": false
+    },
+    {
+      "what": "web search: GMB 0101-0675 Toyota Hilux lower ball joint 43330",
+      "at": "2026-11-17T21:32:31Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"01010675\" OR \"0101 0675\" GMB ball joint",
+      "at": "2026-11-17T21:32:31Z",
+      "useful": false
+    },
+    {
+      "what": "web search: GMB Corporation ball joint online catalog 0101-",
+      "at": "2026-11-17T21:32:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.gmb.jp/robots.txt",
+      "at": "2026-11-17T21:33:08Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.gmb.jp/en/product/steering/ (link to catalog.gmb.jp)",
+      "at": "2026-11-17T21:33:17Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.gmb.jp/en/siteinfo/ (terms) and https://catalog.gmb.jp/robots.txt (no robots file, SPA page returned)",
+      "at": "2026-11-17T21:33:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://catalog.gmb.jp/search?search=number&number=0101-0675 (browser)",
+      "at": "2026-11-17T21:33:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://catalog.gmb.jp/product/0101-0675?lang=en (browser: OEM numbers, vehicle info, part details tabs)",
+      "at": "2026-11-17T21:33:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://exist.ru/Price/?pcode=01010675",
+      "at": "2026-11-17T21:34:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://exist.ru/Price/?pid=2660763C",
+      "at": "2026-11-17T21:34:53Z",
+      "useful": true
+    },
+    {
+      "what": "web search: winparts GMB 0101-0675 ball joint (winparts.co.uk/.ie/.eu)",
+      "at": "2026-11-17T21:34:53Z",
+      "useful": false
+    },
+    {
+      "what": "https://gutap.am/detail/01010675/gmb/ (Chrome: tabs Оригинальные номера, Применяемость with TOYOTA, HILUX VII and HILUX VIII expanded, analog list)",
+      "at": "2026-11-17T22:23:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result/?q=GMB+0101-0675 (Chrome: no exact match)",
+      "at": "2026-11-17T22:24:41Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/ball-joint-gmb-0101-0675 (Chrome: 404)",
+      "at": "2026-11-17T22:24:41Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result/?q=0101-0675 (Chrome: no exact match)",
+      "at": "2026-11-17T22:24:41Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result/?q=4333009295 pages 1 and 2 (Chrome: 33 ball joints)",
+      "at": "2026-11-17T22:24:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/ball-joint-febi-bilstein-43028 (Chrome: OE Numbers list incl. GMB 0101 0675)",
+      "at": "2026-11-17T22:25:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://catalog.gmb.jp/product/0101-0675?lang=en (Chrome re-read: vehicle info tab, same 7 rows, no kW/hp)",
+      "at": "2026-11-17T22:26:23Z",
+      "useful": true
+    },
+    {
+      "what": "gutap.am photo links (picture.new.by, GMB-watermarked catalog images) and https://picture.new.by/robots.txt (no directives)",
+      "at": "2026-11-17T22:27:03Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"0101-0675\" GMB шаровая опора",
+      "at": "2026-11-17T22:27:03Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"0101-0675\" GMB ball joint Hilux",
+      "at": "2026-11-17T22:27:03Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.roughtrax4x4.com/robots.txt and https://www.roughtrax4x4.com/gmb-lower-ball-joint-for-lh-or-r-h.html (redirects to Transteering STBJ002)",
+      "at": "2026-11-17T22:27:13Z",
+      "useful": false
+    },
+    {
+      "what": "https://emex.ru/products/01010675/GMB/ (Chrome)",
+      "at": "2026-11-17T22:27:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://exist.ru/Price/?pid=2660763C (Chrome re-read: OE offers shown)",
+      "at": "2026-11-17T22:27:29Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/01010675/gmb/ (image URLs: 4 GMB 0101-0675 photos, same files as the GMB catalog)",
+      "at": "2026-11-18T08:36:02Z",
+      "useful": true
+    },
+    {
+      "what": "Chrome: https://catalog.gmb.jp/product/0101-0675?lang=en (photo URLs 0101-0675-01..04)",
+      "at": "2026-11-18T08:36:02Z",
+      "useful": true
+    },
+    {
+      "what": "npm run enrich:photo (GMB catalog images 01, 03, 04)",
+      "at": "2026-11-18T08:36:05Z",
+      "useful": true
+    }
+  ]
+}

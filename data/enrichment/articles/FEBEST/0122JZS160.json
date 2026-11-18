@@ -1,0 +1,657 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0122JZS160",
+    "code_norm": "0122JZS160",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга рулевая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:10:47Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod-0122_jzs160",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:07:43Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/steering_tie_rod-0122_jzs160",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:07:46Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0122JZS160/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:08:21Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/tie-rod-axle-joint-febest-0122-jzs160",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:09:14Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4550339155&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:09:24Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4550339155",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:09:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга рулевая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձող (ռուլևոյ տյագա)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45503-39155",
+      "code_norm": "4550339155",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT387189",
+      "code_norm": "ADT387189",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA2569",
+      "code_norm": "TA2569",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KRE1010",
+      "code_norm": "KRE1010",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "33446",
+      "code_norm": "33446",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MONROE",
+      "code": "L13254",
+      "code_norm": "L13254",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 93 3446",
+      "code_norm": "81933446",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RD-265",
+      "code_norm": "RD265",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "103265",
+      "code_norm": "103265",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SRT 280",
+      "code_norm": "SRT280",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CR0655",
+      "code_norm": "CR0655",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CRT 83",
+      "code_norm": "CRT83",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4842093",
+      "code_norm": "J4842093",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRISCAN",
+      "code": "8500 13254",
+      "code_norm": "850013254",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45019",
+      "code_norm": "45019",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OCAP",
+      "code": "0605500",
+      "code_norm": "0605500",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STR-9050",
+      "code_norm": "STR9050",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "240657",
+      "code_norm": "240657",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAWE",
+      "code": "8500 13254",
+      "code_norm": "850013254",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FTR5528",
+      "code_norm": "FTR5528",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BTR5528",
+      "code_norm": "BTR5528",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "55-00122-SX",
+      "code_norm": "5500122SX",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "SR4414",
+      "code_norm": "SR4414",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "52240",
+      "code_norm": "52240",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS2624",
+      "code_norm": "PS2624",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SPIDAN CHASSIS PARTS",
+      "code": "50815",
+      "code_norm": "50815",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "GS300/400/430",
+      "chassis": "JZS160, UZS16#",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 1,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS300/430",
+      "chassis": "JZS160, UZS161",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 1,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "JZS16#",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 1,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN/CROWN MAJESTA",
+      "chassis": "GS171, JKS175, JZS17#, UZS17#",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "_S16_",
+      "modification": "300 (JZS160_, JZS160R)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 163,
+      "power_hp": 222,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2000,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "_S16_",
+      "modification": "300 (JZS160_, JZS160R)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 161,
+      "power_hp": 219,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "_S16_",
+      "modification": "400 (UZS160_, UZS160R)",
+      "engine_code": "1UZ-FE",
+      "engine_cc": 3969,
+      "power_kw": 216,
+      "power_hp": 294,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1997,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "_S16_",
+      "modification": "430 (UZS161_, UZS161R)",
+      "engine_code": "3UZ-FE",
+      "engine_cc": 4293,
+      "power_kw": 208,
+      "power_hp": 283,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "_S16_",
+      "modification": "3.0 (JZS160)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2004,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "_S16_",
+      "modification": "3.0 (JZS161)",
+      "engine_code": "2JZ-GTE",
+      "engine_cc": 2997,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2004,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0122JZS160/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/2b7873f507c04f75757c8a46bd1c99c6ba8103ef.jpg",
+      "source_id": "s3",
+      "sha256": "4e7edbd282f5a404311956c33ef0891840cbdd63ec8f11c3958c48faee5d557c",
+      "bytes": 14099
+    },
+    {
+      "file": "photos/FEBEST/0122JZS160/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/767a1c59dfb6f4ee25bc094039da8b89c82b1190.jpg",
+      "source_id": "s3",
+      "sha256": "37285b281e377b4654c118ba42da47eb5c91f2cb27d1be01ebe0986574a13b6e",
+      "bytes": 29042
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1, s2), gutap.am (s3, tabs Оригинальные номера and Применяемость with LEXUS, TOYOTA and both model rows expanded, analogs list of 20), trodo.com (s4 product page with both vehicle groups and both model tables expanded, OE Numbers; s5 search by OE 4550339155 sorted by price, 48 per page, 9 results), amayama.com (s6, read with find/read_page). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0122-JZS160 \"STEERING TIE ROD\" / \"ТЯГА РУЛЕВАЯ\" with OE 45503-39155. Dealer description \"Тяга рулевая\" matches. This is the inner tie rod (axial joint): trodo.com calls it \"Tie Rod Axle Joint\", amayama.com names 45503-39155 \"END SUB-ASSY, STEERING RACK\". EAN 4056111044828 on both gutap.am (s3) and trodo.com (s4). No side: gutap.am and trodo.com give front axle only, and several analogs on trodo.com (s5) show \"Front Axle Left, Front Axle Right\".",
+    "OE number: TOYOTA 45503-39155 on febest.de (s1), gutap.am (s3), trodo.com (s4); amayama.com (s6) lists FEBEST 0122JZS160 (\"TIE ROD\") as an aftermarket alternative for it. No other OE number found.",
+    "Analogs: gutap.am (s3) \"Аналоги и заменители\" list (20 items); s5 = trodo.com search by OE 4550339155 (9 results: 8 analogs plus FEBEST 0122-JZS160 itself, all inner tie rods / tie rod axle joints). Analogs on both are verified: BLUE PRINT ADT387189, DELPHI TA2569, KYB KRE1010, FEBI BILSTEIN 33446, MONROE L13254, SWAG 81 93 3446. trodo.com s4 lists 555 SRT 280, CTR CR0655 and CTR CRT 83 under \"OE Numbers\" although they are aftermarket brands; stored as unverified analogs. gutap.am names BGA SR4414 \"Рулевой наконечник\" (tie rod end), not a tie rod — check before use. Analogs on one site only stay unverified; they share the OE number but may cover a different set of cars.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market: LEXUS GS300/400/430 JZS160,UZS16# 1997.08-2005.01 [US]; LEXUS GS300/430 JZS160,UZS161 1997.08-2005.01 [EU] and [GR] (merged into one row); TOYOTA ARISTO JZS16# 1997.08-2005.01 [JP]; TOYOTA CROWN/CROWN MAJESTA GS171,JKS175,JZS17#,UZS17# 1999.09-2007.06 [JP]. \"#\" in chassis codes is a wildcard digit as written by s1. s1 gives no position, so these rows have none.",
+    "TecDoc-style rows (trodo.com s4, gutap.am s3): both show the same 6 modifications (LEXUS GS (_S16_) 300 222 hp, 300 219 hp, 400, 430; TOYOTA ARISTO (_S16_) 3.0 JZS160 and JZS161), same hp, engine codes and years, so all 6 are verified. gutap.am gives hp and years only; kW and months come from trodo.com. Body from gutap.am (седан = Saloon). TecDoc end dates (2004) are earlier than febest.de (2005.01); both kept.",
+    "TOYOTA CROWN / CROWN MAJESTA (S17x, 1999-2007, JDM) is shown only by febest.de, not by gutap.am or trodo.com. It is verified by the brand-catalog rule but not confirmed elsewhere.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0122-JZS160\"), served from picture.new.by. 1 = FEBEST product photo of the tie rod with lock washer, 2 = FEBEST drawing of the steering rack with 0122-JZS160 marked. The trodo.com photo, febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), no country written. Country of manufacture not found."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/en/catalog?code=0122-JZS160 (Chrome; 1 result, link to /en/details/steering_tie_rod-0122_jzs160)",
+      "at": "2026-11-18T08:07:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod-0122_jzs160 (Chrome)",
+      "at": "2026-11-18T08:07:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/steering_tie_rod-0122_jzs160 (Chrome)",
+      "at": "2026-11-18T08:07:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0122JZS160/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with LEXUS GS and TOYOTA ARISTO expanded, analogs list)",
+      "at": "2026-11-18T08:08:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200122-JZS160 (Chrome; 1 product)",
+      "at": "2026-11-18T08:08:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-axle-joint-febest-0122-jzs160 (Chrome; both vehicle groups and both model tables expanded, OE Numbers)",
+      "at": "2026-11-18T08:09:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4550339155&product_list_limit=48&product_list_order=price (Chrome; 9 results)",
+      "at": "2026-11-18T08:09:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4550339155 (Chrome, find/read_page)",
+      "at": "2026-11-18T08:09:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0122JZS160/febest/ (curl, only to read the gallery image URLs; 2 images with alt FEBEST 0122-JZS160)",
+      "at": "2026-11-18T08:09:42Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T08:09:46Z",
+      "useful": true
+    }
+  ]
+}

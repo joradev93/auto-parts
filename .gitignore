@@ -5,3 +5,11 @@ node_modules/
 
 # Eval run reports (re-create with npm run eval:ai)
 eval/results-*.md
+
+# Enrichment photos (large binary files; JSON in data/enrichment/articles is tracked)
+data/enrichment/photos/
+data/enrichment/report.html
+
+# Demo package for the AUTOGO owner (generated, not source)
+AUTOGO-demo-40/
+AUTOGO-demo-40.zip

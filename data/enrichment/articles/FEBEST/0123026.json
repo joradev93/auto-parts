@@ -1,0 +1,1215 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0123026",
+    "code_norm": "0123026",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга стабилизатора задняя правая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:24:48Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_right_stabilizer_link_sway_bar_link-0123_026",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:21:42Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/rear_right_stabilizer_link_sway_bar_link-0123_026",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:21:42Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0123026/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:20:30Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-026",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:20:52Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4883042010&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:22:19Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4883042010&product_list_limit=48&product_list_order=price&p=2",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:22:38Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4883042010&product_list_limit=48&product_list_order=price&p=3",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:22:38Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/toyota/4883042010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:22:04Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear right stabilizer link / sway bar link",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга стабилизатора задняя правая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի աջ կայունարարի ձող (ստաբիլիզատորի ստոյկա)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "rear axle right",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "CHERY",
+      "code": "T11 2916040",
+      "code_norm": "T112916040",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "CHERY",
+      "code": "T11 2916040BU",
+      "code_norm": "T112916040BU",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "LIFAN",
+      "code": "S2916260",
+      "code_norm": "S2916260",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48830-42010",
+      "code_norm": "4883042010",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SL-3925R",
+      "code_norm": "SL3925R",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SL-3925R-M",
+      "code_norm": "SL3925RM",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "260524",
+      "code_norm": "260524",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJA",
+      "code": "A70-1214",
+      "code_norm": "A701214",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AISIN",
+      "code": "JRSTO-018",
+      "code_norm": "JRSTO018",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ALANKO",
+      "code": "10341673",
+      "code_norm": "10341673",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ALTE AUTOMOTIVE",
+      "code": "83369AL",
+      "code_norm": "83369AL",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "106-02-233R",
+      "code_norm": "10602233R",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0123-026",
+      "code_norm": "0123026",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "LS9106",
+      "code_norm": "LS9106",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BIRTH",
+      "code": "BD0099",
+      "code_norm": "BD0099",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT38540",
+      "code_norm": "ADT38540",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BDL6762",
+      "code_norm": "BDL6762",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CSL6144",
+      "code_norm": "CSL6144",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CORTECO",
+      "code": "49396536",
+      "code_norm": "49396536",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CL0592",
+      "code_norm": "CL0592",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CLT-70",
+      "code_norm": "CLT70",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC1554",
+      "code_norm": "TC1554",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELTA",
+      "code": "1 T1 827",
+      "code_norm": "1T1827",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D140381",
+      "code_norm": "D140381",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DJ PARTS",
+      "code": "DL1017",
+      "code_norm": "DL1017",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "30-87729",
+      "code_norm": "3087729",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "EGT",
+      "code": "131219EGT",
+      "code_norm": "131219EGT",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ESEN SKV",
+      "code": "04SKV509",
+      "code_norm": "04SKV509",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "818 0476 10",
+      "code_norm": "818047610",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "28629",
+      "code_norm": "28629",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S050428",
+      "code_norm": "S050428",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "439 342",
+      "code_norm": "439342",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "IAP QUALITY PARTS",
+      "code": "509-17056",
+      "code_norm": "50917056",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "IBERIS",
+      "code": "IB112185",
+      "code_norm": "IB112185",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "SI-233R",
+      "code_norm": "SI233R",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "106233R",
+      "code_norm": "106233R",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JP GROUP",
+      "code": "4850500280",
+      "code_norm": "4850500280",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9030149",
+      "code_norm": "9030149",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SLS-9033",
+      "code_norm": "SLS9033",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KSLR1028",
+      "code_norm": "KSLR1028",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "35297 01",
+      "code_norm": "3529701",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LORO",
+      "code": "233-07-020",
+      "code_norm": "23307020",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "49239",
+      "code_norm": "49239",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-2759",
+      "code_norm": "722759",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S1180",
+      "code_norm": "MS1180",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METZGER",
+      "code": "53055014",
+      "code_norm": "53055014",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "30-16 060 0036",
+      "code_norm": "30160600036",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "TO-LS-4168",
+      "code_norm": "TOLS4168",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "J4892018",
+      "code_norm": "J4892018",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "5114534",
+      "code_norm": "5114534",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZLT-TY-083",
+      "code_norm": "ZLTTY083",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G7-1147",
+      "code_norm": "G71147",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "72048",
+      "code_norm": "72048",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "Oyodo",
+      "code": "65Z2029-OYO",
+      "code_norm": "65Z2029OYO",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS4079R",
+      "code_norm": "PS4079R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2305-0387",
+      "code_norm": "23050387",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "QUARO",
+      "code": "QS7761/HQ",
+      "code_norm": "QS7761HQ",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RED-LINE",
+      "code": "40TO098",
+      "code_norm": "40TO098",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "LS-T-507",
+      "code_norm": "LST507",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "97-92566",
+      "code_norm": "9792566",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SASIC",
+      "code": "2306237",
+      "code_norm": "2306237",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45363",
+      "code_norm": "45363",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDS 941012",
+      "code_norm": "VKDS941012",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SRLine",
+      "code": "S6081077",
+      "code_norm": "S6081077",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "56-98034A-SX",
+      "code_norm": "5698034ASX",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "56-98034-SX",
+      "code_norm": "5698034SX",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 92 8629",
+      "code_norm": "81928629",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "50-04633",
+      "code_norm": "5004633",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "T-507",
+      "code_norm": "T507",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J62083YMT",
+      "code_norm": "J62083YMT",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ZENTPARTS",
+      "code": "Z29232",
+      "code_norm": "Z29232",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "CHERY",
+      "model": "TIGGO 5",
+      "chassis": "T21",
+      "year_from": 2014,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "CHERY",
+      "model": "TIGGO",
+      "chassis": "T11",
+      "year_from": 2006,
+      "year_to": 2013,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "LIFAN",
+      "model": "X60",
+      "year_from": 2011,
+      "year_to": 2018,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "LIFAN",
+      "model": "X70",
+      "year_from": 2017,
+      "year_to": 2020,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "chassis": "ACA2#",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "chassis": "CLA2#",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "chassis": "ZCA2#",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4 J/L",
+      "chassis": "ACA2#",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4 J/L",
+      "chassis": "ZCA2#",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "body": "SUV",
+      "modification": "1.8 (ZCA25_, ZCA26_, ZCA25W, ZCA26W)",
+      "engine_code": "1ZZ-FE",
+      "engine_cc": 1794,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "body": "SUV",
+      "modification": "2.0 4WD (ACA21, ACA20)",
+      "engine_code": "1AZ-FE",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "body": "SUV",
+      "modification": "2.0 D 4WD (CLA20_, CLA21_, CLA20R, CLA21R)",
+      "engine_code": "1CD-FTV",
+      "engine_cc": 1995,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "rear axle right",
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "modification": "2.4 4WD (ACA23, ACA22)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "rear axle right",
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "modification": "2.4 (ACA28)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "rear axle right",
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "modification": "2.0 (ACA26)",
+      "engine_code": "1AZ-FE",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2003,
+      "month_to": 12,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "rear axle right",
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0123026/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/4b4c90ccbcd2da6bef0f3badffcfb7823bb46144.jpg",
+      "source_id": "s3",
+      "sha256": "3e11c6f2d9e4c0ab86b67d15b098a53280e6cd5e0dc0898d239cc023c8aaad1c",
+      "bytes": 10365
+    },
+    {
+      "file": "photos/FEBEST/0123026/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/558bcc10f884f6ba52195b5c878b62b89639412c.jpg",
+      "source_id": "s3",
+      "sha256": "4a460dc5d0cc19005841bc5a61a3e45ea0eb76d237da41d1f671adc82c31a4f2",
+      "bytes": 18577
+    },
+    {
+      "file": "photos/FEBEST/0123026/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/099455c6b638da08f45db45614dd416855da0ed0.jpg",
+      "source_id": "s3",
+      "sha256": "05b906637bfa1f294f14e17e5fc798ac135271d24c347799b46f90a1d5e060dc",
+      "bytes": 24243
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: gutap.am (s3, tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA and the RAV 4 II row expanded, analogs list), trodo.com (s4 product page with the TOYOTA RAV group and the RAV 4 II row expanded, OE Numbers; s5-s7 search by OE 4883042010, all 55 results on three pages), febest.de (s1 EN, s2 RU), amayama.com (s8). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0123-026 \"REAR RIGHT STABILIZER LINK / SWAY BAR LINK\" / \"ТЯГА СТАБИЛИЗАТОРА ЗАДНЯЯ ПРАВАЯ\" with OE 48830-42010 (no # or * mark). The febest.de search form showed code 0123-026 and exactly this article (Total 1) before reading. Dealer description \"Тяга стабилизатора задняя правая\" matches. EAN 4056111023892 on both gutap.am (s3) and trodo.com (s4).",
+    "Side: rear axle, right. gutap.am \"Задний мост справа\", trodo.com \"Rear Axle Right\", febest.de \"REAR RIGHT\". amayama.com (s8) names 48830-42010 \"LINK ASSY, REAR STABILIZER, RH\". The left part is FEBEST 0123-027 / TOYOTA 48840-42010 (\"... LH\" on amayama.com); no left-side numbers are stored.",
+    "OE numbers: TOYOTA 48830-42010 on febest.de, gutap.am, trodo.com and amayama.com (Genuine Toyota, weight 0.2 kg, may fit Toyota RAV4 with engines 1AZFE, 1AZFSE, 1CDFTV, 1ZZFE, 2AZFE). CHERY T11-2916040 / T11-2916040BU and LIFAN S2916260 come from gutap.am and trodo.com only (TecDoc); whether those Chery/Lifan numbers are side-specific was not checked in a Chery or Lifan catalog.",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list (20 items; IBERIS IB12057KIT \"Монтажный комплект, стойка стабилизатора\" is a mounting kit, not a link, so not stored); s4 = trodo.com \"OE Numbers\" block (CTR CL0592, CTR CLT 70, DELTA 1 T1 827, NIPPARTS J4892018); s5-s7 = trodo.com search by OE 4883042010 (55 products incl. FEBEST 0123-026 itself, not stored). Not stored from that search: MAGNETI MARELLI 301191625530 \"Repair Kit, stabiliser bush\". Nearly all trodo.com search results are marked \"Rear Axle Right\"; QUARO QS7761/HQ, ESEN SKV 04SKV509 and NTY ZLT-TY-083 show only \"Rear Axle\" (no side) - check before selling as a right-side replacement. JAPKO 106233R, ASHIKA 106-02-233R and JAPANPARTS SI-233R are listed by trodo.com as \"Sway Bar\" / \"Stabiliser Bar\" product types but with rear-right fitting and link dimensions. Analogs shown by one site only stay unverified.",
+    "amayama.com (s8) lists aftermarket alternatives FEBEST 0123026, CTR CLT70 and CTR CLT64 for 48830-42010 (RH). CTR CLT64 is also listed for the LH part 48840-42010 on amayama.com and no source showed its side, so it is not stored.",
+    "Same EAN on different trodo.com items: TALOSA 50-04633 and DYS 30-87729 (8435229529728); RODRUNNER LS-T-507 and TEKNOROT T-507 (8698110067208). Kept as separate rows.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market, expanded to one row per chassis (\"#\" is a wildcard digit as written by s1): RAV4 ACA2# 2000.08-2005.11 [EU] and [US], RAV4 ACA2#,CLA2#,ZCA2# 2000.05-2005.11 [EU] and [GR] (stored ACA2# with the earlier start 2000.05), RAV4 J/L ACA2#,ZCA2# 2000.05-2005.11 [JP]; CHERY TIGGO 5 T21 2014- (no end), CHERY TIGGO T11 2006-2013, LIFAN X60 2011-2018, LIFAN X70 2017-2020 (no chassis given; years only). Chery and Lifan fitment comes from febest.de only.",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive, body and years only; kW and months come from trodo.com. Body \"SUV\" from gutap.am. gutap.am gives engine \"1AZ-FE,1AZ-FSE\" for 2.0 4WD (ACA21, ACA20); trodo.com gives 1AZ-FE. Rows on trodo.com only (unverified): 2.4 4WD (ACA23, ACA22), 2.4 (ACA28), 2.0 (ACA26).",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0123-026\"), served from picture.new.by: 1 = first frame of the 50-frame 360° photo set (link with nuts and FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing marking 0123-026 / 0123-027 on the stabilizer bar. The trodo.com photo, febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0123026/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA and RAV 4 II expanded, analogs list)",
+      "at": "2026-11-18T08:20:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200123-026 (Chrome; 1 result)",
+      "at": "2026-11-18T08:20:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/rod-strut-stabiliser-febest-0123-026 (Chrome; TOYOTA RAV group and RAV 4 II row expanded, 6 rows; OE Numbers)",
+      "at": "2026-11-18T08:20:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0123-026 (Chrome; form showed Code 0123-026, Total 1, REAR RIGHT STABILIZER LINK / SWAY BAR LINK, OEM 48830-42010)",
+      "at": "2026-11-18T08:21:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_right_stabilizer_link_sway_bar_link-0123_026 and /ru/ (Chrome)",
+      "at": "2026-11-18T08:21:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4883042010 (Chrome, read_page)",
+      "at": "2026-11-18T08:22:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4883042010&product_list_limit=48&product_list_order=price (Chrome; 55 results, 24 per page; &cat=719 filter in the URL was ignored)",
+      "at": "2026-11-18T08:22:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4883042010 pages 2 and 3 (Chrome)",
+      "at": "2026-11-18T08:22:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/ctr/clt64 (Chrome; no side or OE info)",
+      "at": "2026-11-18T08:23:01Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4884042010 (Chrome; LH part, alternatives FEBEST 0123027, CTR CLT71, CLT65, CLT64 - used only to check the side of CTR CLT64)",
+      "at": "2026-11-18T08:23:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0123026/febest/ (curl, only to read the gallery image URLs; 52 images with alt \"FEBEST 0123-026\", 50 are 360° frames)",
+      "at": "2026-11-18T08:23:18Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T08:23:18Z",
+      "useful": true
+    }
+  ]
+}

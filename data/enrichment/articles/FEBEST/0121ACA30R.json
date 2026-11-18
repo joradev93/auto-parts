@@ -1,0 +1,2247 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0121ACA30R",
+    "code_norm": "0121ACA30R",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Наконечник рулевой правый"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T08:06:28Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod_end_right-0121_aca30r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:00:23Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/steering_tie_rod_end_right-0121_aca30r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T08:00:36Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0121ACA30R/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T08:01:31Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/tie-rod-end-febest-0121-aca30r",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:03:26Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4504649195&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T08:03:38Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4504649195",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:04:27Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/toyota/4504609650",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T08:04:37Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod end right",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Наконечник рулевой правый",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձողի ծայր, աջ (նակոնեչնիկ)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle, right",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45046-49195",
+      "code_norm": "4504649195",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "45046-09650",
+      "code_norm": "4504609650",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CE0757",
+      "code_norm": "CE0757",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CET-142",
+      "code_norm": "CET142",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "43204",
+      "code_norm": "43204",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT387184",
+      "code_norm": "ADT387184",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "QUINTON HAZELL",
+      "code": "QR3679S",
+      "code_norm": "QR3679S",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "81 94 3204",
+      "code_norm": "81943204",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "AISIN",
+      "code": "JTRTO-028",
+      "code_norm": "JTRTO028",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STE-9119",
+      "code_norm": "STE9119",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "91-92557-1",
+      "code_norm": "91925571",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SE-T221R",
+      "code_norm": "SET221R",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "42-01475",
+      "code_norm": "4201475",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTE",
+      "code": "CTE02004R",
+      "code_norm": "CTE02004R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "22-20752",
+      "code_norm": "2220752",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S070491",
+      "code_norm": "S070491",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAGNETI MARELLI",
+      "code": "301191606790",
+      "code_norm": "301191606790",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASMETAL",
+      "code": "17TY2101",
+      "code_norm": "17TY2101",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TREVI AUTOMOTIVE",
+      "code": "TRTT5170",
+      "code_norm": "TRTT5170",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SATO TECH",
+      "code": "PS21360",
+      "code_norm": "PS21360",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KRAFTVOLL GERMANY",
+      "code": "13020282",
+      "code_norm": "13020282",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D130460",
+      "code_norm": "D130460",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "TO ES 6583",
+      "code_norm": "TOES6583",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RAYBESTOS",
+      "code": "401 2088",
+      "code_norm": "4012088",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "230818",
+      "code_norm": "230818",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDY 811032",
+      "code_norm": "VKDY811032",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CORTECO",
+      "code": "49401009",
+      "code_norm": "49401009",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "30-16 020 0020",
+      "code_norm": "30160200020",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "45045",
+      "code_norm": "45045",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "840 1090 10",
+      "code_norm": "840109010",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CONTITECH",
+      "code": "STE1018",
+      "code_norm": "STE1018",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "37094 01",
+      "code_norm": "3709401",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KTR1116",
+      "code_norm": "KTR1116",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "TI-2009R",
+      "code_norm": "TI2009R",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS2742",
+      "code_norm": "DSS2742",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JTE7630",
+      "code_norm": "JTE7630",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4832105",
+      "code_norm": "J4832105",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA2627",
+      "code_norm": "TA2627",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BOSCH",
+      "code": "0 986 140 570",
+      "code_norm": "0986140570",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TOPRAN",
+      "code": "600 681",
+      "code_norm": "600681",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ALTE AUTOMOTIVE",
+      "code": "86242AL",
+      "code_norm": "86242AL",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "1112009R",
+      "code_norm": "1112009R",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "69-0495",
+      "code_norm": "690495",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "SKZ-TY-108",
+      "code_norm": "SKZTY108",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "111-02-2009R",
+      "code_norm": "111022009R",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9010125",
+      "code_norm": "9010125",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OMG SRL",
+      "code": "G10.5606",
+      "code_norm": "G105606",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "444 844",
+      "code_norm": "444844",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S1405",
+      "code_norm": "MS1405",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "51366",
+      "code_norm": "51366",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METZGER",
+      "code": "54037602",
+      "code_norm": "54037602",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CTRE2163",
+      "code_norm": "CTRE2163",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJA",
+      "code": "A70-0486",
+      "code_norm": "A700486",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "I12108YMT",
+      "code_norm": "I12108YMT",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "T-521",
+      "code_norm": "T521",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G1-2047",
+      "code_norm": "G12047",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "HS250H",
+      "chassis": "ANF10",
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 1,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "HS250H",
+      "chassis": "ANF10",
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2018,
+      "month_to": 2,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX SERIES",
+      "chassis": "AGZ1#, AYZ1#",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX SERIES",
+      "chassis": "AGZ1#, AYZ1#, ZGZ1#",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX300H/200T200",
+      "chassis": "AGZ1#, AYZ1#, ZGZ1#",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SCION",
+      "model": "TC",
+      "chassis": "AGT20",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": 2016,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HARRIER",
+      "chassis": "ASU60",
+      "year_from": 2017,
+      "month_from": 5,
+      "year_to": 2020,
+      "month_to": 5,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HARRIER/HYBRID",
+      "chassis": "ASU6#, AVU65, ZSU6#",
+      "year_from": 2013,
+      "month_from": 12,
+      "year_to": 2020,
+      "month_to": 5,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK X ZIO",
+      "chassis": "ANA1#, GGA10",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MIRAI",
+      "chassis": "JPD10",
+      "year_from": 2014,
+      "month_from": 12,
+      "year_to": 2020,
+      "month_to": 5,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MIRAI",
+      "chassis": "JPD10",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": 2020,
+      "month_to": 5,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4 (JPP)",
+      "chassis": "ACA3#, ASA3#, GSA3#",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4 (JPP)",
+      "chassis": "ASA4#, AVA44",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4 (NAP)",
+      "chassis": "ASA3#, GSA3#",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4 (NAP)",
+      "chassis": "ASA4#",
+      "year_from": 2013,
+      "month_from": 1,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "chassis": "ACA3#, ALA3#, GSA33, ZSA3#",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "chassis": "ALA4#, ASA44, AVA4#, WWA42, ZSA4#",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2019,
+      "month_to": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "chassis": "ALA49, ASA4#, AVA4#, ZSA4#",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4 EV",
+      "chassis": "QEA38",
+      "year_from": 2012,
+      "month_from": 4,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4/VANGUARD",
+      "chassis": "ACA3#, GSA33",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SAI",
+      "chassis": "AZK10",
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 2,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ZELAS",
+      "chassis": "AGT20",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "HS",
+      "chassis": "ANF10",
+      "modification": "250h (ANF10)",
+      "engine_code": "2AZ-FXE",
+      "engine_cc": 2362,
+      "power_kw": 139,
+      "power_hp": 189,
+      "fuel": "petrol/electric",
+      "body": "Saloon",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "200t (AGZ10_, AGZ10R)",
+      "engine_code": "8AR-FTS",
+      "engine_cc": 1998,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "200t AWD (AGZ15_, AGZ15R)",
+      "engine_code": "8AR-FTS",
+      "engine_cc": 1998,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "200 (ZGZ10_, AYZ10_, AGZ10)",
+      "engine_code": "3ZR-FAE",
+      "engine_cc": 1987,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "300h AWD (AYZ15_, AYZ15R)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2493,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol/electric",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "300h (AYZ10_, AYZ10R)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2493,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol/electric",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "300 (AGZ10_, AGZ10R)",
+      "engine_code": "8AR-FTS",
+      "engine_cc": 1998,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "year_from": 2017,
+      "month_from": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "200 AWD (ZGZ15_, AYZ15_, AGZ15_)",
+      "engine_code": "3ZR-FAE",
+      "engine_cc": 1987,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "year_from": 2014,
+      "month_from": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "300h AWD (AYZ15)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol/electric",
+      "year_from": 2018,
+      "month_from": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "300 AWD (AGZ15_, AGZ15R)",
+      "engine_code": "8AR-FTS",
+      "engine_cc": 1998,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "year_from": 2017,
+      "month_from": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "300h AWD (AYZ15, AYZ15_, AYZ15R)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol/electric",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "NX",
+      "chassis": "_Z1_",
+      "modification": "300h (AYZ10_, AYZ10R)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol/electric",
+      "year_from": 2014,
+      "month_from": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK X ZIO I",
+      "chassis": "_A1_",
+      "modification": "3.5 (GGA10)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "Van",
+      "year_from": 2007,
+      "month_from": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MIRAI",
+      "chassis": "JPD1_",
+      "modification": "FCV (JPD10_)",
+      "engine_code": "4JM",
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "hydrogen",
+      "body": "Saloon",
+      "year_from": 2014,
+      "month_from": 12,
+      "year_to": 2020,
+      "month_to": 5,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.0 4WD (ACA30_, ACA30R)",
+      "engine_code": "1AZ-FE",
+      "engine_cc": 1998,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.0 (ZSA35_, ZSA35R)",
+      "engine_code": "3ZR-FAE",
+      "engine_cc": 1987,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.0 4WD (ZSA30_, ZSA30R)",
+      "engine_code": "3ZR-FAE",
+      "engine_cc": 1987,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.0 (ZSA35)",
+      "engine_code": "3ZR-FAE",
+      "engine_cc": 1987,
+      "power_kw": 109,
+      "power_hp": 148,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.0 4WD (ZSA30)",
+      "engine_code": "3ZR-FAE",
+      "engine_cc": 1987,
+      "power_kw": 109,
+      "power_hp": 148,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.4 (ACA36, ACA38)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "3.5 4WD (GSA33)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_kw": 201,
+      "power_hp": 273,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.2 D 4WD (ALA30_, ALA30R)",
+      "engine_code": "2AD-FTV",
+      "engine_cc": 2231,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.2 D 4WD (ALA30_, ALA30R)",
+      "engine_code": "2AD-FHV",
+      "engine_cc": 2231,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.2 D 4WD (ALA30_, ALA30R)",
+      "engine_code": "2AD-FHV; 2AD-FTV",
+      "engine_cc": 2231,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.2 D (ALA35_)",
+      "engine_code": "2AD-FHV; 2AD-FTV",
+      "engine_cc": 2231,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.4 4WD (ACA31, ACA33)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.2 D 4WD (ALA30)",
+      "engine_code": "2AD-FTV",
+      "engine_cc": 2231,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.5 (ASA38)",
+      "engine_code": "2AR-FE",
+      "engine_cc": 2494,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "2.5 4WD (ASA33)",
+      "engine_code": "2AR-FE",
+      "engine_cc": 2494,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "Electric (QEA38)",
+      "engine_code": "EM",
+      "power_kw": 115,
+      "power_hp": 156,
+      "fuel": "electric",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.0 4WD (ZSA44_, ZSA44R)",
+      "engine_code": "3ZR-FAE",
+      "engine_cc": 1987,
+      "power_kw": 111,
+      "power_hp": 151,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.0 (ZSA42)",
+      "engine_code": "3ZR-FE",
+      "engine_cc": 1987,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2019,
+      "month_to": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.0 4WD (ZSA44_)",
+      "engine_code": "3ZR-FAE",
+      "engine_cc": 1987,
+      "power_kw": 112,
+      "power_hp": 151,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 4,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.5 4WD (ASA44)",
+      "engine_code": "2AR-FE",
+      "engine_cc": 2494,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.0 D (ALA40_, ALA40R)",
+      "engine_code": "1AD-FTV",
+      "engine_cc": 1998,
+      "power_kw": 91,
+      "power_hp": 124,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.0 D 4WD (ALA41_)",
+      "engine_code": "1AD-FTV",
+      "engine_cc": 1998,
+      "power_kw": 91,
+      "power_hp": 124,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 1,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.0 D (WWA42_)",
+      "engine_code": "2WW",
+      "engine_cc": 1995,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.2 D 4WD (ALA49)",
+      "engine_code": "2AD-FHV; 2AD-FTV",
+      "engine_cc": 2231,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2019,
+      "month_to": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.5 Hybrid (AVA42_)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol/electric",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.0 (ZSA42)",
+      "engine_code": "3ZR-FE",
+      "engine_cc": 1987,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2019,
+      "month_to": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.5 Hybrid 4WD (AVA44, AVA44_)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol/electric",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.5 (ASA42)",
+      "engine_code": "2AR-FE",
+      "engine_cc": 2494,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.0 4WD (ZSA44)",
+      "engine_code": "3ZR-FE",
+      "engine_cc": 1987,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2019,
+      "month_to": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV VAN",
+      "chassis": "_A4_",
+      "modification": "2.0 VVTi 4WD (ZSA44)",
+      "engine_code": "3ZR-FAE",
+      "engine_cc": 1987,
+      "power_kw": 111,
+      "power_hp": 151,
+      "fuel": "petrol",
+      "body": "Van",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV VAN",
+      "chassis": "_A4_",
+      "modification": "2.0 VVTi 4WD (ZSA44)",
+      "engine_code": "3ZR-FAE",
+      "engine_cc": 1987,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": "Van",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV VAN",
+      "chassis": "_A4_",
+      "modification": "2.0 D4d (ALA40)",
+      "engine_code": "1AD-FTV",
+      "engine_cc": 1998,
+      "power_kw": 91,
+      "power_hp": 124,
+      "fuel": "diesel",
+      "body": "Van",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV VAN",
+      "chassis": "_A4_",
+      "modification": "D4d 4WD (ALA41)",
+      "engine_code": "1AD-FTV",
+      "engine_cc": 1998,
+      "power_kw": 91,
+      "power_hp": 124,
+      "fuel": "diesel",
+      "body": "Van",
+      "year_from": 2013,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV VAN",
+      "chassis": "_A4_",
+      "modification": "2.0 D4d (WWA42)",
+      "engine_code": "2WW",
+      "engine_cc": 1995,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "Van",
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV VAN",
+      "chassis": "_A4_",
+      "modification": "2.2 D4d 4WD (ALA49)",
+      "engine_code": "2AD-FTV",
+      "engine_cc": 2231,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "Van",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ZELAS Coupe",
+      "chassis": "AGT20_",
+      "modification": "2.5 VVT-i (AGT20_)",
+      "engine_code": "2AR-FE",
+      "engine_cc": 2494,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": 2016,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 III",
+      "chassis": "_A3_",
+      "modification": "3.5 4WD (GSA33W)",
+      "engine_code": "2GR-FE",
+      "engine_cc": 3456,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "year_to": 2012,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.5 Hybrid (AVA42_)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_hp": 155,
+      "fuel": "petrol/electric",
+      "body": "SUV",
+      "year_from": 2015,
+      "year_to": 2018,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.5 Hybrid 4WD (AVA44_)",
+      "engine_code": "2AR-FXE",
+      "engine_cc": 2494,
+      "power_hp": 155,
+      "fuel": "petrol/electric",
+      "body": "SUV",
+      "year_from": 2015,
+      "year_to": 2018,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 IV",
+      "chassis": "_A4_",
+      "modification": "2.2 D 4WD (ALA49)",
+      "engine_code": "2AD-FHV",
+      "engine_cc": 2231,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK X ZIO I",
+      "chassis": "_A1_",
+      "modification": "2.4 (ANA10)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "Van",
+      "year_from": 2007,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK X ZIO I",
+      "chassis": "_A1_",
+      "modification": "2.4 4WD (ANA15)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "Van",
+      "year_from": 2007,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0121ACA30R/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/09786bfcc9f22d912baed92c5e3bffc821af7301.jpg",
+      "source_id": "s3",
+      "sha256": "272095c84e490664a85af1d2bb00d95926d7d0d910123688bcdf7a422828635e",
+      "bytes": 15240
+    },
+    {
+      "file": "photos/FEBEST/0121ACA30R/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/907c67cde04cd3ca4275464af4f2b3eccbcc1c1c.jpg",
+      "source_id": "s3",
+      "sha256": "e81838a47ad4a2c68d4123ab4063a07d27fc6b23d9da7a4b5013b982552f9459",
+      "bytes": 28958
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1, s2), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA, LEXUS and all 7 model rows expanded, analogs list), trodo.com (s4 product page with all 6 vehicle groups and all 8 model tables expanded; s5 search by OE 45046-49195, 3 pages, 49 results), amayama.com (s6, s7, read with screenshots/find). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs. Researched on its own pages; the left twin 0121-ACA30L (articles/FEBEST/0121ACA30L.json) was used only as a guide to sources.",
+    "Identification: febest.de names 0121-ACA30R \"STEERING TIE ROD END RIGHT\" / \"НАКОНЕЧНИК РУЛЕВОЙ ПРАВЫЙ\" with OE 45046-49195. Dealer description \"Наконечник рулевой правый\" matches. EAN 4056111070261 on both gutap.am (s3) and trodo.com (s4); both give position front axle right, thread M12x1,25, thread 2 M16x1,5.",
+    "OE numbers: febest.de (s1) shows only 45046-49195. gutap.am (s3) and trodo.com (s4) both list TOYOTA 45046-09650 and 45046-49195. amayama.com names 45046-49195 \"END SUB-ASSY, TIE ROD, RH\" (s6) and 45046-09650 \"END SUB-ASSY, TIE ROD, RH\" (s7, out of stock, page title mentions Toyota RAV4); both pages list FEBEST 0121ACA30R (TIE ROD END) as an aftermarket alternative. Both OE numbers are right side. Left-side numbers (45047-...) are not stored.",
+    "Analogs: gutap.am (s3) = \"Аналоги и заменители\" list (20 items). s5 = tie rod ends trodo.com finds for OE 45046-49195 (sorted by price, 3 pages): 45 tie rod ends stored; all show a right fitting position (\"Front Axle Right\", \"Right Front\", \"Right, outer\", \"1st front axle right\"; GSP S070491 \"Rear Axle Right, Front Axle Right\") except DENCKERMANN D130460, which shows no position on trodo.com (gutap.am lists it too). Not stored from s5: FEBEST 0121-ACA30R itself and 3 control arm kits (JAPANPARTS SKS-201, JAPKO 158201, ASHIKA 158-02-201) that share the OE number. Left-side paired numbers shown on trodo.com (e.g. SKF VKDY 811031, CORTECO 49401010, SWAG 81 94 3205, BLUE PRINT ADT387185) are not stored. trodo.com s4 lists CTR CE0757, CTR CET 142, MOOG TO ES 6583 and RAYBESTOS 401 2088 under \"OE Numbers\" although they are aftermarket brands; they are stored as analogs. Analogs that share this OE number may each cover a different set of cars; check fitment before swapping. Analogs on one site only stay unverified (s4 and s5 are both trodo.com). gutap.am names CTE CTE02004R \"Поперечная рулевая тяга\" (tie rod), not a tie rod end — check before use. Side of the gutap.am-only analogs (QUINTON HAZELL, AISIN, ASMETAL, TREVI, SATO TECH, KRAFTVOLL) was not confirmed by a second source. trodo.com shows the same EAN 8435229548613 for TALOSA 42-01475 and DYS 22-20752.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market ([GR] general, [EU], [US], [JP]); rows with the same model, chassis and dates in two markets are merged into one row: LEXUS NX SERIES AGZ1#,AYZ1# [JP, US]; LEXUS NX SERIES AGZ1#,AYZ1#,ZGZ1# [EU, GR]; TOYOTA MIRAI JPD10 [EU, US]; TOYOTA RAV4 ACA3#,ALA3#,GSA33,ZSA3# [EU, GR]. Other febest.de rows each come from one market: HS250H ANF10 2009.07-2012.01 [US]; HS250H ANF10 2009.07-2018.02 [JP]; NX300H/200T200 AGZ1#,AYZ1#,ZGZ1# 2014.07- [EU]; TC AGT20 2010.08-2016.06 [US]; HARRIER ASU60 2017.05-2020.05 [GR]; HARRIER/HYBRID ASU6#,AVU65,ZSU6# 2013.12-2020.05 [JP]; MARK X ZIO ANA1#,GGA10 2007.09-2013.10 [JP]; MIRAI JPD10 2014.12-2020.05 [JP]; RAV4 (JPP) ACA3#,ASA3#,GSA3# 2005.11-2012.12 [US]; RAV4 (JPP) ASA4#,AVA44 2012.12-2018.10 [US]; RAV4 (NAP) ASA3#,GSA3# 2008.11-2013.01 [US]; RAV4 (NAP) ASA4# 2013.01-2018.11 [US]; RAV4 ALA4#,ASA44,AVA4#,WWA42,ZSA4# 2012.12-2019.09 [EU]; RAV4 ALA49,ASA4#,AVA4#,ZSA4# 2012.12-2018.12 [GR]; RAV4 EV QEA38 2012.04-2014.08 [US]; RAV4/VANGUARD ACA3#,GSA33 2005.11-2016.06 [JP]; SAI AZK10 2009.11-2018.02 [JP]; ZELAS AGT20 2010.08-2016.07 [GR]. \"#\" in chassis codes is a wildcard digit as written by s1. NX rows on s1 have no end date (stored open). The febest.de list for 0121-ACA30R is the same car list as for the left twin 0121-ACA30L.",
+    "TecDoc-style rows (trodo.com s4, gutap.am s3): trodo.com shows 50 modifications, gutap.am 35; 29 rows match on model, modification name and hp and are verified. Rows only on trodo.com stay unverified (e.g. RAV 4 III 2.5 ASA33/ASA38, 2.2 D 4WD ALA30 133 PS, Electric QEA38, 3.5 4WD GSA33 273 PS; most LEXUS NX rows; 5 RAV 4 IV VAN rows; ZELAS Coupe). Rows only on gutap.am stay unverified: RAV 4 III 3.5 4WD (GSA33W) 280 hp; RAV 4 IV 2.5 Hybrid (AVA42_) 155 hp; RAV 4 IV 2.5 Hybrid 4WD (AVA44_) 155 hp; RAV 4 IV 2.2 D 4WD (ALA49) 177 hp; MARK X ZIO I 2.4 (ANA10) 163 hp; MARK X ZIO I 2.4 4WD (ANA15) 163 hp. trodo.com shows GSA33 with 273 PS where gutap.am shows GSA33W with 280 hp; febest.de (s1) lists MARK X ZIO ANA1#,GGA10, so the ANA10/ANA15 cars are supported by the brand catalog at chassis level. gutap.am gives hp and years only; kW and months come from trodo.com. Body for rows on both comes from gutap.am (SUV, седан = Saloon, вэн = Van, Автофургон = Van); for trodo-only rows from the trodo model name (VAN = Van, Coupe). trodo.com end date \"0/0\" is stored as open; gutap.am end \"11.2026\" (today's month) is read as open. gutap.am MIRAI shows no engine volume; trodo.com shows 0 ccm for MIRAI and RAV4 Electric (not stored).",
+    "Cars on febest.de with no TecDoc row on gutap.am or trodo.com: SCION TC, TOYOTA HARRIER (ASU60, ASU6#, AVU65, ZSU6#), TOYOTA SAI (AZK10), TOYOTA VANGUARD (with RAV4 in one febest.de row).",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0121-ACA30R\"), served from picture.new.by. 1 = FEBEST product photo of the tie rod end, 2 = FEBEST drawing of the steering rack showing 0121-ACA30R together with 0121-ACA30L, 0122-ACA30 and TRKB-ACA30 (the same drawing file is used for the left twin). The trodo.com photo, febest.de images (static.febest.de, robots \"Disallow: /\") and amayama.com images were not downloaded. [Superseded 2026-11-18: Jora decided to download photos even where terms/robots forbid; see photos.]",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483). Country of manufacture not found.",
+    "Year differences between gutap.am (years only) and trodo.com on rows both show; years and months stored from trodo.com: TOYOTA RAV 4 IV 2.0 (ZSA42) 143 hp: gutap.am 2012 — 11.2026, trodo.com 12/2012-09/2019; TOYOTA RAV 4 IV 2.0 4WD (ZSA44) 146 hp: gutap.am 2012 — 11.2026, trodo.com 12/2012-09/2019."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0121-ACA30R (Chrome; 1 result, STEERING TIE ROD END RIGHT, OE 45046-49195)",
+      "at": "2026-11-18T08:00:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod_end_right-0121_aca30r (Chrome)",
+      "at": "2026-11-18T08:00:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/steering_tie_rod_end_right-0121_aca30r (Chrome)",
+      "at": "2026-11-18T08:00:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0121ACA30R/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA, LEXUS and all 7 model rows expanded, analogs list)",
+      "at": "2026-11-18T08:01:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200121-ACA30R (Chrome; 1 product)",
+      "at": "2026-11-18T08:01:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-end-febest-0121-aca30r (Chrome; all 6 vehicle groups and 8 model tables expanded, OE Numbers)",
+      "at": "2026-11-18T08:03:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4504649195&product_list_limit=48&product_list_order=price pages 1-3 (Chrome; 49 results: 45 tie rod ends, FEBEST itself, 3 control arm kits; 24 per page)",
+      "at": "2026-11-18T08:03:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4504649195 (Chrome, screenshot/find)",
+      "at": "2026-11-18T08:04:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4504609650 (Chrome, screenshot/find)",
+      "at": "2026-11-18T08:04:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0121ACA30R/febest/ (curl, only to read the gallery image URLs; 2 images with alt FEBEST 0121-ACA30R)",
+      "at": "2026-11-18T08:04:37Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-18T08:04:42Z",
+      "useful": true
+    }
+  ]
+}
