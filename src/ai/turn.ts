@@ -12,7 +12,7 @@ import {
   loadHistory,
 } from './conversation-store.ts';
 import { SYSTEM_PROMPT } from './system-prompt.ts';
-import { TOOLS, runTool, type TurnCards } from './tools.ts';
+import { TOOLS, newTurnCards, runTool, type TurnCards } from './tools.ts';
 
 const MAX_API_CALLS_PER_TURN = 4;
 const MAX_TOKENS = 2048;
@@ -45,6 +45,8 @@ export interface AiTurnDeps {
   config: AiConfig;
   defaultMarkupPercent: number;
   now: () => Date;
+  /** Per-chat search limit for the search tool; unset means no limit. */
+  allowSearch?: (chatId: number) => Promise<boolean>;
 }
 
 export function buildRequest(
@@ -81,7 +83,7 @@ function joinText(content: Anthropic.Messages.ContentBlock[]): string | null {
 
 export async function runAiTurn(deps: AiTurnDeps, chatId: number, userText: string): Promise<AiTurnResult> {
   const { api, conn, config } = deps;
-  const cards: TurnCards = { lang: null, offers: [] };
+  const cards: TurnCards = newTurnCards();
   const toolCalls: string[] = [];
   const usage: TurnUsage = { inputTokens: 0, outputTokens: 0, cacheReadTokens: 0, cacheWriteTokens: 0 };
   const result = (outcome: TurnOutcome, text: string | null = null): AiTurnResult => ({
@@ -101,7 +103,13 @@ export async function runAiTurn(deps: AiTurnDeps, chatId: number, userText: stri
     await appendMessages(conn, conversationId, startedAt, [
       { kind: 'user_text', message: { role: 'user', content: userText } },
     ]);
-    const toolCtx = { db: conn, chatId, conversationId, defaultMarkupPercent: deps.defaultMarkupPercent };
+    const toolCtx = {
+      db: conn,
+      chatId,
+      conversationId,
+      defaultMarkupPercent: deps.defaultMarkupPercent,
+      allowSearch: deps.allowSearch,
+    };
 
     for (let call = 0; call < MAX_API_CALLS_PER_TURN; call++) {
       const history = await loadHistory(conn, conversationId);

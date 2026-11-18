@@ -2,16 +2,15 @@
 // the dealer's answer, reminders and chat linking. Telegram is reached only
 // through `Sender`, so this is tested with a fake one.
 import { timingSafeEqual } from 'node:crypto';
-import { formatCard } from '../bot/format.ts';
+import { cardTitle } from '../bot/format.ts';
 import type { Lang } from '../bot/texts.ts';
-import { searchByCode, type Queryable } from '../search/search-by-code.ts';
+import { searchByCode, type CodeSearchResult, type Queryable } from '../search/search-by-code.ts';
 import { applyInput, type Draft, type FlowInput, type FlowStep } from './flow.ts';
 import {
   ORDER_TEXTS,
   REMOVE_KEYBOARD,
   STAFF_TEXTS,
   adminOrderText,
-  cardMarkup,
   dealerAnswerMarkup,
   dealerOrderText,
   fill,
@@ -30,7 +29,18 @@ const DAY_MS = 24 * 60 * 60_000;
 export interface Sender {
   /** Sends a message; throws on a Telegram error. */
   send(chatId: number, text: string, markup?: Markup): Promise<void>;
+  /** Sends a search result card (photo or text) with its "Order" button. */
+  sendCard(chatId: number, r: CodeSearchResult, lang: Lang, searchLogId: number | null): Promise<void>;
 }
+
+/**
+ * How to look for other offers: the code (and brand) the customer searched;
+ * 'vehicle' for a search by car (it cannot be re-run from the log text, so
+ * the customer is asked for the VIN or the code instead).
+ */
+type AlternativesQuery = { code: string; brand: string | null; searchLogId: number | null } | 'vehicle';
+
+const VIN_WINDOW_MS = 30 * 24 * 60 * 60_000;
 
 export interface ChatInfo {
   chatId: number;
@@ -51,7 +61,8 @@ export interface OrderServiceDeps {
 }
 
 export interface OrderService {
-  startOrder(chat: ChatInfo, offerId: number, lang: Lang): Promise<void>;
+  /** `searchLogId`: the search the pressed card came from (null for old cards). */
+  startOrder(chat: ChatInfo, offerId: number, lang: Lang, searchLogId: number | null): Promise<void>;
   /** False when the message is not for the order flow (no active draft). */
   handleMessage(chat: ChatInfo, input: MessageInput): Promise<boolean>;
   /**
@@ -106,18 +117,76 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
     }
   }
 
-  async function sendAlternatives(chatId: number, lang: Lang, codeNorm: string, excludeOfferId: number): Promise<void> {
-    const offers = (await searchByCode(db, codeNorm, defaultMarkupPercent)).filter((r) => r.offerId !== excludeOfferId);
+  async function sendAlternatives(chatId: number, lang: Lang, q: AlternativesQuery, excludeOfferId: number): Promise<void> {
+    if (q === 'vehicle') {
+      await sender.send(chatId, ORDER_TEXTS.vehicleNoAlternatives[lang]);
+      return;
+    }
+    // Without a search of this chat, an analog card could not be tied to the
+    // customer's code later: show exact matches only.
+    const offers = (await searchByCode(db, q.code, defaultMarkupPercent, q.brand)).filter(
+      (r) => r.offerId !== excludeOfferId && (q.searchLogId !== null || r.match === 'exact'),
+    );
     if (offers.length === 0) {
       await sender.send(chatId, ORDER_TEXTS.noAlternatives[lang]);
       return;
     }
-    for (const r of offers) await sender.send(chatId, formatCard(r, lang), cardMarkup(r.offerId, lang));
+    for (const r of offers) await sender.sendCard(chatId, r, lang, q.searchLogId);
   }
 
-  async function soldOut(chatId: number, lang: Lang, offerId: number, codeNorm: string | null): Promise<void> {
+  async function soldOut(chatId: number, lang: Lang, offerId: number, q: AlternativesQuery | null): Promise<void> {
     await sender.send(chatId, ORDER_TEXTS.soldOut[lang], REMOVE_KEYBOARD);
-    if (codeNorm) await sendAlternatives(chatId, lang, codeNorm, offerId);
+    if (q) await sendAlternatives(chatId, lang, q, offerId);
+  }
+
+  /** The customer's own search of this chat, or null (old card, unknown id, another chat). */
+  async function ownSearch(chatId: number, searchLogId: number | null) {
+    if (searchLogId === null) return null;
+    const log = await store.getSearchLog(db, searchLogId);
+    return log && log.chatId === chatId ? { ...log, searchLogId } : null;
+  }
+
+  /** Alternatives from the customer's own search, else from the dealer article (exact only). */
+  function alternativesFrom(log: Awaited<ReturnType<typeof ownSearch>>, codeNorm: string | null): AlternativesQuery | null {
+    if (log?.source === 'vehicle') return 'vehicle';
+    if (log) return { code: log.query, brand: log.brand, searchLogId: log.searchLogId };
+    return codeNorm ? { code: codeNorm, brand: null, searchLogId: null } : null;
+  }
+
+  /** Alternatives for an order: the code the customer searched, else the dealer article. */
+  async function orderAlternatives(o: Order): Promise<AlternativesQuery | null> {
+    return alternativesFrom(await ownSearch(o.chatId, o.searchLogId), o.codeNorm);
+  }
+
+  function pickName(names: { hy: string | null; ru: string | null; en: string | null }, lang: Lang): string | null {
+    return names[lang] ?? names.ru ?? names.en;
+  }
+
+  /**
+   * How the pressed card matched the customer's search: the same search run
+   * again, this offer picked out. Not found (or no search) -> exact.
+   */
+  async function draftSearch(chatId: number, lang: Lang, offerId: number, searchLogId: number | null): Promise<store.DraftSearch | null> {
+    const log = await ownSearch(chatId, searchLogId);
+    if (!log) return null;
+    if (log.source === 'vehicle') {
+      // Found by car: the customer wrote no code; the log text says which car.
+      const productId = await store.getOfferProductId(db, offerId);
+      return {
+        searchLogId: log.searchLogId,
+        searchedCode: log.query.trim(),
+        matchKind: 'vehicle',
+        customerTitle: productId === null ? null : pickName(await store.getProductNames(db, productId), lang),
+      };
+    }
+    const r = (await searchByCode(db, log.query, defaultMarkupPercent, log.brand)).find((x) => x.offerId === offerId);
+    if (!r) return null;
+    return {
+      searchLogId: log.searchLogId,
+      searchedCode: r.match === 'exact' ? log.query.trim() : r.displayCode,
+      matchKind: r.match,
+      customerTitle: r.match === 'exact' ? null : cardTitle(r, lang),
+    };
   }
 
   async function cancelDraft(o: Order): Promise<void> {
@@ -130,7 +199,7 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
     const offer = await store.getOfferForOrder(db, o.offerId, defaultMarkupPercent);
     if (!offer) {
       await store.updateDraft(db, o.id, { status: 'cancelled' }, now());
-      await soldOut(o.chatId, o.lang, o.offerId, o.codeNorm);
+      await soldOut(o.chatId, o.lang, o.offerId, await orderAlternatives(o));
     }
     return offer;
   }
@@ -153,7 +222,8 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
     }
     const admins = await store.listAdminChats(db);
     if (admins.length === 0) console.warn(`Order ${o.id}: no admin chat is connected (use the admin link).`);
-    for (const admin of admins) await trySend(admin, adminOrderText(o, dealer.code, delivery), dealerAnswerMarkup(o.id));
+    const vin = await store.getLatestVin(db, o.chatId, new Date(now().getTime() - VIN_WINDOW_MS));
+    for (const admin of admins) await trySend(admin, adminOrderText(o, dealer.code, delivery, vin), dealerAnswerMarkup(o.id));
   }
 
   async function confirm(o: Order, chat: ChatInfo, key: string | undefined): Promise<string | undefined> {
@@ -202,7 +272,7 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
   }
 
   return {
-    async startOrder(chat, offerId, lang) {
+    async startOrder(chat, offerId, lang, searchLogId) {
       const t = now();
       if ((await store.countSentSince(db, chat.chatId, new Date(t.getTime() - DAY_MS))) >= MAX_SENT_ORDERS_PER_DAY) {
         await sender.send(chat.chatId, ORDER_TEXTS.dailyLimit[lang]);
@@ -210,11 +280,20 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
       }
       const offer = await store.getOfferForOrder(db, offerId, defaultMarkupPercent);
       if (!offer) {
-        await soldOut(chat.chatId, lang, offerId, await store.getOfferCodeNorm(db, offerId));
+        const q = alternativesFrom(await ownSearch(chat.chatId, searchLogId), await store.getOfferCodeNorm(db, offerId));
+        await soldOut(chat.chatId, lang, offerId, q);
         return;
       }
       const saved = await store.getCustomer(db, chat.chatId);
-      const draft = await store.createDraft(db, chat.chatId, lang, offer, saved, t);
+      // Not confirmed by a search of this chat: the customer gets no dealer
+      // article and no dealer description, only the enrichment name.
+      const search = (await draftSearch(chat.chatId, lang, offerId, searchLogId)) ?? {
+        searchLogId: null,
+        searchedCode: null,
+        matchKind: 'exact' as const,
+        customerTitle: pickName(await store.getProductNames(db, offer.productId), lang),
+      };
+      const draft = await store.createDraft(db, chat.chatId, lang, offer, saved, t, search);
       const msg = promptMessage('askQty', draft);
       await sender.send(chat.chatId, msg.text, msg.markup);
     },
@@ -277,9 +356,9 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
       if (answer === 'accepted') {
         await trySend(order.chatId, fill(ORDER_TEXTS.accepted[order.lang], { n: order.id }));
       } else if (await trySend(order.chatId, fill(ORDER_TEXTS.rejected[order.lang], { n: order.id }))) {
-        await sendAlternatives(order.chatId, order.lang, order.codeNorm, order.offerId).catch((err) =>
-          console.error(`Failed to send alternatives for order ${order.id}:`, err),
-        );
+        await orderAlternatives(order)
+          .then((q) => (q ? sendAlternatives(order.chatId, order.lang, q, order.offerId) : undefined))
+          .catch((err) => console.error(`Failed to send alternatives for order ${order.id}:`, err));
       }
       if (!isAdmin) {
         const note = fill(answer === 'accepted' ? STAFF_TEXTS.dealerAccepted : STAFF_TEXTS.dealerRejected, { n: order.id });

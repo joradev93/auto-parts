@@ -16,6 +16,8 @@ import {
   getDealer,
   getOfferForOrder,
   getOrder,
+  getLatestVin,
+  getSearchLog,
   linkDealerByToken,
   listAdminChats,
   markReminded,
@@ -262,4 +264,45 @@ test('withTransaction commits, and rolls back on throw', async () => {
   await withTransaction((db) => addAdmin(db, -999009, T0));
   assert.equal(await count(), 1);
   await pool.query('DELETE FROM admins WHERE telegram_chat_id = -999009');
+});
+
+test('createDraft stores the search fields', async () => {
+  const d = await createDraft(conn, CHAT, 'ru', await snapshot(), null, T0, {
+    searchLogId: 5,
+    searchedCode: '43330-09295',
+    matchKind: 'analog',
+    customerTitle: 'Опора шаровая',
+  });
+  assert.equal(d.searchLogId, 5);
+  assert.equal(d.searchedCode, '43330-09295');
+  assert.equal(d.matchKind, 'analog');
+  assert.equal(d.customerTitle, 'Опора шаровая');
+  const plain = await createDraft(conn, CHAT, 'ru', await snapshot(), null, T0);
+  assert.equal(plain.matchKind, 'exact');
+  assert.equal(plain.searchedCode, null);
+});
+
+test('getSearchLog returns the row', async () => {
+  const [res] = await conn.query<ResultSetHeader>(
+    "INSERT INTO search_log (telegram_chat_id, source, query, code_norm, brand, results_count) VALUES (?, 'ai', '43330-09295', '4333009295', 'TOYOTA', 1)",
+    [CHAT],
+  );
+  assert.deepEqual(await getSearchLog(conn, res.insertId), { chatId: CHAT, query: '43330-09295', brand: 'TOYOTA', source: 'ai' });
+  assert.equal(await getSearchLog(conn, 999_999_999), null);
+});
+
+test('getLatestVin returns the newest VIN of the chat in the window', async () => {
+  const [c] = await conn.query<ResultSetHeader>('INSERT INTO ai_conversations (telegram_chat_id, started_at, last_activity_at) VALUES (?, ?, ?)', [CHAT, T0, T0]);
+  const add = (vin: string | null, at: Date) =>
+    conn.query("INSERT INTO part_requests (conversation_id, telegram_chat_id, raw_text, language, vin, created_at) VALUES (?, ?, 'x', 'ru', ?, ?)", [
+      c.insertId,
+      CHAT,
+      vin,
+      at,
+    ]);
+  await add('VINOLD00000000001', minutes(-100));
+  await add('VINNEW00000000002', minutes(-10));
+  await add(null, minutes(-5));
+  assert.equal(await getLatestVin(conn, CHAT, minutes(-200)), 'VINNEW00000000002');
+  assert.equal(await getLatestVin(conn, CHAT, minutes(-1)), null);
 });

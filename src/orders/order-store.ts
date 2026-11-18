@@ -7,7 +7,7 @@
 import type { ResultSetHeader, RowDataPacket } from 'mysql2/promise';
 import type { Lang } from '../bot/texts.ts';
 import { customerPriceAmd } from '../lib/pricing.ts';
-import type { Queryable } from '../search/search-by-code.ts';
+import type { MatchKind, Queryable } from '../search/search-by-code.ts';
 
 export type DraftStep = 'qty' | 'contact' | 'address' | 'confirm';
 export type OrderStatus = DraftStep | 'sent' | 'accepted' | 'rejected' | 'cancelled' | 'expired';
@@ -43,6 +43,24 @@ export interface Order extends Omit<OfferSnapshot, 'stockQty'> {
   customerUsername: string | null;
   sentAt: Date | null;
   answeredByChatId: number | null;
+  /** The search the "Order" card came from (null: old card, or another chat's search). */
+  searchLogId: number | null;
+  /** The code the customer searched, as written. */
+  searchedCode: string | null;
+  matchKind: MatchKind;
+  /** Part name shown to the customer for an analog (never the dealer description). */
+  customerTitle: string | null;
+}
+
+/**
+ * What the customer searched, stored on the draft. searchLogId null = the
+ * match is not confirmed by a search of this chat (old or stripped button).
+ */
+export interface DraftSearch {
+  searchLogId: number | null;
+  searchedCode: string | null;
+  matchKind: MatchKind;
+  customerTitle: string | null;
 }
 
 export interface DraftPatch {
@@ -91,6 +109,10 @@ function toOrder(r: RowDataPacket): Order {
     customerUsername: r.customer_username,
     sentAt: r.sent_at,
     answeredByChatId: r.answered_by_chat_id === null ? null : Number(r.answered_by_chat_id),
+    searchLogId: r.search_log_id ?? null,
+    searchedCode: r.searched_code ?? null,
+    matchKind: r.match_kind,
+    customerTitle: r.customer_title ?? null,
   };
 }
 
@@ -168,13 +190,15 @@ export async function createDraft(
   offer: OfferSnapshot,
   saved: { phone: string; address: string } | null,
   now: Date,
+  search: DraftSearch | null = null,
 ): Promise<Order> {
   await cancelDrafts(db, chatId, now);
   const [res] = await db.query<ResultSetHeader>(
     `INSERT INTO orders (telegram_chat_id, lang, status, offer_id, dealer_id, product_id, brand, code_raw,
                          code_norm, title, qty, dealer_price_amd, markup_percent, customer_price_amd, phone,
-                         address, last_activity_at, created_at)
-     VALUES (?, ?, 'qty', ?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, ?, ?, ?, ?, ?)`,
+                         address, last_activity_at, created_at, search_log_id, searched_code, match_kind,
+                         customer_title)
+     VALUES (?, ?, 'qty', ?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     [
       chatId,
       lang,
@@ -192,6 +216,10 @@ export async function createDraft(
       saved?.address ?? null,
       now,
       now,
+      search?.searchLogId ?? null,
+      search?.searchedCode?.slice(0, 64) ?? null,
+      search?.matchKind ?? 'exact',
+      search?.customerTitle?.slice(0, 512) ?? null,
     ],
   );
   const order = await getOrder(db, res.insertId);
@@ -343,4 +371,42 @@ export async function getOfferCodeNorm(db: Queryable, offerId: number): Promise<
     [offerId],
   );
   return (rows[0]?.code_norm as string | undefined) ?? null;
+}
+
+/** A stored code search (what an "Order" button points to). */
+export async function getSearchLog(
+  db: Queryable,
+  id: number,
+): Promise<{ chatId: number; query: string; brand: string | null; source: 'direct' | 'ai' | 'vehicle' } | null> {
+  const [rows] = await db.query<RowDataPacket[]>('SELECT telegram_chat_id, query, brand, source FROM search_log WHERE id = ?', [id]);
+  const r = rows[0];
+  return r ? { chatId: Number(r.telegram_chat_id), query: r.query, brand: r.brand ?? null, source: r.source } : null;
+}
+
+/** The newest VIN the chat sent (saved by the AI in part_requests) since `since`. */
+export async function getLatestVin(db: Queryable, chatId: number, since: Date): Promise<string | null> {
+  const [rows] = await db.query<RowDataPacket[]>(
+    `SELECT vin FROM part_requests
+      WHERE telegram_chat_id = ? AND vin IS NOT NULL AND created_at >= ?
+      ORDER BY created_at DESC, id DESC LIMIT 1`,
+    [chatId, since],
+  );
+  return (rows[0]?.vin as string | undefined) ?? null;
+}
+
+export async function getOfferProductId(db: Queryable, offerId: number): Promise<number | null> {
+  const [rows] = await db.query<RowDataPacket[]>('SELECT product_id FROM offers WHERE id = ?', [offerId]);
+  return (rows[0]?.product_id as number | undefined) ?? null;
+}
+
+/** Enrichment names of a product (all null when it is not enriched). */
+export async function getProductNames(
+  db: Queryable,
+  productId: number,
+): Promise<{ hy: string | null; ru: string | null; en: string | null }> {
+  const [rows] = await db.query<RowDataPacket[]>('SELECT name_hy, name_ru, name_en FROM product_info WHERE product_id = ?', [
+    productId,
+  ]);
+  const r = rows[0];
+  return { hy: r?.name_hy ?? null, ru: r?.name_ru ?? null, en: r?.name_en ?? null };
 }

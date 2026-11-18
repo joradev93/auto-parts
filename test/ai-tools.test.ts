@@ -6,7 +6,8 @@ import type { PoolConnection, ResultSetHeader, RowDataPacket } from 'mysql2/prom
 import { pool } from '../src/db.ts';
 import { getActiveConversation } from '../src/ai/conversation-store.ts';
 import { SYSTEM_PROMPT } from '../src/ai/system-prompt.ts';
-import { TOOLS, runTool, type ToolContext, type TurnCards } from '../src/ai/tools.ts';
+import { TOOLS, newTurnCards, runTool, type ToolContext, type TurnCards } from '../src/ai/tools.ts';
+import { refreshDerived } from '../src/enrichment/load.ts';
 
 const CHAT = -999002;
 let conn: PoolConnection;
@@ -32,7 +33,7 @@ beforeEach(async () => {
     maxMessagesPerConversation: 40,
   });
   ctx = { db: conn, chatId: CHAT, conversationId, defaultMarkupPercent: 15 };
-  cards = { lang: null, offers: [] };
+  cards = newTurnCards();
 });
 
 afterEach(async () => {
@@ -69,7 +70,7 @@ const contentOf = (r: Anthropic.Messages.ToolResultBlockParam) => r.content as s
 test('TOOLS are strict and closed', () => {
   assert.deepEqual(
     TOOLS.map((t) => t.name),
-    ['search_by_code', 'save_request'],
+    ['search_by_code', 'search_by_vehicle', 'show_parts', 'save_request'],
   );
   for (const t of TOOLS) {
     assert.equal(t.strict, true, t.name);
@@ -83,10 +84,10 @@ test('search_by_code adds cards and hides prices', async () => {
   assert.equal(r.tool_use_id, 'toolu_search_by_code');
   const body = JSON.parse(contentOf(r));
   assert.equal(body.found, 1);
-  assert.deepEqual(body.items, [{ brand: 'ZZTEST', code: 'ZZT-001', title: 'Колодки' }]);
+  assert.deepEqual(body.items, [{ code: 'ZZT-001', brand: 'ZZTEST', title: 'Колодки', match: 'exact' }]);
   assert.doesNotMatch(contentOf(r), /priceAmd|price_amd|840|800/); // no price data (the note may say "prices")
   assert.equal(cards.offers.length, 1);
-  assert.equal(cards.offers[0]?.priceAmd, 840);
+  assert.equal(cards.offers[0]?.result.priceAmd, 840);
   assert.equal(cards.lang, 'ru');
 });
 
@@ -163,4 +164,227 @@ test('save_request cuts values to the column size and drops impossible years', a
   assert.equal(rows[0]?.vin, 'WVWZZZ1KZ6W000001 WBA8E9C50GK644'); // 32 chars
   assert.equal(rows[0]?.year, null);
   assert.equal(String(rows[0]?.chassis).length, 32);
+});
+
+/** An enriched product found through a cross-ref; its description contains its own code. */
+async function addAnalog(): Promise<void> {
+  const [d] = await conn.query<ResultSetHeader>("INSERT INTO dealers (code, name, markup_percent) VALUES ('ZZ_TOOLS2', 'ZZ', 5)");
+  const [p] = await conn.query<ResultSetHeader>(
+    "INSERT INTO products (brand, code_norm, code_raw, description) VALUES ('ZZTEST', 'ZZT003', 'ZZT-003', 'Опора, ZZT-003')",
+  );
+  await conn.query('INSERT INTO offers (dealer_id, product_id, qty, price_amd, synced_at) VALUES (?, ?, 1, 1000, NOW())', [
+    d.insertId,
+    p.insertId,
+  ]);
+  await conn.query(
+    `INSERT INTO product_info (product_id, status, name_ru, is_car_maker, researched_at, file_sha256, loaded_at)
+     VALUES (?, 'done', 'Опора шаровая', 0, NOW(), ?, NOW())`,
+    [p.insertId, 'a'.repeat(64)],
+  );
+  await conn.query(
+    "INSERT INTO product_cross_refs (product_id, type, brand, code, code_norm, verified) VALUES (?, 'oem', 'TOYOTA', 'ZZ330-09295', 'ZZ33009295', 1)",
+    [p.insertId],
+  );
+}
+
+test('search_by_code input has a nullable brand, required as strict tools need', () => {
+  const schema = TOOLS[0]!.input_schema as { properties: Record<string, unknown>; required: string[] };
+  assert.ok(schema.properties.brand);
+  assert.ok(schema.required.includes('brand'));
+});
+
+test('tool result for an analog has the customer code and no dealer code or description', async () => {
+  await addAnalog();
+  const r = await runTool(toolUse('search_by_code', { code: 'ZZ330-09295', brand: null, reply_language: 'ru' }), ctx, cards);
+  const body = JSON.parse(contentOf(r));
+  assert.deepEqual(body.items, [{ code: 'ZZ330-09295', brand: 'ZZTEST', title: 'Опора шаровая', match: 'analog' }]);
+  assert.doesNotMatch(contentOf(r), /ZZT-?003/);
+  assert.match(body.note, /Never write a part code the customer did not write/);
+});
+
+test('brand input filters analogs and is stored in search_log', async () => {
+  await addAnalog();
+  const r = await runTool(toolUse('search_by_code', { code: 'ZZ33009295', brand: 'Meyle', reply_language: 'en' }), ctx, cards);
+  assert.equal(JSON.parse(contentOf(r)).found, 0);
+  const [rows] = await conn.query<RowDataPacket[]>('SELECT brand FROM search_log WHERE telegram_chat_id = ?', [CHAT]);
+  assert.deepEqual(rows.map((x) => x.brand), ['MEYLE']);
+});
+
+test('cards carry the search log id', async () => {
+  await runTool(toolUse('search_by_code', { code: 'ZZT-001', brand: null, reply_language: 'hy' }), ctx, cards);
+  const [rows] = await conn.query<RowDataPacket[]>('SELECT id FROM search_log WHERE telegram_chat_id = ?', [CHAT]);
+  assert.equal(cards.offers[0]?.searchLogId, rows[0]?.id);
+});
+
+test('SYSTEM_PROMPT forbids part codes the customer did not write', () => {
+  assert.match(SYSTEM_PROMPT, /Never write a part code the customer did not write/);
+  assert.match(SYSTEM_PROMPT, /brand/);
+});
+
+test('a limited search returns limit_reached and logs nothing; the earlier cards stay', async () => {
+  let allowed = 1;
+  const limited: ToolContext = { ...ctx, allowSearch: async () => allowed-- > 0 };
+  const r1 = await runTool(toolUse('search_by_code', { code: 'ZZT-001', brand: null, reply_language: 'hy' }), limited, cards);
+  assert.equal(JSON.parse(contentOf(r1)).found, 1);
+  const r2 = await runTool(toolUse('search_by_code', { code: 'ZZT-001', brand: null, reply_language: 'hy' }), limited, cards);
+  assert.equal(r2.is_error, undefined);
+  assert.equal(JSON.parse(contentOf(r2)).limit_reached, true);
+  const [rows] = await conn.query<RowDataPacket[]>('SELECT COUNT(*) AS n FROM search_log WHERE telegram_chat_id = ?', [CHAT]);
+  assert.equal(Number(rows[0]?.n), 1);
+  assert.equal(cards.offers.length, 1);
+});
+
+test('SYSTEM_PROMPT tells the model not to mention saving the request', () => {
+  assert.match(SYSTEM_PROMPT, /Never tell the customer that you save or record their request/);
+});
+
+// --- search by car -------------------------------------------------------------
+
+/** `n` typed products (ball joints) and one untyped product for ZZMAKE ZZRUNNER 2009-2015. */
+async function addCarParts(n: number): Promise<void> {
+  const [d] = await conn.query<ResultSetHeader>("INSERT INTO dealers (code, name, markup_percent) VALUES ('ZZ_CAR', 'ZZ', 5)");
+  const add = async (code: string, name: string, price: number) => {
+    const [p] = await conn.query<ResultSetHeader>(
+      'INSERT INTO products (brand, code_norm, code_raw, description) VALUES (?, ?, ?, ?)',
+      ['ZZTEST', code, code, `Опора ${code}`],
+    );
+    await conn.query('INSERT INTO offers (dealer_id, product_id, qty, price_amd, synced_at) VALUES (?, ?, 1, ?, NOW())', [
+      d.insertId,
+      p.insertId,
+      price,
+    ]);
+    await conn.query(
+      `INSERT INTO product_info (product_id, status, name_en, is_car_maker, researched_at, file_sha256, loaded_at)
+       VALUES (?, 'done', ?, 0, NOW(), ?, NOW())`,
+      [p.insertId, name, 'a'.repeat(64)],
+    );
+    await conn.query(
+      "INSERT INTO product_fitment (product_id, make, model, year_from, year_to, verified) VALUES (?, 'ZZMAKE', 'ZZRUNNER III', 2009, 2015, 1)",
+      [p.insertId],
+    );
+  };
+  for (let i = 1; i <= n; i++) await add(`ZZC${100 + i}`, 'Ball joint', 1000 + i);
+  await add('ZZC999', 'Odd part', 500);
+  await refreshDerived(conn);
+}
+
+const vehicleInput = (over: Record<string, unknown> = {}) => ({
+  make: 'ZZMake',
+  model: 'zz runner',
+  year: 2012,
+  part_type: 'ball joint',
+  part_as_written: 'sharavo',
+  chassis: '',
+  engine: '',
+  modification: '',
+  position: '',
+  page: 1,
+  reply_language: 'hy',
+  ...over,
+});
+
+test('vehicle search adds vehicle cards and asks for the alert', async () => {
+  await addCarParts(2);
+  const r = await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  const body = JSON.parse(contentOf(r));
+  assert.equal(body.found, 2);
+  assert.equal(body.shown, 2);
+  assert.equal(body.more, 0);
+  assert.ok(body.items.every((i: { match: string }) => i.match === 'vehicle'));
+  assert.equal(cards.offers.length, 2);
+  assert.ok(cards.offers.every((o) => o.result.match === 'vehicle'));
+  assert.deepEqual(cards.vehicle, { more: 0 });
+  assert.equal(cards.lang, 'hy');
+});
+
+test('page 2 shows the next offers and more counts down', async () => {
+  await addCarParts(12);
+  const p1 = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards)));
+  assert.deepEqual([p1.found, p1.shown, p1.more], [12, 10, 2]);
+  assert.deepEqual(cards.vehicle, { more: 2 });
+  const next = newTurnCards();
+  const p2 = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput({ page: 2 })), ctx, next)));
+  assert.deepEqual([p2.found, p2.shown, p2.more], [12, 2, 0]);
+  assert.equal(next.offers.length, 2);
+});
+
+test('vehicle search is logged as vehicle and counts for the limit', async () => {
+  await addCarParts(1);
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  const [rows] = await conn.query<RowDataPacket[]>('SELECT source, query, code_norm FROM search_log WHERE telegram_chat_id = ?', [CHAT]);
+  assert.deepEqual(rows.map((x) => [x.source, x.query, x.code_norm]), [['vehicle', 'ZZMAKE ZZ RUNNER 2012 · ball joint', '']]);
+  const limited: ToolContext = { ...ctx, allowSearch: async () => false };
+  const r = await runTool(toolUse('search_by_vehicle', vehicleInput()), limited, newTurnCards());
+  assert.equal(JSON.parse(contentOf(r)).limit_reached, true);
+});
+
+test('candidates come back without codes; show_parts shows the picked ones', async () => {
+  await addCarParts(1);
+  const r = await runTool(toolUse('search_by_vehicle', vehicleInput({ part_type: null })), ctx, cards);
+  const body = JSON.parse(contentOf(r));
+  assert.equal(body.found, 0);
+  assert.deepEqual(body.candidates.map((c: { name: string }) => c.name).sort(), ['Ball joint', 'Odd part']);
+  assert.doesNotMatch(contentOf(r), /ZZC\d/);
+  const odd = body.candidates.find((c: { name: string }) => c.name === 'Odd part').ref;
+  const shown = await runTool(toolUse('show_parts', { refs: [odd], reply_language: 'ru' }), ctx, cards);
+  assert.equal(shown.is_error, undefined);
+  assert.equal(JSON.parse(contentOf(shown)).shown, 1);
+  assert.deepEqual(cards.offers.map((o) => o.result.names.en), ['Odd part']);
+  assert.ok(cards.vehicle);
+  assert.doesNotMatch(contentOf(shown), /ZZC\d/);
+});
+
+test('show_parts with an unknown ref is an error and adds no cards', async () => {
+  const r = await runTool(toolUse('show_parts', { refs: ['c7'], reply_language: 'ru' }), ctx, cards);
+  assert.equal(r.is_error, true);
+  assert.match(contentOf(r), /search_by_vehicle again/);
+  assert.equal(cards.offers.length, 0);
+});
+
+test('vehicle tool results contain no dealer code or description', async () => {
+  await addCarParts(3);
+  const r = await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  assert.doesNotMatch(contentOf(r), /ZZC\d|Опора/);
+});
+
+test('nothing fits the car: found 0 with a note to ask for the code or VIN', async () => {
+  const r = await runTool(toolUse('search_by_vehicle', vehicleInput({ model: 'nothing here' })), ctx, cards);
+  const body = JSON.parse(contentOf(r));
+  assert.equal(body.found, 0);
+  assert.equal(body.candidates, undefined);
+  assert.equal(cards.vehicle, null);
+});
+
+test('SYSTEM_PROMPT has the vehicle, VIN and page rules', () => {
+  assert.match(SYSTEM_PROMPT, /search_by_vehicle/);
+  assert.match(SYSTEM_PROMPT, /show_parts/);
+  assert.match(SYSTEM_PROMPT, /check(ed)? .*by VIN when we call/);
+  assert.match(SYSTEM_PROMPT, /10 at a time/);
+  assert.doesNotMatch(SYSTEM_PROMPT, /say honestly that we cannot search by VIN/);
+});
+
+test('every enum in the tool schemas matches a single declared type (the API rejects anything else)', () => {
+  const check = (node: unknown, path: string): void => {
+    if (typeof node !== 'object' || node === null) return;
+    const n = node as Record<string, unknown>;
+    if (Array.isArray(n.enum)) {
+      assert.equal(typeof n.type, 'string', `${path}: an enum needs one type, got ${JSON.stringify(n.type)}`);
+      for (const v of n.enum) assert.equal(typeof v, n.type, `${path}: enum value ${JSON.stringify(v)}`);
+    }
+    for (const [k, v] of Object.entries(n)) check(v, `${path}.${k}`);
+  };
+  for (const t of TOOLS) check(t.input_schema, t.name);
+});
+
+test('the tool schemas have at most 16 union-typed parameters (API limit)', () => {
+  let unions = 0;
+  for (const t of TOOLS) {
+    const props = (t.input_schema as { properties: Record<string, { type?: unknown; anyOf?: unknown }> }).properties;
+    for (const p of Object.values(props)) if (Array.isArray(p.type) || p.anyOf) unions++;
+  }
+  assert.ok(unions <= 16, `${unions} union-typed parameters`);
+});
+
+test('SYSTEM_PROMPT leaves the VIN/code request after car cards to the bot', () => {
+  assert.match(SYSTEM_PROMPT, /do not ask for the VIN or the part code yourself/);
 });

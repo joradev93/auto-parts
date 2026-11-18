@@ -1,0 +1,634 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0132004",
+    "code_norm": "0132004",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка с эксцентриком"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T14:54:49Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/cam_sub_assembly-0132_004",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T14:52:08Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/cam_sub_assembly-0132_004",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T14:52:08Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0132004/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T14:51:05Z",
+      "gave": [
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/caster-shim-axle-beam-febest-0132-004",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T14:52:12Z",
+      "gave": [
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4840942020&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T14:53:05Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4840942020",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T14:53:13Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "photos"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Cam sub-assembly",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка с эксцентриком",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Էքսցենտրիկով վտուլկա (հետևի կախոցի կարգավորման պտուտակ)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s6",
+      "s5"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48409-42020",
+      "code_norm": "4840942020",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "CHERY",
+      "code": "T112919033",
+      "code_norm": "T112919033",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "760423",
+      "code_norm": "760423",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYNAMATRIX",
+      "code": "DS17-0033",
+      "code_norm": "DS170033",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "29835",
+      "code_norm": "29835",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "CCS-0001",
+      "code_norm": "CCS0001",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "CCS-0002",
+      "code_norm": "CCS0002",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BB21021",
+      "code_norm": "BB21021",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MLS-566",
+      "code_norm": "MLS566",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "49-5444",
+      "code_norm": "495444",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "43042",
+      "code_norm": "43042",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZWT-TY-026S",
+      "code_norm": "ZWTTY026S",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZWT-TY-026SK",
+      "code_norm": "ZWTTY026SK",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "20Z9035-OYO",
+      "code_norm": "20Z9035OYO",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P760423",
+      "code_norm": "P760423",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T443042",
+      "code_norm": "T443042",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED27789",
+      "code_norm": "TED27789",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED45972",
+      "code_norm": "TED45972",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J52050AYMT",
+      "code_norm": "J52050AYMT",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "CHERY",
+      "model": "TIGGO",
+      "chassis": "T11",
+      "year_from": 2006,
+      "year_to": 2013,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LIFAN",
+      "model": "X60",
+      "year_from": 2011,
+      "year_to": 2018,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "chassis": "ACA2#",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "chassis": "CLA2#",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4",
+      "chassis": "ZCA2#",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4 J/L",
+      "chassis": "ACA2#",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV4 J/L",
+      "chassis": "ZCA2#",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "body": "SUV",
+      "modification": "1.8 (ZCA25_, ZCA26_, ZCA25W, ZCA26W)",
+      "engine_code": "1ZZ-FE",
+      "engine_cc": 1794,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "body": "SUV",
+      "modification": "2.0 4WD (ACA21, ACA20)",
+      "engine_code": "1AZ-FE",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "body": "SUV",
+      "modification": "2.0 D 4WD (CLA20_, CLA21_, CLA20R, CLA21R)",
+      "engine_code": "1CD-FTV",
+      "engine_cc": 1995,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "modification": "2.4 4WD (ACA23, ACA22)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "modification": "2.4 (ACA28)",
+      "engine_code": "2AZ-FE",
+      "engine_cc": 2362,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RAV 4 II",
+      "chassis": "_A2_",
+      "modification": "2.0 (ACA26)",
+      "engine_code": "1AZ-FE",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2003,
+      "month_to": 12,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0132004/1.jpg",
+      "image_url": "https://static.febest.de/images/big/h/h44vh86_p0.jpg",
+      "source_id": "s1",
+      "sha256": "1169986530ce602a28be7d1bc057935ac65f7f69d01558c848dbe01413f90063",
+      "bytes": 88763
+    },
+    {
+      "file": "photos/FEBEST/0132004/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/a6378944fa4028db509923434f04693e2737f812.jpg",
+      "source_id": "s3",
+      "sha256": "6ef2c16317fffa7fdd5baf98060f2077b77083b64c91a02f32d6564ebbbaf8bc",
+      "bytes": 12365
+    },
+    {
+      "file": "photos/FEBEST/0132004/3.jpg",
+      "image_url": "https://static.amayama.com/amayama2/1676014630850_big.jpg",
+      "source_id": "s6",
+      "sha256": "66123659794f284c5b212f1f36304876a9f6ffce399434bf5ce80653717695fe",
+      "bytes": 21618
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA and the only model row RAV 4 II expanded, analogs list), trodo.com (s4 product page with the TOYOTA RAV group and the RAV 4 II row expanded, OE Numbers; s5 search by OE 4840942020, 14 of 14 results), amayama.com (s6 Toyota OE page). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0132-004 \"CAM SUB-ASSEMBLY\" / \"ВТУЛКА С ЭКСЦЕНТРИКОМ\" with OE 48409-42020 (no # or * mark). The dealer description \"Втулка с эксцентриком\" matches the febest.de Russian name. Other names: gutap.am \"Шайба развальная\" (category \"Шайбы развальные эксцентриковые\"), trodo.com \"Caster Shim, axle beam\" (TecDoc category names), amayama.com lists FEBEST 0132004 as \"BOLT\". The OE part 48409-42020 is \"CAM SUB-ASSY, REAR SUSPENSION TOE ADJUST\", Genuine Toyota, weight 0.09 kg, on amayama.com (s6). The photos show a sleeve with a flat eccentric cam washer at one end. EAN 4056111016542 on gutap.am (s3) and trodo.com (s4). The febest.de /catalog?code= URL first showed another session's code (0182-ACA20R); after Clear and typing 0132-004 into the form it found 1 result, 0132-004.",
+    "Position: rear axle, from the Toyota OE name \"REAR SUSPENSION TOE ADJUST\" on amayama.com (s6) and \"Fitting Position: Rear Axle\" for TOYOTA 4840942020 in the trodo.com OE search (s5). febest.de, gutap.am and the trodo.com FEBEST page give no position, so fitment rows carry no position.",
+    "OE numbers: TOYOTA 48409-42020 on febest.de (s1), gutap.am (s3), trodo.com (s4, and as product TOYOTA 4840942020 in s5) and amayama.com (s6; lists FEBEST 0132004 \"BOLT\" and FEBEST 0131006 \"NUT\" as aftermarket alternatives; 0131006 is the matching nut, not an analog, not stored). CHERY T112919033 on gutap.am (s3) and trodo.com (s4) only; febest.de lists CHERY TIGGO T11 in fitment but shows no Chery OE number. amayama.com says 48409-42020 may fit Toyota RAV4 with engines 1AZFE, 1AZFSE, 1CDFTV, 1ZZFE, 2AZFE (not stored as fitment rows: no per-frame data).",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list (20 items); s5 = trodo.com search by OE 4840942020. Not stored from the gutap.am list: the suspension arm assemblies METALCAUCHO 39277, CAUTEX 758506, STC T439277, FARE SA 21568, PLYOM P758506 (gutap.am \"Рычаг подвески\"; trodo.com s5 also lists METALCAUCHO 39277 \"Track Control Arm\" and STC T439277 \"Control/Trailing Arm\"), and STELLOX 79-00881-SX, which gutap.am names \"Втулка стабилизатора\" (stabilizer bushing, a different part type). Doubts: YAMATO J52050AYMT is \"Втулка сайлентблока\" on gutap.am and \"Sleeve, control arm mounting\" on trodo.com (stored, check before selling). Many analogs are \"Болт регулировки развала колёс\" / \"Camber Correction Screw\" (bolt); TEDGUM TED45972 is \"with attachment/mounting material\", TEDGUM TED27789 and TED45972 show \"Required quantity: 2\", and the NTY \"SK\" variant may be a kit. GOOM CCS-0001, GOOM CCS-0002 and OYODO 20Z9035-OYO come from s5 only. Check contents and dimensions before selling an analog as a replacement.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market, expanded to one row per chassis (\"#\" is a wildcard digit as written by s1): TOYOTA RAV4 ACA2#,CLA2#,ZCA2# 2000.05-2005.11 [EU] and [GR]; TOYOTA RAV4 ACA2# 2000.08-2005.11 [EU] and [US] (stored once with the wider 2000.05 start of the other [EU] row); TOYOTA RAV4 J/L ACA2#,ZCA2# 2000.05-2005.11 [JP]; CHERY TIGGO T11 2006-2013; LIFAN X60 2011-2018 (Chery and Lifan rows have years only, no chassis for Lifan).",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive, body and years only; kW and months come from trodo.com. gutap.am shows only 3 of the 6 trodo.com rows (1.8 ZCA25/26, 2.0 4WD ACA21/20, 2.0 D 4WD CLA20/21); the rows 2.4 4WD (ACA23, ACA22), 2.4 (ACA28) and 2.0 (ACA26) are on trodo.com only (unverified by the rule, but inside the febest.de RAV4 ACA2# range). gutap.am also lists 1AZ-FSE for the 2.0 4WD row (\"1AZ-FE,1AZ-FSE\"); trodo.com shows 1AZ-FE only; stored 1AZ-FE.",
+    "Photos: 1 = febest.de product photo (s1, static.febest.de, watermarked), 2 = first photo on gutap.am (s3, alt text \"FEBEST 0132-004\", served from picture.new.by), 3 = amayama.com photo linked as \"Photo for FEBEST 0132004\" on the Toyota OE page (s6; same picture as 1 without watermark). Not downloaded: febest.de scheme drawing and 3D frames.",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0132004/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA and RAV 4 II expanded, analogs list)",
+      "at": "2026-11-18T14:51:05Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0132004/febest/ (photo URLs, EAN)",
+      "at": "2026-11-18T14:51:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0132-004 (Chrome; form kept another session code 0182-ACA20R)",
+      "at": "2026-11-18T14:51:35Z",
+      "useful": false
+    },
+    {
+      "what": "febest.de catalog form: Clear, Code 0132-004, Find (Chrome; 1 result 0132-004 CAM SUB-ASSEMBLY 48409-42020)",
+      "at": "2026-11-18T14:51:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/cam_sub_assembly-0132_004 (Chrome)",
+      "at": "2026-11-18T14:51:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/cam_sub_assembly-0132_004 (Chrome)",
+      "at": "2026-11-18T14:52:08Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://febest.de/en/details/cam_sub_assembly-0132_004 (image URLs)",
+      "at": "2026-11-18T14:52:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200132-004 (Chrome; 1 result)",
+      "at": "2026-11-18T14:52:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/caster-shim-axle-beam-febest-0132-004 (Chrome; TOYOTA RAV group and RAV 4 II row expanded, OE Numbers)",
+      "at": "2026-11-18T14:52:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4840942020&product_list_limit=48&product_list_order=price (Chrome; 14 results)",
+      "at": "2026-11-18T14:53:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4840942020 (Chrome, read_page)",
+      "at": "2026-11-18T14:53:13Z",
+      "useful": true
+    },
+    {
+      "what": "npm run enrich:photo x3 (static.febest.de, picture.new.by, static.amayama.com)",
+      "at": "2026-11-18T14:53:38Z",
+      "useful": true
+    }
+  ]
+}

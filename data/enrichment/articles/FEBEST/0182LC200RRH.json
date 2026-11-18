@@ -1,0 +1,1327 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0182LC200RRH",
+    "code_norm": "0182LC200RRH",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "СТУПИЦА КОЛЕСА"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T15:09:56Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_wheel_hub_rh-0182_lc200rrh",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T15:04:02Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/rear_wheel_hub_rh-0182_lc200rrh",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T15:04:02Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0182LC200RRH/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T15:05:10Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/wheel-hub-febest-0182-lc200rrh",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T15:06:30Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/toyota/4245060070",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T15:06:30Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/424500C010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T15:07:32Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4245060070&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T15:07:32Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/catalogsearch/result?q=040000010C&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T15:07:32Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear wheel hub RH",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Ступица задняя правая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի աջ անիվի ստուպիցա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle right",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4",
+      "s5"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "42450-60070",
+      "code_norm": "4245060070",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "42450-0C010",
+      "code_norm": "424500C010",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "04000-0010C",
+      "code_norm": "040000010C",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "04002-4310C",
+      "code_norm": "040024310C",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "33-1304",
+      "code_norm": "331304",
+      "source_ids": [
+        "s3",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "WBH-9061",
+      "code_norm": "WBH9061",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "9249003",
+      "code_norm": "9249003",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MW-11533",
+      "code_norm": "MW11533",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "HW21043R",
+      "code_norm": "HW21043R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GMB",
+      "code": "GH23560",
+      "code_norm": "GH23560",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "TO-WB-12187",
+      "code_norm": "TOWB12187",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DODA",
+      "code": "1060200127",
+      "code_norm": "1060200127",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "WB-1491",
+      "code_norm": "WB1491",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "TYWH-LC200RR",
+      "code_norm": "TYWHLC200RR",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "WHB73253",
+      "code_norm": "WHB73253",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KRAUF",
+      "code": "WBK1363DU",
+      "code_norm": "WBK1363DU",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KRAUF",
+      "code": "WBZ0070UU",
+      "code_norm": "WBZ0070UU",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJAP",
+      "code": "A70-9869",
+      "code_norm": "A709869",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "EBI",
+      "code": "EBH2347",
+      "code_norm": "EBH2347",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "512351",
+      "code_norm": "512351",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "512397",
+      "code_norm": "512397",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKBA 7635",
+      "code_norm": "VKBA7635",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "KK-22051",
+      "code_norm": "KK22051",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "44-22051",
+      "code_norm": "4422051",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "KLT-TY-121",
+      "code_norm": "KLTTY121",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BTA",
+      "code": "H22117BTA",
+      "code_norm": "H22117BTA",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ESEN SKV",
+      "code": "29SKV719",
+      "code_norm": "29SKV719",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "W414090",
+      "code_norm": "W414090",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BTA",
+      "code": "H22127BTA",
+      "code_norm": "H22127BTA",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "982960",
+      "code_norm": "982960",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT38392",
+      "code_norm": "ADT38392",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "LX450D/460/570",
+      "chassis": "URJ20#, VDJ201",
+      "year_from": 2007,
+      "month_from": 11,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX450D/570",
+      "chassis": "URJ201, VDJ201",
+      "year_from": 2007,
+      "month_from": 11,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX460",
+      "chassis": "URJ202",
+      "year_from": 2012,
+      "year_to": 2015,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX570",
+      "chassis": "URJ201",
+      "year_from": 2007,
+      "month_from": 11,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX570",
+      "chassis": "URJ201",
+      "year_from": 2015,
+      "month_from": 9,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "GRJ200, URJ20#, UZJ200, VDJ200",
+      "year_from": 2007,
+      "month_from": 8,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "URJ200",
+      "year_from": 2007,
+      "month_from": 9,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "UZJ200, URJ202",
+      "year_from": 2007,
+      "month_from": 9,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "UZJ200, URJ202, VDJ200",
+      "year_from": 2007,
+      "month_from": 9,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER (CHINA)",
+      "chassis": "GRJ200, URJ202, UZJ200",
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA",
+      "chassis": "GSK5#, UCK5#, UPK5#, USK5#",
+      "year_from": 2006,
+      "month_from": 11,
+      "position": "rear axle right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "_J2_",
+      "modification": "570 (URJ201)",
+      "engine_code": "3UR-FE",
+      "engine_cc": 5663,
+      "power_kw": 270,
+      "power_hp": 367,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 11,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "_J2_",
+      "modification": "570 (URJ201)",
+      "engine_code": "3UR-FE",
+      "engine_cc": 5663,
+      "power_kw": 282,
+      "power_hp": 384,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 11,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "_J2_",
+      "modification": "450d (VDJ201)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 9,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "_J2_",
+      "modification": "570 (URJ201)",
+      "engine_code": "3UR-FE",
+      "engine_cc": 5663,
+      "power_kw": 285,
+      "power_hp": 387,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 8,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "LX",
+      "chassis": "_J2_",
+      "modification": "570 (URJ201)",
+      "engine_code": "3UR-FE",
+      "engine_cc": 5663,
+      "power_kw": 266,
+      "power_hp": 362,
+      "fuel": "petrol",
+      "year_from": 2015,
+      "month_from": 1,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.6 V8 (URJ202W)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 234,
+      "power_hp": 318,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 1,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.6 V8 (URJ202)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 227,
+      "power_hp": 309,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 9,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.7 V8 (UZJ200)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 212,
+      "power_hp": 288,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 1,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.7 V8 (UZJ200)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 202,
+      "power_hp": 275,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 8,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D4-D (VDJ200)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 173,
+      "power_hp": 235,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 8,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D4-D (VDJ200)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 1,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D V8 (VDJ200)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 1,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D4-D (VDJ200)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 195,
+      "power_hp": 265,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 9,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D4-D (VDJ200_)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 8,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.7 V8 (UZJ200)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 232,
+      "power_hp": 315,
+      "fuel": "petrol",
+      "year_from": 2008,
+      "month_from": 1,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.0 (GRJ200_, GRJ200R)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 176,
+      "power_hp": 239,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 1,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.0 (GRJ200)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 199,
+      "power_hp": 271,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 1,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.6 V8 (URJ202_)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 224,
+      "power_hp": 305,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 1,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "5.7 V8 (URJ200_)",
+      "engine_code": "3UR-FE",
+      "engine_cc": 5663,
+      "power_kw": 270,
+      "power_hp": 367,
+      "fuel": "petrol",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 7,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "5.7 V8 (URJ200_)",
+      "engine_code": "3UR-FE",
+      "engine_cc": 5663,
+      "power_kw": 266,
+      "power_hp": 362,
+      "fuel": "petrol",
+      "year_from": 2015,
+      "month_from": 8,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J2_",
+      "modification": "4.5 D4-D (VDJ200)",
+      "engine_code": "1VD-FTV",
+      "engine_cc": 4461,
+      "power_kw": 171,
+      "power_hp": 232,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 1,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA (FAW)",
+      "model": "LAND CRUISER 200",
+      "chassis": "_J20_",
+      "modification": "4.0 4WD (GRJ200)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_hp": 243,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "year_to": 2012,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K5_, _K6_",
+      "modification": "4.0 (GSK50_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 176,
+      "power_hp": 239,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 11,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K5_, _K6_",
+      "modification": "4.7 4WD (UCK50_, UCK51_, UCK52_, UCK55_, UCK56_, UCK57_)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K5_, _K6_",
+      "modification": "4.7 (UCK50_, UCK51_, UCK52_, UCK55_, UCK56_, UCK57_)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 3,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K5_, _K6_",
+      "modification": "5.7 (USK50_, USK51, USK52_, USK56_, USK57_, USK52L, ...)",
+      "engine_code": "3UR-FE",
+      "engine_cc": 5663,
+      "power_kw": 284,
+      "power_hp": 386,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 11,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K5_, _K6_",
+      "modification": "5.7 4WD (USK56_, USK57_, USK55_, USK75_, USK55L, USK57L, ...)",
+      "engine_code": "3UR-FE",
+      "engine_cc": 5663,
+      "power_kw": 284,
+      "power_hp": 386,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 11,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K5_, _K6_",
+      "modification": "5.7 Flexfuel 4WD (USK55_, USK56_, USK57_)",
+      "engine_code": "3UR-FBE",
+      "engine_cc": 5663,
+      "power_kw": 280,
+      "power_hp": 381,
+      "fuel": "petrol/ethanol",
+      "body": "pickup",
+      "year_from": 2009,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K5_, _K6_",
+      "modification": "5.7 Flexfuel 4WD (USK55_, USK56_, USK57_, USK55L, USK56L, ...)",
+      "engine_code": "3UR-FBE",
+      "engine_cc": 5663,
+      "power_kw": 284,
+      "power_hp": 386,
+      "fuel": "petrol/ethanol",
+      "year_from": 2008,
+      "month_from": 8,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K5_, _K6_",
+      "modification": "4.6 (UPK51)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 228,
+      "power_hp": 310,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 9,
+      "position": "rear axle right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TUNDRA Pickup",
+      "chassis": "_K5_, _K6_",
+      "modification": "5.7 Flexfuel (USK51, USK52)",
+      "engine_code": "3UR-FE; 3UR-FBE",
+      "engine_cc": 5663,
+      "power_kw": 280,
+      "power_hp": 381,
+      "fuel": "petrol/ethanol",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2020,
+      "month_to": 12,
+      "position": "rear axle right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0182LC200RRH/1.jpg",
+      "image_url": "https://static.amayama.com/amayama2/1676005247886_big.jpg",
+      "source_id": "s5",
+      "sha256": "4c60e85165afc9692b0bc6d8114b748b2430875a32124d15c5f8d234133a959f",
+      "bytes": 59814
+    },
+    {
+      "file": "photos/FEBEST/0182LC200RRH/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/d221ec79079b1c1f5d074db8bae49ad7803b98ea.jpg",
+      "source_id": "s3",
+      "sha256": "c136259678c8d8d7ff1e0f82363dd3467a2e61c755d07d73af330b42dc3670f6",
+      "bytes": 26087
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1, s2; the search form showed another researcher's code 0182-LC120RLH; pressed Clear, typed 0182-LC200RRH, 1 result 0182-LC200RRH REAR WHEEL HUB RH 42450-60070), gutap.am (s3; tabs Оригинальные номера and Применяемость with TOYOTA, TOYOTA (FAW), LEXUS and every model row expanded; analog list), trodo.com (s4 product page with all three vehicle groups and model rows expanded, OE Numbers; s7 search by OE 4245060070, 17 results on 1 page; s8 search by 040000010C, 6 results), amayama.com (s5, s6). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification and side: febest.de names 0182-LC200RRH \"REAR WHEEL HUB RH\" / \"СТУПИЦА ЗАДНЯЯ ПРАВАЯ\" with OE 42450-60070. gutap.am: \"Задний мост справа\"; trodo.com: \"Rear Axle Right\"; amayama names 42450-60070 and 42450-0C010 \"HUB & BEARING ASSY, REAR AXLE, RH\". So RRH = rear right, confirmed. Dealer description \"СТУПИЦА КОЛЕСА\" matches. EAN 4056111059624 on gutap.am (s3) and trodo.com (s4). The photos show a bearing housing flange with the bearing pressed in (no wheel studs); the FEBEST drawing shows it on the rear axle shaft of a solid axle.",
+    "OE numbers: febest.de (s1) shows only 42450-60070. gutap.am (s3) and trodo.com (s4) both list TOYOTA 42450-60070, 42450-0C010, 04000-0010C, 04002-4310C (gutap writes them without dashes, trodo with a space). amayama.com: 42450-60070 may fit Lexus LX 450D/570, LX450D/460/570, LX570, Toyota Land Cruiser, engines 1GRFE, 1URFE, 1VDFTV, 2UZFE, 3URFE (s5); 42450-0C010 may fit Toyota Tundra, engines 1GRFE, 1URFE, 2UZFE, 3URFBE, 3URFE (s6); both pages list FEBEST 0182LC200RRH as an aftermarket alternative. amayama pages for 04000-0010C and 04002-4310C exist but show no part name and no side. They are kept because the left-hand FEBEST 0182-LC200RLH gutap.am page (read only for this side check) lists the LH counterparts 42460-60030, 42460-0C010, 04000-0020C, 04002-4320C instead, and the trodo.com search by 040000010C (s8) finds only right-side hubs (FEBEST 0182-LC200RRH, MAXGEAR 33-1304 Rear Axle Right), wheel studs and STELLOX 43-29323-SX (Rear Axle).",
+    "Analogs, side check: the gutap.am analog list (s3) shares no hub code with the gutap.am list of the left-hand 0182-LC200RLH (LH has e.g. GSP 9249004, MASUMA MW-11534, JIKIU HW21043L, GMB GH23570, KAVO WBH-9063, MAXGEAR 33-1303, ASVA TYWH-LC200RL), so the s3 list is the right-side list. trodo.com rows (s7) were kept only when the fitting position includes Rear Axle Right / Right Rear. MOOG 512351 and 512397 are listed by trodo.com under \"OE Numbers\" (s4); trodo searches for each found only right-side items (FEBEST 0182-LC200RRH, NTY KLT-TY-121, DENCKERMANN W414090, OPTIMAL 982960), so they were stored as analogs. Left out: wheel studs (FEBEST 0184-004, 0184-004-PCS10, MAXGEAR 49-5107, ZEKKERT BE-4132, PROFIT 2307-1123), STELLOX 43-29323-SX (position only \"Rear Axle\", paired with 43-29319-SX, side unknown), Koyo / MAXPART 2DACF049N1BR on amayama (bearing only, not the hub). Verified analogs: MAXGEAR 33-1304 and KAVO PARTS WBH-9061 (gutap.am + trodo.com). Several analogs are \"wheel bearing kit\" items (SKF VKBA 7635 with shaft seal, NTY KLT-TY-121 with wheel hub, BLUE PRINT ADT38392 width 45 mm); check the contents before swapping.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market: LX450D/460/570 [GR], LX450D/570 [EU], LX570 URJ201 2007.11- [US], LX570 URJ201 2015.09- [JP], LX460 URJ202 2012-2015 (no market tag, no month); LAND CRUISER GRJ200,URJ20#,UZJ200,VDJ200 is shown twice for [GR], from 2007.08 and from 2007.09 (stored once, from 2007.08); URJ200 [US]; UZJ200,URJ202 [JP]; UZJ200,URJ202,VDJ200 [EU]; LAND CRUISER(CHINA) 2007.12-2016.12 [GR]; TUNDRA GSK5#,UCK5#,UPK5#,USK5# 2006.11- [US]. Open end dates mean still current. \"#\" in chassis codes is a wildcard digit as written by s1.",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive, body and years; kW and months come from trodo.com. gutap.am shows the end year as \"11.2026\" (today) for current models and trodo.com shows \"0/0\"; both were stored as no end date. gutap body \"вездеход закрытый\" stored as SUV, \"Пикап\" as pickup. Tundra rows without \"4WD\" are rear-wheel drive on gutap.am. Rows on trodo.com only (unverified): LX 570 266 kW/362 PS; LC200 4.6 V8 URJ202W 318 PS, 4.7 V8 275 PS and 315 PS, 4.0 GRJ200 239 PS and 271 PS, 4.6 V8 URJ202_ 305 PS, 5.7 V8 URJ200_ 367 PS and 362 PS; Tundra 5.7 Flexfuel 4WD 386 PS (08/2008-), 5.7 Flexfuel USK51/USK52. Row on gutap.am only (unverified): TOYOTA (FAW) LAND CRUISER 200 4.0 4WD GRJ200 243 hp 2007-2012. Fuel \"Petrol/Ethanol\" (trodo) stored as petrol/ethanol.",
+    "Position: s1 \"RH\" / \"ПРАВАЯ\", s3 \"Задний мост справа\", s4 \"Rear Axle Right\", s5 \"REAR AXLE, RH\". Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Photos: 1 = FEBEST product photo of 0182LC200RRH from amayama.com (s5, aftermarket alternative row, static.amayama.com); gutap.am shows the same photo smaller (picture.new.by .../f08370409ab9effdbec040ee051db693e1f8b159.jpg), which was downloaded and replaced by the larger copy. 2 = FEBEST drawing from gutap.am (s3, alt \"FEBEST 0182-LC200RRH\"); the drawing is labelled with both 0182-LC200RLH and 0182-LC200RRH. Not downloaded: trodo.com photo, febest.de images."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0182-LC200RRH (Chrome; form showed another researcher's code 0182-LC120RLH; pressed Clear, typed 0182-LC200RRH, 1 result 0182-LC200RRH REAR WHEEL HUB RH 42450-60070)",
+      "at": "2026-11-18T15:04:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_wheel_hub_rh-0182_lc200rrh (Chrome)",
+      "at": "2026-11-18T15:04:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/rear_wheel_hub_rh-0182_lc200rrh (Chrome)",
+      "at": "2026-11-18T15:04:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0182LC200RRH/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA, TOYOTA (FAW), LEXUS and all model rows expanded, analogs list)",
+      "at": "2026-11-18T15:05:10Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0182LC200RRH/febest/ (image URLs: 2 images with alt FEBEST 0182-LC200RRH on picture.new.by)",
+      "at": "2026-11-18T15:05:10Z",
+      "useful": true
+    },
+    {
+      "what": "npm run enrich:photo x2 (picture.new.by images from gutap.am)",
+      "at": "2026-11-18T15:05:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200182-LC200RRH (Chrome; 1 result)",
+      "at": "2026-11-18T15:06:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/wheel-hub-febest-0182-lc200rrh (Chrome; vehicle groups LEXUS LX, TOYOTA LAND CRUISER, TOYOTA TUNDRA and every model row expanded, OE Numbers)",
+      "at": "2026-11-18T15:06:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4245060070 (Chrome, read_page)",
+      "at": "2026-11-18T15:06:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/424500C010 (Chrome)",
+      "at": "2026-11-18T15:07:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/040000010C (Chrome; no part name, no fitment)",
+      "at": "2026-11-18T15:07:32Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/040024310C (Chrome; no part name, no fitment)",
+      "at": "2026-11-18T15:07:32Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=040000010C&product_list_limit=48&product_list_order=price (Chrome; 6 results)",
+      "at": "2026-11-18T15:07:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4245060070&product_list_limit=48&product_list_order=price (Chrome; 17 results)",
+      "at": "2026-11-18T15:07:32Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0182LC200RLH/febest/ (left-hand counterpart, side check only: its OE numbers and analog list)",
+      "at": "2026-11-18T15:07:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=512351 and ?q=512397 (Chrome; side check of MOOG numbers)",
+      "at": "2026-11-18T15:08:06Z",
+      "useful": true
+    },
+    {
+      "what": "npm run enrich:photo (static.amayama.com FEBEST 0182LC200RRH photo)",
+      "at": "2026-11-18T15:08:06Z",
+      "useful": true
+    }
+  ]
+}

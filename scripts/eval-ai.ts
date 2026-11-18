@@ -16,7 +16,7 @@ import { costUsd, detectScript, mentionsPrice, type Script } from './eval-ai-lib
 interface EvalCase {
   id: string;
   turns: string[];
-  expect: { lang: Script; tool?: 'search_by_code' | 'save_request' };
+  expect: { lang: Script; tool?: 'search_by_code' | 'save_request' | 'search_by_vehicle' };
 }
 
 const { values: args } = parseArgs({ options: { thinking: { type: 'string' } } });

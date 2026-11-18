@@ -28,5 +28,11 @@
   { "id": "dialog-en-code", "turns": ["front brake pads", "Toyota Camry 2012", "here is the code 4881821050"], "expect": { "lang": "en", "tool": "search_by_code" } },
   { "id": "dialog-switch-hy-ru", "turns": ["kalodka unes?", "Нужны на Camry 2015"], "expect": { "lang": "ru", "tool": "save_request" } },
   { "id": "dialog-code-then-question", "turns": ["4881821050", "isk araji?"], "expect": { "lang": "hy", "tool": "search_by_code" } },
-  { "id": "mixed-hy-ru", "turns": ["barev, mne nujni kalodki na astra h, unes?"], "expect": { "lang": "hy", "tool": "save_request" } }
+  { "id": "mixed-hy-ru", "turns": ["barev, mne nujni kalodki na astra h, unes?"], "expect": { "lang": "hy", "tool": "save_request" } },
+  { "id": "vehicle-hy-found", "turns": ["toyota hilux 2016 sharavo uneq?"], "expect": { "lang": "hy", "tool": "search_by_vehicle" } },
+  { "id": "vehicle-ru-prado", "turns": ["нужна тяга стабилизатора на прадо 2012"], "expect": { "lang": "ru", "tool": "search_by_vehicle" } },
+  { "id": "vehicle-en-lexus", "turns": ["ball joint for Lexus RX350 2008?"], "expect": { "lang": "en", "tool": "search_by_vehicle" } },
+  { "id": "vehicle-ru-more", "turns": ["шаровые на hilux 2016", "ещё"], "expect": { "lang": "ru", "tool": "search_by_vehicle" } },
+  { "id": "vehicle-vin-after", "turns": ["toyota hilux 2016 sharavo", "MR0FB8CD3G0000001"], "expect": { "lang": "hy", "tool": "save_request" } },
+  { "id": "vehicle-not-found", "turns": ["kalodka opel astra 2016"], "expect": { "lang": "hy", "tool": "search_by_vehicle" } }
 ]

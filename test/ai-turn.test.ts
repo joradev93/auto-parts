@@ -146,7 +146,7 @@ test('tool loop: tool_use -> end_turn, cards collected, 2 calls', async () => {
   assert.equal(r.text, 'Գտա');
   assert.equal(api.calls.length, 2);
   assert.equal(r.cards.offers.length, 1);
-  assert.equal(r.cards.offers[0]?.priceAmd, 840);
+  assert.equal(r.cards.offers[0]?.result.priceAmd, 840);
   assert.equal(r.cards.lang, 'hy');
   assert.deepEqual(r.toolCalls, ['search_by_code']);
 

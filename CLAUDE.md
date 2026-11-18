@@ -14,6 +14,9 @@ Owner: Jora (senior fullstack dev; stack: Node.js, React/Next.js, PHP/Laravel, M
 2. Claude parses it into structured data (part type, make, model, year, position)
    and asks clarifying questions if needed (front/rear, engine, or VIN).
 3. Search runs against OUR database only. Claude must NEVER invent prices or stock.
+   By code (dealer article or a cross-ref), or by car (make, model, year + part type,
+   from the enrichment fitment data). Cards found by car carry no code and are followed
+   by an alert asking for the VIN or the part code; 10 cards at a time, more on request.
 4. Bot shows several options (different brands/dealers) with prices, photo, and
    inline "Order" buttons.
 5. User picks the quantity and shares phone (Telegram request_contact button) and
@@ -52,6 +55,20 @@ Dealers provide stock exports. First sample: `AUTOGO.xlsx` with columns:
 
 Plan: enrich dealer items ONCE (description, fitment, photos, cross-refs) and store
 in our own DB, so most answers come from the DB without AI/web search each time.
+Enrichment JSON files (data/enrichment/articles) are loaded with `npm run enrich:load`
+(safe to re-run after every batch).
+
+## Protect our data (important)
+Cross-references and fitment are sold by other companies; other dealers must not use
+the bot as a free catalog. The bot uses them to FIND parts, never to SHOW them:
+- A part found through a cross-ref is shown with the code the customer wrote and our
+  brand only — never the dealer's article code, never the dealer's description
+  (it may contain the code), never the cross-ref list. The AI tool result follows
+  the same rule. Unverified cross-refs are shown with a warning badge.
+- No fitment list ("fits these cars") in the customer chat.
+- The dealer and Jora see the real dealer article in orders.
+- Code searches are limited per chat (`SEARCH_LIMIT_PER_HOUR`=10,
+  `SEARCH_LIMIT_PER_DAY`=30); admin chats are not limited.
 
 ## Dealer sync (later)
 Dealers use 1C or the Armenian ՀԾ (HC) accounting software. Read-only access is enough.
@@ -62,9 +79,12 @@ Sync into our DB on a schedule (e.g. hourly); never query dealer systems per use
 
 ## Minimal architecture (MVP)
 1. Telegram bot: Node.js + grammY, long polling (runs on local machine, no domain needed).
-2. AI layer: Claude API with tools: search_by_code, search_by_vehicle_and_part (orders are
-   a plain bot flow, not an AI tool).
-3. DB: MySQL — dealers, products (normalized code, brand, description), prices/stock, orders, cross_refs, synonyms.
+2. AI layer: Claude API with tools: search_by_code (code + the brand the customer wrote),
+   search_by_vehicle (+ show_parts for candidates without a part type), save_request
+   (orders are a plain bot flow, not an AI tool). Part types come from a keyword dictionary
+   (src/enrichment/part-types.ts); `npm run enrich:load` lists names without a type.
+3. DB: MySQL — dealers, products (normalized code, brand, description), prices/stock, orders,
+   enrichment (product_info, product_cross_refs, product_fitment, product_photos), synonyms.
 4. Import: script that loads dealer Excel into MySQL (later: cron sync).
 5. Orders: save order + notify Jora and the dealer's Telegram chat (connected once with
    `npm run link -- admin` / `npm run link -- dealer <CODE>`). Payment and delivery: not done yet.

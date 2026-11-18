@@ -3,20 +3,21 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { Update, UserFromGetMe } from 'grammy/types';
+import { newTurnCards } from '../src/ai/tools.ts';
 import type { AiTurnResult } from '../src/ai/turn.ts';
 import { createBot, type BotDeps } from '../src/bot/bot.ts';
-import { formatCard } from '../src/bot/format.ts';
 import { TEXTS } from '../src/bot/texts.ts';
 import { ORDER_TEXTS } from '../src/orders/messages.ts';
 import type { OrderService } from '../src/orders/service.ts';
 import type { CodeSearchResult } from '../src/search/search-by-code.ts';
+import { searchResult } from './fixtures/search-result.ts';
 
-const OFFER: CodeSearchResult = { offerId: 7, brand: 'MEYLE', codeRaw: '3003435120', title: 'Сигнализатор', priceAmd: 840 };
+const OFFER: CodeSearchResult = searchResult({ displayCode: '3003435120', dealerTitle: 'Сигнализатор', priceAmd: 840 });
 
 const turn = (over: Partial<AiTurnResult> = {}): AiTurnResult => ({
   outcome: 'ok',
   text: null,
-  cards: { lang: null, offers: [] },
+  cards: newTurnCards(),
   toolCalls: [],
   usage: { inputTokens: 0, outputTokens: 0, cacheReadTokens: 0, cacheWriteTokens: 0 },
   ...over,
@@ -61,6 +62,7 @@ function setup(over: Partial<BotDeps> = {}, orders: Partial<OrderService> = {}) 
   const seen = {
     searched: [] as string[],
     logged: [] as unknown[],
+    cards: [] as unknown[][],
     ai: [] as string[],
     closed: [] as number[],
     orders: [] as unknown[][],
@@ -73,7 +75,12 @@ function setup(over: Partial<BotDeps> = {}, orders: Partial<OrderService> = {}) 
     },
     logSearch: async (e) => {
       seen.logged.push(e);
+      return 55;
     },
+    sendCard: async (...a) => {
+      seen.cards.push(a);
+    },
+    allowSearch: async () => true,
     runAiTurn: async (_chatId, text) => {
       seen.ai.push(text);
       return turn({ text: 'AI' });
@@ -86,11 +93,19 @@ function setup(over: Partial<BotDeps> = {}, orders: Partial<OrderService> = {}) 
   };
   const bot = createBot(deps);
   bot.botInfo = { id: 1, is_bot: true, first_name: 'Test', username: 'test_bot' } as UserFromGetMe;
+  let messageId = 900;
   bot.api.config.use(async (_prev, method, payload) => {
     calls.push({ method, payload: payload as Record<string, unknown> });
+    if (method === 'sendMessage') {
+      const chat = { id: (payload as { chat_id: number }).chat_id, type: 'private' };
+      return { ok: true, result: { message_id: ++messageId, date: 0, chat } } as never;
+    }
     return { ok: true, result: true } as never;
   });
-  const sent = () => calls.filter((c) => c.method === 'sendMessage').map((c) => c.payload.text);
+  // Replies the customer keeps: the "thinking" message is deleted, so it is left out here
+  // (tests about it read `calls`).
+  const isThinking = (t: unknown) => Object.values(TEXTS.thinking).includes(t as string);
+  const sent = () => calls.filter((c) => c.method === 'sendMessage' && !isThinking(c.payload.text)).map((c) => c.payload.text);
   return { bot, calls, seen, sent };
 }
 
@@ -143,9 +158,8 @@ test('bare code in stock: cards without AI', async () => {
   const { bot, calls, seen } = setup({ searchByCode: async () => [OFFER] });
   await bot.handleUpdate(textUpdate('300-343-5120'));
   assert.deepEqual(seen.ai, []);
-  const card = calls.find((c) => c.method === 'sendMessage')!;
-  assert.equal(card.payload.text, formatCard(OFFER, 'hy'));
-  assert.match(JSON.stringify(card.payload.reply_markup), /"order:7:hy"/);
+  assert.deepEqual(seen.cards, [[100, OFFER, 'hy', 55]]);
+  assert.equal(calls.filter((c) => c.method === 'sendMessage').length, 0);
   assert.deepEqual(seen.logged, [{ chatId: 100, source: 'direct', query: '300-343-5120', codeNorm: '3003435120', resultsCount: 1 }]);
 });
 
@@ -153,14 +167,15 @@ test('code not in stock goes to the AI: typing, text, cards in the AI language',
   const { bot, calls, seen, sent } = setup({
     runAiTurn: async (_c, text) => {
       seen.ai.push(text);
-      return turn({ text: 'Գտա', cards: { lang: 'ru', offers: [OFFER] } });
+      return turn({ text: 'Գտա', cards: { ...newTurnCards(), lang: 'ru', offers: [{ result: OFFER, searchLogId: 77 }] } });
     },
   });
   await bot.handleUpdate(textUpdate('ZZT-001'));
   assert.deepEqual(seen.ai, ['ZZT-001']);
   assert.equal(calls[0]?.method, 'sendChatAction');
-  assert.deepEqual(sent(), ['Գտա', formatCard(OFFER, 'ru')]); // no fallback after content
-  assert.equal(seen.logged.length, 1); // has a digit -> logged as a miss
+  assert.deepEqual(sent(), ['Գտա']); // no fallback after content
+  assert.deepEqual(seen.cards, [[100, OFFER, 'ru', 77]]); // AI cards carry their search log id
+  assert.deepEqual(seen.logged, []); // a miss goes to the AI; its tool logs its own search
 });
 
 test('plain words: not logged as a code search, answered by the AI', async () => {
@@ -234,14 +249,20 @@ const CHAT_INFO_NO_LAST = { chatId: 100, lang: 'ru', name: 'C', username: null }
 test('order button starts the order in the card language', async () => {
   const { bot, calls, seen } = setup();
   await bot.handleUpdate(callbackUpdate('order:7:hy'));
-  assert.deepEqual(seen.orders, [['startOrder', CHAT_INFO, 7, 'hy']]);
+  assert.deepEqual(seen.orders, [['startOrder', CHAT_INFO, 7, 'hy', null]]);
   assert.ok(calls.some((c) => c.method === 'answerCallbackQuery'));
 });
 
 test('old order button without a language uses the client language', async () => {
   const { bot, seen } = setup();
   await bot.handleUpdate(callbackUpdate('order:7'));
-  assert.deepEqual(seen.orders, [['startOrder', CHAT_INFO, 7, 'ru']]);
+  assert.deepEqual(seen.orders, [['startOrder', CHAT_INFO, 7, 'ru', null]]);
+});
+
+test('order button with a search log id passes it to startOrder', async () => {
+  const { bot, seen } = setup();
+  await bot.handleUpdate(callbackUpdate('order:7:hy:55'));
+  assert.deepEqual(seen.orders, [['startOrder', CHAT_INFO, 7, 'hy', 55]]);
 });
 
 test('active draft takes text before search and AI', async () => {
@@ -409,4 +430,82 @@ test('messages of one chat run in order, other chats run in parallel', async () 
   assert.ok(events.indexOf('start 1 second') > events.indexOf('end 1 slow'), events.join(', '));
   // Chat 2 does not wait for chat 1.
   assert.ok(events.indexOf('end 2 other') < events.indexOf('end 1 slow'), events.join(', '));
+});
+
+test('limited chat gets the limit text and no search', async () => {
+  const { bot, seen, sent } = setup({ allowSearch: async () => false });
+  await bot.handleUpdate(textUpdate('300-343-5120'));
+  assert.deepEqual(seen.searched, []);
+  assert.deepEqual(seen.ai, []);
+  assert.deepEqual(sent(), [TEXTS.searchLimit.hy]);
+});
+
+test('plain words are not limited: they go to the AI', async () => {
+  const { bot, seen } = setup({ allowSearch: async () => false });
+  await bot.handleUpdate(textUpdate('barev'));
+  assert.deepEqual(seen.ai, ['barev']);
+});
+
+test('a free-text message with a year is not blocked by the search limit', async () => {
+  const { bot, seen, sent } = setup({ allowSearch: async () => false });
+  await bot.handleUpdate(textUpdate('camry 2008'));
+  assert.deepEqual(seen.searched, []); // limited: no direct search
+  assert.deepEqual(seen.ai, ['camry 2008']);
+  assert.ok(!sent().includes(TEXTS.searchLimit.hy));
+});
+
+// --- search by car: alert after the cards, "thinking" message --------------------
+
+const VEHICLE_OFFER: CodeSearchResult = searchResult({ match: 'vehicle', displayCode: '', brand: 'FEBEST' });
+
+test('vehicle cards are followed by the VIN/code alert', async () => {
+  const { bot, seen, sent } = setup({
+    runAiTurn: async () => turn({ text: 'Գտա', cards: { ...newTurnCards(), lang: 'hy', offers: [{ result: VEHICLE_OFFER, searchLogId: 5 }], vehicle: { more: 0 } } }),
+  });
+  await bot.handleUpdate(textUpdate('toyota 4runner 2010 sharavo'));
+  assert.deepEqual(seen.cards, [[100, VEHICLE_OFFER, 'hy', 5]]);
+  assert.equal(sent().at(-1), TEXTS.vehicleAlert.hy);
+});
+
+test('more results add the "more" line to the alert', async () => {
+  const { bot, sent } = setup({
+    runAiTurn: async () => turn({ cards: { ...newTurnCards(), lang: 'ru', offers: [{ result: VEHICLE_OFFER, searchLogId: 5 }], vehicle: { more: 7 } } }),
+  });
+  await bot.handleUpdate(textUpdate('прадо 2012 тяга стабилизатора', 100, 'ru'));
+  assert.equal(sent().at(-1), `${TEXTS.vehicleAlert.ru}\n${TEXTS.moreResults.ru.replace('{n}', '7')}`);
+});
+
+test('code cards get no alert', async () => {
+  const { bot, sent } = setup({
+    runAiTurn: async () => turn({ text: 'ok', cards: { ...newTurnCards(), lang: 'ru', offers: [{ result: OFFER, searchLogId: 5 }] } }),
+  });
+  await bot.handleUpdate(textUpdate('ZZT-001'));
+  assert.ok(!sent().includes(TEXTS.vehicleAlert.ru));
+});
+
+test('the AI path shows the thinking message and deletes it after the answer', async () => {
+  const { bot, calls } = setup();
+  await bot.handleUpdate(textUpdate('kalodka'));
+  const thinking = calls.findIndex((c) => c.method === 'sendMessage' && c.payload.text === TEXTS.thinking.hy);
+  assert.ok(thinking >= 0);
+  const del = calls.findIndex((c) => c.method === 'deleteMessage');
+  assert.ok(del > thinking);
+  assert.equal(calls[del]?.payload.message_id, 901);
+});
+
+test('the thinking message is deleted also when the AI turn throws', async () => {
+  const { bot, calls, sent } = setup({
+    runAiTurn: async () => {
+      throw new Error('boom');
+    },
+  });
+  await bot.handleUpdate(textUpdate('kalodka'));
+  assert.ok(calls.some((c) => c.method === 'deleteMessage'));
+  assert.equal(sent().at(-1), TEXTS.aiUnavailable.hy);
+});
+
+test('a direct code hit sends no thinking message', async () => {
+  const { bot, calls } = setup({ searchByCode: async () => [OFFER] });
+  await bot.handleUpdate(textUpdate('300-343-5120'));
+  assert.ok(!calls.some((c) => c.payload.text === TEXTS.thinking.hy));
 });

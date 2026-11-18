@@ -1,0 +1,1801 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0182-LC120RLH",
+    "code_norm": "0182LC120RLH",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Ступица задняя левая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T15:11:42Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_wheel_hub_lh-0182_lc120rlh",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T15:03:28Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/rear_wheel_hub_lh-0182_lc120rlh",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T15:03:28Z",
+      "gave": [
+        "name.ru",
+        "position"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0182LC120RLH/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T15:05:27Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/wheel-hub-febest-0182-lc120rlh",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T15:07:16Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4246060010&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T15:08:22Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4246060010&product_list_limit=48&product_list_order=price&p=2",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T15:08:22Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=SKF%20VKBA%206909",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T15:11:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/toyota/4246060010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T15:07:53Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.amayama.com/en/part/toyota/4246060020",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T15:07:53Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear wheel hub LH",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Ступица задняя левая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ձախ անիվի ստուպիցա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle left",
+    "source_ids": [
+      "s1",
+      "s2",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "42460-60010",
+      "code_norm": "4246060010",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "42460-60020",
+      "code_norm": "4246060020",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "33-1202",
+      "code_norm": "331202",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKBA 6909",
+      "code_norm": "VKBA6909",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4712067",
+      "code_norm": "J4712067",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TRISCAN",
+      "code": "8530 13269",
+      "code_norm": "853013269",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "764551",
+      "code_norm": "764551",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "713 6212 00",
+      "code_norm": "713621200",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "WBK-9052",
+      "code_norm": "WBK9052",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "201179",
+      "code_norm": "201179",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAWE",
+      "code": "8530 13269",
+      "code_norm": "853013269",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT38383",
+      "code_norm": "ADT38383",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ALANKO",
+      "code": "10343262",
+      "code_norm": "10343262",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KOYO",
+      "code": "2DACF044N-4A",
+      "code_norm": "2DACF044N4A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "30-14 752 0015",
+      "code_norm": "30147520015",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "QUINTON HAZELL",
+      "code": "QWB1504",
+      "code_norm": "QWB1504",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NSK",
+      "code": "KH20131",
+      "code_norm": "KH20131",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KRAFT AUTOMOTIVE",
+      "code": "4103934",
+      "code_norm": "4103934",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "512227",
+      "code_norm": "512227",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SNR",
+      "code": "R141.22",
+      "code_norm": "R14122",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "KWD1373",
+      "code_norm": "KWD1373",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "982889",
+      "code_norm": "982889",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "44-22098",
+      "code_norm": "4422098",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "422098",
+      "code_norm": "422098",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ESEN SKV",
+      "code": "29SKV191",
+      "code_norm": "29SKV191",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "KLT-TY-098",
+      "code_norm": "KLTTY098",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LORO",
+      "code": "141-01-404",
+      "code_norm": "14101404",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BTA",
+      "code": "H22137BTA",
+      "code_norm": "H22137BTA",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "KK-22098",
+      "code_norm": "KK22098",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KANACO",
+      "code": "H22098",
+      "code_norm": "H22098",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "43-28698-SX",
+      "code_norm": "4328698SX",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GMB",
+      "code": "GH22820M",
+      "code_norm": "GH22820M",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXPART",
+      "code": "2DACF044N4",
+      "code_norm": "2DACF044N4",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "GX400/460",
+      "chassis": "GRJ158, URJ150",
+      "year_from": 2009,
+      "month_from": 11,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX460",
+      "chassis": "URJ150",
+      "year_from": 2009,
+      "month_from": 11,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX470",
+      "chassis": "UZJ120",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "GRN21#, KZN215",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "GRN21#, UZN21#",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "GRN28#",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "GRN28#, TRN28#",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1#",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ15",
+      "year_from": 2007,
+      "month_from": 7,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ15",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "GRN215, KDN215, RZN21#, TRN21#, VZN21#",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER",
+      "chassis": "GDJ15#, GRJ150, KDJ150, TRJ150",
+      "year_from": 2017,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "GDJ15#, GRJ15#, TRJ150",
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2017,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "GDJ15#, GRJ150, KDJ15#",
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2017,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "GDJ15#, TRJ150",
+      "year_from": 2017,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "GDJ150, GRJ150, KDJ150, LJ150, TRJ15#",
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2017,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "GDJ150, GRJ150, KDJ150, LJ150, TRJ15#",
+      "year_from": 2017,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "GRJ12#, KDJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "GRJ12#, KDJ12#, RZJ12#, TRJ12#, VZJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "GRJ12#, KDJ120, KZJ120, LJ12#, RZJ12#, TRJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "GRJ150L-GKA*KC, GRJ152, TRJ150L-GK*EKC, TRJ152",
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": 2020,
+      "month_to": 6,
+      "position": "rear axle left",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX",
+      "chassis": "_J12_",
+      "modification": "470 (UZJ120)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 199,
+      "power_hp": 271,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 11,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX",
+      "chassis": "_J12_",
+      "modification": "470 (UZJ120)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 11,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX",
+      "chassis": "URJ15_, GRJ15_",
+      "modification": "460 4WD (URJ150)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 218,
+      "power_hp": 296,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 1,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX",
+      "chassis": "URJ15_, GRJ15_",
+      "modification": "460 4WD (URJ150)",
+      "engine_code": "1UR-FE",
+      "engine_cc": 4608,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 1,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "modification": "4.0 (GRN210)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 7,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "modification": "4.0 EFI 4WD (GRN215)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "modification": "4.7 (UZN210_)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4663,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "modification": "4.7 4WD (UZN215_)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4663,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "modification": "4.0 (GRN210)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 174,
+      "power_hp": 237,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 9,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "modification": "4.0 (GRN215)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 174,
+      "power_hp": 237,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 9,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "modification": "4.7 4WD (UZN215)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4663,
+      "power_kw": 194,
+      "power_hp": 264,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "modification": "4.7 (UZN210)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4663,
+      "power_kw": 194,
+      "power_hp": 264,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER V",
+      "chassis": "_N28_",
+      "modification": "4.0 (GRN280_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 202,
+      "power_hp": 275,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_, GSJ15R)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 12,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_, GSJ15W)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 203,
+      "power_hp": 276,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 178,
+      "power_hp": 242,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 (GSJ15)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 178,
+      "power_hp": 242,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 (GSJ15)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 176,
+      "power_hp": 239,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 10,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 194,
+      "power_hp": 264,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "4.0 (GRJ120, GRJ125, GRJ121)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "4.0 (GRJ120, GRJ125)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 179,
+      "power_hp": 243,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "3.0 D-4D (KDJ120, KDJ125)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "3.0 D-4D (KDJ120, KDJ125)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "diesel",
+      "year_from": 2004,
+      "month_from": 7,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "3.0 D-4D (KDJ120, KDJ125, KDJ121)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "3.0 D (KZJ120)",
+      "engine_code": "1KZ-TE",
+      "engine_cc": 2982,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 7,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "4.0 V6 VVT-i (GRJ125)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 207,
+      "power_hp": 282,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 7,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "3.0 D-4D (KDJ120_)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "diesel",
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 7,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "2.7 (RZJ120, RZJ125)",
+      "engine_code": "3RZ-FE",
+      "engine_cc": 2694,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "2.7 (TRJ120, TRJ125)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": 2010,
+      "month_to": 2,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "2.7 (TRJ150_, TRJ155_, TRJ150R, TRJ150W)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "4.0 V6 VVT-i (GRJ150_, GRJ125_, GRJ150)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 207,
+      "power_hp": 282,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "4.0 V6 VVTi (GRJ150_, GRJ150R, GRJ150W)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 11,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "2.8 D-4D (GDJ150_, GDJ155_, GDJ150, GDJ151)",
+      "engine_code": "1GD-FTV",
+      "engine_cc": 2755,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "3.0 D-4D (KDJ155_, KDJ150_, KDJ150R, KDJ155R)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "3.0 D-4D (KDJ150_, KDJ150, KDJ155)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "3.5 (GRJ152_)",
+      "engine_code": "7GR-FKS",
+      "engine_cc": 3456,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 9,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "2.8 D-4D (GDJ155, GDJ150)",
+      "engine_code": "1GD-FTV",
+      "engine_cc": 2755,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "diesel",
+      "year_from": 2020,
+      "month_from": 7,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "4.0 V6 Dual VVTi (GRJ150_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 205,
+      "power_hp": 279,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "4.0 V6 VVTi (GRJ150)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 202,
+      "power_hp": 275,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "2.8 D-4D (GDJ150, GDJ155)",
+      "engine_code": "1GD-FTV",
+      "engine_cc": 2755,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2018,
+      "month_from": 10,
+      "position": "rear axle left",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "modification": "3.0 TDi (KDJ150_)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER VAN",
+      "chassis": "_J15_",
+      "modification": "3.0 D4d 4WD (KDJ155, KDJ150)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "year_from": 2011,
+      "month_from": 1,
+      "position": "rear axle left",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0182LC120RLH/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/3f9b51129e1a14cdc544a3b6e0915b01fa38ce10.jpg",
+      "source_id": "s3",
+      "sha256": "cea1c7999f304dd05077775d0c8d75452e2936b5b38f49c703992875a030218f",
+      "bytes": 10011
+    },
+    {
+      "file": "photos/FEBEST/0182LC120RLH/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/54bb6d47e353d2899a074ebd22cb5308cb869ad7.jpg",
+      "source_id": "s3",
+      "sha256": "51a95a2a3c3bcd0fc917e78bca9e28a74a51077f469688e3c473fd9d1bdee934",
+      "bytes": 22616
+    },
+    {
+      "file": "photos/FEBEST/0182LC120RLH/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/51e7411bbb4d9eed0a08b9f0c526bd5541d077de.jpg",
+      "source_id": "s3",
+      "sha256": "6202e30555d48371e77c2760dd0e00fd3157d876ffc97ed9bd543bf041484326",
+      "bytes": 25205
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1, s2; the search form showed another researcher's code 0182-ACV40RRH; pressed Clear, typed 0182-LC120RLH, 1 result 0182-LC120RLH REAR WHEEL HUB LH 42460-60010), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA, LEXUS and all 5 model rows expanded), trodo.com (s4 product page with all 4 vehicle groups and all 8 model rows expanded; s5-s6 search by OE 4246060010, 25 results on 2 pages; s7 search SKF VKBA 6909), amayama.com (s8, s9). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0182-LC120RLH \"REAR WHEEL HUB LH\" / \"СТУПИЦА ЗАДНЯЯ ЛЕВАЯ\" with OE 42460-60010. Dealer description \"Ступица задняя левая\" matches. EAN 4056111020907 on both gutap.am (s3, \"Сторона установки: Задний мост слева\") and trodo.com (s4, \"Fitting Position: Rear Axle Left\"). It is a hub & bearing assembly with a 4-hole mounting flange (bearing housing), not a wheel flange with studs; see photos.",
+    "OE numbers: febest.de (s1) shows only 42460-60010. gutap.am (s3) and trodo.com (s4) both list TOYOTA 42460-60010 and 42460-60020. amayama.com: 42460-60010 \"HUB & BEARING ASSY, REAR AXLE, LH\", may fit Lexus GX400/460, GX460, GX470, Toyota 4Runner, FJ Cruiser, Hilux Surf, Land Cruiser, Land Cruiser Prado, engines 1GDFTV 1GRFE 1KDFTV 1KZTE 1URFE 2TRFE 2UZFE 3RZFE 5LE 5VZFE 7GRFKS (s8); 42460-60020 has no name on amayama, \"out of production\", original replacement 42460-60010 (s9). Right-side OE numbers (42450-...) were not stored.",
+    "Analogs: verified only where gutap.am (s3) and trodo.com (s4-s7) agree. trodo.com fitting position of each stored trodo analog: Rear Axle Left only (FAG 713 6212 00, HERTH+BUSS JAKOPARTS J4712067, BLUE PRINT ADT38383, KRAFT AUTOMOTIVE 4103934, SKF VKBA 6909, ASHIKA 44-22098, JAPKO 422098, LORO 141-01-404, JAPANPARTS KK-22098, KANACO H22098, STELLOX 43-28698-SX), left or right / both sides (MEYLE 30-14 752 0015, NK 764551, A.B.S. 201179, DAYCO KWD1373, SNR R141.22, NTY KLT-TY-098, BTA H22137BTA), Rear Axle without side (MAXGEAR 33-1202, ESEN SKV 29SKV191, OPTIMAL 982889 and KAVO PARTS WBK-9052 also say Rear Axle Left). Paired other-side articles that trodo names (NK 764552, BLUE PRINT ADT38353, NTY KLT-TY-099, STELLOX 43-28697-SX) were not stored. MOOG 512227 and KOYO 2DACF044N 4A are in the trodo.com (s4) \"OE Numbers\" list; KOYO 2DACF044N-4A is also in the gutap.am analog list.",
+    "Left out from the gutap.am (s3) analog list: REPKIT RKB2536 / RKB2537 and RUVILLE 221548 / 221549. Each pair looks like a left/right pair, and no source showed which one is the left side (gutap.am links of these articles give 404; trodo.com does not sell them). TRISCAN 8530 13269, KAWE 8530 13269, ALANKO 10343262, QUINTON HAZELL QWB1504 and NSK KH20131 are stored from gutap.am only; their side was not checked on a second source. Left out from trodo.com s5: wheel studs MAXGEAR 49-5106, FEBEST 0184-003 and 0184-003-PCS10. Left out from amayama.com s8: FEBEST 0184003 / 0184003PCS10 (bolt) and Koyo 2DACF049N1BR (bearing only, other code). GMB GH22820M (\"HUB\") and MAXPART 2DACF044N4 are from amayama.com s8 only.",
+    "Doubt: LORO 141-01-404 on trodo.com (s5) has \"Rim Hole Number: 5\" and outer diameter 150 mm, while this FEBEST part has a 4-hole flange; it may be a different design. Check before swapping. Each analog may cover a different set of cars.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market: LEXUS GX460 URJ150 2009.11- is shown for [EU] and [US] (merged into one row); GX400/460 is [GR]; GX470 is [US]; 4RUNNER GRN21#,KZN215 [GR], GRN21#,UZN21# [US], GRN28# [GR], GRN28#,TRN28# [US]; FJ CRUISER GSJ1# [US], GSJ15 2007.07- [GR], GSJ15 2010.11-2018.01 [JP]; HILUX SURF [JP]; LAND CRUISER 2017.08- [EU]; LAND CRUISER PRADO GDJ15#,GRJ15#,TRJ150 and GDJ15#,TRJ150 and GRJ12#,KDJ12#,RZJ12#,TRJ12#,VZJ12# [JP]; GDJ15#,GRJ150,KDJ15# and GRJ12#,KDJ12# [EU]; the other PRADO rows [GR]. \"#\" and \"*\" in chassis codes are wildcards as written by s1.",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): kW and months come from trodo.com; gutap.am gives hp, engine, cc, drive, body and years. Body \"вездеход закрытый\" and \"SUV\" from gutap.am stored as SUV. gutap.am writes LEXUS GX 470 as 4664 cc, the same as trodo.com. Rows on trodo.com only (unverified): LEXUS GX (URJ15_, GRJ15_) 460 4WD 296PS and 306PS, all 10 LAND CRUISER PRADO (_J12_) rows, LAND CRUISER PRADO (_J15_) 2.8 D-4D 204PS and 3.0 TDi 163PS, LAND CRUISER VAN (_J15_), FJ CRUISER 4.0 (GSJ15) 239PS and 4.0 4WD 264PS. Year conflict: FJ CRUISER 4.0 4WD (GSJ15_, GSJ15R) 272PS ends 2018 on gutap.am but has no end on trodo.com; stored without end. trodo.com \"0/0\" end dates are stored as no end; gutap.am \"11.2026\" means still produced.",
+    "Drive: gutap.am marks 4 RUNNER IV 4.0 (GRN210), 4.7 (UZN210_), 4.7 (UZN210), 4 RUNNER V 4.0 (GRN280_) and FJ CRUISER 4.0 (GSJ15) as rear-wheel drive, all other rows as all-wheel drive. febest.de and amayama.com do not split by drive.",
+    "Position: s1 \"REAR WHEEL HUB LH\", s2 \"СТУПИЦА ЗАДНЯЯ ЛЕВАЯ\", s3 \"Задний мост слева\", s4 \"Rear Axle Left\". Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0182-LC120RLH\"), served from picture.new.by. 1 = first frame of the 50-frame 360° photo set (hub with FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing labelled 0182-LC120RLH with bearing, oil seal and brake backing plate. Not downloaded: trodo.com photo, amayama.com photo of FEBEST 0182LC120RLH (static.amayama.com/amayama2/1676005240476_big.jpg), febest.de images."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0182-LC120RLH (Chrome; form showed another researcher's code 0182-ACV40RRH; pressed Clear, typed 0182-LC120RLH, 1 result 0182-LC120RLH REAR WHEEL HUB LH 42460-60010)",
+      "at": "2026-11-18T15:03:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_wheel_hub_lh-0182_lc120rlh (Chrome)",
+      "at": "2026-11-18T15:03:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/rear_wheel_hub_lh-0182_lc120rlh (Chrome)",
+      "at": "2026-11-18T15:03:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0182LC120RLH/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA, LEXUS and 5 model rows expanded, analogs list)",
+      "at": "2026-11-18T15:05:27Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0182LC120RLH/febest/ (image URLs: 52 images with alt FEBEST 0182-LC120RLH on picture.new.by)",
+      "at": "2026-11-18T15:05:27Z",
+      "useful": true
+    },
+    {
+      "what": "npm run enrich:photo x3 (picture.new.by images from gutap.am)",
+      "at": "2026-11-18T15:05:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200182-LC120RLH (Chrome; 1 result)",
+      "at": "2026-11-18T15:07:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/wheel-hub-febest-0182-lc120rlh (Chrome; vehicle groups LEXUS GX, TOYOTA 4, TOYOTA FJ, TOYOTA LAND CRUISER and all 8 model rows expanded, OE Numbers)",
+      "at": "2026-11-18T15:07:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4246060010 (Chrome, read_page)",
+      "at": "2026-11-18T15:07:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4246060020 (Chrome; out of production, replacement 4246060010)",
+      "at": "2026-11-18T15:07:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4246060010&product_list_limit=48&product_list_order=price (Chrome; 1-24 of 25)",
+      "at": "2026-11-18T15:08:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4246060010&product_list_limit=48&product_list_order=price&p=2 (Chrome; 25 of 25, A.B.S. 201179)",
+      "at": "2026-11-18T15:08:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/repkit-rkb2536/ (Chrome; analog card link from gutap.am, 404 page not found)",
+      "at": "2026-11-18T15:11:42Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=RUVILLE%20221548 and q=RUVILLE%20221549 (Chrome; no RUVILLE wheel bearing kits, unrelated results)",
+      "at": "2026-11-18T15:11:42Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=SKF%20VKBA%206909 (Chrome; 1 result, Rear Axle Left)",
+      "at": "2026-11-18T15:11:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=TRISCAN%208530%2013269 (Chrome; no 8530 13269 in results)",
+      "at": "2026-11-18T15:11:42Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSK%20KH20131 (Chrome; only unrelated AS-PL bearings)",
+      "at": "2026-11-18T15:11:42Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=QWB1504 (Chrome; 7 results matched by cross number, no QUINTON HAZELL item)",
+      "at": "2026-11-18T15:11:42Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=RKB2536 and q=RKB2537 (Chrome; only other brands, no REPKIT item, side of RKB2536 / RKB2537 not shown)",
+      "at": "2026-11-18T15:11:42Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=221548 and q=221549 (Chrome; 53 and 71 mixed results, no RUVILLE wheel bearing kit seen)",
+      "at": "2026-11-18T15:11:42Z",
+      "useful": false
+    }
+  ]
+}

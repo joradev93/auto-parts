@@ -1,6 +1,9 @@
 import type Anthropic from '@anthropic-ai/sdk';
 import { normalizeCode } from '../lib/normalize.ts';
+import { PART_TYPE_NAMES } from '../enrichment/part-types.ts';
 import { searchByCode, type CodeSearchResult, type Queryable } from '../search/search-by-code.ts';
+import { VEHICLE_PAGE_SIZE, offersForProducts, searchByVehicle } from '../search/search-by-vehicle.ts';
+import { cardTitle } from '../bot/format.ts';
 import type { Lang } from '../bot/texts.ts';
 import { logSearch, saveRequest, type RequestFields } from './request-store.ts';
 
@@ -12,7 +15,8 @@ export const TOOLS: Anthropic.Messages.Tool[] = [
     name: 'search_by_code',
     description:
       'Search our dealers\' stock by part/article code. Found parts are shown to the customer as cards with prices; ' +
-      'the result you get lists brand, code and title only.',
+      'the result you get lists code, brand, title and match only. match "analog" means our part replaces the ' +
+      'customer\'s code; "analog_unverified" means the replacement is not confirmed yet.',
     strict: true,
     input_schema: {
       type: 'object',
@@ -21,9 +25,74 @@ export const TOOLS: Anthropic.Messages.Tool[] = [
           type: 'string',
           description: 'The part/article code only, without the brand name (for "MEYLE 300-343-5120" pass "300-343-5120").',
         },
+        brand: {
+          ...nullableString,
+          description: 'The brand the customer wrote next to the code (for "MEYLE 300-343-5120": "MEYLE"), else null.',
+        },
         reply_language: { type: 'string', enum: [...LANGS], description: 'The language of your reply.' },
       },
-      required: ['code', 'reply_language'],
+      required: ['code', 'brand', 'reply_language'],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'search_by_vehicle',
+    description:
+      'Search our stock by car and part when the customer has no code. Found parts are shown as cards (10 at a time) ' +
+      'followed by a fixed message asking for the VIN or the part code. If part_type gives nothing or is null, you may ' +
+      'get candidates (part names that fit the car): pick the ones that match the customer\'s part and call show_parts.',
+    strict: true,
+    input_schema: {
+      type: 'object',
+      properties: {
+        make: { type: 'string', description: 'Car make in Latin letters, e.g. "Toyota" (not "Тойота").' },
+        model: {
+          type: 'string',
+          description: 'Car model in Latin letters, without the make: "4Runner", "Prado", "Camry", "RX350" (not "Камри"). A generation number may stay ("Prado 150").',
+        },
+        year: { type: 'integer', description: 'Model year.' },
+        // The API wants one type per enum, so "one of the list, or null" is anyOf.
+        part_type: {
+          anyOf: [{ type: 'string', enum: [...PART_TYPE_NAMES] }, { type: 'null' }],
+          description: 'The part as one of our types; null if none of them fits the customer\'s word.',
+        },
+        // Plain strings ("" = not given): the API allows only 16 nullable
+        // parameters across all tools, and save_request needs most of them.
+        part_as_written: { type: 'string', description: 'The customer\'s own word for the part, or "".' },
+        chassis: { type: 'string', description: 'Chassis code if the customer wrote one, e.g. GRN285, else "".' },
+        engine: { type: 'string', description: 'Engine code or size if written, e.g. 1GR-FE, 2.0, else "".' },
+        modification: { type: 'string', description: 'Modification if written, else "".' },
+        position: { type: 'string', description: 'front, rear, left, right, upper, lower words if written, else "".' },
+        page: { type: 'integer', description: '1 for the first 10 results; 2 for the next 10, ...' },
+        reply_language: { type: 'string', enum: [...LANGS], description: 'The language of your reply.' },
+      },
+      required: [
+        'make',
+        'model',
+        'year',
+        'part_type',
+        'part_as_written',
+        'chassis',
+        'engine',
+        'modification',
+        'position',
+        'page',
+        'reply_language',
+      ],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'show_parts',
+    description: 'Show the candidates you picked (refs from search_by_vehicle in this turn) to the customer as cards.',
+    strict: true,
+    input_schema: {
+      type: 'object',
+      properties: {
+        refs: { type: 'array', items: { type: 'string' }, description: 'Refs like "c1" from the candidates.' },
+        reply_language: { type: 'string', enum: [...LANGS], description: 'The language of your reply.' },
+      },
+      required: ['refs', 'reply_language'],
       additionalProperties: false,
     },
   },
@@ -75,13 +144,35 @@ export interface ToolContext {
   chatId: number;
   conversationId: number;
   defaultMarkupPercent: number;
+  /** False when the chat has used up its code searches; unset means no limit. */
+  allowSearch?: (chatId: number) => Promise<boolean>;
 }
 
 /** Offers found during one AI turn; rendered as cards after the turn. */
 export interface TurnCards {
   lang: Lang | null;
-  offers: CodeSearchResult[];
+  /** Each with the search it came from: its order button carries that id. */
+  offers: { result: CodeSearchResult; searchLogId: number }[];
+  /** Set when cards were found by car: the bot then sends the VIN/code alert (and "N more"). */
+  vehicle: { more: number } | null;
+  /** Candidate refs ("c1"...) of this turn's vehicle searches, for show_parts. Never kept between turns. */
+  candidates: Map<string, { productId: number; searchLogId: number }>;
 }
+
+export function newTurnCards(): TurnCards {
+  return { lang: null, offers: [], vehicle: null, candidates: new Map() };
+}
+
+function addCards(cards: TurnCards, results: CodeSearchResult[], searchLogId: number): void {
+  for (const r of results) {
+    if (!cards.offers.some((o) => o.result.offerId === r.offerId)) cards.offers.push({ result: r, searchLogId });
+  }
+}
+
+const LIMIT_REACHED = JSON.stringify({
+  limit_reached: true,
+  note: 'The customer searched too often. Tell them to try again later. Do not search again in this turn.',
+});
 
 class ToolInputError extends Error {}
 
@@ -120,26 +211,123 @@ function lang(input: Input, key: string): Lang {
 
 async function searchTool(input: Input, ctx: ToolContext, cards: TurnCards): Promise<string> {
   const code = str(input, 'code');
+  const brand = strOrNull(input, 'brand', 64);
   const replyLanguage = lang(input, 'reply_language');
-  const results = await searchByCode(ctx.db, code, ctx.defaultMarkupPercent);
-  await logSearch(ctx.db, {
+  if (ctx.allowSearch && !(await ctx.allowSearch(ctx.chatId))) return LIMIT_REACHED;
+  const results = await searchByCode(ctx.db, code, ctx.defaultMarkupPercent, brand);
+  const searchLogId = await logSearch(ctx.db, {
     chatId: ctx.chatId,
     source: 'ai',
     query: code,
     codeNorm: normalizeCode(code),
     resultsCount: results.length,
+    brand,
   });
 
   cards.lang = replyLanguage;
-  for (const r of results) {
-    if (!cards.offers.some((o) => o.offerId === r.offerId)) cards.offers.push(r);
-  }
+  addCards(cards, results, searchLogId);
 
-  // No prices here on purpose: the model must not repeat or change them.
+  // No prices here on purpose: the model must not repeat or change them. Only
+  // what the customer sees on the cards: for an analog no dealer article code
+  // and no dealer description exist in this result at all.
   return JSON.stringify({
     found: results.length,
-    items: results.map((r) => ({ brand: r.brand, code: r.codeRaw, title: r.title })),
-    note: 'Shown to the customer as cards. Do not repeat prices.',
+    items: results.map((r) => ({ code: r.displayCode, brand: r.brand, title: cardTitle(r, replyLanguage), match: r.match })),
+    note: 'Shown to the customer as cards. Do not repeat prices. Never write a part code the customer did not write.',
+  });
+}
+
+const MAX_QUERY_LENGTH = 255; // search_log.query
+
+async function vehicleTool(input: Input, ctx: ToolContext, cards: TurnCards): Promise<string> {
+  const make = str(input, 'make').slice(0, 64);
+  const model = str(input, 'model').slice(0, 128);
+  const year = intOrNull(input, 'year');
+  if (year === null || year < MIN_YEAR || year > MAX_YEAR) throw new ToolInputError('year must be a model year');
+  const partType = strOrNull(input, 'part_type', 64);
+  if (partType !== null && !PART_TYPE_NAMES.includes(partType)) throw new ToolInputError(`part_type must be one of the list or null`);
+  const partAsWritten = strOrNull(input, 'part_as_written', 255);
+  const page = Math.max(1, intOrNull(input, 'page') ?? 1);
+  const replyLanguage = lang(input, 'reply_language');
+  if (ctx.allowSearch && !(await ctx.allowSearch(ctx.chatId))) return LIMIT_REACHED;
+
+  const found = await searchByVehicle(
+    ctx.db,
+    {
+      make,
+      model,
+      year,
+      partType,
+      chassis: strOrNull(input, 'chassis', 64),
+      engine: strOrNull(input, 'engine', 64),
+      modification: strOrNull(input, 'modification', 128),
+      position: strOrNull(input, 'position', 64),
+    },
+    ctx.defaultMarkupPercent,
+  );
+  // Logged (and counted for the limit) like a code search; readable for Jora.
+  const searchLogId = await logSearch(ctx.db, {
+    chatId: ctx.chatId,
+    source: 'vehicle',
+    query: `${make.toUpperCase()} ${model.toUpperCase()} ${year} · ${partType ?? partAsWritten ?? ''}`.slice(0, MAX_QUERY_LENGTH),
+    codeNorm: '',
+    resultsCount: found.offers.length,
+  });
+  cards.lang = replyLanguage;
+  const dropped = found.droppedFilters.length > 0 ? { ignored_details: found.droppedFilters } : {};
+
+  if (found.offers.length > 0) {
+    const pageOffers = found.offers.slice((page - 1) * VEHICLE_PAGE_SIZE, page * VEHICLE_PAGE_SIZE);
+    const more = Math.max(0, found.offers.length - page * VEHICLE_PAGE_SIZE);
+    if (pageOffers.length > 0) {
+      addCards(cards, pageOffers, searchLogId);
+      cards.vehicle = { more };
+    }
+    return JSON.stringify({
+      found: found.offers.length,
+      shown: pageOffers.length,
+      more,
+      items: pageOffers.map((r) => ({ brand: r.brand, title: cardTitle(r, replyLanguage), match: r.match })),
+      ...dropped,
+      note: 'Shown as cards, followed by our message asking for the VIN or the part code. Say one short line; do not ask for the VIN or code yourself. Do not repeat prices.',
+    });
+  }
+  if (found.candidates.length > 0) {
+    const listed = found.candidates.map((c) => {
+      const ref = `c${cards.candidates.size + 1}`;
+      cards.candidates.set(ref, { productId: c.productId, searchLogId });
+      return { ref, name: c.name, position: c.position };
+    });
+    return JSON.stringify({
+      found: 0,
+      candidates: listed,
+      ...dropped,
+      note: 'Parts that fit this car. Pick the ones that are the customer\'s part and call show_parts; if none is, ask for the part code or the VIN.',
+    });
+  }
+  return JSON.stringify({ found: 0, ...dropped, note: 'Nothing in our stock fits this car. Ask for the part code or the VIN.' });
+}
+
+async function showPartsTool(input: Input, ctx: ToolContext, cards: TurnCards): Promise<string> {
+  const refs = input.refs;
+  if (!Array.isArray(refs) || !refs.every((r) => typeof r === 'string')) throw new ToolInputError('refs must be an array of strings');
+  const replyLanguage = lang(input, 'reply_language');
+  const picked = refs.map((ref) => {
+    const c = cards.candidates.get(ref);
+    if (!c) throw new ToolInputError(`Unknown ref ${ref}: call search_by_vehicle again`);
+    return c;
+  });
+  const results = (await offersForProducts(ctx.db, [...new Set(picked.map((c) => c.productId))], ctx.defaultMarkupPercent)).slice(
+    0,
+    VEHICLE_PAGE_SIZE,
+  );
+  cards.lang = replyLanguage;
+  for (const r of results) addCards(cards, [r], picked.find((c) => c.productId === r.productId)!.searchLogId);
+  if (results.length > 0) cards.vehicle = { more: 0 };
+  return JSON.stringify({
+    shown: results.length,
+    items: results.map((r) => ({ brand: r.brand, title: cardTitle(r, replyLanguage), match: r.match })),
+    note: 'Shown as cards, followed by our message asking for the VIN or the part code. Say one short line; do not ask for the VIN or code yourself.',
   });
 }
 
@@ -182,6 +370,10 @@ export async function runTool(
     switch (block.name) {
       case 'search_by_code':
         return result(await searchTool(input, ctx, cards));
+      case 'search_by_vehicle':
+        return result(await vehicleTool(input, ctx, cards));
+      case 'show_parts':
+        return result(await showPartsTool(input, ctx, cards));
       case 'save_request':
         return result(await saveRequestTool(input, ctx));
       default:

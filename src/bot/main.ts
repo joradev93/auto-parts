@@ -1,3 +1,4 @@
+import path from 'node:path';
 import { run } from '@grammyjs/runner';
 import type { Bot } from 'grammy';
 import { createAnthropicClient } from '../ai/client.ts';
@@ -5,13 +6,16 @@ import { parseAiConfig } from '../ai/config.ts';
 import { closeConversations } from '../ai/conversation-store.ts';
 import { logSearch } from '../ai/request-store.ts';
 import { runAiTurn } from '../ai/turn.ts';
-import { botToken, defaultMarkupPercent } from '../config.ts';
+import { botToken, defaultMarkupPercent, parseSearchLimits } from '../config.ts';
 import { pool, withTransaction } from '../db.ts';
+import { ENRICHMENT_ROOT } from '../enrichment/paths.ts';
 import { parseOrderConfig } from '../orders/config.ts';
 import { listAdminChats } from '../orders/order-store.ts';
 import { createOrderService } from '../orders/service.ts';
 import { searchByCode } from '../search/search-by-code.ts';
+import { createSearchGuard } from '../search/search-guard.ts';
 import { createBot } from './bot.ts';
+import { sendOfferCard, type CardSenderDeps } from './card-sender.ts';
 
 const REMINDER_CHECK_MS = 60_000;
 
@@ -19,7 +23,31 @@ const REMINDER_CHECK_MS = 60_000;
 const aiConfig = parseAiConfig(process.env);
 const anthropic = createAnthropicClient(process.env);
 const { adminLinkSecret } = parseOrderConfig(process.env);
+const searchLimits = parseSearchLimits(process.env);
 if (!adminLinkSecret) console.warn('ADMIN_LINK_SECRET is empty: admin linking is off.');
+
+// Per-chat limit on code searches; Jora's admin chats get a notice when a chat hits it.
+const searchGuard = createSearchGuard({
+  db: pool,
+  now: () => new Date(),
+  limits: searchLimits,
+  notifyAdmins: async (text) => {
+    for (const admin of await listAdminChats(pool)) {
+      await bot.api.sendMessage(admin, text).catch((err) => console.error(`Failed to notify admin ${admin}:`, err));
+    }
+  },
+});
+
+// Search result cards: photos are read from the enrichment folder, uploaded once,
+// then sent by their Telegram file_id. `bot` exists by the time a card is sent.
+const cards: CardSenderDeps = {
+  api: {
+    sendMessage: (chatId, text, other) => bot.api.sendMessage(chatId, text, other),
+    sendPhoto: (chatId, photo, other) => bot.api.sendPhoto(chatId, photo, other),
+  },
+  db: pool,
+  photoRoot: path.resolve(import.meta.dirname, '../..', ENRICHMENT_ROOT),
+};
 
 // The order service sends through the bot's API; `bot` exists by the time it sends.
 const orders = createOrderService({
@@ -29,6 +57,7 @@ const orders = createOrderService({
     send: async (chatId, text, markup) => {
       await bot.api.sendMessage(chatId, text, { reply_markup: markup });
     },
+    sendCard: (chatId, r, lang, searchLogId) => sendOfferCard(cards, chatId, r, lang, searchLogId),
   },
   now: () => new Date(),
   defaultMarkupPercent,
@@ -39,12 +68,21 @@ const bot: Bot = createBot({
   token: botToken(),
   searchByCode: (code) => searchByCode(pool, code, defaultMarkupPercent),
   logSearch: (e) => logSearch(pool, e),
+  sendCard: (chatId, r, lang, searchLogId) => sendOfferCard(cards, chatId, r, lang, searchLogId),
+  allowSearch: (chatId, who) => searchGuard.allow(chatId, who),
   closeConversations: (chatId) => closeConversations(pool, chatId, new Date()),
   runAiTurn: async (chatId, text) => {
     const conn = await pool.getConnection();
     try {
       return await runAiTurn(
-        { api: anthropic.messages, conn, config: aiConfig, defaultMarkupPercent, now: () => new Date() },
+        {
+          api: anthropic.messages,
+          conn,
+          config: aiConfig,
+          defaultMarkupPercent,
+          now: () => new Date(),
+          allowSearch: (id) => searchGuard.allow(id),
+        },
         chatId,
         text,
       );

@@ -41,7 +41,7 @@ export const ORDER_TEXTS = {
     en: 'Send your phone number with the button below or type it.',
   },
   sendPhoneButton: {
-    hy: '📱 Ուղարկել համարը',
+    hy: '📱 Ուղարկել հեռախոսահամարը',
     ru: '📱 Отправить номер',
     en: '📱 Send my number',
   },
@@ -150,6 +150,11 @@ export const ORDER_TEXTS = {
     ru: 'Эта деталь уже закончилась.',
     en: 'This part is already sold out.',
   },
+  vehicleNoAlternatives: {
+    hy: 'Այլ տարբերակներ հիմա չկան։ Ուղարկեք մեքենայի VIN կոդը կամ պահեստամասի կոդը, և մենք կփնտրենք։',
+    ru: 'Других вариантов сейчас нет. Пришлите VIN машины или код детали — мы поищем.',
+    en: 'There are no other options right now. Send the car VIN or the part code and we will look.',
+  },
   noAlternatives: {
     hy: 'Այլ տարբերակներ հիմա չկան։',
     ru: 'Других вариантов сейчас нет.',
@@ -204,9 +209,13 @@ export type CustomerAction = 'q1' | 'q2' | 'q4' | 'qo' | 'x' | 'ok' | 'ed' | 'eq
 export const fill = (text: string, values: Record<string, string | number>): string =>
   text.replace(/\{(\w+)\}/g, (m, key: string) => (key in values ? String(values[key]) : m));
 
-/** "Order" button under a search card; carries the card language. */
-export function cardMarkup(offerId: number, lang: Lang): InlineKeyboard {
-  return new InlineKeyboard().text(TEXTS.orderButton[lang], `order:${offerId}:${lang}`);
+/**
+ * "Order" button under a search card; carries the card language and the
+ * search it came from (so the order knows the code the customer searched).
+ */
+export function cardMarkup(offerId: number, lang: Lang, searchLogId: number | null): InlineKeyboard {
+  const search = searchLogId === null ? '' : `:${searchLogId}`;
+  return new InlineKeyboard().text(TEXTS.orderButton[lang], `order:${offerId}:${lang}${search}`);
 }
 
 export function customerData(orderId: number, a: CustomerAction): string {
@@ -223,7 +232,31 @@ export function isCancelText(text: string): boolean {
   return Object.values(ORDER_TEXTS.cancelButton).some((label) => norm(label) === norm(text));
 }
 
+/** Part lines for the dealer and admin: the real dealer article. */
 const partLines = (o: Order): string[] => [`${o.brand} ${o.codeRaw}`, ...(o.title ? [o.title] : [])];
+
+/**
+ * Part lines for the customer. The dealer article (and its description, which
+ * may contain it) is shown only for an exact match confirmed by the customer's
+ * own search. An analog shows the code the customer searched and our brand; an
+ * unconfirmed order (old or stripped button) shows the brand and name only.
+ */
+function customerPartLines(o: Order): string[] {
+  if (o.matchKind === 'exact' && o.searchLogId !== null) return partLines(o);
+  const title = o.customerTitle ? [o.customerTitle] : [];
+  // Found by car: no code at all (the search text is for Jora, not a code).
+  if (o.matchKind === 'vehicle') return [o.brand, ...title];
+  if (o.matchKind !== 'exact' && o.searchedCode !== null) return [o.searchedCode, o.brand, ...title];
+  return [o.brand, ...title];
+}
+
+/** Admin line saying the customer searched another code (analog orders only). */
+function searchedLine(o: Order): string[] {
+  if (o.matchKind === 'analog') return [`Клиент искал: ${o.searchedCode} (аналог)`];
+  if (o.matchKind === 'analog_unverified') return [`⚠️ Клиент искал: ${o.searchedCode} (непроверенный аналог — проверьте)`];
+  if (o.matchKind === 'vehicle') return [`⚠️ Подобрано по машине: ${o.searchedCode} — уточните VIN`];
+  return [];
+}
 const lineTotal = (unit: number, qty: number) => `${formatAmd(unit)} × ${qty} = ${formatAmd(unit * qty)}`;
 
 export function summaryText(o: Order): string {
@@ -231,7 +264,7 @@ export function summaryText(o: Order): string {
   const qty = o.qty ?? 0;
   return [
     t.summaryTitle[o.lang],
-    ...partLines(o),
+    ...customerPartLines(o),
     `${qty} × ${formatAmd(o.customerPriceAmd)} = ${formatAmd(o.customerPriceAmd * qty)}`,
     `${t.phoneLabel[o.lang]}: ${o.phone ?? ''}`,
     `${t.addressLabel[o.lang]}: ${o.address ?? ''}`,
@@ -310,19 +343,26 @@ export function dealerOrderText(o: Order): string {
 }
 
 /** Order for Jora: everything. */
-export function adminOrderText(o: Order, dealerCode: string, delivery: 'notified' | 'not_connected' | 'failed'): string {
+export function adminOrderText(
+  o: Order,
+  dealerCode: string,
+  delivery: 'notified' | 'not_connected' | 'failed',
+  vin: string | null = null,
+): string {
   const qty = o.qty ?? 0;
   const client = [o.customerName ?? '—', ...(o.customerUsername ? [`@${o.customerUsername}`] : [])].join(' ');
   const dealer = { notified: 'уведомлён', not_connected: '⚠️ не подключён к боту', failed: '⚠️ не удалось отправить' }[delivery];
   return [
     `🆕 Заказ №${o.id} — ${dealerCode}`,
     ...partLines(o),
+    ...searchedLine(o),
     `Количество: ${qty}`,
     `Цена дилера: ${lineTotal(o.dealerPriceAmd, qty)}`,
     `Цена клиенту: ${lineTotal(o.customerPriceAmd, qty)} (наценка ${Number(o.markupPercent)}%)`,
     `Клиент: ${client}`,
     `Телефон: ${o.phone ?? ''}`,
     `Адрес: ${o.address ?? ''}`,
+    ...(vin ? [`VIN: ${vin}`] : []),
     `Дилер: ${dealer}`,
   ].join('\n');
 }

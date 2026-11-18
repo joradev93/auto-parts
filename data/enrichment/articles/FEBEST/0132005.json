@@ -1,0 +1,1147 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0132005",
+    "code_norm": "0132005",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка с эксцентриком"
+  },
+  "status": "done",
+  "researched_at": "2026-11-18T14:55:59Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/cam_sub_assembly-0132_005",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T14:51:58Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/cam_sub_assembly-0132_005",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-18T14:52:37Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0132005/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-18T14:51:06Z",
+      "gave": [
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/caster-shim-axle-beam-febest-0132-005",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T14:52:37Z",
+      "gave": [
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4840960020&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-18T14:53:49Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/4840960020",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-18T14:53:49Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "photos"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Cam sub-assembly",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка с эксцентриком",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Էքսցենտրիկով վտուլկա (առջևի կախոցի կարգավորման պտուտակ)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s6"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48409-60020",
+      "code_norm": "4840960020",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BB21022",
+      "code_norm": "BB21022",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "49-5442",
+      "code_norm": "495442",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DYNAMATRIX",
+      "code": "DS17-0001",
+      "code_norm": "DS170001",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PBLT045",
+      "code_norm": "PBLT045",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "90157",
+      "code_norm": "90157",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MLS-551",
+      "code_norm": "MLS551",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-1020",
+      "code_norm": "23071020",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZWD-TY-133SK",
+      "code_norm": "ZWDTY133SK",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED80510",
+      "code_norm": "TED80510",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "GX470",
+      "chassis": "UZJ120",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "GRN21#",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "KZN215",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4RUNNER",
+      "chassis": "UZN21#",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1#",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 7,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ15",
+      "year_from": 2007,
+      "month_from": 7,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "GRN215",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "KDN215",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "RZN21#",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "TRN21#",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "HILUX SURF",
+      "chassis": "VZN21#",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "GRJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "RZJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "TRJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "KZJ120",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "LJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "KDJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "VZJ12#",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "GRN2##",
+      "year_from": 2004,
+      "month_from": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA",
+      "chassis": "TRN2##",
+      "year_from": 2004,
+      "month_from": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX",
+      "chassis": "_J12_",
+      "body": "SUV",
+      "modification": "470 (UZJ120)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 199,
+      "power_hp": 271,
+      "fuel": "petrol",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GX",
+      "chassis": "_J12_",
+      "body": "SUV",
+      "modification": "470 (UZJ120)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4664,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "body": "SUV",
+      "modification": "4.0 (GRN210)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 7,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "body": "SUV",
+      "modification": "4.0 4WD (GRN215)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "body": "SUV",
+      "modification": "4.7 (UZN210_)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4663,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 9,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "body": "SUV",
+      "modification": "4.7 4WD (UZN215_)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4663,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 9,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "body": "SUV",
+      "modification": "4.0 (GRN210)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 174,
+      "power_hp": 237,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 9,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "body": "SUV",
+      "modification": "4.0 (GRN215)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 174,
+      "power_hp": 237,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 9,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "body": "SUV",
+      "modification": "4.7 4WD (UZN215)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4663,
+      "power_kw": 194,
+      "power_hp": 264,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "4 RUNNER IV",
+      "chassis": "_N21_",
+      "body": "SUV",
+      "modification": "4.7 (UZN210)",
+      "engine_code": "2UZ-FE",
+      "engine_cc": 4663,
+      "power_kw": 194,
+      "power_hp": 264,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "body": "SUV",
+      "modification": "4.0 4WD (GSJ15_, GSJ15W)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 203,
+      "power_hp": 276,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "body": "SUV",
+      "modification": "4.0 4WD (GSJ15_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 178,
+      "power_hp": 242,
+      "fuel": "petrol",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2018,
+      "month_to": 1,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "body": "SUV",
+      "modification": "4.0 (GSJ15)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 178,
+      "power_hp": 242,
+      "fuel": "petrol",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 (GSJ15)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 176,
+      "power_hp": 239,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 10,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "FJ CRUISER",
+      "chassis": "GSJ1_",
+      "modification": "4.0 4WD (GSJ15_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 194,
+      "power_hp": 264,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 6,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "4.0 (GRJ120, GRJ125, GRJ121)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2010,
+      "month_to": 12,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "4.0 (GRJ120, GRJ125)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 179,
+      "power_hp": 243,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 8,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "3.0 D-4D (KDJ120, KDJ125)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "3.0 D-4D (KDJ120, KDJ125)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "diesel",
+      "year_from": 2004,
+      "month_from": 7,
+      "year_to": 2009,
+      "month_to": 8,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "3.0 D-4D (KDJ120, KDJ125, KDJ121)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 12,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "3.0 D (KZJ120)",
+      "engine_code": "1KZ-TE",
+      "engine_cc": 2982,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 7,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "4.0 V6 VVT-i (GRJ125)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 207,
+      "power_hp": 282,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 7,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "3.0 D-4D (KDJ120_)",
+      "engine_code": "1KD-FTV",
+      "engine_cc": 2982,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "diesel",
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 7,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "2.7 (RZJ120, RZJ125)",
+      "engine_code": "3RZ-FE",
+      "engine_cc": 2694,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 8,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J12_",
+      "modification": "2.7 (TRJ120, TRJ125)",
+      "engine_code": "2TR-FE",
+      "engine_cc": 2694,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": 2010,
+      "month_to": 2,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "TOYOTA",
+      "model": "LAND CRUISER PRADO",
+      "chassis": "_J15_",
+      "body": "SUV",
+      "modification": "4.0 V6 VVT-i (GRJ150_, GRJ125_, GRJ150)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 207,
+      "power_hp": 282,
+      "fuel": "petrol",
+      "year_from": 2009,
+      "month_from": 8,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA Pickup",
+      "chassis": "_N2_",
+      "body": "pickup",
+      "modification": "4.0 4WD (GRN245_, GRN250_, GRN270_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 174,
+      "power_hp": 237,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "TACOMA Pickup",
+      "chassis": "_N2_",
+      "body": "pickup",
+      "modification": "4.0 (GRN225_, GRN265_, GRN270_)",
+      "engine_code": "1GR-FE",
+      "engine_cc": 3956,
+      "power_kw": 174,
+      "power_hp": 237,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0132005/1.jpg",
+      "image_url": "https://static.febest.de/images/big/r/r6281v8_p0.jpg",
+      "source_id": "s1",
+      "sha256": "12cb2b32060cf229da143c641452828a331a7012a9c2282b10ba143778802268",
+      "bytes": 222240
+    },
+    {
+      "file": "photos/FEBEST/0132005/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/ece6b624d8d9db2ff32777fbe361d7b2298e868e.jpg",
+      "source_id": "s3",
+      "sha256": "99e927092827a48698feece7054b7e007a6c2aaa8b81f3013717c16322b55b60",
+      "bytes": 6487
+    },
+    {
+      "file": "photos/FEBEST/0132005/3.jpg",
+      "image_url": "https://static.amayama.com/amayama2/1676014632742_big.jpg",
+      "source_id": "s6",
+      "sha256": "038f4b868c4fc06ac53fc0fd4e6d95d4cacb319907e788a04b4b10893d77b3b3",
+      "bytes": 28778
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-18 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Оригинальные номера and Применяемость with TOYOTA, LEXUS and all 5 model rows expanded, analogs list), trodo.com (s4 product page with all 5 vehicle groups and all 6 model rows expanded, OE Numbers; s5 search by OE 4840960020, 6 of 6 results), amayama.com (s6 Toyota OE page). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0132-005 \"CAM SUB-ASSEMBLY\" / \"ВТУЛКА С ЭКСЦЕНТРИКОМ\" with OE 48409-60020 (no # or * mark). The dealer description \"Втулка с эксцентриком\" matches the febest.de Russian name. Other names: gutap.am \"Шайба развальная\" (category \"Шайбы развальные эксцентриковые\"), trodo.com \"Caster Shim, axle beam\" (TecDoc category), amayama.com lists FEBEST 0132005 as \"BOLT\". The OE part 48409-60020 is \"CAM SUB-ASSY, FRONT SUSPENSION TOE ADJUST\", weight 0.2 kg, on amayama.com (s6). Outer diameter 52 mm and EAN 4056111017174 on gutap.am (s3) and trodo.com (s4). The febest.de /catalog?code= URL first showed another session's code (0132-004); after Clear and typing 0132-005 into the form it found 1 result, 0132-005.",
+    "Position: front axle (\"FRONT SUSPENSION\"), from the Toyota OE name on amayama.com (s6) only. febest.de, gutap.am and trodo.com give no fitting position for 0132-005, so fitment rows carry no position.",
+    "OE number: TOYOTA 48409-60020 on febest.de (s1), gutap.am (s3), trodo.com (s4, \"48409 60020\") and amayama.com (s6, Genuine Toyota, lists FEBEST 0132005 \"BOLT\" as aftermarket alternative). amayama.com says the OE part may fit Lexus GX470, Toyota 4Runner, FJ Cruiser, Hilux Surf, Land Cruiser Prado and Tacoma (not stored as fitment rows: no per-frame data).",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list; s5 = trodo.com search by OE 4840960020 (TOYOTA 4840960020 itself, NTY ZWD-TY-133SK, TEDGUM TED80510, MAXGEAR 49-5442, FEBEST 0132-005 itself, Metalcaucho 39358). Not stored: seven items that gutap.am names \"Рычаг подвески\" (suspension arm): METALCAUCHO 39358, CAUTEX 758571, STC T439358, FARE SA 21575, PLYOM P758571, FARE-CO 21575, FARE-RCH 21575. trodo.com (s5) also shows Metalcaucho 39358 as \"Control/Trailing Arm, wheel suspension\" (type \"for control arm\", Fitting Position Front) at a bolt-like price; it may be a cam bolt filed under the wrong category, but the sources call it an arm, so it is left out. Doubt: trodo.com says NTY ZWD-TY-133SK comes \"with washers, with box nut\" and TEDGUM TED80510 \"Required quantity: 2\", fitting position \"Front Axle both sides, Front, Lower\" (camber correction screws); check contents before selling an analog as a replacement.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market, expanded to one row per chassis (\"#\" is a wildcard digit as written by s1): LEXUS GX470 UZJ120 2002.11-2009.08 [US]; 4RUNNER GRN21#,KZN215 2002.11-2009.08 [GR] and GRN21#,UZN21# 2002.08-2009.08 [US] (GRN21# stored with the [US] start 2002.08); FJ CRUISER GSJ1# 2006.01-2014.07 [US] and GSJ15 2007.07- [GR] (open end); HILUX SURF GRN215,KDN215,RZN21#,TRN21#,VZN21# 2002.11-2009.08 [JP]; LAND CRUISER PRADO GRJ12#,KDJ12# 2002.09-2009.08 [EU], GRJ12#,KDJ12#,RZJ12#,TRJ12#,VZJ12# 2002.09-2009.08 [JP], GRJ12#,KDJ120,KZJ120,LJ12#,RZJ12#,TRJ12# 2002.09-2010.03 [GR] (stored GRJ12#, RZJ12#, TRJ12#, KZJ120, LJ12# with the [GR] end 2010.03, KDJ12# and VZJ12# with 2009.08); TACOMA \"GRN2##,3##,TRN2##\" 2004.09- [US] (stored GRN2## and TRN2##; the \"3##\" item, probably GRN3##, is not stored because s1 writes no prefix).",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive, body and years only; kW and months come from trodo.com. Body \"вездеход закрытый\" and \"SUV\" from gutap.am stored as SUV, \"Пикап\" as pickup. trodo.com writes \"4.0 EFI 4WD (GRN215)\" where gutap.am writes \"4.0 4WD (GRN215)\" (same engine, power and years; stored once with the gutap.am name). trodo.com cuts the TACOMA 4WD name: \"4.0 4WD (GRN245_, GRN250_, GRN270_, GLN245L, GLN250L,...\"; stored with the full gutap.am name. LAND CRUISER PRADO (_J15_) 4.0 V6 VVT-i: trodo.com shows end \"0/0\" and gutap.am \"11.2026\" (today), so the end is stored as open. Rows on trodo.com only (unverified): all 10 LAND CRUISER PRADO (_J12_) rows (gutap.am lists no PRADO J12, though febest.de lists PRADO GRJ12#/KDJ12#/KZJ120/LJ12#/RZJ12#/TRJ12#/VZJ12#), and FJ CRUISER 4.0 (GSJ15) 176 kW/239 PS 06/2005-10/2009 and 4.0 4WD (GSJ15_) 194 kW/264 PS 01/2007-06/2014. HILUX SURF (Japan market) comes from febest.de only.",
+    "Year differences: LEXUS GX470 febest.de 2002.11-2009.08 vs TecDoc 11/2001-11/2009; 4RUNNER febest.de ends 2009.08 vs TecDoc up to 12/2009; FJ CRUISER febest.de GSJ1# 2006.01-2014.07 [US] vs TecDoc up to 01/2018; LAND CRUISER PRADO J12 febest.de up to 2010.03 vs trodo.com up to 12/2010; TACOMA febest.de 2004.09- (open) vs TecDoc 09/2004-12/2015.",
+    "Photos: 1 = febest.de product photo (s1, static.febest.de, watermarked), 2 = first frame of the 360° photo set on gutap.am (s3, alt text \"FEBEST 0132-005\", served from picture.new.by, with FEBEST ruler), 3 = amayama.com photo linked as \"Photo for FEBEST 0132005\" in the aftermarket alternatives table of s6 (same picture as 1 without watermark). Doubt: photo 2 shows a zinc-coloured sleeve with a hex flange under the cam disc, while photos 1 and 3 show a plain disc head; it may be a newer production version. Not downloaded: febest.de scheme drawing and 3D frames.",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0132005/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA, LEXUS and all 5 model rows expanded, analogs list)",
+      "at": "2026-11-18T14:51:06Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0132005/febest/ (photo URLs)",
+      "at": "2026-11-18T14:51:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0132-005 (Chrome; form kept another session code 0132-004)",
+      "at": "2026-11-18T14:51:58Z",
+      "useful": false
+    },
+    {
+      "what": "febest.de catalog form: Clear, Code 0132-005, Find (Chrome; 1 result 0132-005 CAM SUB-ASSEMBLY 48409-60020)",
+      "at": "2026-11-18T14:51:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/cam_sub_assembly-0132_005 (Chrome, opened from the search result)",
+      "at": "2026-11-18T14:51:58Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://febest.de/en/details/cam_sub_assembly-0132_005 (image URLs)",
+      "at": "2026-11-18T14:52:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/cam_sub_assembly-0132_005 (Chrome)",
+      "at": "2026-11-18T14:52:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200132-005 (Chrome; 1 result)",
+      "at": "2026-11-18T14:52:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/caster-shim-axle-beam-febest-0132-005 (Chrome; all 5 vehicle groups and all 6 model rows expanded, OE Numbers)",
+      "at": "2026-11-18T14:52:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4840960020&product_list_limit=48&product_list_order=price (Chrome; 6 results)",
+      "at": "2026-11-18T14:53:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/4840960020 (Chrome, screenshot and read_page)",
+      "at": "2026-11-18T14:53:49Z",
+      "useful": true
+    },
+    {
+      "what": "npm run enrich:photo x3 (static.febest.de, picture.new.by, static.amayama.com)",
+      "at": "2026-11-18T14:54:20Z",
+      "useful": true
+    }
+  ]
+}

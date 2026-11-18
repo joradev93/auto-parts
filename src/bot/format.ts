@@ -1,3 +1,4 @@
+import { countryName } from '../lib/countries.ts';
 import { normalizeCode } from '../lib/normalize.ts';
 import type { CodeSearchResult } from '../search/search-by-code.ts';
 import { TEXTS, type Lang } from './texts.ts';
@@ -37,10 +38,34 @@ export function formatAmd(amount: number): string {
   return `${String(amount).replace(/\B(?=(\d{3})+(?!\d))/g, ' ')} ֏`;
 }
 
-/** Card text for one search result. Plain text, no parse mode. */
+/**
+ * Part name shown to the customer: in their language, then Russian, then
+ * English. The dealer's description only for an exact match: for an analog it
+ * may contain the dealer's article code, which must not leak.
+ */
+export function cardTitle(r: CodeSearchResult, lang: Lang): string | null {
+  return r.names[lang] ?? r.names.ru ?? r.names.en ?? (r.match === 'exact' ? r.dealerTitle : null);
+}
+
+/**
+ * Card text for one search result (also the photo caption). Plain text, no
+ * parse mode. An analog shows the customer's code and our brand, never the
+ * dealer's article code; no fitment, no cross-references.
+ */
 export function formatCard(r: CodeSearchResult, lang: Lang): string {
-  const lines = [`${r.brand} ${r.codeRaw}`];
-  if (r.title) lines.push(r.title);
+  const exact = r.match === 'exact';
+  // A card found by car has no code at all: the customer wrote none.
+  const lines = r.match === 'vehicle' ? [] : [exact ? `${r.brand} ${r.displayCode}` : r.displayCode];
+  const title = cardTitle(r, lang);
+  if (title) lines.push(title);
+  const country = r.brandCountry ? countryName(r.brandCountry, lang) : null;
+  if (exact) {
+    if (country) lines.push(`${TEXTS.brandCountry[lang]}: ${country}`);
+  } else {
+    lines.push(country ? `${r.brand} · ${country}` : r.brand);
+  }
+  if (r.madeIn) lines.push(`${TEXTS.madeIn[lang]}: ${countryName(r.madeIn, lang)}`);
+  if (r.match === 'analog_unverified') lines.push(TEXTS.unverifiedBadge[lang]);
   lines.push(`${formatAmd(r.priceAmd)} · ${TEXTS.inStock[lang]}`);
   return lines.join('\n');
 }

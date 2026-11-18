@@ -1,6 +1,7 @@
 // What customers ask for (part_requests) and every code search (search_log).
 // Raw material for enrichment: what is asked, what we have, what we miss.
 import type { ResultSetHeader } from 'mysql2/promise';
+import { normalizeBrand } from '../lib/normalize.ts';
 import type { Queryable } from '../search/search-by-code.ts';
 
 export interface RequestFields {
@@ -63,12 +64,14 @@ export async function saveRequest(
   return res.insertId;
 }
 
+/** Stores one code search; returns its id (order buttons carry it). */
 export async function logSearch(
   db: Queryable,
-  e: { chatId: number; source: 'direct' | 'ai'; query: string; codeNorm: string; resultsCount: number },
-): Promise<void> {
-  await db.query(
-    'INSERT INTO search_log (telegram_chat_id, source, query, code_norm, results_count) VALUES (?, ?, ?, ?, ?)',
-    [e.chatId, e.source, e.query.slice(0, 255), e.codeNorm.slice(0, 64), e.resultsCount],
+  e: { chatId: number; source: 'direct' | 'ai' | 'vehicle'; query: string; codeNorm: string; resultsCount: number; brand?: string | null },
+): Promise<number> {
+  const [res] = await db.query<ResultSetHeader>(
+    'INSERT INTO search_log (telegram_chat_id, source, query, code_norm, brand, results_count) VALUES (?, ?, ?, ?, ?, ?)',
+    [e.chatId, e.source, e.query.slice(0, 255), e.codeNorm.slice(0, 64), e.brand ? normalizeBrand(e.brand).slice(0, 64) : null, e.resultsCount],
   );
+  return res.insertId;
 }

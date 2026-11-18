@@ -36,6 +36,10 @@ const ORDER: Order = {
   customerUsername: 'armen_p',
   sentAt: null,
   answeredByChatId: null,
+  searchLogId: 1, // a confirmed exact match: the customer searched this code
+  searchedCode: '3003435120',
+  matchKind: 'exact',
+  customerTitle: null,
 };
 
 const buttonData = (markup: unknown): string[] =>
@@ -100,13 +104,14 @@ test('admin message has everything', () => {
 
 test('callback data fits Telegram', () => {
   const all = [
-    ...buttonData(cardMarkup(4294967295, 'hy')),
+    ...buttonData(cardMarkup(4294967295, 'hy', 4294967295)),
     customerData(4294967295, 'bk'),
     ...buttonData(promptMessage('summary', { ...ORDER, id: 4294967295 }).markup),
     ...buttonData(dealerAnswerMarkup(4294967295)),
   ];
   for (const d of all) assert.ok(Buffer.byteLength(d) <= 64, d);
-  assert.deepEqual(buttonData(cardMarkup(7, 'hy')), ['order:7:hy']);
+  assert.deepEqual(buttonData(cardMarkup(7, 'hy', null)), ['order:7:hy']);
+  assert.deepEqual(buttonData(cardMarkup(7, 'hy', 55)), ['order:7:hy:55']);
   assert.deepEqual(buttonData(dealerAnswerMarkup(57)), ['da:57', 'dr:57']);
   assert.equal(customerData(57, 'q2'), 'o:57:q2');
 });
@@ -144,4 +149,49 @@ test('summary key changes with what the summary shows', () => {
   for (const change of [{ qty: 4 }, { phone: '+37491000000' }, { address: 'Гюмри' }, { customerPriceAmd: 5300 }]) {
     assert.notEqual(summaryKey({ ...ORDER, ...change }), key, JSON.stringify(change));
   }
+});
+
+const ANALOG: Order = {
+  ...ORDER,
+  brand: 'GMB',
+  codeRaw: '01010675',
+  title: 'ОПОРА ШАРОВАЯ 01010675',
+  searchLogId: 9,
+  searchedCode: '4333009295',
+  matchKind: 'analog',
+  customerTitle: 'Опора шаровая',
+};
+
+test('summary for an analog shows the customer code and our brand only', () => {
+  const text = summaryText(ANALOG);
+  assert.ok(text.includes('4333009295\nGMB\nОпора шаровая'), text);
+  assert.ok(!text.includes('01010675'), text);
+});
+
+test('admin line for analog and unverified analog; dealer text unchanged', () => {
+  assert.ok(adminOrderText(ANALOG, 'ZZ_A', 'notified').includes('Клиент искал: 4333009295 (аналог)'));
+  assert.ok(
+    adminOrderText({ ...ANALOG, matchKind: 'analog_unverified' }, 'ZZ_A', 'notified').includes(
+      '⚠️ Клиент искал: 4333009295 (непроверенный аналог — проверьте)',
+    ),
+  );
+  assert.ok(!adminOrderText(ORDER, 'ZZ_A', 'notified').includes('Клиент искал'));
+  assert.ok(dealerOrderText(ANALOG).includes('GMB 01010675'));
+  assert.ok(!dealerOrderText(ANALOG).includes('4333009295'));
+});
+
+test('summary of an unconfirmed order shows the brand and name, not the dealer article', () => {
+  const text = summaryText({ ...ORDER, searchLogId: null, searchedCode: null, customerTitle: 'Датчик износа' });
+  assert.ok(text.includes('MEYLE\nДатчик износа'), text);
+  assert.ok(!text.includes('3003435120') && !text.includes('Датчик износа колодок задний'), text);
+});
+
+test('admin lines for a vehicle order and the VIN', () => {
+  const vehicle: Order = { ...ORDER, matchKind: 'vehicle', searchedCode: 'TOYOTA 4RUNNER 2010 · ball joint', customerTitle: 'Опора' };
+  const text = adminOrderText(vehicle, 'ZZ_A', 'notified', 'JTEBU5JR0A5000002');
+  assert.ok(text.includes('⚠️ Подобрано по машине: TOYOTA 4RUNNER 2010 · ball joint — уточните VIN'), text);
+  assert.ok(text.includes('VIN: JTEBU5JR0A5000002'), text);
+  assert.ok(!adminOrderText(ORDER, 'ZZ_A', 'notified', null).includes('VIN:'));
+  const summary = summaryText(vehicle);
+  assert.ok(summary.includes('MEYLE\nОпора') && !summary.includes('3003435120') && !summary.includes('4RUNNER'), summary);
 });

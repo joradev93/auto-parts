@@ -30,5 +30,26 @@ export function parseMarkupPercent(raw: string | undefined): number {
   return value;
 }
 
+export interface SearchLimits {
+  perHour: number;
+  perDay: number;
+}
+
+function positiveInt(env: Record<string, string | undefined>, name: string, fallback: number): number {
+  const raw = env[name];
+  if (raw === undefined || raw.trim() === '') return fallback;
+  const value = Number(raw);
+  if (!Number.isInteger(value) || value <= 0) throw new Error(`Invalid ${name} "${raw}": expected a whole number > 0`);
+  return value;
+}
+
+/** Code searches allowed per chat (admins are not limited). Defaults: 10 per hour, 30 per day. */
+export function parseSearchLimits(env: Record<string, string | undefined>): SearchLimits {
+  return {
+    perHour: positiveInt(env, 'SEARCH_LIMIT_PER_HOUR', 10),
+    perDay: positiveInt(env, 'SEARCH_LIMIT_PER_DAY', 30),
+  };
+}
+
 /** Markup for dealers without their own dealers.markup_percent. */
 export const defaultMarkupPercent = parseMarkupPercent(process.env.DEFAULT_MARKUP_PERCENT);

@@ -3,8 +3,10 @@
 import { after, afterEach, beforeEach, test } from 'node:test';
 import assert from 'node:assert/strict';
 import type { PoolConnection, ResultSetHeader, RowDataPacket } from 'mysql2/promise';
+import { formatCard } from '../src/bot/format.ts';
 import { pool } from '../src/db.ts';
 import {
+  cardMarkup,
   ORDER_TEXTS,
   REMOVE_KEYBOARD,
   STAFF_TEXTS,
@@ -37,6 +39,7 @@ let conn: PoolConnection;
 let offerA: number;
 let offerB: number;
 let dealerA: number;
+let dealerB: number;
 let clock: Date;
 let sent: Sent[];
 let failFor: Set<number>;
@@ -54,7 +57,7 @@ beforeEach(async () => {
     'INSERT INTO dealers (code, name, markup_percent, telegram_chat_id) VALUES (?, ?, ?, ?)',
     ['ZZ_A', 'ZZ_A', 5, DEALER_CHAT],
   );
-  const dealerB = await insert('INSERT INTO dealers (code, name, markup_percent) VALUES (?, ?, ?)', ['ZZ_B', 'ZZ_B', null]);
+  dealerB = await insert('INSERT INTO dealers (code, name, markup_percent) VALUES (?, ?, ?)', ['ZZ_B', 'ZZ_B', null]);
   const p = await insert('INSERT INTO products (brand, code_norm, code_raw, description) VALUES (?, ?, ?, ?)', [
     'ZZTEST',
     'ZZT001',
@@ -77,6 +80,10 @@ beforeEach(async () => {
       send: async (chatId, text, markup) => {
         if (failFor.has(chatId)) throw new Error('Forbidden: bot was blocked by the user');
         sent.push({ chatId, text, markup });
+      },
+      sendCard: async (chatId, r, lang, searchLogId) => {
+        if (failFor.has(chatId)) throw new Error('Forbidden: bot was blocked by the user');
+        sent.push({ chatId, text: formatCard(r, lang), markup: cardMarkup(r.offerId, lang, searchLogId) });
       },
     },
     now: () => clock,
@@ -108,7 +115,7 @@ async function draft(): Promise<Order> {
 
 /** Runs a first order up to the summary. */
 async function toSummary(): Promise<Order> {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   const id = (await draft()).id;
   await svc.handleButton(chat, id, 'q2');
   await svc.handleMessage(chat, { kind: 'contact', phone: '+37491123456' });
@@ -133,7 +140,7 @@ async function offerQty(id: number): Promise<number> {
 }
 
 test('full first order', async () => {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   assert.equal(lastTo(CUSTOMER).text, ORDER_TEXTS.askQty.ru);
   const d = await toSummary();
   assert.equal(lastTo(CUSTOMER).text, summaryText(d));
@@ -154,7 +161,7 @@ test('full first order', async () => {
 
 test('repeat order goes from quantity to the summary', async () => {
   await sentOrder();
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   const d = await draft();
   assert.equal(d.phone, '+37491123456');
   await svc.handleButton(chat, d.id, 'q1');
@@ -163,14 +170,14 @@ test('repeat order goes from quantity to the summary', async () => {
 });
 
 test('quantity above stock is refused without showing the stock', async () => {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   await svc.handleButton(chat, (await draft()).id, 'q4');
   assert.equal(lastTo(CUSTOMER).text, ORDER_TEXTS.qtyTooMany.ru);
   assert.equal((await draft()).qty, null);
 });
 
 test('cancel from the contact step removes the keyboard', async () => {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   const id = (await draft()).id;
   await svc.handleButton(chat, id, 'q1');
   assert.equal(await svc.handleMessage(chat, { kind: 'text', text: ORDER_TEXTS.cancelButton.ru }), true);
@@ -179,7 +186,7 @@ test('cancel from the contact step removes the keyboard', async () => {
 });
 
 test('cancel button', async () => {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   const id = (await draft()).id;
   await svc.handleButton(chat, id, 'x');
   assert.equal((await getOrder(conn, id))?.status, 'cancelled');
@@ -187,13 +194,13 @@ test('cancel button', async () => {
 });
 
 test('old button is stale', async () => {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   const id = (await draft()).id;
   await svc.handleButton(chat, id, 'x');
   sent = [];
   assert.equal(await svc.handleButton(chat, id, 'q2'), ORDER_TEXTS.stale.ru);
   assert.deepEqual(sent, []);
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   assert.equal(await svc.handleButton(chat, (await draft()).id, 'ok', 'x'), ORDER_TEXTS.stale.ru, 'confirm before the summary');
 });
 
@@ -207,14 +214,14 @@ test('daily limit', async () => {
       [CUSTOMER, minutes(-60), minutes(-60), minutes(-60), offerA],
     );
   }
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   assert.deepEqual(texts(CUSTOMER), [ORDER_TEXTS.dailyLimit.ru]);
   assert.equal(await getActiveDraft(conn, CUSTOMER, clock), null);
 });
 
 test('sold out on tap shows alternatives', async () => {
   await conn.query('UPDATE offers SET qty = 0 WHERE id = ?', [offerA]);
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   assert.equal(texts(CUSTOMER)[0], ORDER_TEXTS.soldOut.ru);
   assert.equal(to(CUSTOMER).length, 2);
   assert.match(data(lastTo(CUSTOMER).markup), new RegExp(`order:${offerB}:ru`));
@@ -233,7 +240,7 @@ test('sold out on confirm shows alternatives', async () => {
 
 test('no alternatives', async () => {
   await conn.query('UPDATE offers SET qty = 0');
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   assert.deepEqual(texts(CUSTOMER), [ORDER_TEXTS.soldOut.ru, ORDER_TEXTS.noAlternatives.ru]);
 });
 
@@ -280,12 +287,12 @@ test('default markup with more than 2 decimals does not block confirm', async ()
   const odd = createOrderService({
     db: conn,
     tx: (fn) => fn(conn),
-    sender: { send: async (chatId, text, markup) => void sent.push({ chatId, text, markup }) },
+    sender: { send: async (chatId, text, markup) => void sent.push({ chatId, text, markup }), sendCard: async () => undefined },
     now: () => clock,
     defaultMarkupPercent: 12.345,
     adminLinkSecret: null,
   });
-  await odd.startOrder(chat, offerB, 'ru'); // ZZ_B uses the default markup
+  await odd.startOrder(chat, offerB, 'ru', null); // ZZ_B uses the default markup
   const id = (await draft()).id;
   await odd.handleButton(chat, id, 'q1');
   await odd.handleMessage(chat, { kind: 'contact', phone: '+37491123456' });
@@ -340,7 +347,7 @@ test('stranger cannot answer', async () => {
 });
 
 test('answer on a draft or unknown order', async () => {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   const id = (await draft()).id;
   assert.deepEqual(await svc.answer(ADMIN, id, 'accepted'), { callbackText: STAFF_TEXTS.notActive });
   assert.deepEqual(await svc.answer(ADMIN, 999_999_999, 'accepted'), { callbackText: STAFF_TEXTS.notActive });
@@ -358,13 +365,13 @@ test('contact or cancel label without a draft removes the keyboard', async () =>
 });
 
 test('text after expiry goes to search', async () => {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   clock = minutes(31);
   assert.equal(await svc.handleMessage(chat, { kind: 'text', text: 'ZZT001' }), false);
 });
 
 test('wrong input repeats the question', async () => {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   assert.equal(await svc.handleMessage(chat, { kind: 'nonText' }), true);
   assert.equal(lastTo(CUSTOMER).text, ORDER_TEXTS.askQty.ru);
   await svc.handleMessage(chat, { kind: 'text', text: '1' });
@@ -373,7 +380,7 @@ test('wrong input repeats the question', async () => {
 });
 
 test('offer gone during the draft cancels it with alternatives', async () => {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   const id = (await draft()).id;
   await conn.query('UPDATE offers SET qty = 0 WHERE id = ?', [offerA]);
   await svc.handleButton(chat, id, 'q1');
@@ -393,7 +400,7 @@ test('edit menu', async () => {
 });
 
 test('order language comes from the card', async () => {
-  await svc.startOrder(chat, offerA, 'hy');
+  await svc.startOrder(chat, offerA, 'hy', null);
   assert.equal(lastTo(CUSTOMER).text, ORDER_TEXTS.askQty.hy);
   assert.equal((await draft()).lang, 'hy');
 });
@@ -411,7 +418,7 @@ test('admin link is off without a secret', async () => {
   const off = createOrderService({
     db: conn,
     tx: (fn) => fn(conn),
-    sender: { send: async () => undefined },
+    sender: { send: async () => undefined, sendCard: async () => undefined },
     now: () => clock,
     defaultMarkupPercent: 15,
     adminLinkSecret: null,
@@ -453,7 +460,204 @@ test('reminder waits until an admin is connected', async () => {
 });
 
 test('cancelDrafts', async () => {
-  await svc.startOrder(chat, offerA, 'ru');
+  await svc.startOrder(chat, offerA, 'ru', null);
   await svc.cancelDrafts(CUSTOMER);
   assert.equal(await getActiveDraft(conn, CUSTOMER, clock), null);
+});
+
+// --- orders from an analog card ----------------------------------------------
+
+/** Product ZZT003 (description holds its own code) found by OEM ZZ330-09295; two offers. */
+async function addAnalog(verified = 0): Promise<{ offerC: number; offerC2: number }> {
+  const p = await insert('INSERT INTO products (brand, code_norm, code_raw, description) VALUES (?, ?, ?, ?)', [
+    'ZZTEST',
+    'ZZT003',
+    'ZZT-003',
+    'Опора, ZZT-003',
+  ]);
+  const offer = (d: number, price: number) =>
+    insert('INSERT INTO offers (dealer_id, product_id, qty, price_amd, synced_at) VALUES (?, ?, 5, ?, NOW())', [d, p, price]);
+  const offerC = await offer(dealerA, 1000);
+  const offerC2 = await offer(dealerB, 1200);
+  await conn.query(
+    `INSERT INTO product_info (product_id, status, name_ru, is_car_maker, researched_at, file_sha256, loaded_at)
+     VALUES (?, 'done', 'Опора шаровая', 0, NOW(), ?, NOW())`,
+    [p, 'a'.repeat(64)],
+  );
+  await conn.query(
+    "INSERT INTO product_cross_refs (product_id, type, brand, code, code_norm, verified) VALUES (?, 'oem', 'TOYOTA', 'ZZ330-09295', 'ZZ33009295', ?)",
+    [p, verified],
+  );
+  return { offerC, offerC2 };
+}
+
+const searchLog = (chatId: number, query: string, brand: string | null = null) =>
+  insert(
+    "INSERT INTO search_log (telegram_chat_id, source, query, code_norm, brand, results_count) VALUES (?, 'direct', ?, ?, ?, 1)",
+    [chatId, query, query.replace(/[^0-9A-Z]/gi, '').toUpperCase(), brand],
+  );
+
+async function analogToSummary(offerId: number, logId: number | null): Promise<Order> {
+  await svc.startOrder(chat, offerId, 'ru', logId);
+  const id = (await draft()).id;
+  await svc.handleButton(chat, id, 'q1');
+  await svc.handleMessage(chat, { kind: 'contact', phone: '+37491123456' });
+  await svc.handleMessage(chat, { kind: 'text', text: 'Ереван, Комитас 5, кв 12' });
+  return draft();
+}
+
+test('order from an analog card stores searched code, match and customer title', async () => {
+  const { offerC } = await addAnalog();
+  const logId = await searchLog(CUSTOMER, 'ZZ330-09295');
+  await svc.startOrder(chat, offerC, 'ru', logId);
+  const d = await draft();
+  assert.equal(d.searchLogId, logId);
+  assert.equal(d.searchedCode, 'ZZ330-09295');
+  assert.equal(d.matchKind, 'analog_unverified');
+  assert.equal(d.customerTitle, 'Опора шаровая');
+  assert.equal(d.codeRaw, 'ZZT-003'); // the real article stays for the dealer
+});
+
+test('search log of another chat starts an exact order', async () => {
+  const { offerC } = await addAnalog();
+  const logId = await searchLog(STRANGER, 'ZZ330-09295');
+  await svc.startOrder(chat, offerC, 'ru', logId);
+  const d = await draft();
+  assert.equal(d.matchKind, 'exact');
+  assert.equal(d.searchLogId, null);
+  assert.equal(d.searchedCode, null);
+});
+
+test('missing search log id starts an exact order', async () => {
+  const { offerC } = await addAnalog();
+  await svc.startOrder(chat, offerC, 'ru', 999_999_999);
+  assert.equal((await draft()).matchKind, 'exact');
+});
+
+test('customer summary of an analog order has the customer code and no dealer code or description', async () => {
+  const { offerC } = await addAnalog(1);
+  const d = await analogToSummary(offerC, await searchLog(CUSTOMER, 'ZZ330-09295'));
+  assert.equal(d.matchKind, 'analog');
+  const summary = lastTo(CUSTOMER).text;
+  assert.ok(summary.includes('ZZ330-09295'), summary);
+  assert.ok(summary.includes('ZZTEST'), summary);
+  assert.ok(summary.includes('Опора шаровая'), summary);
+  assert.doesNotMatch(summary, /ZZT-?003/);
+});
+
+test('dealer gets the real article; admin gets the unverified warning line', async () => {
+  const { offerC } = await addAnalog();
+  const d = await analogToSummary(offerC, await searchLog(CUSTOMER, 'ZZ330-09295'));
+  await svc.handleButton(chat, d.id, 'ok', summaryKey(d));
+  assert.match(texts(DEALER_CHAT)[0]!, /ZZTEST ZZT-003/);
+  assert.doesNotMatch(texts(DEALER_CHAT)[0]!, /ZZ330-09295/);
+  assert.ok(texts(ADMIN)[0]!.includes('⚠️ Клиент искал: ZZ330-09295 (непроверенный аналог — проверьте)'), texts(ADMIN)[0]);
+});
+
+test('alternatives after a rejection use the searched code and carry the search log id', async () => {
+  const { offerC, offerC2 } = await addAnalog(1);
+  const logId = await searchLog(CUSTOMER, 'ZZ330-09295');
+  const d = await analogToSummary(offerC, logId);
+  await svc.handleButton(chat, d.id, 'ok', summaryKey(d));
+  sent = [];
+  await svc.answer(ADMIN, d.id, 'rejected');
+  const card = lastTo(CUSTOMER);
+  assert.match(data(card.markup), new RegExp(`order:${offerC2}:ru:${logId}`));
+  assert.ok(card.text.startsWith('ZZ330-09295'), card.text);
+  assert.doesNotMatch(card.text, /ZZT-?003/);
+});
+
+test('sold out on an analog tap shows the other analogs of the customer code', async () => {
+  const { offerC, offerC2 } = await addAnalog(1);
+  const logId = await searchLog(CUSTOMER, 'ZZ330-09295');
+  await conn.query('UPDATE offers SET qty = 0 WHERE id = ?', [offerC]);
+  await svc.startOrder(chat, offerC, 'ru', logId);
+  assert.equal(texts(CUSTOMER)[0], ORDER_TEXTS.soldOut.ru);
+  assert.match(data(lastTo(CUSTOMER).markup), new RegExp(`order:${offerC2}:ru:${logId}`));
+});
+
+test('an order without a search log never shows the dealer article or description to the customer', async () => {
+  // A crafted or stripped button: order:<offerId>:<lang> for an analog card.
+  const { offerC } = await addAnalog(1);
+  const d = await analogToSummary(offerC, null);
+  assert.equal(d.matchKind, 'exact');
+  const summary = lastTo(CUSTOMER).text;
+  assert.doesNotMatch(summary, /ZZT-?003/);
+  assert.ok(summary.includes('ZZTEST\nОпора шаровая'), summary);
+});
+
+test('an exact order from a logged search shows the dealer article', async () => {
+  const d = await analogToSummary(offerA, await searchLog(CUSTOMER, 'ZZT-001'));
+  assert.equal(d.matchKind, 'exact');
+  assert.ok(lastTo(CUSTOMER).text.includes('ZZTEST ZZT-001'), lastTo(CUSTOMER).text);
+});
+
+test('alternatives of an order without a search log show only exact matches', async () => {
+  // Product ZZT003 has ZZT001 (offer A's own code) as a cross-ref.
+  const { offerC } = await addAnalog(1);
+  await conn.query(
+    "INSERT INTO product_cross_refs (product_id, type, brand, code, code_norm, verified) SELECT product_id, 'analog', 'ZZTEST', 'ZZT-001', 'ZZT001', 1 FROM offers WHERE id = ?",
+    [offerC],
+  );
+  const o = await sentOrder(); // offer A, old-style: no search log
+  await svc.answer(ADMIN, o.id, 'rejected');
+  const cards = to(CUSTOMER).filter((s) => data(s.markup).includes('order:'));
+  assert.deepEqual(cards.map((c) => data(c.markup).match(/order:(\d+)/)![1]), [String(offerB)]);
+});
+
+// --- orders from cards found by car -------------------------------------------
+
+const vehicleLog = (chatId: number, query: string) =>
+  insert("INSERT INTO search_log (telegram_chat_id, source, query, code_norm, results_count) VALUES (?, 'vehicle', ?, '', 1)", [
+    chatId,
+    query,
+  ]);
+
+test('an order from a vehicle card is a vehicle order without a code in the summary', async () => {
+  const { offerC } = await addAnalog(1);
+  const d = await analogToSummary(offerC, await vehicleLog(CUSTOMER, 'TOYOTA 4RUNNER 2010 · ball joint'));
+  assert.equal(d.matchKind, 'vehicle');
+  assert.equal(d.searchedCode, 'TOYOTA 4RUNNER 2010 · ball joint');
+  assert.equal(d.customerTitle, 'Опора шаровая');
+  const summary = lastTo(CUSTOMER).text;
+  assert.ok(summary.includes('ZZTEST\nОпора шаровая'), summary);
+  assert.doesNotMatch(summary, /ZZT-?003|TOYOTA 4RUNNER/);
+});
+
+test('a long vehicle search text is cut to 64 characters', async () => {
+  const { offerC } = await addAnalog(1);
+  await svc.startOrder(chat, offerC, 'ru', await vehicleLog(CUSTOMER, `TOYOTA ${'X'.repeat(100)} 2010 · ball joint`));
+  assert.equal((await draft()).searchedCode?.length, 64);
+});
+
+test('admin message of a vehicle order has the vehicle line and the latest VIN', async () => {
+  const { offerC } = await addAnalog(1);
+  const conversation = await insert('INSERT INTO ai_conversations (telegram_chat_id, started_at, last_activity_at) VALUES (?, ?, ?)', [
+    CUSTOMER,
+    T0,
+    T0,
+  ]);
+  const request = (vin: string, at: Date) =>
+    insert(
+      "INSERT INTO part_requests (conversation_id, telegram_chat_id, raw_text, language, vin, created_at) VALUES (?, ?, 'x', 'ru', ?, ?)",
+      [conversation, CUSTOMER, vin, at],
+    );
+  await request('JTEBU5JR0A5000001', minutes(-60 * 24 * 40)); // too old
+  await request('JTEBU5JR0A5000002', minutes(-60));
+  const d = await analogToSummary(offerC, await vehicleLog(CUSTOMER, 'TOYOTA 4RUNNER 2010 · ball joint'));
+  await svc.handleButton(chat, d.id, 'ok', summaryKey(d));
+  const admin = texts(ADMIN)[0]!;
+  assert.ok(admin.includes('⚠️ Подобрано по машине: TOYOTA 4RUNNER 2010 · ball joint — уточните VIN'), admin);
+  assert.ok(admin.includes('VIN: JTEBU5JR0A5000002'), admin);
+  assert.match(texts(DEALER_CHAT)[0]!, /ZZTEST ZZT-003/);
+});
+
+test('a rejected vehicle order gets the vehicle no-alternatives text and no cards', async () => {
+  const { offerC } = await addAnalog(1);
+  const d = await analogToSummary(offerC, await vehicleLog(CUSTOMER, 'TOYOTA 4RUNNER 2010 · ball joint'));
+  await svc.handleButton(chat, d.id, 'ok', summaryKey(d));
+  sent = [];
+  await svc.answer(ADMIN, d.id, 'rejected');
+  assert.equal(texts(CUSTOMER).at(-1), ORDER_TEXTS.vehicleNoAlternatives.ru);
+  assert.ok(!to(CUSTOMER).some((s) => data(s.markup).includes('order:')));
 });

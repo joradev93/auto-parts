@@ -36,7 +36,8 @@ export async function checkPhotoFiles(article: ArticleFile, root: string): Promi
   return errors;
 }
 
-async function listJsonFiles(dir: string): Promise<string[]> {
+/** Absolute paths of every *.json file under `dir` (none if it does not exist). */
+export async function listJsonFiles(dir: string): Promise<string[]> {
   let entries;
   try {
     entries = await readdir(dir, { recursive: true, withFileTypes: true });

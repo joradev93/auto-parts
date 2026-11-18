@@ -13,17 +13,17 @@ export function clientLang(ctx: Context): Lang {
 
 export const TEXTS = {
   start: {
-    hy: 'Բարև։ Գրեք պահեստամասի կոդը կամ մեքենան և թե ինչ մաս է պետք, ու ես կգտնեմ տարբերակներ և գներ։',
+    hy: 'Բարև։ Գրեք պահեստամասի կոդը կամ մեքենան և թե ինչ պահեստամաս է պետք, ու ես կգտնեմ տարբերակներ և գներ։',
     ru: 'Здравствуйте! Напишите код запчасти или машину и какая деталь нужна — я найду варианты и цены.',
     en: 'Hi! Send a part code, or your car and the part you need, and I will find options and prices.',
   },
   notFound: {
-    hy: 'Այս կոդով ոչինչ չգտնվեց։ Ստուգեք կոդը կամ նկարագրեք մասը։',
+    hy: 'Այս կոդով ոչինչ չգտնվեց։ Ստուգեք կոդը կամ նկարագրեք պահեստամասը։',
     ru: 'Ничего не нашли по этому коду. Проверьте код или опишите деталь.',
     en: 'Nothing found for this code. Check the code or describe the part.',
   },
   freeTextSoon: {
-    hy: 'Նկարագրությամբ որոնումը շուտով կլինի։ Առայժմ ուղարկեք մասի կոդը։',
+    hy: 'Նկարագրությամբ որոնումը շուտով կլինի։ Առայժմ ուղարկեք պահեստամասի կոդը։',
     ru: 'Поиск по описанию скоро будет. Пока пришлите код детали.',
     en: 'Search by description is coming soon. For now, send a part code.',
   },
@@ -32,18 +32,56 @@ export const TEXTS = {
     ru: 'в наличии',
     en: 'in stock',
   },
+  brandCountry: {
+    hy: 'Բրենդի երկիր',
+    ru: 'Страна бренда',
+    en: 'Brand country',
+  },
+  madeIn: {
+    hy: 'Արտադրված է',
+    ru: 'Сделано в',
+    en: 'Made in',
+  },
+  // Card of an analog found through an unverified cross-reference.
+  unverifiedBadge: {
+    hy: '⚠️ Ձեր կոդի հետ համապատասխանությունը հաստատված չէ։ Կճշտենք, երբ զանգենք պատվերի համար։',
+    ru: '⚠️ Совпадение с вашим кодом не подтверждено. Мы уточним, когда позвоним по заказу.',
+    en: '⚠️ The match with your code is not confirmed. We will confirm it when we call you about the order.',
+  },
+  searchLimit: {
+    hy: 'Չափազանց շատ որոնումներ։ Խնդրում ենք փորձել ավելի ուշ։',
+    ru: 'Слишком много поисков. Пожалуйста, попробуйте позже.',
+    en: 'Too many searches. Please try again later.',
+  },
+  // After cards found by car (no code from the customer).
+  vehicleAlert: {
+    hy: '⚠️ Որպեսզի համոզվենք, որ պահեստամասը համապատասխանում է ձեր մեքենային, ուղարկեք VIN կոդը կամ պահեստամասի կոդը։',
+    ru: '⚠️ Чтобы точно подобрать деталь к вашей машине, пришлите VIN или код детали.',
+    en: '⚠️ To make sure the part fits your car, send the VIN or the part code.',
+  },
+  moreResults: {
+    hy: 'Կա ևս {n} տարբերակ։ Գրեք «ևս», որպեսզի տեսնեք հաջորդ 10-ը։',
+    ru: 'Ещё {n} вариантов. Напишите «ещё», чтобы увидеть следующие 10.',
+    en: '{n} more options. Write "more" to see the next 10.',
+  },
+  // Shown while the AI works; deleted when the answer is sent.
+  thinking: {
+    hy: '🤔 ...',
+    ru: '🤔 ...',
+    en: '🤔 ...',
+  },
   orderButton: {
     hy: 'Պատվիրել',
     ru: 'Заказать',
     en: 'Order',
   },
   textOnly: {
-    hy: 'Խնդրում ենք գրել մասի կոդը կամ մեքենայի VIN-ը տեքստով։',
+    hy: 'Խնդրում ենք գրել պահեստամասի կոդը կամ մեքենայի VIN-ը տեքստով։',
     ru: 'Пожалуйста, напишите код детали или VIN машины текстом.',
     en: 'Please write the part code or the car VIN as text.',
   },
   aiUnavailable: {
-    hy: 'Հիմա չեմ կարող պատասխանել։ Ուղարկեք մասի կոդը կամ փորձեք ավելի ուշ։',
+    hy: 'Հիմա չեմ կարող պատասխանել։ Ուղարկեք պահեստամասի կոդը կամ փորձեք ավելի ուշ։',
     ru: 'Сейчас не могу ответить. Пришлите код детали или попробуйте позже.',
     en: "I can't answer right now. Please send the part code or try again later.",
   },
