@@ -25,6 +25,10 @@ export const PART_TYPES: readonly { type: string; keywords: string[] }[] = [
   },
   { type: 'camber adjuster', keywords: ['camber', 'eccentric', 'cam sub-assembly', 'эксцентрик'] },
   { type: 'wheel hub', keywords: ['wheel hub', 'hub assembly', 'ступица'] },
+  {
+    type: 'belt pulley',
+    keywords: ['idler pulley', 'tensioner pulley', 'ролик обводной', 'ролик натяжной', 'ролик паразитный'],
+  },
   { type: 'clutch release bearing', keywords: ['release bearing', 'выжимной'] },
   { type: 'air filter', keywords: ['air filter', 'фильтр воздушный', 'воздушный фильтр'] },
   { type: 'oil filter', keywords: ['oil filter', 'фильтр масляный', 'масляный фильтр'] },

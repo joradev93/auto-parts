@@ -34,6 +34,7 @@ const CURRENT_NAMES = [
   'Warning contact, brake lining/pad wear',
   'Rear wheel hub',
   'Front brake caliper repair kit (set for two sides)',
+  'Timing belt idler pulley',
 ];
 
 test('every current name gets a type from the list', () => {
@@ -68,4 +69,10 @@ test('Russian name is used when there is no English one', () => {
 test('unknown name has no type', () => {
   assert.equal(partTypeOf('Something odd', null), null);
   assert.equal(partTypeOf(null, null), null);
+});
+
+test('belt pulleys are not belts', () => {
+  assert.equal(partTypeOf('Timing belt idler pulley', null), 'belt pulley');
+  assert.equal(partTypeOf(null, 'Ролик натяжной ремня ГРМ'), 'belt pulley');
+  assert.equal(partTypeOf('Timing belt', null), null);
 });
