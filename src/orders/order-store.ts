@@ -8,6 +8,7 @@ import type { ResultSetHeader, RowDataPacket } from 'mysql2/promise';
 import type { Lang } from '../bot/texts.ts';
 import { customerPriceAmd } from '../lib/pricing.ts';
 import type { MatchKind, Queryable } from '../search/search-by-code.ts';
+import { getChatVehicle } from '../vin/vin-store.ts';
 
 export type DraftStep = 'qty' | 'contact' | 'address' | 'confirm';
 export type OrderStatus = DraftStep | 'sent' | 'accepted' | 'rejected' | 'cancelled' | 'expired';
@@ -50,6 +51,8 @@ export interface Order extends Omit<OfferSnapshot, 'stockQty'> {
   matchKind: MatchKind;
   /** Part name shown to the customer for an analog (never the dealer description). */
   customerTitle: string | null;
+  /** The chat's confirmed VIN car when the draft was made (chat_vehicles.id). */
+  chatVehicleId: number | null;
 }
 
 /**
@@ -58,6 +61,8 @@ export interface Order extends Omit<OfferSnapshot, 'stockQty'> {
  */
 export interface DraftSearch {
   searchLogId: number | null;
+  /** Vehicle orders: the VIN car the search was for (null: another car). */
+  chatVehicleId?: number | null;
   searchedCode: string | null;
   matchKind: MatchKind;
   customerTitle: string | null;
@@ -113,6 +118,7 @@ function toOrder(r: RowDataPacket): Order {
     searchedCode: r.searched_code ?? null,
     matchKind: r.match_kind,
     customerTitle: r.customer_title ?? null,
+    chatVehicleId: r.chat_vehicle_id ?? null,
   };
 }
 
@@ -193,12 +199,16 @@ export async function createDraft(
   search: DraftSearch | null = null,
 ): Promise<Order> {
   await cancelDrafts(db, chatId, now);
+  // A vehicle order is linked to the VIN car only when its search was for that
+  // car; any other order to the chat's confirmed VIN car.
+  const car = await getChatVehicle(db, chatId, now);
+  const chatVehicleId = search?.matchKind === 'vehicle' ? (search.chatVehicleId ?? null) : car?.status === 'confirmed' ? car.id : null;
   const [res] = await db.query<ResultSetHeader>(
     `INSERT INTO orders (telegram_chat_id, lang, status, offer_id, dealer_id, product_id, brand, code_raw,
                          code_norm, title, qty, dealer_price_amd, markup_percent, customer_price_amd, phone,
                          address, last_activity_at, created_at, search_log_id, searched_code, match_kind,
-                         customer_title)
-     VALUES (?, ?, 'qty', ?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+                         customer_title, chat_vehicle_id)
+     VALUES (?, ?, 'qty', ?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     [
       chatId,
       lang,
@@ -220,6 +230,7 @@ export async function createDraft(
       search?.searchedCode?.slice(0, 64) ?? null,
       search?.matchKind ?? 'exact',
       search?.customerTitle?.slice(0, 512) ?? null,
+      chatVehicleId,
     ],
   );
   const order = await getOrder(db, res.insertId);
@@ -377,21 +388,51 @@ export async function getOfferCodeNorm(db: Queryable, offerId: number): Promise<
 export async function getSearchLog(
   db: Queryable,
   id: number,
-): Promise<{ chatId: number; query: string; brand: string | null; source: 'direct' | 'ai' | 'vehicle' } | null> {
-  const [rows] = await db.query<RowDataPacket[]>('SELECT telegram_chat_id, query, brand, source FROM search_log WHERE id = ?', [id]);
+): Promise<{ chatId: number; query: string; brand: string | null; source: 'direct' | 'ai' | 'vehicle'; chatVehicleId: number | null } | null> {
+  const [rows] = await db.query<RowDataPacket[]>(
+    'SELECT telegram_chat_id, query, brand, source, chat_vehicle_id FROM search_log WHERE id = ?',
+    [id],
+  );
   const r = rows[0];
-  return r ? { chatId: Number(r.telegram_chat_id), query: r.query, brand: r.brand ?? null, source: r.source } : null;
+  return r
+    ? { chatId: Number(r.telegram_chat_id), query: r.query, brand: r.brand ?? null, source: r.source, chatVehicleId: r.chat_vehicle_id ?? null }
+    : null;
 }
 
-/** The newest VIN the chat sent (saved by the AI in part_requests) since `since`. */
+/** The newest VIN the chat sent since `since`: decoded by the bot (chat_vehicles) or saved by the AI (part_requests). */
 export async function getLatestVin(db: Queryable, chatId: number, since: Date): Promise<string | null> {
   const [rows] = await db.query<RowDataPacket[]>(
-    `SELECT vin FROM part_requests
+    `SELECT vin, created_at FROM part_requests
       WHERE telegram_chat_id = ? AND vin IS NOT NULL AND created_at >= ?
-      ORDER BY created_at DESC, id DESC LIMIT 1`,
-    [chatId, since],
+     UNION ALL
+     SELECT vin, created_at FROM chat_vehicles
+      WHERE telegram_chat_id = ? AND created_at >= ?
+     ORDER BY created_at DESC LIMIT 1`,
+    [chatId, since, chatId, since],
   );
   return (rows[0]?.vin as string | undefined) ?? null;
+}
+
+/** Sent orders whose confirmed VIN car has this pattern, with the car the customer named. */
+export async function getPatternOrders(
+  db: Queryable,
+  pattern: string,
+): Promise<{ orderId: number; chatId: number; phone: string | null; make: string | null; model: string | null; year: number | null; source: string }[]> {
+  const [rows] = await db.query<RowDataPacket[]>(
+    `SELECT o.id, o.telegram_chat_id, o.phone, v.make, v.model, v.year, v.source
+       FROM orders o JOIN chat_vehicles v ON v.id = o.chat_vehicle_id
+      WHERE v.pattern = ? AND o.status IN ('sent', 'accepted', 'rejected')`,
+    [pattern],
+  );
+  return rows.map((r) => ({
+    orderId: r.id as number,
+    chatId: Number(r.telegram_chat_id),
+    phone: r.phone ?? null,
+    make: r.make ?? null,
+    model: r.model ?? null,
+    year: r.year ?? null,
+    source: r.source as string,
+  }));
 }
 
 export async function getOfferProductId(db: Queryable, offerId: number): Promise<number | null> {

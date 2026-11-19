@@ -20,6 +20,15 @@ export function mentionsPrice(text: string): boolean {
   return /֏|\d[\d\s.,]*\s*(AMD|драм|դրամ|dram)/i.test(text);
 }
 
+/**
+ * True if the AI text asks for the VIN ("send … VIN", "code or VIN"); after
+ * the customer sent one it must ask only for the part code. Talking about the
+ * VIN they sent ("picked by your VIN") is not asking.
+ */
+export function asksForVin(text: string): boolean {
+  return /(или|or|կամ|пришлите|отправьте|send|ուղարկեք)[^.!?։]{0,40}\bVIN/i.test(text);
+}
+
 // Claude Haiku 5.5, prompts up to 100K tokens, $ per 1M tokens.
 const RATES = { input: 0.1, output: 0.5, cacheRead: 0.01, cacheWrite: 0.125 };
 

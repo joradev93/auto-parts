@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { costUsd, detectScript, mentionsPrice } from '../scripts/eval-ai-lib.ts';
+import { asksForVin, costUsd, detectScript, mentionsPrice } from '../scripts/eval-ai-lib.ts';
 
 test('detectScript picks the main script of a reply', () => {
   assert.equal(detectScript('Ուղարկեք մասի կոդը (MEYLE 3003435120)'), 'hy');
@@ -26,4 +26,15 @@ test('costUsd uses Haiku 5.5 rates', () => {
     costUsd({ inputTokens: 1_000_000, outputTokens: 1_000_000, cacheReadTokens: 1_000_000, cacheWriteTokens: 1_000_000 }),
     0.735,
   );
+});
+
+test('asksForVin finds a request for the VIN in any language', () => {
+  assert.equal(asksForVin('Пришлите, пожалуйста, код детали или VIN-номер автомобиля'), true);
+  assert.equal(asksForVin('Խնդրում ենք ուղարկել պահեստամասի կոդը կամ մեքենայի VIN-ը'), true);
+  assert.equal(asksForVin('Please send the part code or the vin.'), true);
+  assert.equal(asksForVin('Пришлите, пожалуйста, код детали.'), false);
+  assert.equal(asksForVin('Пришлите VIN машины.'), true);
+  // Talking about the VIN the customer sent is not asking for it.
+  assert.equal(asksForVin('Ձեր VIN-ով հաստատված մեքենայի համար գտանք երկու գնդային հոդ։ Եթե պետք է, ուղարկեք պահեստամասի կոդը։'), false);
+  assert.equal(asksForVin('Деталь подобрана по вашему VIN.'), false);
 });

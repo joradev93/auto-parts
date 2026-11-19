@@ -1,0 +1,808 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0221Z50U",
+    "code_norm": "0221Z50U",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "НАКОНЕЧНИК РУЛЕВОЙ"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T08:59:23Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod_end-0221_z50u",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T08:58:11Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/steering_tie_rod_end-0221_z50u",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T08:58:11Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0221Z50U/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T08:56:38Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/tie-rod-end-febest-0221-z50u",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T08:57:01Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=48520CB025&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T08:57:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/nissan/48520cb025",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T08:58:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod end",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Наконечник рулевой",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձողի ծայր (նակոնեչնիկ)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48520-CB025",
+      "code_norm": "48520CB025",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "D8520-CB025",
+      "code_norm": "D8520CB025",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SE-N121",
+      "code_norm": "SEN121",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CEN105",
+      "code_norm": "CEN105",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADN187170",
+      "code_norm": "ADN187170",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA2835",
+      "code_norm": "TA2835",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "230874",
+      "code_norm": "230874",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "111-01-1016",
+      "code_norm": "111011016",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CTRE4031",
+      "code_norm": "CTRE4031",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CE0496",
+      "code_norm": "CE0496",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "NI-ES-4957",
+      "code_norm": "NIES4957",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RAYBESTOS",
+      "code": "4012149",
+      "code_norm": "4012149",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AISIN",
+      "code": "JTRNI-003",
+      "code_norm": "JTRNI003",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHUKI BY PALIDIUM",
+      "code": "1446-2011",
+      "code_norm": "14462011",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BTR5675",
+      "code_norm": "BTR5675",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0221-Z50",
+      "code_norm": "0221Z50",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AYD",
+      "code": "9110228",
+      "code_norm": "9110228",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4U",
+      "code": "NS-A-10851",
+      "code_norm": "NSA10851",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BIRTH",
+      "code": "RX0047",
+      "code_norm": "RX0047",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "SR6314",
+      "code_norm": "SR6314",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "SN-2208",
+      "code_norm": "SN2208",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA2835-11B1",
+      "code_norm": "TA283511B1",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DLZ",
+      "code": "TE1154",
+      "code_norm": "TE1154",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "51-98530A-SX",
+      "code_norm": "5198530ASX",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2581362",
+      "code_norm": "WG2581362",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "42724",
+      "code_norm": "42724",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KTR1106",
+      "code_norm": "KTR1106",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "36-16 020 0031",
+      "code_norm": "36160200031",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "41432",
+      "code_norm": "41432",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "5032291",
+      "code_norm": "5032291",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "91-02342",
+      "code_norm": "9102342",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "69-0815",
+      "code_norm": "690815",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJA",
+      "code": "A38-0364",
+      "code_norm": "A380364",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "SKZ-NS-090",
+      "code_norm": "SKZNS090",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STE-6560",
+      "code_norm": "STE6560",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "I11052YMT",
+      "code_norm": "I11052YMT",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "54599",
+      "code_norm": "54599",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "840 1135 10",
+      "code_norm": "840113510",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "TR-N-451",
+      "code_norm": "TRN451",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4821113",
+      "code_norm": "N4821113",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "10K1050-OYO",
+      "code_norm": "10K1050OYO",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "42-00896",
+      "code_norm": "4200896",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "10K1066-OYO",
+      "code_norm": "10K1066OYO",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "fuel": "petrol",
+      "modification": "3.5 4x4 All-wheel Drive",
+      "power_kw": 172,
+      "power_hp": 234,
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "fuel": "petrol",
+      "modification": "3.5 4x4 All-wheel Drive",
+      "power_kw": 170,
+      "power_hp": 231,
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "fuel": "petrol",
+      "modification": "3.5 4x4 All-wheel Drive",
+      "power_kw": 180,
+      "power_hp": 245,
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "fuel": "petrol",
+      "modification": "3.5",
+      "power_kw": 172,
+      "power_hp": 234,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 10,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 9,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 10,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0221Z50U/1.jpg",
+      "image_url": "https://static.febest.de/images/big/r/r24jix3_p0.jpg",
+      "source_id": "s1",
+      "sha256": "b96b237b639248f9408b9fee865f56dad8c1f29894bd8b31033b29268d78e091",
+      "bytes": 153833
+    },
+    {
+      "file": "photos/FEBEST/0221Z50U/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/9cc0381fc430358a770c59669050b338d58b4c59.jpg",
+      "source_id": "s3",
+      "sha256": "4cb818cd05e5311ecab73d9b893cb311ff88a54e991e3bd3ed1a8256e42a79c1",
+      "bytes": 32604
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-19 in Jora's Chrome: gutap.am (s3, tabs Цены и характеристики, Оригинальные номера, Применяемость with NISSAN and MURANO I (Z50) expanded, analogs list of 20), trodo.com (s4 product page opened from the search FEBEST 0221-Z50U, NISSAN MURANO group and the MURANO I (Z50) row expanded, read with read_page; s5 search by OE 48520CB025 sorted by price, 2 pages, 28 results), febest.de (the shared search form first showed another researcher's code 0221-C11RH; pressed Clear, typed 0221-Z50U, result Total 1 = 0221-Z50U STEERING TIE ROD END, 48520-CB025; then s1 EN and s2 RU detail pages), amayama.com (s6). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0221-Z50U \"STEERING TIE ROD END\" / \"НАКОНЕЧНИК РУЛЕВОЙ\" with OE 48520-CB025. Dealer description \"НАКОНЕЧНИК РУЛЕВОЙ\" matches. EAN 4056111076058 on both gutap.am (s3) and trodo.com (s4). amayama (s6) names 48520-CB025 \"SOCKET KIT, TIE ROD OUTER\", Genuine Nissan, 0.74 kg, may fit Nissan Murano (engines QR25DE, VQ35DE); it lists D8520CB025 as an original replacement and FEBEST 0221Z50U, CTR CEN105 and 555 SEN121 as aftermarket alternatives (TIE ROD END).",
+    "Side: none - the U in the code and all sources show one part for both sides. febest.de name has no side; gutap.am \"передний мост\"; trodo.com \"Front Axle\". The febest.de diagram (photo 3, from gutap.am) marks 0221-Z50U on both the left and the right tie rod end. On the trodo.com OE search (s5) the stored analogs show both sides or no side (e.g. 555 SE-N121 \"Right, Left\", BLUE PRINT ADN187170 \"Front Axle Left, Front Axle Right\", RTS 91-02342 \"Front Axle both sides\", others only \"Front Axle\"). No analog showed only one side.",
+    "OE numbers: NISSAN 48520-CB025 on febest.de (s1, no # or * mark), gutap.am (s3), trodo.com (s4) and amayama.com (s6). NISSAN D8520-CB025 on gutap.am (s3) and trodo.com (s4), and as an original replacement on amayama.com (s6); febest.de does not list it. trodo.com (s4) also lists 555 SEN 121, CTR CE0496 and CEN 105, MOOG NI ES 4957 and RAYBESTOS 4012149 under \"OE Numbers\"; stored as analogs.",
+    "Analogs left out: BGA SR6134 on gutap.am (s3) is named \"Рулевая тяга\" (tie rod / axial rod), a different part; MAGNETI MARELLI 301191601760 on trodo.com (s5) is a \"Centre Rod Assembly\", not a tie rod end. FEBEST 0221-Z50U itself was also in s5 (not stored). ASVA 0221-Z50 (s3) is a near copy of the FEBEST code. OYODO 10K1050-OYO shows \"Left, Right, outer\" and 10K1066-OYO \"Front Axle both sides\" - two OYODO codes for the same OE number, check before selling. Analogs shown by one site only stay unverified.",
+    "Fitment: gutap.am (s3) shows one row, NISSAN MURANO I (Z50) 3.5 4x4 SUV, 234 hp, petrol, 3498 cc, all-wheel drive, 2003-2008 (no engine code); trodo.com (s4) shows the same car as 3.5 4x4 VQ35DE 172 kW/234 PS 08/2003-09/2008 (stored verified, engine code and months from trodo, body from gutap). trodo.com (s4) shows 3 more rows that gutap.am does not show: 3.5 4x4 VQ35DE 170 kW/231 PS 01/2006-09/2008, 3.5 4x4 VQ35DE 180 kW/245 PS 11/2004-06/2008, 3.5 VQ35DE (front-wheel drive) 172 kW/234 PS 08/2003-10/2007; stored unverified. febest.de (s1) gives model-level rows per market: MURANO Z50 2002.09-2007.10 [CA] and [US] (one row), 2003.04-2008.12 [GL], 2004.09-2008.09 [JP], 2004.11-2008.06 [EL] and [ER] (one row), 2005.06-2008.10 [AR], 2005.08-2008.12 [GR]. amayama (s6) also names engine QR25DE for Murano (2.5 petrol); no source gave a 2.5 QR25DE modification row, so none is stored. Murano Z51 (2008-) is not listed by any source.",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, Lautzenhausen 55483, phone +49. Country of manufacture not found.",
+    "Photos: 1 = febest.de (s1) product photo of 0221-Z50U from static.febest.de (watermarked; castle nut and cotter pin); 3 = gutap.am (s3) image with alt \"FEBEST 0221-Z50U\" from picture.new.by - a FEBEST steering rack diagram that marks 0221-Z50U (outer tie rod ends) and 0222-Z50 (inner rods). gutap.am photo 2 was the same product photo as 1 in a smaller size; it was downloaded and deleted as a duplicate. gutap image URLs were found with one curl of the gutap /detail/ page; the febest.de image URL was read from the page in Chrome.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0221Z50U/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with NISSAN and MURANO I (Z50) expanded)",
+      "at": "2026-11-19T08:56:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200221-Z50U (Chrome; 1 result)",
+      "at": "2026-11-19T08:57:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-end-febest-0221-z50u (Chrome, read_page; NISSAN MURANO group and MURANO I (Z50) row expanded)",
+      "at": "2026-11-19T08:57:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=48520CB025&product_list_limit=48&product_list_order=price (Chrome; pages 1-2, 28 results; the limit 48 did not apply, 24 per page)",
+      "at": "2026-11-19T08:57:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0221-Z50U (Chrome; first showed another code 0221-C11RH from the shared form; Clear, typed 0221-Z50U, Total 1)",
+      "at": "2026-11-19T08:58:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod_end-0221_z50u (Chrome)",
+      "at": "2026-11-19T08:58:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/steering_tie_rod_end-0221_z50u (Chrome)",
+      "at": "2026-11-19T08:58:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/48520cb025 (Chrome)",
+      "at": "2026-11-19T08:58:42Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0221Z50U/febest/ (image URLs only)",
+      "at": "2026-11-19T08:58:57Z",
+      "useful": true
+    }
+  ]
+}

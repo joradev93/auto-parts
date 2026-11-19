@@ -1,0 +1,897 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0420-V75",
+    "code_norm": "0420V75",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Опора шаровая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T09:22:19Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/ball_joint_rear_arm-0420_v75",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:19:11Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/ball_joint_rear_arm-0420_v75",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:19:24Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0420V75/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T09:19:59Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/ball-joint-febest-0420-v75",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:20:44Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr508134",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:20:44Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR508134&product_list_order=price&product_list_limit=48",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:21:09Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Ball joint rear arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора шаровая заднего рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լծակի գնդային հենարան (շարավոյ)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR508134",
+      "code_norm": "MR508134",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0420-V75",
+      "code_norm": "0420V75",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MB-9605",
+      "code_norm": "MB9605",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZST-MS-003",
+      "code_norm": "ZSTMS003",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO",
+      "chassis": "V75,77W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III/MONTERO",
+      "chassis": "V65W/V75W",
+      "year_from": 2000,
+      "year_to": 2006,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V60,70#",
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V60,70#",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V63W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V65W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V67W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V73,77W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V73W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V73W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V75W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V76W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V77W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V77W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V78W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V60,70#",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V70#",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V73W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V74W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V75W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V76W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V77W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V78W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V60#",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V63W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V64W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V65W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V66W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V67W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V68W",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.5 V6 GDI (V65W, V75W)",
+      "engine_code": "6G74 (GDI)",
+      "engine_cc": 3497,
+      "power_kw": 149,
+      "power_hp": 203,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "diesel",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.0 (V73W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.5 (V65W, V75W)",
+      "engine_code": "6G74 (DOHC 24V)",
+      "engine_cc": 3497,
+      "power_kw": 149,
+      "power_hp": 203,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "2.5 TDi (V64W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.2 DI-D (V68W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0420V75/1.jpg",
+      "image_url": "https://static.febest.de/images/big/e/eiu2vk5_p0.jpg",
+      "source_id": "s1",
+      "sha256": "f7484eaa334924ea1cb7a14c9c28994be5ec101a299434b8fb18213ce9985add",
+      "bytes": 244630
+    },
+    {
+      "file": "photos/FEBEST/0420V75/2.png",
+      "image_url": "https://static.febest.de/images/e/eiu2vk5_s0.png",
+      "source_id": "s1",
+      "sha256": "0473fc07c58d0316448cc1d0d780dd9a217c66cbfe3d263f2f8a2d3c02786f2f",
+      "bytes": 28298
+    },
+    {
+      "file": "photos/FEBEST/0420V75/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/8705dda68d9855f99eaecca842d19a854210a733.jpg",
+      "source_id": "s3",
+      "sha256": "1ee1f31c261b1ba0d56a51a12ecb0972145722434ca072da31a19be75a0d9aed",
+      "bytes": 9429
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-19 in Jora's Chrome: febest.de (s1, s2; the search form first showed another researcher's code 0223-V35FR; pressed Clear, typed 0420-V75 by hand, result showed 0420-V75, Total 1), gutap.am (s3; tabs Оригинальные номера and Применяемость with MITSUBISHI and the PAJERO III model row expanded), trodo.com (s4 product page with the MITSUBISHI PAJERO group and both model rows expanded; s6 search by OE MR508134, 17 results), amayama.com (s5). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0420-V75 \"BALL JOINT REAR ARM\" / \"ОПОРА ШАРОВАЯ ЗАДНЕГО РЫЧАГА\" for MITSUBISHI PAJERO III / MONTERO (V60/V70 series, 1999-2006). The dealer description \"Опора шаровая\" matches but does not say it is a REAR joint. EAN 4056111031460 on both gutap.am (s3) and trodo.com (s4). The FEBEST drawing (photo 2) shows 0420-V75 in the end of the rear lateral link 0425-V75 (with bush MAB-069). Not side-specific: no side on any source; the arm ASVA 0425-V75 is listed for \"Rear Axle, both sides\" on s6.",
+    "OE number: MITSUBISHI MR508134 is an ASSEMBLY number, not the ball joint alone. febest.de (s1) marks it with \"#\" = \"Assembled unit OE number\"; amayama.com (s5) names MR508134 \"LINK,RR SUSP ASSIST\" (genuine Mitsubishi rear suspension link, weight 1.61 kg, photo shows a whole arm) and lists FEBEST 0420V75 \"BALL JOINT\" as an aftermarket alternative. Kept because all sources show it; a customer who has MR508134 needs the whole link or this joint pressed into the old link. No separate genuine OE number for the ball joint alone was found.",
+    "Analogs: ASVA 0420-V75 and MASUMA MB-9605 are listed as ball joints (\"Шаровая опора\") in gutap.am \"Аналоги и заменители\" (s3) only; NTY ZST-MS-003 is a rear-axle ball joint in the trodo.com search by MR508134 (s6) only. All unverified. The same lists also contain whole arms (JAPANPARTS CJ-524, ASHIKA 71-05-524, JAPKO 71524, ASVA 0425-V75, FEBEST 0425-V75, NPS M421I121, KAVO PARTS SCA-5682, NTY ZWT-MS-036, MASUMA MA-9610, STELLOX 54-00090-SX, 54-00090A-SX, MAXGEAR 72-6178) and arm bushes (GSP 516220, MASUMA RU-245, ASVA 0401-069, FEBEST MAB-069, PROFIT 2307-0724, ZEKKERT GM-5611, DAYCO DSS1986, Metalcaucho 58110, TEDGUM 00447810, MAXGEAR 72-6707, NTY ZTT-MS-011I, STELLOX 77-00668-SX); these are not ball joints and were not stored.",
+    "Fitment from two kinds of data. febest.de (s1): 30 rows per chassis code and market; market tags ([NA], [JPN], [GE], [EUR]) dropped, no rows became identical. Model names kept as febest.de writes them (PAJERO/MONTERO<LONG>, <SHORT>). \"PAJERO III/MONTERO V65W/V75W 2000-2006\" has years only. Chassis like \"V60,70#\" and \"V73,77W\" are kept as shown (# = any letter).",
+    "TecDoc rows (trodo.com s4 + gutap.am s3): trodo.com gives kW, PS, cc, months; gutap.am gives hp, engine, cc, years, drive (all-wheel) and body \"вездеход закрытый\" (closed off-road vehicle, stored as SUV). All 5 PAJERO III (V7_W, V6_W) rows match between gutap.am and trodo.com (same modification, hp, engine) and are verified. gutap.am writes the 3.5 row as 2000-2007 and trodo.com as 04/2000-01/2007, consistent. The 6 PAJERO III Canvas Top (V6_W, V7_W) rows come from trodo.com only (unverified); gutap.am does not list Canvas Top.",
+    "Position: s1 \"rear arm\", s3 \"Задний мост\", s4 \"Rear Axle\"; stored as \"rear axle\".",
+    "Photos: 1 = FEBEST product photo from febest.de (s1, static.febest.de big image), 2 = FEBEST drawing from febest.de showing 0420-V75 in the rear link 0425-V75 together with MAB-069, MAB-038, MAB-039, 3 = first frame of the gutap.am photo set (s3, alt text \"FEBEST 0420-V75\", served from picture.new.by): ball joint with nut, circlips and FEBEST ruler. Downloaded per Jora's decision of 2026-11-18 (static.febest.de is blocked in robots.txt).",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/en/catalog?code=0420-V75 (Chrome; first showed another researcher's code 0223-V35FR; pressed Clear, typed 0420-V75, Find: Total 1, 0420-V75 BALL JOINT REAR ARM, #MR508134)",
+      "at": "2026-11-19T09:19:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/ball_joint_rear_arm-0420_v75 (Chrome; plus one curl of the page to read image URLs)",
+      "at": "2026-11-19T09:19:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/ball_joint_rear_arm-0420_v75 (Chrome and one curl)",
+      "at": "2026-11-19T09:19:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0420V75/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with MITSUBISHI and PAJERO III expanded; plus one curl to read image URLs)",
+      "at": "2026-11-19T09:19:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200420-V75 (Chrome; 1 result)",
+      "at": "2026-11-19T09:20:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/ball-joint-febest-0420-v75 (Chrome; MITSUBISHI PAJERO group and both model rows expanded, OE Numbers read)",
+      "at": "2026-11-19T09:20:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr508134 (Chrome; LINK,RR SUSP ASSIST, lists FEBEST 0420V75 BALL JOINT as alternative)",
+      "at": "2026-11-19T09:20:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR508134&product_list_order=price&product_list_limit=48 (Chrome; 17 results: arms, bushes, ball joints FEBEST 0420-V75 and NTY ZST-MS-003)",
+      "at": "2026-11-19T09:21:09Z",
+      "useful": true
+    }
+  ]
+}

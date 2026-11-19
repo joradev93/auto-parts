@@ -287,7 +287,7 @@ test('getSearchLog returns the row', async () => {
     "INSERT INTO search_log (telegram_chat_id, source, query, code_norm, brand, results_count) VALUES (?, 'ai', '43330-09295', '4333009295', 'TOYOTA', 1)",
     [CHAT],
   );
-  assert.deepEqual(await getSearchLog(conn, res.insertId), { chatId: CHAT, query: '43330-09295', brand: 'TOYOTA', source: 'ai' });
+  assert.deepEqual(await getSearchLog(conn, res.insertId), { chatId: CHAT, query: '43330-09295', brand: 'TOYOTA', source: 'ai', chatVehicleId: null });
   assert.equal(await getSearchLog(conn, 999_999_999), null);
 });
 
@@ -305,4 +305,34 @@ test('getLatestVin returns the newest VIN of the chat in the window', async () =
   await add(null, minutes(-5));
   assert.equal(await getLatestVin(conn, CHAT, minutes(-200)), 'VINNEW00000000002');
   assert.equal(await getLatestVin(conn, CHAT, minutes(-1)), null);
+});
+
+async function vinRow(status: 'asked' | 'confirmed', vin: string, at: Date): Promise<number> {
+  const [r] = await conn.query<ResultSetHeader>(
+    `INSERT INTO chat_vehicles (telegram_chat_id, vin, pattern, make, model, year, source, status, created_at)
+     VALUES (?, ?, 'ZZZZZZZZZZ', 'ZZMAKE', 'ZZMODEL', 2017, 'vpic', ?, ?)`,
+    [CHAT, vin, status, at],
+  );
+  return r.insertId;
+}
+
+test('createDraft links the confirmed VIN car of the chat', async () => {
+  const id = await vinRow('confirmed', 'ZZZZZZZZ1ZZ000001', minutes(-5));
+  assert.equal((await createDraft(conn, CHAT, 'ru', await snapshot(), null, T0)).chatVehicleId, id);
+  await vinRow('asked', 'ZZZZZZZZ1ZZ000002', minutes(-1));
+  assert.equal((await createDraft(conn, CHAT, 'ru', await snapshot(), null, T0)).chatVehicleId, null);
+});
+
+test('getLatestVin also reads the VINs the bot decoded; the newest wins', async () => {
+  const [c] = await conn.query<ResultSetHeader>('INSERT INTO ai_conversations (telegram_chat_id, started_at, last_activity_at) VALUES (?, ?, ?)', [CHAT, T0, T0]);
+  await conn.query("INSERT INTO part_requests (conversation_id, telegram_chat_id, raw_text, language, vin, created_at) VALUES (?, ?, 'x', 'ru', ?, ?)", [
+    c.insertId,
+    CHAT,
+    'VINAI000000000001',
+    minutes(-20),
+  ]);
+  await vinRow('asked', 'ZZZZZZZZ1ZZ000003', minutes(-10));
+  assert.equal(await getLatestVin(conn, CHAT, minutes(-60)), 'ZZZZZZZZ1ZZ000003');
+  await vinRow('asked', 'ZZZZZZZZ1ZZ000004', minutes(-90));
+  assert.equal(await getLatestVin(conn, CHAT, minutes(-60)), 'ZZZZZZZZ1ZZ000003');
 });

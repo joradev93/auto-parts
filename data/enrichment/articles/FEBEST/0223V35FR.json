@@ -1,0 +1,872 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0223V35FR",
+    "code_norm": "0223V35FR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга стабилизатора передняя правая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T09:19:19Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_right_stabilizer_link_sway_bar_link-0223_v35fr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:16:47Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/front_right_stabilizer_link_sway_bar_link-0223_v35fr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:16:47Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0223V35FR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T09:14:19Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/rod-strut-stabiliser-febest-0223-v35fr",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:14:19Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=54618AL502&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:15:09Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/rod-strut-stabiliser-febi-bilstein-42601",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:15:09Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/nissan/54618al502",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:16:53Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/nissan/54618al501",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:17:05Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front right stabilizer link / sway bar link",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга стабилизатора передняя правая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի աջ կայունարարի ձող (ստաբիլիզատորի ստոյկա)",
+      "translated_from": "ru"
+    }
+  },
+  "position": {
+    "value": "front axle right",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54618-AL502",
+      "code_norm": "54618AL502",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54618-AL501",
+      "code_norm": "54618AL501",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "261133",
+      "code_norm": "261133",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "APLUS",
+      "code": "29125AP",
+      "code_norm": "29125AP",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0223-V35FR",
+      "code_norm": "0223V35FR",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "LS6324",
+      "code_norm": "LS6324",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADN18556",
+      "code_norm": "ADN18556",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BDL6917",
+      "code_norm": "BDL6917",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CL0499R",
+      "code_norm": "CL0499R",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CLN 77R",
+      "code_norm": "CLN77R",
+      "source_ids": [
+        "s4",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CLN65R",
+      "code_norm": "CLN65R",
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC3960",
+      "code_norm": "TC3960",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC5554",
+      "code_norm": "TC5554",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC5554-11B1",
+      "code_norm": "TC555411B1",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D140367",
+      "code_norm": "D140367",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS8699",
+      "code_norm": "SS8699",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "42591",
+      "code_norm": "42591",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FDL6917",
+      "code_norm": "FDL6917",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FORMPART",
+      "code": "4108123",
+      "code_norm": "4108123",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GMB",
+      "code": "1002-1181",
+      "code_norm": "10021181",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S050728",
+      "code_norm": "S050728",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4971035",
+      "code_norm": "J4971035",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SLS-6531",
+      "code_norm": "SLS6531",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "52511HPS",
+      "code_norm": "52511HPS",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-4085",
+      "code_norm": "724085",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-S050728",
+      "code_norm": "GSPS050728",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K750100",
+      "code_norm": "K750100",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "N405N43",
+      "code_norm": "N405N43",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZLP-NS-101",
+      "code_norm": "ZLPNS101",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "56-00289A-SX",
+      "code_norm": "5600289ASX",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2584447",
+      "code_norm": "WG2584447",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J61056YMT",
+      "code_norm": "J61056YMT",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "G35",
+      "chassis": "V35",
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 10,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2009,
+      "month_to": 2,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "year_from": 2003,
+      "month_from": 7,
+      "year_to": 2009,
+      "month_to": 4,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FAIRLADY Z",
+      "chassis": "Z33",
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "G35",
+      "chassis": "V35",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE",
+      "chassis": "V35",
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 6,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "STAGEA IXIS350S",
+      "chassis": "AM35",
+      "year_from": 2003,
+      "month_from": 6,
+      "year_to": 2004,
+      "month_to": 8,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "STAGEA",
+      "chassis": "M35",
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 7,
+      "source_ids": [
+        "s1"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Saloon",
+      "body": "sedan",
+      "modification": "35",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 10,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Coupe",
+      "chassis": "Z33",
+      "body": "coupe",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Coupe",
+      "chassis": "Z33",
+      "body": "coupe",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Coupe",
+      "chassis": "Z33",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 1,
+      "source_ids": [
+        "s4"
+      ],
+      "position": "front axle right",
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Coupe",
+      "chassis": "Z33",
+      "body": "coupe",
+      "modification": "3.5 (BAZ33)",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "body": "convertible",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "body": "convertible",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 1,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "body": "convertible",
+      "modification": "3.5 (BAZ33)",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 12,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "position": "front axle right",
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0223V35FR/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/6169618140b97604b2fbcdfab72170ec9c2f428f.jpg",
+      "source_id": "s3",
+      "sha256": "c544d58c68f7bca90389decd8668df4658ea8e4c70715c6fc295734421d0e649",
+      "bytes": 7794
+    },
+    {
+      "file": "photos/FEBEST/0223V35FR/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/c4670f41ab5a9b30da1d7505e42a2dbc8860d502.jpg",
+      "source_id": "s3",
+      "sha256": "8a9de64d25b3427baee34c621d56891fbc6037be275d2ffce4fd6dbee7d8d50c",
+      "bytes": 20139
+    },
+    {
+      "file": "photos/FEBEST/0223V35FR/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/a2c0611fad0f15925ff1d16e6b24d512ba4de7f8.jpg",
+      "source_id": "s3",
+      "sha256": "8c237772d085da89b379bd13c20b6a323116ce47273b97d81661d8eb0c839eff",
+      "bytes": 12482
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-19 in Jora's Chrome: febest.de (s1 EN, s2 RU), gutap.am (s3, tabs Характеристики, Оригинальные номера and Применяемость with NISSAN, INFINITI and all 3 model rows expanded, analogs list of 20), trodo.com (s4 product page with both vehicle groups and all 3 model rows expanded, OE Numbers; s5 search by OE 54618AL502, 20 of 20 results on one page; s6 FEBI BILSTEIN 42601 product page), amayama.com (s7, s8). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0223-V35FR \"FRONT RIGHT STABILIZER LINK / SWAY BAR LINK\" / \"ТЯГА СТАБИЛИЗАТОРА ПЕРЕДНЯЯ ПРАВАЯ\" with OE 54618-AL501 (no # or * mark). Dealer description \"Тяга стабилизатора передняя правая\" matches. EAN 4056111024691 on both gutap.am (s3) and trodo.com (s4). The febest.de form first kept another session's code (0420-NA4); after Clear and typing 0223-V35FR it showed exactly 1 result, our code.",
+    "Side: front right. febest.de \"FRONT RIGHT\", gutap.am \"передний мост справа\", trodo.com \"Front Axle Right\". The left twin is FEBEST 0223-V35FL (not researched here). Left-side and other-axle items were not stored: CTR CLN77L (amayama s8), MAPCO 52510HPS (Front Axle Left, s5), JAPANPARTS SI-156L, ASHIKA 106-01-156L and DENCKERMANN D140368 (all \"Rear Axle Left\" in s5, \"L\" codes or paired left numbers), MAPCO 53528HPS (repair kit for front left and right, s5).",
+    "OE numbers: gutap.am (s3) \"NISSAN 54618AL502 / 54618AL501\"; trodo.com (s4) NISSAN 54618 AL502 and 54618 AL501; febest.de (s1) only 54618-AL501. amayama.com: 54618-AL502 \"ROD ASSEMBLY, CONNECTING STABILIZER\", Genuine Nissan, 0.32 kg, may fit Infiniti G35, Nissan 350Z, Fairlady Z, Skyline, Stagea, Stagea Ixis 350S, engines VQ25DD, VQ30DD, VQ35DE, VQ35HR (s7); 54618-AL501 same name, original replacement 54618-AL502 (s8). amayama.com does not say the side for these numbers.",
+    "Analogs: s3 = gutap.am \"Аналоги и заменители\" list (20 items); s4 = trodo.com \"OE Numbers\" block (CTR CLN 77R and CL0499R, DELPHI TC5554, MOOG K750100); s5 = trodo.com search by OE 54618AL502 (only front-right items and items also listed by gutap.am stored; FEBEST 0223-V35FR itself not stored); s7-s8 = amayama.com aftermarket alternatives (FEBEST 0223V35FR, CTR CLN65R, CLN77R; s8 also CLN77L, not stored). Analogs shown by one site only stay unverified.",
+    "Doubt (side/axle): trodo.com (s5, s6) labels FEBI BILSTEIN 42601, BLUE PRINT ADN18580 and SWAG 82 94 2601 \"Rear Axle Left\" (FEBI 42601 length 110 mm, paired 42602; BLUE PRINT ADN18580 length 135 mm, paired ADN18581), while gutap.am lists all three as analogs of 0223-V35FR. The FEBI 42601 OE list on trodo.com (s6) contains both NISSAN 54618 AL501/AL502 and many left/rear 54668 numbers, so it is probably a link used in several positions on different cars. Kept, but check length and position before selling them for a front-right link. BLUE PRINT ADN18556 (front right) has \"Length [mm]: 92\" on trodo.com.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market: INFINITI G35 V35 2002.01-2007.06 [CA][US]; NISSAN 350Z Z33 2002.06-2008.10 [CA][US], 2002.12-2008.10 [GL] (inside the next range, not stored separately), 2002.12-2009.02 [AR][GR], 2003.07-2009.04 [EL][ER]; FAIRLADY Z Z33 2002.07-2008.12 [JP]; NISSAN G35 V35 2002.08-2007.06 [GL]; SKYLINE V35 2001.06-2007.06 [JP]; STAGEA IXIS350S AM35 2003.06-2004.08 [JP]; STAGEA M35 2001.10-2007.07 [JP]. Each distinct range is one row.",
+    "TecDoc-style rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive (rear-wheel drive), body and years only; kW and months come from trodo.com. Body \"купе\" stored as coupe, \"Кабриолет\" as convertible, \"седан\" as sedan. INFINITI G Saloon has no chassis code in s3/s4 (left empty; febest.de calls the car G35 V35); trodo.com names it \"INFINITI G Saloon (02-0)\", gutap.am \"G седан\". INFINITI G Saloon 35: trodo.com \"10/2002-0/0\", gutap.am \"2002 — 11.2026\" (no end date), stored without an end. Row on trodo.com only (unverified): 350Z Coupe 3.5 VQ35DE 214 kW/291 PS 11/2004-01/2007.",
+    "Year differences: febest.de INFINITI G35 starts 2002.01, TecDoc G Saloon starts 10/2002 with no end. TecDoc Roadster BAZ33 runs to 12/2009, febest.de 350Z ends 2009.04 at the latest. Skyline, Stagea and Fairlady Z (Japan market) and NISSAN G35 [GL] come from febest.de only.",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0223-V35FR\"), served from picture.new.by: 1 = first frame of the 50-frame 360° photo set (link with two nuts and FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0223-V35FL / 0223-V35FR with bushing NSB-V35F on the stabilizer bar. febest.de, amayama.com and trodo.com images were not downloaded (3 photos already).",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read in one batch after one reading).",
+    "Removed on 2026-11-19 by review: FEBI BILSTEIN 42601, BLUE PRINT ADN18580 and SWAG 82 94 2601 were dropped from cross_refs. trodo.com (s5, s6) marks them \"Rear Axle Left\" with other lengths (110 mm, 135 mm), so they break the side rule for this front-right link even though gutap.am (s3) lists them as analogs."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0223V35FR/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with NISSAN, INFINITI and all 3 model rows expanded, analogs list)",
+      "at": "2026-11-19T09:13:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200223-V35FR (Chrome; 1 result)",
+      "at": "2026-11-19T09:14:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/rod-strut-stabiliser-febest-0223-v35fr (Chrome; both vehicle groups and all model rows expanded, OE Numbers)",
+      "at": "2026-11-19T09:14:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54618AL502&product_list_limit=48&product_list_order=price (Chrome; 20 results)",
+      "at": "2026-11-19T09:15:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/rod-strut-stabiliser-febi-bilstein-42601 (Chrome; to check the side and OE list of FEBI 42601)",
+      "at": "2026-11-19T09:15:09Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog form (Chrome; form showed another session's code 0420-NA4; after Clear, Code \"0223-V35FR\" typed: 1 result, link to front_right_stabilizer_link_sway_bar_link-0223_v35fr)",
+      "at": "2026-11-19T09:16:03Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_right_stabilizer_link_sway_bar_link-0223_v35fr and /ru/ (Chrome)",
+      "at": "2026-11-19T09:16:47Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54618al502 (Chrome, read_page)",
+      "at": "2026-11-19T09:16:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54618al501 (Chrome, find and screenshots)",
+      "at": "2026-11-19T09:17:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0223V35FR/febest/ (curl, only to read the gallery image URLs; 52 images with alt \"FEBEST 0223-V35FR\", 50 are 360° frames)",
+      "at": "2026-11-19T09:17:25Z",
+      "useful": true
+    },
+    {
+      "what": "photos downloaded with enrich:photo from picture.new.by (gutap.am gallery)",
+      "at": "2026-11-19T09:17:34Z",
+      "useful": true
+    }
+  ]
+}

@@ -9,6 +9,8 @@ import { createBot, type BotDeps } from '../src/bot/bot.ts';
 import { TEXTS } from '../src/bot/texts.ts';
 import { ORDER_TEXTS } from '../src/orders/messages.ts';
 import type { OrderService } from '../src/orders/service.ts';
+import type { VinService } from '../src/vin/service.ts';
+import { InlineKeyboard } from 'grammy';
 import type { CodeSearchResult } from '../src/search/search-by-code.ts';
 import { searchResult } from './fixtures/search-result.ts';
 
@@ -53,6 +55,10 @@ function fakeOrders(seen: { orders: unknown[][] }, over: Partial<OrderService> =
       return null;
     },
     sendReminders: async () => undefined,
+    confirmCar: async (...a) => {
+      seen.orders.push(['confirmCar', ...a]);
+      return { callbackText: 'Машина сохранена для этого VIN.' };
+    },
     ...over,
   };
 }
@@ -66,6 +72,7 @@ function setup(over: Partial<BotDeps> = {}, orders: Partial<OrderService> = {}) 
     ai: [] as string[],
     closed: [] as number[],
     orders: [] as unknown[][],
+    vin: [] as unknown[][],
   };
   const deps: BotDeps = {
     token: '123:TEST',
@@ -89,6 +96,20 @@ function setup(over: Partial<BotDeps> = {}, orders: Partial<OrderService> = {}) 
       seen.closed.push(chatId);
     },
     orders: fakeOrders(seen, orders),
+    vin: {
+      onVin: async (...a) => {
+        seen.vin.push(['onVin', a[1], a[2]]);
+        return { text: 'VIN reply', markup: new InlineKeyboard().text('yes', 'v:5:y') };
+      },
+      onButton: async (...a) => {
+        seen.vin.push(['onButton', a[1], a[2]]);
+        return { text: '', runAi: true };
+      },
+      aiText: async (_chatId, text, _lang) => text,
+      pendingDelivered: async (chatId) => {
+        seen.vin.push(['pendingDelivered', chatId]);
+      },
+    } satisfies VinService,
     ...over,
   };
   const bot = createBot(deps);
@@ -106,7 +127,7 @@ function setup(over: Partial<BotDeps> = {}, orders: Partial<OrderService> = {}) 
   // (tests about it read `calls`).
   const isThinking = (t: unknown) => Object.values(TEXTS.thinking).includes(t as string);
   const sent = () => calls.filter((c) => c.method === 'sendMessage' && !isThinking(c.payload.text)).map((c) => c.payload.text);
-  return { bot, calls, seen, sent };
+  return { bot, calls, seen, sent, deps };
 }
 
 let updateId = 0;
@@ -460,7 +481,7 @@ const VEHICLE_OFFER: CodeSearchResult = searchResult({ match: 'vehicle', display
 
 test('vehicle cards are followed by the VIN/code alert', async () => {
   const { bot, seen, sent } = setup({
-    runAiTurn: async () => turn({ text: 'Գտա', cards: { ...newTurnCards(), lang: 'hy', offers: [{ result: VEHICLE_OFFER, searchLogId: 5 }], vehicle: { more: 0 } } }),
+    runAiTurn: async () => turn({ text: 'Գտա', cards: { ...newTurnCards(), lang: 'hy', offers: [{ result: VEHICLE_OFFER, searchLogId: 5 }], vehicle: { more: 0, byVin: false } } }),
   });
   await bot.handleUpdate(textUpdate('toyota 4runner 2010 sharavo'));
   assert.deepEqual(seen.cards, [[100, VEHICLE_OFFER, 'hy', 5]]);
@@ -469,7 +490,7 @@ test('vehicle cards are followed by the VIN/code alert', async () => {
 
 test('more results add the "more" line to the alert', async () => {
   const { bot, sent } = setup({
-    runAiTurn: async () => turn({ cards: { ...newTurnCards(), lang: 'ru', offers: [{ result: VEHICLE_OFFER, searchLogId: 5 }], vehicle: { more: 7 } } }),
+    runAiTurn: async () => turn({ cards: { ...newTurnCards(), lang: 'ru', offers: [{ result: VEHICLE_OFFER, searchLogId: 5 }], vehicle: { more: 7, byVin: false } } }),
   });
   await bot.handleUpdate(textUpdate('прадо 2012 тяга стабилизатора', 100, 'ru'));
   assert.equal(sent().at(-1), `${TEXTS.vehicleAlert.ru}\n${TEXTS.moreResults.ru.replace('{n}', '7')}`);
@@ -508,4 +529,131 @@ test('a direct code hit sends no thinking message', async () => {
   const { bot, calls } = setup({ searchByCode: async () => [OFFER] });
   await bot.handleUpdate(textUpdate('300-343-5120'));
   assert.ok(!calls.some((c) => c.payload.text === TEXTS.thinking.hy));
+});
+
+test('a VIN is decoded, never searched as a code or counted', async () => {
+  let allowed = 0;
+  const { bot, seen, sent, calls } = setup({
+    allowSearch: async () => {
+      allowed++;
+      return true;
+    },
+  });
+  await bot.handleUpdate(textUpdate('JTMBFREV1HJ123456 kalodka'));
+  assert.deepEqual(seen.vin, [['onVin', 'JTMBFREV1HJ123456', 'kalodka']]);
+  assert.deepEqual(seen.searched, []);
+  assert.deepEqual(seen.logged, []);
+  assert.equal(allowed, 0);
+  assert.deepEqual(seen.ai, []);
+  assert.deepEqual(sent(), ['VIN reply']);
+  // "typing" first: decoding may wait up to 4 s for NHTSA.
+  assert.equal(calls[0]?.method, 'sendChatAction');
+  const reply = calls.find((c) => c.method === 'sendMessage');
+  assert.ok(reply?.payload.reply_markup);
+});
+
+const withNote = (base: VinService): VinService => ({ ...base, aiText: async (_c, t, lang) => `[note${lang ? ` ${lang}` : ''}]\n${t}` });
+
+test('other text goes to the AI with the car note', async () => {
+  const probe = setup();
+  const { bot, seen } = setup({ vin: withNote(probe.deps.vin) });
+  await bot.handleUpdate(textUpdate('kalodka unes?'));
+  assert.deepEqual(seen.ai, ['[note]\nkalodka unes?']);
+});
+
+test('VIN yes runs the AI with the note and removes the buttons', async () => {
+  const probe = setup();
+  const { bot, seen, calls } = setup({ vin: withNote(probe.deps.vin) });
+  await bot.handleUpdate(callbackUpdate('v:5:y'));
+  assert.deepEqual(probe.seen.vin, [['onButton', 5, true], ['pendingDelivered', 100]]);
+  assert.deepEqual(seen.ai, ['[note ru]\n']);
+  assert.ok(calls.some((c) => c.method === 'editMessageReplyMarkup'));
+  assert.ok(calls.some((c) => c.method === 'answerCallbackQuery'));
+});
+
+test('a stale VIN button sends nothing and runs no AI', async () => {
+  const { bot, seen, sent } = setup({
+    vin: { onVin: async () => ({ text: '' }), onButton: async () => null, aiText: async (_c, t) => t, pendingDelivered: async () => undefined },
+  });
+  await bot.handleUpdate(callbackUpdate('v:5:n'));
+  assert.deepEqual(sent(), []);
+  assert.deepEqual(seen.ai, []);
+});
+
+test('VIN no: the reply text, no AI', async () => {
+  const { bot, seen, sent } = setup({
+    vin: { onVin: async () => ({ text: '' }), onButton: async () => ({ text: 'Напишите марку' }), aiText: async (_c, t) => t, pendingDelivered: async () => undefined },
+  });
+  await bot.handleUpdate(callbackUpdate('v:5:n'));
+  assert.deepEqual(sent(), ['Напишите марку']);
+  assert.deepEqual(seen.ai, []);
+});
+
+test('vehicle cards for the VIN car get the VIN alert', async () => {
+  const { bot, sent } = setup({
+    runAiTurn: async () =>
+      turn({ cards: { ...newTurnCards(), lang: 'ru', offers: [{ result: searchResult({ match: 'vehicle', displayCode: '' }), searchLogId: 5 }], vehicle: { more: 0, byVin: true } } }),
+  });
+  await bot.handleUpdate(textUpdate('колодки', 100, 'ru'));
+  assert.deepEqual(sent(), [TEXTS.vehicleAlertVin.ru]);
+});
+
+test('a VIN button error answers with the AI-unavailable text', async () => {
+  const original = console.error;
+  console.error = () => undefined;
+  try {
+    const { bot, sent } = setup({
+      vin: {
+        onVin: async () => ({ text: '' }),
+        onButton: async () => {
+          throw new Error('db down');
+        },
+        aiText: async (_c, t) => t,
+        pendingDelivered: async () => undefined,
+      },
+    });
+    await bot.handleUpdate(callbackUpdate('v:5:y'));
+    assert.deepEqual(sent(), [TEXTS.aiUnavailable.ru]);
+  } finally {
+    console.error = original;
+  }
+});
+
+test('admin "car is right" calls confirmCar and updates the buttons', async () => {
+  const { bot, seen, calls } = setup();
+  await bot.handleUpdate(callbackUpdate('vc:77', 300));
+  assert.deepEqual(seen.orders, [['confirmCar', 300, 77]]);
+  assert.ok(calls.some((c) => c.method === 'editMessageReplyMarkup'));
+  const answer = calls.find((c) => c.method === 'answerCallbackQuery');
+  assert.equal(answer?.payload.text, 'Машина сохранена для этого VIN.');
+});
+
+test('a refused "car is right" changes no buttons', async () => {
+  const { bot, calls } = setup({}, { confirmCar: async () => ({ callbackText: 'Нет доступа' }) });
+  await bot.handleUpdate(callbackUpdate('vc:77', 300));
+  assert.ok(!calls.some((c) => c.method === 'editMessageReplyMarkup'));
+});
+
+test('an answered order keeps the buttons the service returns', async () => {
+  const markup = new InlineKeyboard().text('✅ Машина верная', 'vc:77');
+  const { bot, calls } = setup({}, { answer: async () => ({ callbackText: 'ok', pressedSuffix: '✅ Принят', markup }) });
+  await bot.handleUpdate(callbackUpdate('da:77', 300));
+  const edit = calls.find((c) => c.method === 'editMessageText');
+  assert.ok(JSON.stringify(edit?.payload.reply_markup).includes('vc:77'));
+});
+
+test('the text sent with the VIN is marked delivered only after a good AI turn', async () => {
+  const ok = setup();
+  await ok.bot.handleUpdate(textUpdate('kalodka'));
+  assert.deepEqual(ok.seen.vin, [['pendingDelivered', 100]]);
+  const failed = setup({ runAiTurn: async () => turn({ outcome: 'error' }) });
+  await failed.bot.handleUpdate(textUpdate('kalodka'));
+  assert.deepEqual(failed.seen.vin, []);
+});
+
+test('a VIN reply that asks for the AI runs it with the note', async () => {
+  const probe = setup();
+  const { bot, seen } = setup({ vin: { ...withNote(probe.deps.vin), onVin: async () => ({ text: '', runAi: true }) } });
+  await bot.handleUpdate(textUpdate('JTMBFREV1HJ123456 filtr', 100, 'ru'));
+  assert.deepEqual(seen.ai, ['[note ru]\n']);
 });

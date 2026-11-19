@@ -31,7 +31,7 @@ test('every text exists in all three languages', async () => {
 test('new AI texts exist and Armenian uses Armenian letters', async () => {
   const { TEXTS } = await import('../src/bot/texts.ts');
   const t = TEXTS as Record<string, Record<string, string>>;
-  for (const key of ['textOnly', 'aiUnavailable', 'aiLimit']) {
+  for (const key of ['textOnly', 'aiUnavailable', 'aiLimit', 'vehicleAlertVin', 'vinConfirm', 'vinYes', 'vinNo', 'vinAskModel', 'vinAskModelYear', 'vinAskCar', 'vinWrongAskCar', 'vinBadCheck']) {
     assert.match(t[key]?.hy ?? '', /[Ա-֏]/, `${key}.hy`);
   }
 });

@@ -13,6 +13,13 @@ Owner: Jora (senior fullstack dev; stack: Node.js, React/Next.js, PHP/Laravel, M
    or `2018 f30 radiatori patrubka`.
 2. Claude parses it into structured data (part type, make, model, year, position)
    and asks clarifying questions if needed (front/rear, engine, or VIN).
+   A VIN is decoded by the bot, not by Claude, for free: our own rules (maker from
+   the WMI, model year), our pattern cache (`vin_patterns`, VIN chars 1-8 + 10-11,
+   no serial), then NHTSA vPIC (never for Chinese `L`/`H` VINs; only the VIN is sent).
+   The customer confirms the car with buttons; the AI gets a one-line car note.
+   European/Chinese models usually come from the customer: such a car enters the
+   shared cache only after Jora presses "✅ Машина верная" on the order or two
+   different customers (chat and phone) named the same car. Max 10 VINs per chat per day.
 3. Search runs against OUR database only. Claude must NEVER invent prices or stock.
    By code (dealer article or a cross-ref), or by car (make, model, year + part type,
    from the enrichment fitment data). Cards found by car carry no code and are followed
@@ -83,8 +90,10 @@ Sync into our DB on a schedule (e.g. hourly); never query dealer systems per use
    search_by_vehicle (+ show_parts for candidates without a part type), save_request
    (orders are a plain bot flow, not an AI tool). Part types come from a keyword dictionary
    (src/enrichment/part-types.ts); `npm run enrich:load` lists names without a type.
+   VIN decoding lives in src/vin/ (no AI); `npm run vin:decode -- <VIN>` shows each step.
 3. DB: MySQL — dealers, products (normalized code, brand, description), prices/stock, orders,
-   enrichment (product_info, product_cross_refs, product_fitment, product_photos), synonyms.
+   enrichment (product_info, product_cross_refs, product_fitment, product_photos),
+   VIN (vin_patterns, chat_vehicles), synonyms.
 4. Import: script that loads dealer Excel into MySQL (later: cron sync).
 5. Orders: save order + notify Jora and the dealer's Telegram chat (connected once with
    `npm run link -- admin` / `npm run link -- dealer <CODE>`). Payment and delivery: not done yet.

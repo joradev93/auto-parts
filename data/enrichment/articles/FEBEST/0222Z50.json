@@ -1,0 +1,1486 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0222-Z50",
+    "code_norm": "0222Z50",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга рулевая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T09:14:13Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod-0222_z50",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:11:09Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/steering_tie_rod-0222_z50",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:11:54Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0222Z50/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T09:08:53Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/tie-rod-axle-joint-febest-0222-z50",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:08:53Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=48521AG185&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:12:31Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=48521CB025&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:12:31Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/nissan/48521ag185",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:11:54Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга рулевая",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձող (ռուլավոյ տյագա)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-AG185",
+      "code_norm": "48521AG185",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-AG085",
+      "code_norm": "48521AG085",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-CB027",
+      "code_norm": "48521CB027",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-AG000",
+      "code_norm": "48521AG000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-AG025",
+      "code_norm": "48521AG025",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-CB025",
+      "code_norm": "48521CB025",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-AG026",
+      "code_norm": "48521AG026",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-CB026",
+      "code_norm": "48521CB026",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-0P701",
+      "code_norm": "485210P701",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-79T00",
+      "code_norm": "4852179T00",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-7J100",
+      "code_norm": "485217J100",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-OE000",
+      "code_norm": "48521OE000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SR-4920",
+      "code_norm": "SR4920",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CRN-29",
+      "code_norm": "CRN29",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STR-6522",
+      "code_norm": "STR6522",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DJ PARTS",
+      "code": "DR1156",
+      "code_norm": "DR1156",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C2411LR",
+      "code_norm": "C2411LR",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TENACITY",
+      "code": "ATRNI1018",
+      "code_norm": "ATRNI1018",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0222-C34",
+      "code_norm": "0222C34",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "ER22920",
+      "code_norm": "ER22920",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GMB",
+      "code": "0802-0350",
+      "code_norm": "08020350",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CR0466",
+      "code_norm": "CR0466",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "IN-153",
+      "code_norm": "IN153",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA5833",
+      "code_norm": "TA5833",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "24-03474",
+      "code_norm": "2403474",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FORMPART",
+      "code": "4107086",
+      "code_norm": "4107086",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "44-15739",
+      "code_norm": "4415739",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AYD OE - EXCELLENCE",
+      "code": "95-20354",
+      "code_norm": "9520354",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DLZ",
+      "code": "RE0636",
+      "code_norm": "RE0636",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "30K1042-OYO",
+      "code_norm": "30K1042OYO",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTE",
+      "code": "CRE06044",
+      "code_norm": "CRE06044",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "AJ-IN-153",
+      "code_norm": "AJIN153",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SR-N120",
+      "code_norm": "SRN120",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CR0514",
+      "code_norm": "CR0514",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CRN-35",
+      "code_norm": "CRN35",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CRN-81",
+      "code_norm": "CRN81",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CR0471",
+      "code_norm": "CR0471",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA2614",
+      "code_norm": "TA2614",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "EV800047",
+      "code_norm": "EV800047",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0222-Z50",
+      "code_norm": "0222Z50",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "41215",
+      "code_norm": "41215",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "92-02343",
+      "code_norm": "9202343",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "36-16 031 0069",
+      "code_norm": "36160310069",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "42736",
+      "code_norm": "42736",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KRE1021",
+      "code_norm": "KRE1021",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RD-128",
+      "code_norm": "RD128",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STR-6523",
+      "code_norm": "STR6523",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "103-01-128",
+      "code_norm": "10301128",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "NI-AX-4852",
+      "code_norm": "NIAX4852",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JAR1110",
+      "code_norm": "JAR1110",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "I31077YMT",
+      "code_norm": "I31077YMT",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G2-1103",
+      "code_norm": "G21103",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "55-00089-SX",
+      "code_norm": "5500089SX",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADN187186",
+      "code_norm": "ADN187186",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "J30",
+      "chassis": null,
+      "modification": "3.0",
+      "engine_code": "VG30DE",
+      "engine_cc": 2960,
+      "power_kw": 157,
+      "power_hp": 213,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1992,
+      "month_from": 1,
+      "year_to": 1997,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "200SX Coupe",
+      "chassis": "S14",
+      "modification": "2.0 i 16V Turbo",
+      "engine_code": "SR20DET",
+      "engine_cc": 1998,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1993,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "200SX Coupe",
+      "chassis": "S14",
+      "modification": "2.0 i 16V",
+      "engine_code": "SR20DE",
+      "engine_cc": 1998,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1993,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SILVIA",
+      "chassis": "S15",
+      "modification": "2000 Turbo",
+      "engine_code": "SR20DET",
+      "engine_cc": 1998,
+      "power_kw": 165,
+      "power_hp": 224,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2003,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SILVIA",
+      "chassis": "S15",
+      "modification": "2000 Turbo",
+      "engine_code": "SR20DET",
+      "engine_cc": 1998,
+      "power_kw": 184,
+      "power_hp": 250,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2003,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "300ZX",
+      "chassis": "Z32",
+      "modification": "3.0 Twin Turbo",
+      "engine_code": "VG30DETT",
+      "engine_cc": 2960,
+      "power_kw": 208,
+      "power_hp": 283,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1990,
+      "month_from": 5,
+      "year_to": 1995,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "300ZX",
+      "chassis": "Z32",
+      "modification": "3.0 Twin Turbo",
+      "engine_code": "VG30DETT",
+      "engine_cc": 2960,
+      "power_kw": 197,
+      "power_hp": 268,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1990,
+      "month_from": 5,
+      "year_to": 1995,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CEDRIC",
+      "chassis": "Y32",
+      "modification": "3.0",
+      "engine_code": "VG30E",
+      "engine_cc": 2960,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1995,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "CEDRIC",
+      "chassis": "Y32",
+      "modification": "3.0",
+      "engine_code": "VG30DE",
+      "engine_cc": 2960,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1995,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5 4x4",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 172,
+      "power_hp": 234,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5 4x4",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5 4x4",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 172,
+      "power_hp": 234,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE Coupe",
+      "chassis": "R34",
+      "modification": "2.5 Turbo",
+      "engine_code": "RB25DET",
+      "engine_cc": 2498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE Coupe",
+      "chassis": "R34",
+      "modification": "2.6 Turbo 4x4 (BNR34)",
+      "engine_code": "RB26DETT",
+      "engine_cc": 2569,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE Coupe",
+      "chassis": "R34",
+      "modification": "2.6 Turbo 4x4 (BNR34)",
+      "engine_code": "RB26DETT",
+      "engine_cc": 2569,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "Coupe",
+      "year_from": 1999,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "J30",
+      "chassis": "JPY32",
+      "year_from": 1992,
+      "month_from": 1,
+      "year_to": 1997,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "300ZX",
+      "chassis": "Z32",
+      "year_from": 1989,
+      "month_from": 2,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "300ZX",
+      "chassis": "Z32",
+      "year_from": 1990,
+      "month_from": 1,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CEDRIC/GLORIA",
+      "chassis": "Y32",
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1995,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CEDRIC/GLORIA",
+      "chassis": "Y33",
+      "year_from": 1995,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CEDRIC/GLORIA",
+      "chassis": "Y34",
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2004,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CIMA",
+      "chassis": "FGY32",
+      "year_from": 1991,
+      "month_from": 8,
+      "year_to": 1997,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FAIRLADY Z",
+      "chassis": "Z32",
+      "year_from": 1989,
+      "month_from": 7,
+      "year_to": 2000,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LAUREL",
+      "chassis": "C34",
+      "year_from": 1993,
+      "month_from": 1,
+      "year_to": 1997,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LAUREL",
+      "chassis": "C35",
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEOPARD",
+      "chassis": "JPY32",
+      "year_from": 1992,
+      "month_from": 6,
+      "year_to": 1995,
+      "month_to": 11,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEOPARD",
+      "chassis": "JPY33",
+      "year_from": 1996,
+      "month_from": 3,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SILVIA",
+      "chassis": "S14",
+      "year_from": 1993,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SILVIA",
+      "chassis": "S15",
+      "year_from": 1999,
+      "month_from": 1,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE",
+      "chassis": "R33",
+      "year_from": 1993,
+      "month_from": 8,
+      "year_to": 1998,
+      "month_to": 11,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE",
+      "chassis": "R33",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 1999,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE",
+      "chassis": "R34",
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE",
+      "chassis": "R34",
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2000,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "STAGEA",
+      "chassis": "AWC34",
+      "year_from": 1997,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "STAGEA",
+      "chassis": "WC34",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0222Z50/1.jpg",
+      "image_url": "https://static.febest.de/images/big/o/o3zmrh4_p0.jpg",
+      "source_id": "s1",
+      "sha256": "557e6fbea3741718052f9911e8ff86ab285d786b6f1d07abf2be53734d30c19f",
+      "bytes": 183903
+    },
+    {
+      "file": "photos/FEBEST/0222Z50/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/9cc0381fc430358a770c59669050b338d58b4c59.jpg",
+      "source_id": "s3",
+      "sha256": "4cb818cd05e5311ecab73d9b893cb311ff88a54e991e3bd3ed1a8256e42a79c1",
+      "bytes": 32604
+    }
+  ],
+  "notes": [
+    "Identification: febest.de names 0222-Z50 \"STEERING TIE ROD\" (s1) / \"ТЯГА РУЛЕВАЯ\" (s2) with OE 48521-AG185; dealer description \"Тяга рулевая\" matches. gutap.am (s3) \"Рулевая тяга\", trodo.com (s4) \"Tie Rod Axle Joint\" under Steering > Tie Rod Ends; amayama.com (s7) names 48521-AG185 \"SOCKET KIT, TIE ROD INNER\" (0.65 kg). It is the inner tie rod (axial joint on the steering rack), not the outer tie rod end. EAN 4056111039749 on s3, s4 and s5. Position \"передний мост\" (s3) / \"Front Axle\" (s4); not side-specific (febest.de gives no side; trodo.com analogs show \"both sides\" / \"Left, Right\"), so no side filter was applied.",
+    "Sources: febest.de was searched with the form (Clear pressed, 0222-Z50 typed, result list showed 0222-Z50 STEERING TIE ROD 48521-AG185 and 0222-Z50U 48521-CA025; the first visit showed another researcher's code 0222-Z51). gutap.am (s3: tabs Характеристики, Оригинальные номера, Применяемость with NISSAN, INFINITI and every model row expanded, analogs list) and trodo.com (s4: all 6 vehicle groups and all 7 model tables expanded) probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "OE numbers: febest.de (s1) shows only NISSAN 48521-AG185; amayama.com (s7) confirms it and lists FEBEST 0222Z50 \"TIE ROD\" as an aftermarket alternative; amayama \"may fit\" Nissan Cedric / Gloria, engines VQ20DE, VQ25DD, VQ30DD, VQ30DET (no per-frame rows stored). The other 11 NISSAN numbers come from gutap.am (s3) and trodo.com (s4), which show the same list. Both sites write \"48521 OE000\" / \"48521OE000\" with the letter O; it is probably a typo for 48521-0E000 (digit zero), but stored as the sources show it.",
+    "Analogs: gutap.am (s3) \"Аналоги и заменители\" list (20 items); only 555 SR-4920 is also on trodo.com (s4 \"OE Numbers\" block, as SR4920), so it is verified. trodo.com s4 lists further cross numbers 555 SRN 120, CTR CR0514, CRN 35, CRN 81, CR0471, DELPHI TA2614, MOOG EV800047 (stored as analogs; CTR codes written with a dash for CRN). s5 = trodo.com search by OE 48521AG185 (only FEBEST 0222-Z50 and ASVA 0222-Z50). s6 = trodo.com search by OE 48521CB025 (19 results, FEBEST 0222-Z50 itself not stored); its threads are M16x1 / M14x1.5 and lengths 264-285 mm; those analogs are matched through the MURANO Z50 OE number only and may fit only MURANO Z50, check fitment before swapping. OYODO 30K1042-OYO is named \"Поперечная рулевая тяга\" on gutap.am; kept as an unverified analog only. KAVO PARTS STR-6522 (gutap.am) and STR-6523 (trodo.com s6) are different codes, both stored unverified. Analogs shown by one site only stay unverified.",
+    "Fitment from two kinds of data. febest.de (s1) gives chassis-level rows per market; rows with the same model, chassis and dates in two markets are merged: INFINITI J30 JPY32 [CA, US], NISSAN 300ZX Z32 1989.02-1996.08 [CA, US], MURANO Z50 2002.09-2007.10 [CA, US], MURANO Z50 2004.11-2008.06 [EL, ER]. Single-market rows: 300ZX Z32 1990.01 [EL]; CEDRIC/GLORIA Y32, Y33, Y34, CIMA FGY32, FAIRLADY Z Z32, LAUREL C34, C35, LEOPARD JPY32, JPY33, SILVIA S14, S15, SKYLINE R33 1993.08 and R34 1998.05, STAGEA AWC34 and WC34 [JP]; MURANO Z50 2003.04-2008.12 [GL], 2004.09-2008.09 [JP], 2005.06-2008.10 [AR], 2005.08-2008.12 [GR]; SKYLINE R33 1997.08-1999.09 and R34 1999.10-2000.08 [ER]. febest.de gives no position, so its rows have position null. febest.de calls the S14 car SILVIA; TecDoc calls it 200SX Coupe (S14).",
+    "TecDoc-style rows (gutap.am s3, trodo.com s4): gutap.am gives hp and years only, trodo.com gives kW, PS and months; merged rows keep the trodo.com months, years agree. Rows only on trodo.com stay unverified: CEDRIC (Y32) 3.0 VG30E 160 PS; MURANO I (Z50) 3.5 4x4 231 PS and 245 PS and 3.5 (2WD) 234 PS; SKYLINE Coupe (R34) 2.5 Turbo RB25DET 280 PS and 2.6 Turbo 4x4 (BNR34) 333 PS 01/1999-02/2008. gutap.am shows MURANO I 3.5 4x4 234 hp with no engine code; the code VQ35DE is from trodo.com. INFINITI J30 TecDoc row has no chassis (febest.de says JPY32).",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, Lautzenhausen 55483, phone +49. Country of manufacture not found.",
+    "Photos: 1 = febest.de product photo (s1, static.febest.de big image o3zmrh4_p0) of the inner tie rod with lock nut, clamp and wire; 2 = FEBEST drawing from the gutap.am page (s3, alt \"FEBEST 0222-Z50\", served from picture.new.by) showing 0222-Z50 on the steering rack next to outer tie rod end 0221-Z50U. A smaller gutap.am copy of photo 1 was downloaded and deleted as a duplicate.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0222Z50/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with NISSAN 300ZX, 200SX, MURANO I, CEDRIC, SKYLINE, SILVIA and INFINITI J30 expanded)",
+      "at": "2026-11-19T09:08:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200222-Z50 (Chrome; 2 results: 0222-Z50 and 0222-Z50U)",
+      "at": "2026-11-19T09:08:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-axle-joint-febest-0222-z50 (Chrome; all vehicle groups and model rows expanded, OE Numbers read)",
+      "at": "2026-11-19T09:08:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0222-Z50 (Chrome; form showed another code 0222-Z51 first; Clear, typed 0222-Z50, Find: Total 2, 0222-Z50 and 0222-Z50U)",
+      "at": "2026-11-19T09:11:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod-0222_z50 (Chrome)",
+      "at": "2026-11-19T09:11:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/steering_tie_rod-0222_z50 (Chrome)",
+      "at": "2026-11-19T09:11:54Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://gutap.am/detail/0222Z50/febest/ and https://febest.de/en/details/steering_tie_rod-0222_z50 (find image URLs only)",
+      "at": "2026-11-19T09:11:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/48521ag185 (Chrome, read_page)",
+      "at": "2026-11-19T09:11:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=48521AG185&product_list_limit=48&product_list_order=price (Chrome; 2 results)",
+      "at": "2026-11-19T09:12:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=48521CB025&product_list_limit=48&product_list_order=price (Chrome; 19 results)",
+      "at": "2026-11-19T09:12:31Z",
+      "useful": true
+    }
+  ]
+}

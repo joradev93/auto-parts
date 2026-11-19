@@ -1,0 +1,656 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0420-NA4",
+    "code_norm": "0420NA4",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Опора шаровая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T09:19:41Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/ball_joint_front_lower_arm-0420_na4",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:15:21Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/ball_joint_front_lower_arm-0420_na4",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:15:31Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0420NA4/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T09:16:05Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/ball-joint-febest-0420-na4",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:16:48Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/4013a235",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:16:48Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mitsubishi/4013a236",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:17:05Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr594325",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:17:13Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr594326",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:17:22Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.amayama.com/en/part/mitsubishi/4013a036",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:17:30Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s10",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4013A235&product_list_order=price&product_list_limit=48",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:17:48Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s11",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4013A235&product_list_order=price&product_list_limit=48&p=2",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:17:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Ball joint front lower arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора шаровая переднего нижнего рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ստորին լծակի գնդային հենարան (շարավոյ)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4013A235",
+      "code_norm": "4013A235",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4013A236",
+      "code_norm": "4013A236",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR594325",
+      "code_norm": "MR594325",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR594326",
+      "code_norm": "MR594326",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4013A036",
+      "code_norm": "4013A036",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0420-NA4",
+      "code_norm": "0420NA4",
+      "source_ids": [
+        "s3",
+        "s10"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "JB23995",
+      "code_norm": "JB23995",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MB-9607",
+      "code_norm": "MB9607",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "BJ-511",
+      "code_norm": "BJ511",
+      "source_ids": [
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "73-05-511",
+      "code_norm": "7305511",
+      "source_ids": [
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "73511",
+      "code_norm": "73511",
+      "source_ids": [
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SB-B072",
+      "code_norm": "SBB072",
+      "source_ids": [
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KBJ4363",
+      "code_norm": "KBJ4363",
+      "source_ids": [
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CB0252",
+      "code_norm": "CB0252",
+      "source_ids": [
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4865020",
+      "code_norm": "N4865020",
+      "source_ids": [
+        "s11"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZSD-MS-029",
+      "code_norm": "ZSDMS029",
+      "source_ids": [
+        "s11"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "BJ-MI-744",
+      "code_norm": "BJMI744",
+      "source_ids": [
+        "s11"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W",
+      "year_from": 2003,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W",
+      "year_from": 2003,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W",
+      "year_from": 2004,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W/NA8W",
+      "year_from": 2003,
+      "year_to": 2009,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NAD#",
+      "year_from": 2004,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.4 MIVEC (NA4W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.4 MIVEC (NA4W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.0 DI-D (NA8W)",
+      "engine_code": "BSY",
+      "engine_cc": 1968,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.0 DI-D (NA8W)",
+      "engine_code": "BWC",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0420NA4/1.jpg",
+      "image_url": "https://static.febest.de/images/big/v/vw46s91_p0.jpg",
+      "source_id": "s1",
+      "sha256": "f9b25c723361936350c40a7a8930b97e4c483a565156954589e6e562ed452c71",
+      "bytes": 202639
+    },
+    {
+      "file": "photos/FEBEST/0420NA4/2.png",
+      "image_url": "https://static.febest.de/images/v/vw46s91_s0.png",
+      "source_id": "s1",
+      "sha256": "3e967a0ae4c52cba61b18b684107d6583a9e5f81b0497baf8ca810b98c7e5047",
+      "bytes": 15695
+    },
+    {
+      "file": "photos/FEBEST/0420NA4/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/f048274328f5360806ba900bd4e80288eb022f03.jpg",
+      "source_id": "s3",
+      "sha256": "5212d1e3c4421c556cf85def6583b15ec0e789c0733eeea29db7904eeda85a1e",
+      "bytes": 7842
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-19 in Jora's Chrome: febest.de (s1, s2; the search form first showed another researcher's code 0282-C11XFRM; pressed Clear, typed 0420-NA4 by hand: 1 result 0420-NA4 BALL JOINT FRONT LOWER ARM, #4013A235), gutap.am (s3; tabs Оригинальные номера and Применяемость with + MITSUBISHI and the GRANDIS (NA_W) row expanded), trodo.com (s4 product page opened from the search, the MITSUBISHI GRANDIS group and the GRANDIS (NA_W) model row expanded; s10/s11 search by OE 4013A235, 31 results on 2 pages), amayama.com (s5-s9 genuine part pages for each OE number). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0420-NA4 \"BALL JOINT FRONT LOWER ARM\" / \"ОПОРА ШАРОВАЯ ПЕРЕДНЕГО НИЖНЕГО РЫЧАГА\"; gutap.am \"Шаровая опора\", trodo.com \"Ball Joint\", amayama.com \"BALL JOINT\" (weight 0.38 kg). The dealer description \"Опора шаровая\" matches. EAN 4056111024653 on both gutap.am (s3) and trodo.com (s4). Not side-specific: the OE lists contain both LH and RH arm numbers, and trodo.com lists ASVA 0420-NA4 as \"Front Axle both sides, Lower\".",
+    "OE numbers are ASSEMBLY numbers (whole front lower control arm), not the ball joint alone. febest.de (s1) marks 4013A235 with \"#\" = \"Assembled unit OE number\". amayama.com: 4013A235 \"ARM, SUSPENSION\" (s5, FEBEST arm alternative 0424NA4LH = left), 4013A236 \"ARM, SUSPENSION\" (s6, alternative 0424NA4RH = right), MR594325 \"ARM ASSY,FR SUSP,LWR LH\" replaced by 4013A235 (s7), MR594326 \"ARM ASSY,FR SUSP,LWR RH\" replaced by 4013A236 (s8), 4013A036 \"ARM ASSY,FR SUSP,LWR RH\" replaced by 4013A236 (s9). Every one of these amayama pages lists FEBEST 0420NA4 \"BALL JOINT\" as an aftermarket alternative. Both sides are kept because the ball joint itself has no side. Mitsubishi does not appear to sell this ball joint separately; no separate genuine ball joint number was found.",
+    "Analogs: ASVA 0420-NA4 is on gutap.am (s3) and in the trodo.com OE search (s10). JIKIU JB23995 and MASUMA MB-9607 come from the gutap.am \"Аналоги и заменители\" list only. JAPANPARTS BJ-511, ASHIKA 73-05-511, JAPKO 73511, 555 SB-B072, KYB KBJ4363, CTR CB0252 (s10) and NIPPARTS N4865020, NTY ZSD-MS-029, RODRUNNER BJ-MI-744 (s11) are the ball joints trodo.com returns for the arm OE number 4013A235; they share only the arm OE number with 0420-NA4, so they are unverified. Doubt: trodo.com shows cone size 20 mm for JAPANPARTS BJ-511 / ASHIKA 73-05-511 / JAPKO 73511 but 18 mm for NIPPARTS N4865020; check dimensions before swapping. Not stored: arm bushes (GSP 516059, JIKIU BH23053, BH23054, DYNAMATRIX DS13-0382, FEBEST MAB-NA4S, ZEKKERT GM-6315, NTY ZTP-MS-043A and others) and complete arms (FEBEST 0424-NA4RH, YAMATO J35082YMT, J35084YMT, JAPKO 72549R, ASHIKA 72-05-549R, JAPANPARTS BS-549R, GSP S062887, KAVO PARTS SCA-5686, NTY ZWD-MS-105, PATRON PS50247R, and the left arms in s10/s11) from the gutap.am and trodo.com lists, because they are not ball joints.",
+    "Fitment from two kinds of data. febest.de (s1): one row per line, market tags ([JPN], [GE], [EUR]) dropped; no rows became identical. The line \"GRANDIS NA4W/NA8W 2003-2009\" is stored with chassis \"NA4W/NA8W\" as shown. TecDoc rows (s3 + s4): all 4 rows match on model, engine code, power and start year and are verified; kW and months come from trodo.com, body \"van\" from gutap.am (\"вэн\"). Year difference: febest.de rows end 2008-2010, the TecDoc rows end 12/2011 (gutap.am 2011, trodo.com 12/2011).",
+    "Position: s1 \"front lower arm\", s3 \"Передняя нижняя ось\", s4 \"Lower Front Axle\"; stored as \"front axle, lower\".",
+    "Photos: 1 = FEBEST product photo from febest.de (s1, static.febest.de big image), 2 = FEBEST drawing from febest.de showing 0420-NA4 on the front lower arm together with MAB-NA4S, MAB-NA4B, MBJB-NA4 and MSB-033, 3 = first frame of the gutap.am 360° photo set (s3, alt text \"FEBEST 0420-NA4\", served from picture.new.by): ball joint with two rings and FEBEST ruler. Downloaded per Jora's decision of 2026-11-18 (static.febest.de is blocked in robots.txt).",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/en/catalog?code=0420-NA4 (Chrome; first showed another researcher's code 0282-C11XFRM; pressed Clear, typed 0420-NA4, Find: 1 result 0420-NA4 BALL JOINT FRONT LOWER ARM, #4013A235)",
+      "at": "2026-11-19T09:15:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/ball_joint_front_lower_arm-0420_na4 (Chrome)",
+      "at": "2026-11-19T09:15:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/ball_joint_front_lower_arm-0420_na4 (Chrome; plus one curl of the same page to read image URLs)",
+      "at": "2026-11-19T09:15:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0420NA4/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with MITSUBISHI and GRANDIS (NA_W) expanded; plus one curl to read image URLs)",
+      "at": "2026-11-19T09:16:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200420-NA4 (Chrome; 1 result)",
+      "at": "2026-11-19T09:16:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/ball-joint-febest-0420-na4 (Chrome; MITSUBISHI GRANDIS group and GRANDIS (NA_W) model row expanded, OE Numbers read)",
+      "at": "2026-11-19T09:16:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/4013a235 (Chrome, screenshots)",
+      "at": "2026-11-19T09:16:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/4013a236 (Chrome, screenshots)",
+      "at": "2026-11-19T09:17:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr594325 (Chrome, screenshots)",
+      "at": "2026-11-19T09:17:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr594326 (Chrome, screenshots)",
+      "at": "2026-11-19T09:17:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/4013a036 (Chrome, screenshots)",
+      "at": "2026-11-19T09:17:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/febest/0420na4 (Chrome; BALL JOINT, 0.38 kg, photo; no cross-refs or fitment)",
+      "at": "2026-11-19T09:17:41Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4013A235&product_list_order=price&product_list_limit=48 (Chrome; 31 results, page 1 of 2)",
+      "at": "2026-11-19T09:17:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4013A235&product_list_order=price&product_list_limit=48&p=2 (Chrome; page 2 of 2)",
+      "at": "2026-11-19T09:17:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4013A236&product_list_order=price&product_list_limit=48 (Chrome; same ball joints as the 4013A235 search, not stored as a source)",
+      "at": "2026-11-19T09:18:15Z",
+      "useful": false
+    }
+  ]
+}

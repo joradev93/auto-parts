@@ -67,11 +67,28 @@ export async function saveRequest(
 /** Stores one code search; returns its id (order buttons carry it). */
 export async function logSearch(
   db: Queryable,
-  e: { chatId: number; source: 'direct' | 'ai' | 'vehicle'; query: string; codeNorm: string; resultsCount: number; brand?: string | null },
+  e: {
+    chatId: number;
+    source: 'direct' | 'ai' | 'vehicle';
+    query: string;
+    codeNorm: string;
+    resultsCount: number;
+    brand?: string | null;
+    /** A vehicle search for the customer's VIN car: that chat_vehicles row. */
+    chatVehicleId?: number | null;
+  },
 ): Promise<number> {
   const [res] = await db.query<ResultSetHeader>(
-    'INSERT INTO search_log (telegram_chat_id, source, query, code_norm, brand, results_count) VALUES (?, ?, ?, ?, ?, ?)',
-    [e.chatId, e.source, e.query.slice(0, 255), e.codeNorm.slice(0, 64), e.brand ? normalizeBrand(e.brand).slice(0, 64) : null, e.resultsCount],
+    'INSERT INTO search_log (telegram_chat_id, source, query, code_norm, brand, results_count, chat_vehicle_id) VALUES (?, ?, ?, ?, ?, ?, ?)',
+    [
+      e.chatId,
+      e.source,
+      e.query.slice(0, 255),
+      e.codeNorm.slice(0, 64),
+      e.brand ? normalizeBrand(e.brand).slice(0, 64) : null,
+      e.resultsCount,
+      e.chatVehicleId ?? null,
+    ],
   );
   return res.insertId;
 }

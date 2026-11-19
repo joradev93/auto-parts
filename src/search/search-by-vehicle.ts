@@ -145,7 +145,9 @@ async function fittingProducts(db: Queryable, q: VehicleQuery): Promise<{ ids: n
     }
     fit = fit.filter((r) => field(r) === null || ok(field(r)!, wanted));
   };
-  narrow('chassis', q.chassis, (r) => r.chassis, chassisMatches);
+  // The chassis may be a list ("ASA44, ASA42" from a decoded VIN): any code may match.
+  const anyChassis = (list: string, wanted: string) => wanted.split(/[,/\s]+/).some((code) => code !== '' && chassisMatches(list, code));
+  narrow('chassis', q.chassis, (r) => r.chassis, anyChassis);
   narrow('engine', q.engine, (r) => r.engine_code, contains);
   narrow('modification', q.modification, (r) => r.modification, contains);
 

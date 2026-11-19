@@ -1,0 +1,1175 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0222-J50",
+    "code_norm": "0222J50",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга рулевая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T09:13:38Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod-0222_j50",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:11:02Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/steering_tie_rod-0222_j50",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:11:44Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0222J50/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T09:08:57Z",
+      "gave": [
+        "name.ru",
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/tie-rod-axle-joint-febest-0222-j50",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:09:29Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=48521EG025&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:10:20Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=D8521EG000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:10:20Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/nissan/48521eg025",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:10:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/nissan/48521eg028",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:11:51Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Тяга рулевая",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձող (ռուլավոյ տյագա)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-EG028",
+      "code_norm": "48521EG028",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-EG025",
+      "code_norm": "48521EG025",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-EG026",
+      "code_norm": "48521EG026",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48521-EG027",
+      "code_norm": "48521EG027",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "D8521-EG000",
+      "code_norm": "D8521EG000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CRN-50",
+      "code_norm": "CRN50",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CR0485",
+      "code_norm": "CR0485",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "SDK-NS-071",
+      "code_norm": "SDKNS071",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0222-Y50",
+      "code_norm": "0222Y50",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KRE4380",
+      "code_norm": "KRE4380",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "ER22005",
+      "code_norm": "ER22005",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS2691",
+      "code_norm": "PS2691",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS2660",
+      "code_norm": "PS2660",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STR-6527",
+      "code_norm": "STR6527",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "240830",
+      "code_norm": "240830",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "ST-4328",
+      "code_norm": "ST4328",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "IN-113",
+      "code_norm": "IN113",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA5727-11B1",
+      "code_norm": "TA572711B1",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ETS",
+      "code": "58.RE.700",
+      "code_norm": "58RE700",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "24-27436",
+      "code_norm": "2427436",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "44-12949",
+      "code_norm": "4412949",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SATO TECH",
+      "code": "PS21380",
+      "code_norm": "PS21380",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DLZ",
+      "code": "RE1071-AZ",
+      "code_norm": "RE1071AZ",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTE",
+      "code": "CRE06068",
+      "code_norm": "CRE06068",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FRANKBERG",
+      "code": "5481FB0034798",
+      "code_norm": "5481FB0034798",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SR-N760",
+      "code_norm": "SRN760",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4841052",
+      "code_norm": "J4841052",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "30K1077-OYO",
+      "code_norm": "30K1077OYO",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "G37 COUPE",
+      "chassis": "CV36",
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35/45",
+      "chassis": "Y50",
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2010,
+      "month_to": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35/45",
+      "chassis": "Y50",
+      "year_from": 2006,
+      "month_from": 7,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q50",
+      "chassis": "V37",
+      "year_from": 2013,
+      "month_from": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q50",
+      "chassis": "V37",
+      "year_from": 2013,
+      "month_from": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60/G COUPE",
+      "chassis": "CV36",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2016,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60/G COUPE",
+      "chassis": "CV37",
+      "year_from": 2016,
+      "month_from": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60/G COUPE",
+      "chassis": "CV37",
+      "year_from": 2016,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX50/EX",
+      "chassis": "J50",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX50/EX",
+      "chassis": "J50",
+      "year_from": 2008,
+      "month_from": 4,
+      "year_to": 2017,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX50/EX",
+      "chassis": "J50",
+      "year_from": 2008,
+      "month_from": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FUGA",
+      "chassis": "Y50",
+      "year_from": 2004,
+      "month_from": 10,
+      "year_to": 2009,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "M35/45",
+      "chassis": "Y50",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q50",
+      "chassis": "V37",
+      "year_from": 2013,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q50",
+      "chassis": "V37",
+      "year_from": 2013,
+      "month_from": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q50L",
+      "chassis": "V37Z",
+      "year_from": 2014,
+      "month_from": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q60/G COUPE",
+      "chassis": "CV37",
+      "year_from": 2016,
+      "month_from": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q60/G COUPE",
+      "chassis": "CV37",
+      "year_from": 2016,
+      "month_from": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX50 PRC MAKE",
+      "chassis": "J50Z",
+      "year_from": 2014,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX50/EX",
+      "chassis": "J50",
+      "year_from": 2012,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX50/EX JPN",
+      "chassis": "J50",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE COUPE",
+      "chassis": "CV36",
+      "year_from": 2007,
+      "month_from": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE CROSSOVER",
+      "chassis": "J50",
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE",
+      "chassis": "V37",
+      "year_from": 2013,
+      "month_from": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "modification": "25",
+      "engine_code": "VQ25HR",
+      "engine_cc": 2495,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "modification": "35",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3694,
+      "power_kw": 228,
+      "power_hp": 310,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "modification": "30d",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "modification": "25 AWD",
+      "engine_code": "VQ25HR",
+      "engine_cc": 2495,
+      "power_kw": 163,
+      "power_hp": 222,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Coupe",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3694,
+      "power_kw": 243,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Coupe",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2010,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Convertible",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2010,
+      "month_from": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Saloon",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3694,
+      "power_kw": 243,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Saloon",
+      "modification": "37 X",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Saloon",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Saloon",
+      "modification": "37 X",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35",
+      "modification": "3.5 X",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35",
+      "modification": "3.5 h",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_hp": 364,
+      "fuel": "petrol/electric",
+      "body": "sedan",
+      "year_from": 2010,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE",
+      "chassis": "V36",
+      "modification": "370GT (KV36)",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 243,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0222J50/1.jpg",
+      "image_url": "https://static.febest.de/images/big/v/v5uzjy6_p0.jpg",
+      "source_id": "s1",
+      "sha256": "d83284ac95410e3c02cb24bd4ca7f3afb8a1217ad295507bbc08444a6812b50a",
+      "bytes": 123127
+    },
+    {
+      "file": "photos/FEBEST/0222J50/2.png",
+      "image_url": "https://static.febest.de/images/v/v5uzjy6_s0.png",
+      "source_id": "s1",
+      "sha256": "7e9a7f2f5a49282e59aef0b387ce0b141d6c6dd80afaf33ca7c2f534338c0707",
+      "bytes": 8070
+    },
+    {
+      "file": "photos/FEBEST/0222J50/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/0399412c9a1bdb965b44821e105d4bf454fb7a3c.jpg",
+      "source_id": "s3",
+      "sha256": "bda16837c1a35bfac8114a0f38b31bcc33b0725aaac03ef3d959968e68b10a67",
+      "bytes": 9502
+    }
+  ],
+  "notes": [
+    "Identification: febest.de names 0222-J50 \"STEERING TIE ROD\" (s1) / \"ТЯГА РУЛЕВАЯ\" (s2) with OE 48521-EG028. It is the inner tie rod (axial joint): trodo.com (s4) calls it \"Tie Rod Axle Joint\", amayama.com names its OE numbers \"SOCKET KIT, TIE ROD INNER\" (s7, 48521-EG025) and \"SOCKET KIT-TIE ROD,INNER\" (s8, 48521-EG028). Dealer description \"Тяга рулевая\" matches. EAN 4056111075617 on both gutap.am (s3) and trodo.com (s4).",
+    "Side: not side-specific. Position \"передний мост\" (s3) / \"Front Axle\" (s4); the FEBEST drawing (photo 2, from s1) shows 0222-J50 on both ends of the steering rack; trodo.com analogs ASVA 0222-Y50 and Oyodo 30K1077-OYO are marked \"both sides\" (s5, s6). So all OE numbers and analogs are kept.",
+    "Researched 2026-11-19 in Jora's Chrome: febest.de (s1, s2; search form showed code 0222-J50, Total 1), gutap.am (s3, tabs Оригинальные номера and Применяемость with INFINITI and all 3 model rows M35, EX, G седан expanded, analogs list of 20), trodo.com (s4 product page with all 4 vehicle groups and all 6 model rows expanded; s5 search by OE 48521EG025, 4 results; s6 search by OE D8521EG000, 8 results), amayama.com (s7, s8). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "OE numbers: febest.de (s1) shows only NISSAN 48521-EG028. gutap.am (s3) and trodo.com (s4) both list NISSAN 48521-EG025, 48521-EG026, 48521-EG027, 48521-EG028 and D8521-EG000. amayama.com: 48521-EG025 Genuine Nissan, 0.65 kg, may fit Infiniti M35/45 and Nissan Fuga, engines VK45DE, VQ25DE, VQ35DE, VQ35HR (s7); 48521-EG028 Genuine Nissan, 0.5 kg, may fit Infiniti M35/45, engines VK45DE, VQ35DE, VQ35HR (s8). Both amayama pages list FEBEST 0222J50 as an aftermarket alternative; s7 also lists CTR CRN50. amayama.com shows no supersession between these numbers.",
+    "Analogs: trodo.com (s4) lists CTR CR0485 and CTR CRN 50 under \"OE Numbers\"; stored as analogs. Analogs only on gutap.am (s3, 15 items) or only in the trodo.com OE search (s6: 555 SR-N760, HERTH+BUSS JAKOPARTS J4841052, Oyodo 30K1077-OYO) stay unverified. Thread doubt: in s6, 555 SR-N760 and HERTH+BUSS JAKOPARTS J4841052 have threads M16x1,0 / M14x1,5, but KYB KRE4380 has M14x1.5 / M16x1.5; the FEBEST thread size was not found. Check threads before swapping. gutap.am lists two PATRON codes (PS2691 and PS2660).",
+    "Fitment from two kinds of data. febest.de (s1) rows per market; rows with the same model, chassis and dates in two markets are merged: INFINITI M35/45 Y50 2004.12-2010.01 [CA, US]; Q50 V37 2013.05- [CA, US]; Q50 V37 2013.06- [EL, ER]; Q60/G COUPE CV36 [CA, US]; Q60/G COUPE CV37 2016.05- [CA, US]; Q60/G COUPE CV37 2016.07- [EL, ER]; QX50/EX J50 2007.10-2017.09 [CA, US]. Single-market rows: G37 COUPE [ER], M35/45 2006.07 [EL], QX50/EX 2008.04 [EL], QX50/EX 2008.06 [ER], NISSAN FUGA [JP], NISSAN M35/45 [GL], NISSAN Q50 2013.07 [GR], 2013.11 [GL], Q50L [GL], Q60/G COUPE 2016.07 [GR], 2016.10 [GL], QX50 PRC MAKE [GL], QX50/EX 2012.04 [GR], QX50/EX JPN [GL], SKYLINE COUPE/CROSSOVER/V37 [JP]. An open end date (\"2013.05-\") is stored without year_to. febest.de gives no position; the rows use the article position from s3/s4.",
+    "TecDoc-style rows (s3 gutap.am, s4 trodo.com): gutap.am gives hp, engine, cc, drive and years only; kW and months come from trodo.com. trodo.com \"0/0\" and gutap.am \"— 11.2026\" end dates mean still in production; stored without year_to. Rows on trodo.com only (unverified): INFINITI G Coupe 37 (330 PS and 320 PS), G Convertible 37 (320 PS), NISSAN SKYLINE (V36) 370GT (KV36) 330 PS 12/2008-12/2014. Row on gutap.am only (unverified): INFINITI M35 3.5 h sedan (VQ35HR, full hybrid, 364 hp, RWD, from 2010). Body: gutap.am \"SUV\" and \"седан\"; G Coupe / G Convertible body from the trodo.com model names.",
+    "Coverage gap: febest.de (s1) also lists newer cars that no TecDoc row covers: INFINITI Q50 V37 and Q60/G COUPE CV37 (from 2013/2016), NISSAN SKYLINE V37, NISSAN SKYLINE CROSSOVER J50, NISSAN FUGA Y50 and the Chinese-built QX50 J50Z. These come from the brand catalog only and are not confirmed by the OE catalog pages read here; check the VIN for these cars.",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, Lautzenhausen 55483, phone +49. Country of manufacture not found.",
+    "Photos: 1 = FEBEST product photo from the febest.de detail page (s1, static.febest.de big image); 2 = FEBEST drawing from s1 showing 0222-J50 on both ends of the steering rack; 3 = product photo from the gutap.am page (s3, alt \"FEBEST 0222-J50\"), served from picture.new.by. Image URLs were found with one curl each of the febest.de detail page and the gutap.am page.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read after one reading; s5 and s6 share one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0222J50/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with INFINITI, M35, EX, G седан expanded)",
+      "at": "2026-11-19T09:08:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200222-J50 (Chrome; 1 result)",
+      "at": "2026-11-19T09:09:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-axle-joint-febest-0222-j50 (Chrome; all 4 vehicle groups and 6 model rows expanded)",
+      "at": "2026-11-19T09:09:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=48521EG025&product_list_limit=48&product_list_order=price (Chrome; 4 results)",
+      "at": "2026-11-19T09:10:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=D8521EG000&product_list_limit=48&product_list_order=price (Chrome; 8 results)",
+      "at": "2026-11-19T09:10:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/48521eg025 (Chrome, screenshots and read_page)",
+      "at": "2026-11-19T09:10:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0222-J50 (Chrome; form showed code 0222-J50, Total 1)",
+      "at": "2026-11-19T09:11:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod-0222_j50 (Chrome)",
+      "at": "2026-11-19T09:11:02Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://febest.de/en/details/steering_tie_rod-0222_j50 and https://gutap.am/detail/0222J50/febest/ (find image URLs)",
+      "at": "2026-11-19T09:11:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/steering_tie_rod-0222_j50 (Chrome)",
+      "at": "2026-11-19T09:11:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/48521eg028 (Chrome, screenshots)",
+      "at": "2026-11-19T09:11:51Z",
+      "useful": true
+    }
+  ]
+}

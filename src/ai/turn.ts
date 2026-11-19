@@ -13,6 +13,7 @@ import {
 } from './conversation-store.ts';
 import { SYSTEM_PROMPT } from './system-prompt.ts';
 import { TOOLS, newTurnCards, runTool, type TurnCards } from './tools.ts';
+import { getChatVehicle } from '../vin/vin-store.ts';
 
 const MAX_API_CALLS_PER_TURN = 4;
 const MAX_TOKENS = 2048;
@@ -109,6 +110,7 @@ export async function runAiTurn(deps: AiTurnDeps, chatId: number, userText: stri
       conversationId,
       defaultMarkupPercent: deps.defaultMarkupPercent,
       allowSearch: deps.allowSearch,
+      chatCar: await getChatVehicle(conn, chatId, startedAt),
     };
 
     for (let call = 0; call < MAX_API_CALLS_PER_TURN; call++) {

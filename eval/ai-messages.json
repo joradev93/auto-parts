@@ -33,6 +33,10 @@
   { "id": "vehicle-ru-prado", "turns": ["нужна тяга стабилизатора на прадо 2012"], "expect": { "lang": "ru", "tool": "search_by_vehicle" } },
   { "id": "vehicle-en-lexus", "turns": ["ball joint for Lexus RX350 2008?"], "expect": { "lang": "en", "tool": "search_by_vehicle" } },
   { "id": "vehicle-ru-more", "turns": ["шаровые на hilux 2016", "ещё"], "expect": { "lang": "ru", "tool": "search_by_vehicle" } },
-  { "id": "vehicle-vin-after", "turns": ["toyota hilux 2016 sharavo", "MR0FB8CD3G0000001"], "expect": { "lang": "hy", "tool": "save_request" } },
-  { "id": "vehicle-not-found", "turns": ["kalodka opel astra 2016"], "expect": { "lang": "hy", "tool": "search_by_vehicle" } }
+  { "id": "vehicle-vin-after", "turns": ["toyota hilux 2016 sharavo", "[Car from the customer's VIN, confirmed: Toyota Hilux 2016, engine 2GD-FTV]\n[The customer pressed \"yes\" for this car. Reply in Armenian.]\n"], "chatCar": { "make": "TOYOTA", "model": "Hilux", "year": 2016, "status": "confirmed" }, "expect": { "lang": "hy", "tool": "search_by_vehicle" } },
+  { "id": "vehicle-not-found", "turns": ["kalodka opel astra 2016"], "expect": { "lang": "hy", "tool": "search_by_vehicle" } },
+  { "id": "vin-note-confirmed", "turns": ["[Car from the customer's VIN, confirmed: Toyota Hilux 2016, engine 2GD-FTV. Customer's message with the VIN: \"sharavo\"]\n"], "chatCar": { "make": "TOYOTA", "model": "Hilux", "year": 2016, "status": "confirmed" }, "expect": { "lang": "hy", "tool": "search_by_vehicle" } },
+  { "id": "vin-note-not-confirmed-other-car", "turns": ["[Car decoded from the customer's VIN, not confirmed yet: Toyota Camry 2012, engine 2AR-FE, chassis ASV50, GSV50, AVV50]\nнет, это Camry 2015, нужны колодки"], "chatCar": { "make": "TOYOTA", "model": "Camry", "year": 2012, "status": "asked" }, "expect": { "lang": "ru", "tool": "search_by_vehicle" } },
+  { "id": "vin-note-model-unknown", "turns": ["[Car from the customer's VIN, model unknown: BYD 2024. Customer's message with the VIN: \"kalodka\"]\nYuan Plus"], "chatCar": { "make": "BYD", "model": null, "year": 2024, "status": "need_model" }, "expect": { "lang": "hy", "tool": "search_by_vehicle" } },
+  { "id": "vin-note-no-part", "turns": ["[Car from the customer's VIN, confirmed: Lexus RX 2019, engine 2GR-FKS, chassis GYL25, GGL25]\n"], "chatCar": { "make": "LEXUS", "model": "RX", "year": 2019, "status": "confirmed" }, "expect": { "lang": "hy" } }
 ]

@@ -19,6 +19,7 @@ import {
 } from '../src/orders/messages.ts';
 import { getActiveDraft, getCustomer, getOrder, type Order } from '../src/orders/order-store.ts';
 import { createOrderService, type ChatInfo, type OrderService } from '../src/orders/service.ts';
+import { getPattern, savePattern } from '../src/vin/vin-store.ts';
 
 const CUSTOMER = -999001;
 const DEALER_CHAT = -999002;
@@ -660,4 +661,151 @@ test('a rejected vehicle order gets the vehicle no-alternatives text and no card
   await svc.answer(ADMIN, d.id, 'rejected');
   assert.equal(texts(CUSTOMER).at(-1), ORDER_TEXTS.vehicleNoAlternatives.ru);
   assert.ok(!to(CUSTOMER).some((s) => data(s.markup).includes('order:')));
+});
+
+// --- VIN car on orders: admin confirm button (A) and two customers (C) ---
+
+const PATTERN = 'ZZZZZZZZZZ';
+const OTHER: ChatInfo = { chatId: -999011, lang: 'ru', name: 'Other', username: null };
+
+/** A confirmed VIN car of a chat, made just before its order. */
+async function vinCar(chatId: number, source: 'vpic' | 'customer' | 'local', model = 'ZZ Runner'): Promise<number> {
+  return insert(
+    `INSERT INTO chat_vehicles (telegram_chat_id, vin, pattern, make, model, year, source, status, created_at, confirmed_at)
+     VALUES (?, 'ZZZZZZZZ1ZZ000001', ?, 'ZZMAKE', ?, 2012, ?, 'confirmed', ?, ?)`,
+    [chatId, PATTERN, model, source, clock, clock],
+  );
+}
+
+/** One order of `c` sent with `phone`; returns it. */
+async function orderAs(c: ChatInfo, phone: string): Promise<Order> {
+  await svc.startOrder(c, offerA, 'ru', null);
+  const d = await getActiveDraft(conn, c.chatId, clock);
+  assert.ok(d);
+  await svc.handleButton(c, d.id, 'q1');
+  await svc.handleMessage(c, { kind: 'contact', phone });
+  await svc.handleMessage(c, { kind: 'text', text: 'Ереван' });
+  await svc.handleButton(c, d.id, 'ok', summaryKey((await getActiveDraft(conn, c.chatId, clock))!));
+  return (await getOrder(conn, d.id))!;
+}
+
+const hasCarButton = (m: Markup) => data(m).includes('vc:');
+const hasDealerButtons = (m: Markup) => data(m).includes('"da:');
+
+test('the admin message offers "car is right" only for a car the customer named', async () => {
+  await conn.query('DELETE FROM vin_patterns WHERE pattern = ?', [PATTERN]);
+  await vinCar(CUSTOMER, 'customer');
+  const o = await orderAs(chat, '+37491123456');
+  assert.equal(o.chatVehicleId !== null, true);
+  const admin = lastTo(ADMIN);
+  assert.ok(hasCarButton(admin.markup) && hasDealerButtons(admin.markup), data(admin.markup));
+  assert.ok(admin.text.includes('🚗 Подобрано по VIN') || admin.text.includes('🚗 По VIN'), admin.text);
+  const dealer = to(DEALER_CHAT).at(-1)!;
+  assert.ok(!hasCarButton(dealer.markup) && hasDealerButtons(dealer.markup));
+});
+
+test('no button for a vPIC car', async () => {
+  await vinCar(CUSTOMER, 'vpic');
+  await orderAs(chat, '+37491123456');
+  assert.ok(!hasCarButton(lastTo(ADMIN).markup));
+});
+
+test('admin confirms the car: the pattern is stored as admin; dealer buttons stay while unanswered', async () => {
+  await conn.query('DELETE FROM vin_patterns WHERE pattern = ?', [PATTERN]);
+  await vinCar(CUSTOMER, 'customer');
+  const o = await orderAs(chat, '+37491123456');
+  const res = await svc.confirmCar(ADMIN, o.id);
+  assert.equal(res.callbackText, STAFF_TEXTS.carConfirmed);
+  assert.ok(hasDealerButtons(res.markup) && !hasCarButton(res.markup));
+  const p = await getPattern(conn, PATTERN);
+  assert.deepEqual([p?.source, p?.car.make, p?.car.model, p?.car.year], ['admin', 'ZZMAKE', 'ZZ Runner', 2012]);
+});
+
+test('only an admin can confirm the car', async () => {
+  await vinCar(CUSTOMER, 'customer');
+  const o = await orderAs(chat, '+37491123456');
+  assert.equal((await svc.confirmCar(DEALER_CHAT, o.id)).callbackText, STAFF_TEXTS.noAccess);
+  assert.equal((await svc.confirmCar(ADMIN, 999999999)).callbackText, STAFF_TEXTS.notActive);
+});
+
+test('confirm after the dealer answered: stored, no dealer buttons come back', async () => {
+  await conn.query('DELETE FROM vin_patterns WHERE pattern = ?', [PATTERN]);
+  await vinCar(CUSTOMER, 'customer');
+  const o = await orderAs(chat, '+37491123456');
+  await svc.answer(DEALER_CHAT, o.id, 'accepted');
+  const res = await svc.confirmCar(ADMIN, o.id);
+  assert.equal(res.markup, undefined);
+  assert.equal((await getPattern(conn, PATTERN))?.source, 'admin');
+});
+
+test('an admin answering keeps the "car is right" button', async () => {
+  await conn.query('DELETE FROM vin_patterns WHERE pattern = ?', [PATTERN]);
+  await vinCar(CUSTOMER, 'customer');
+  const o = await orderAs(chat, '+37491123456');
+  const res = await svc.answer(ADMIN, o.id, 'accepted');
+  assert.ok(hasCarButton(res.markup) && !hasDealerButtons(res.markup), data(res.markup));
+  const dealerRes = await svc.answer(DEALER_CHAT, o.id, 'rejected'); // already answered
+  assert.equal(dealerRes.markup, undefined);
+});
+
+test('two customers with other chats and phones naming the same car teach the pattern', async () => {
+  await conn.query('DELETE FROM vin_patterns WHERE pattern = ?', [PATTERN]);
+  await vinCar(CUSTOMER, 'customer');
+  await orderAs(chat, '+37491123456');
+  assert.equal(await getPattern(conn, PATTERN), null);
+  await vinCar(OTHER.chatId, 'customer', 'ZZRUNNER');
+  await orderAs(OTHER, '+37491999999');
+  const p = await getPattern(conn, PATTERN);
+  assert.deepEqual([p?.source, p?.car.model], ['customers', 'ZZRUNNER']);
+});
+
+test('the same phone in another chat does not count; a vPIC pattern is never replaced', async () => {
+  await conn.query('DELETE FROM vin_patterns WHERE pattern = ?', [PATTERN]);
+  await vinCar(CUSTOMER, 'customer');
+  await orderAs(chat, '+37491123456');
+  await vinCar(OTHER.chatId, 'customer');
+  await orderAs(OTHER, '+37491123456');
+  assert.equal(await getPattern(conn, PATTERN), null);
+
+  await savePattern(conn, PATTERN, { make: 'ZZMAKE', model: 'FROM_VPIC', year: 2012, engine: null, chassis: null, fuel: null, body: null }, 'vpic', clock);
+  const third: ChatInfo = { ...OTHER, chatId: -999012 };
+  await vinCar(third.chatId, 'customer');
+  await orderAs(third, '+37491888888');
+  assert.equal((await getPattern(conn, PATTERN))?.car.model, 'FROM_VPIC');
+});
+
+test('another car of the same pattern does not teach it', async () => {
+  await conn.query('DELETE FROM vin_patterns WHERE pattern = ?', [PATTERN]);
+  await vinCar(CUSTOMER, 'customer');
+  await orderAs(chat, '+37491123456');
+  await vinCar(OTHER.chatId, 'customer', 'ZZOTHER');
+  await orderAs(OTHER, '+37491999999');
+  assert.equal(await getPattern(conn, PATTERN), null);
+});
+
+test('a vehicle order links the VIN car only when its search was for that car', async () => {
+  const carId = await vinCar(CUSTOMER, 'vpic');
+  const other = await insert(
+    "INSERT INTO search_log (telegram_chat_id, source, query, code_norm, results_count) VALUES (?, 'vehicle', 'ZZMAKE ZZOTHER 2015 · brake pads', '', 1)",
+    [CUSTOMER],
+  );
+  await svc.startOrder(chat, offerA, 'ru', other);
+  assert.deepEqual([(await draft()).matchKind, (await draft()).chatVehicleId], ['vehicle', null]);
+  const own = await insert(
+    "INSERT INTO search_log (telegram_chat_id, source, query, code_norm, results_count, chat_vehicle_id) VALUES (?, 'vehicle', 'ZZMAKE ZZ RUNNER 2012 · brake pads', '', 1, ?)",
+    [CUSTOMER, carId],
+  );
+  await svc.startOrder(chat, offerA, 'ru', own);
+  assert.equal((await draft()).chatVehicleId, carId);
+  await svc.startOrder(chat, offerA, 'ru', null); // a code order still links the confirmed car
+  assert.equal((await draft()).chatVehicleId, carId);
+});
+
+test('the same phone written with and without + is one customer for rule C', async () => {
+  await conn.query('DELETE FROM vin_patterns WHERE pattern = ?', [PATTERN]);
+  await vinCar(CUSTOMER, 'customer');
+  await orderAs(chat, '+37491123456');
+  await vinCar(OTHER.chatId, 'customer');
+  await orderAs(OTHER, '37491123456');
+  assert.equal(await getPattern(conn, PATTERN), null);
 });

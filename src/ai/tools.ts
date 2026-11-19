@@ -6,6 +6,9 @@ import { VEHICLE_PAGE_SIZE, offersForProducts, searchByVehicle } from '../search
 import { cardTitle } from '../bot/format.ts';
 import type { Lang } from '../bot/texts.ts';
 import { logSearch, saveRequest, type RequestFields } from './request-store.ts';
+import { carLabel, vehicleMatchesCar } from '../vin/car-note.ts';
+import { canonicalMake } from '../search/search-by-vehicle.ts';
+import { updateChatVehicle, type ChatVehicle } from '../vin/vin-store.ts';
 
 const LANGS = ['hy', 'ru', 'en'] as const;
 const nullableString = { type: ['string', 'null'] } as const;
@@ -146,6 +149,8 @@ export interface ToolContext {
   defaultMarkupPercent: number;
   /** False when the chat has used up its code searches; unset means no limit. */
   allowSearch?: (chatId: number) => Promise<boolean>;
+  /** The chat's newest VIN row (last 24 h), loaded at the start of the turn. */
+  chatCar?: ChatVehicle | null;
 }
 
 /** Offers found during one AI turn; rendered as cards after the turn. */
@@ -153,14 +158,19 @@ export interface TurnCards {
   lang: Lang | null;
   /** Each with the search it came from: its order button carries that id. */
   offers: { result: CodeSearchResult; searchLogId: number }[];
-  /** Set when cards were found by car: the bot then sends the VIN/code alert (and "N more"). */
-  vehicle: { more: number } | null;
+  /**
+   * Set when cards were found by car: the bot then sends the alert (and "N more").
+   * byVin: the car is the customer's VIN car, so the alert says "picked by VIN".
+   */
+  vehicle: { more: number; byVin: boolean } | null;
+  /** byVin of the latest vehicle search of the turn, for show_parts. */
+  lastVehicleByVin: boolean;
   /** Candidate refs ("c1"...) of this turn's vehicle searches, for show_parts. Never kept between turns. */
   candidates: Map<string, { productId: number; searchLogId: number }>;
 }
 
 export function newTurnCards(): TurnCards {
-  return { lang: null, offers: [], vehicle: null, candidates: new Map() };
+  return { lang: null, offers: [], vehicle: null, lastVehicleByVin: false, candidates: new Map() };
 }
 
 function addCards(cards: TurnCards, results: CodeSearchResult[], searchLogId: number): void {
@@ -239,6 +249,45 @@ async function searchTool(input: Input, ctx: ToolContext, cards: TurnCards): Pro
 
 const MAX_QUERY_LENGTH = 255; // search_log.query
 
+const SHOWN_NOTE =
+  'Shown as cards, followed by our message asking for the VIN or the part code. Say one short line; do not ask for the VIN or code yourself. Do not repeat prices.';
+const SHOWN_BY_VIN_NOTE =
+  'Shown as cards, followed by our message that the part was picked by the VIN and will be checked before sending. Say one short line. Do not repeat prices.';
+
+/**
+ * The customer named the car for their VIN row (model unknown or decoded car rejected,
+ * or not confirmed and named another car): the row takes that car as this
+ * chat's claim. Confirmed rows are never changed here. Returns the row as it
+ * is now.
+ */
+async function claimChatCar(ctx: ToolContext, q: { make: string; model: string; year: number }): Promise<ChatVehicle | null> {
+  const car = ctx.chatCar ?? null;
+  if (!car) return null;
+  const sameMake = car.make === null || canonicalMake(car.make) === canonicalMake(q.make);
+  const waiting = car.status === 'need_model';
+  const otherCar = car.status === 'asked' && !vehicleMatchesCar(q, car);
+  if (!(waiting && sameMake) && !otherCar) return car;
+  const claimed: ChatVehicle = {
+    ...car,
+    make: q.make,
+    model: q.model,
+    year: q.year,
+    engine: null,
+    chassis: null,
+    source: 'customer',
+    status: 'confirmed',
+    rejected: otherCar ? `${carLabel({ ...car, engine: null })} (${car.source})` : car.rejected,
+  };
+  await updateChatVehicle(
+    ctx.db,
+    car.id,
+    { make: claimed.make, model: claimed.model, year: claimed.year, engine: null, chassis: null, source: 'customer', status: 'confirmed', rejected: claimed.rejected },
+    new Date(),
+  );
+  ctx.chatCar = claimed;
+  return claimed;
+}
+
 async function vehicleTool(input: Input, ctx: ToolContext, cards: TurnCards): Promise<string> {
   const make = str(input, 'make').slice(0, 64);
   const model = str(input, 'model').slice(0, 128);
@@ -265,6 +314,10 @@ async function vehicleTool(input: Input, ctx: ToolContext, cards: TurnCards): Pr
     },
     ctx.defaultMarkupPercent,
   );
+  // The customer's VIN car: a claim when they named the car, and whether these cards are for it.
+  const vinCar = await claimChatCar(ctx, { make, model, year });
+  const byVin = vinCar !== null && (vinCar.status === 'confirmed' || vinCar.status === 'asked') && vehicleMatchesCar({ make, model, year }, vinCar);
+  cards.lastVehicleByVin = byVin;
   // Logged (and counted for the limit) like a code search; readable for Jora.
   const searchLogId = await logSearch(ctx.db, {
     chatId: ctx.chatId,
@@ -272,6 +325,7 @@ async function vehicleTool(input: Input, ctx: ToolContext, cards: TurnCards): Pr
     query: `${make.toUpperCase()} ${model.toUpperCase()} ${year} · ${partType ?? partAsWritten ?? ''}`.slice(0, MAX_QUERY_LENGTH),
     codeNorm: '',
     resultsCount: found.offers.length,
+    chatVehicleId: byVin ? vinCar.id : null,
   });
   cards.lang = replyLanguage;
   const dropped = found.droppedFilters.length > 0 ? { ignored_details: found.droppedFilters } : {};
@@ -281,7 +335,7 @@ async function vehicleTool(input: Input, ctx: ToolContext, cards: TurnCards): Pr
     const more = Math.max(0, found.offers.length - page * VEHICLE_PAGE_SIZE);
     if (pageOffers.length > 0) {
       addCards(cards, pageOffers, searchLogId);
-      cards.vehicle = { more };
+      cards.vehicle = { more, byVin };
     }
     return JSON.stringify({
       found: found.offers.length,
@@ -289,9 +343,13 @@ async function vehicleTool(input: Input, ctx: ToolContext, cards: TurnCards): Pr
       more,
       items: pageOffers.map((r) => ({ brand: r.brand, title: cardTitle(r, replyLanguage), match: r.match })),
       ...dropped,
-      note: 'Shown as cards, followed by our message asking for the VIN or the part code. Say one short line; do not ask for the VIN or code yourself. Do not repeat prices.',
+      note: byVin ? SHOWN_BY_VIN_NOTE : SHOWN_NOTE,
     });
   }
+  // The customer already sent a VIN: ask only for the part code, never the VIN again.
+  const askFor = ctx.chatCar
+    ? 'the part code only (the customer already sent the VIN: do not ask for it or mention it)'
+    : 'the part code or the VIN';
   if (found.candidates.length > 0) {
     const listed = found.candidates.map((c) => {
       const ref = `c${cards.candidates.size + 1}`;
@@ -302,10 +360,10 @@ async function vehicleTool(input: Input, ctx: ToolContext, cards: TurnCards): Pr
       found: 0,
       candidates: listed,
       ...dropped,
-      note: 'Parts that fit this car. Pick the ones that are the customer\'s part and call show_parts; if none is, ask for the part code or the VIN.',
+      note: `Parts that fit this car. Pick the ones that are the customer's part and call show_parts; if none is, ask for ${askFor}.`,
     });
   }
-  return JSON.stringify({ found: 0, ...dropped, note: 'Nothing in our stock fits this car. Ask for the part code or the VIN.' });
+  return JSON.stringify({ found: 0, ...dropped, note: `Nothing in our stock fits this car. Ask for ${askFor}.` });
 }
 
 async function showPartsTool(input: Input, ctx: ToolContext, cards: TurnCards): Promise<string> {
@@ -323,11 +381,11 @@ async function showPartsTool(input: Input, ctx: ToolContext, cards: TurnCards): 
   );
   cards.lang = replyLanguage;
   for (const r of results) addCards(cards, [r], picked.find((c) => c.productId === r.productId)!.searchLogId);
-  if (results.length > 0) cards.vehicle = { more: 0 };
+  if (results.length > 0) cards.vehicle = { more: 0, byVin: cards.lastVehicleByVin };
   return JSON.stringify({
     shown: results.length,
     items: results.map((r) => ({ brand: r.brand, title: cardTitle(r, replyLanguage), match: r.match })),
-    note: 'Shown as cards, followed by our message asking for the VIN or the part code. Say one short line; do not ask for the VIN or code yourself.',
+    note: cards.lastVehicleByVin ? SHOWN_BY_VIN_NOTE : SHOWN_NOTE,
   });
 }
 

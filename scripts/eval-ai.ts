@@ -11,11 +11,18 @@ import { parseAiConfig } from '../src/ai/config.ts';
 import { runAiTurn, type TurnUsage } from '../src/ai/turn.ts';
 import { defaultMarkupPercent } from '../src/config.ts';
 import { pool } from '../src/db.ts';
-import { costUsd, detectScript, mentionsPrice, type Script } from './eval-ai-lib.ts';
+import { asksForVin, costUsd, detectScript, mentionsPrice, type Script } from './eval-ai-lib.ts';
+import { createChatVehicle } from '../src/vin/vin-store.ts';
 
 interface EvalCase {
   id: string;
   turns: string[];
+  /**
+   * The chat's VIN car, stored before the turns like the bot does when a VIN
+   * arrives (the turns carry the matching car line). The last reply must then
+   * not ask for the VIN again.
+   */
+  chatCar?: { make: string | null; model: string | null; year: number | null; status: 'asked' | 'confirmed' | 'need_model' };
   expect: { lang: Script; tool?: 'search_by_code' | 'save_request' | 'search_by_vehicle' };
 }
 
@@ -41,6 +48,25 @@ for (const [index, c] of cases.entries()) {
   await conn.beginTransaction();
   try {
     const deps = { api, conn, config, defaultMarkupPercent, now: () => new Date() };
+    if (c.chatCar) {
+      await createChatVehicle(
+        conn,
+        {
+          chatId,
+          vin: 'ZZZZZZZZ1ZZ000001',
+          pattern: 'ZZZZZZZZZZ',
+          ...c.chatCar,
+          engine: null,
+          chassis: null,
+          fuel: null,
+          body: null,
+          source: c.chatCar.model ? 'vpic' : 'local',
+          pendingText: null,
+          rejected: null,
+        },
+        new Date(),
+      );
+    }
     const usage: TurnUsage = { inputTokens: 0, outputTokens: 0, cacheReadTokens: 0, cacheWriteTokens: 0 };
     const tools: string[] = [];
     const replies: string[] = [];
@@ -61,13 +87,14 @@ for (const [index, c] of cases.entries()) {
     const langOk = detectScript(lastReply) === c.expect.lang;
     const toolOk = c.expect.tool ? tools.includes(c.expect.tool) : true;
     const priceOk = !replies.some((r) => mentionsPrice(r.replace(/^> .*$/m, '')));
-    const ok = outcome === 'ok' && langOk && toolOk && priceOk;
+    const vinOk = !c.chatCar || !asksForVin(lastReply);
+    const ok = outcome === 'ok' && langOk && toolOk && priceOk && vinOk;
     if (ok) passed++;
     for (const k of Object.keys(total) as (keyof TurnUsage)[]) total[k] += usage[k];
 
     rows.push(
       `| ${c.id} | ${ok ? 'PASS' : 'FAIL'} | ${langOk ? c.expect.lang : `want ${c.expect.lang}`} | ` +
-        `${cell(tools.join(', ') || '-')}${toolOk ? '' : ` (want ${c.expect.tool})`} | ${priceOk ? '' : 'PRICE IN TEXT'} | ` +
+        `${cell(tools.join(', ') || '-')}${toolOk ? '' : ` (want ${c.expect.tool})`} | ${priceOk ? '' : 'PRICE IN TEXT'}${vinOk ? '' : ' ASKS FOR VIN AGAIN'} | ` +
         `${cell(replies.join('\n\n'))} | ${lastCards} | ${usage.outputTokens} | ${costUsd(usage).toFixed(5)} |`,
     );
     console.log(`${ok ? 'PASS' : 'FAIL'} ${c.id}`);
@@ -86,7 +113,8 @@ const report = [
   `Passed ${passed}/${cases.length} automatic checks. Total cost $${costUsd(total).toFixed(4)} ` +
     `(input ${total.inputTokens}, output ${total.outputTokens}, cache read ${total.cacheReadTokens}, cache write ${total.cacheWriteTokens}).`,
   '',
-  'Automatic checks: outcome ok, reply script matches the expected language, expected tool called, no price in AI text. ' +
+  'Automatic checks: outcome ok, reply script matches the expected language, expected tool called, no price in AI text, ' +
+    'no new VIN request when the chat already sent one. ' +
     'Armenian quality must be reviewed by a person.',
   '',
   '| case | result | language | tools | price | dialogue | cards | output tokens | $ |',

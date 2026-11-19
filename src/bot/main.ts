@@ -14,6 +14,7 @@ import { listAdminChats } from '../orders/order-store.ts';
 import { createOrderService } from '../orders/service.ts';
 import { searchByCode } from '../search/search-by-code.ts';
 import { createSearchGuard } from '../search/search-guard.ts';
+import { createVinService } from '../vin/service.ts';
 import { createBot } from './bot.ts';
 import { sendOfferCard, type CardSenderDeps } from './card-sender.ts';
 
@@ -91,6 +92,8 @@ const bot: Bot = createBot({
     }
   },
   orders,
+  // VINs are decoded with our rules, our cache and NHTSA vPIC (free; only the VIN is sent).
+  vin: createVinService({ db: pool, fetchFn: (url, init) => fetch(url, init), now: () => new Date() }),
 });
 
 await bot.init();

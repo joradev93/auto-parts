@@ -59,6 +59,53 @@ export const TEXTS = {
     ru: '⚠️ Чтобы точно подобрать деталь к вашей машине, пришлите VIN или код детали.',
     en: '⚠️ To make sure the part fits your car, send the VIN or the part code.',
   },
+  // After cards found for the customer's VIN car.
+  vehicleAlertVin: {
+    hy: 'Պահեստամասը ընտրված է ըստ VIN-ի։ Ուղարկելուց առաջ կստուգենք, որ այն համապատասխանում է։',
+    ru: 'Деталь подобрана по VIN. Перед отправкой мы проверим, что она подходит.',
+    en: 'The part was picked by your VIN. We will check that it fits before sending.',
+  },
+  // VIN decoding (src/vin/service.ts). {car} = "Toyota Camry 2012, 2AR-FE".
+  vinConfirm: {
+    hy: '🚗 {car}\nՍա՞ է ձեր մեքենան։',
+    ru: '🚗 {car}\nЭто ваша машина?',
+    en: '🚗 {car}\nIs this your car?',
+  },
+  vinYes: {
+    hy: '✅ Այո',
+    ru: '✅ Да',
+    en: '✅ Yes',
+  },
+  vinNo: {
+    hy: '✏️ Ոչ, այլ մեքենա',
+    ru: '✏️ Нет, другая',
+    en: '✏️ No, another car',
+  },
+  vinAskModel: {
+    hy: '🚗 {car}։ Ո՞ր մոդելն է։',
+    ru: '🚗 {car}. Какая это модель?',
+    en: '🚗 {car}. Which model is it?',
+  },
+  vinAskModelYear: {
+    hy: '🚗 {car}։ Ո՞ր մոդելն է և ո՞ր տարվա։',
+    ru: '🚗 {car}. Какая это модель и какого года?',
+    en: '🚗 {car}. Which model and which year is it?',
+  },
+  vinAskCar: {
+    hy: 'Գրեք մեքենայի մակնիշը, մոդելը և տարին։',
+    ru: 'Напишите марку, модель и год машины.',
+    en: 'Please write the make, model and year of the car.',
+  },
+  vinWrongAskCar: {
+    hy: 'Գրեք ձեր մեքենայի մակնիշը, մոդելը և տարին։',
+    ru: 'Напишите марку, модель и год вашей машины.',
+    en: 'Please write the make, model and year of your car.',
+  },
+  vinBadCheck: {
+    hy: 'Կարծես VIN-ում սխալ կա։ Խնդրում ենք ստուգել այն։',
+    ru: 'Похоже, в VIN опечатка. Проверьте его, пожалуйста.',
+    en: 'The VIN seems to have a typo. Please check it.',
+  },
   moreResults: {
     hy: 'Կա ևս {n} տարբերակ։ Գրեք «ևս», որպեսզի տեսնեք հաջորդ 10-ը։',
     ru: 'Ещё {n} вариантов. Напишите «ещё», чтобы увидеть следующие 10.',

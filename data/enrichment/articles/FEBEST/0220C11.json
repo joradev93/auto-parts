@@ -1,0 +1,5710 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0220C11",
+    "code_norm": "0220C11",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Опора шаровая переднего нижнего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T08:57:32Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/ball_joint_front_lower_arm-0220_c11",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T08:44:05Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/ball_joint_front_lower_arm-0220_c11",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T08:44:12Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0220C11/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T08:45:41Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/ball-joint-febest-0220-c11",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T08:45:57Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/54501el000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T08:52:57Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=40160EL000&product_list_order=price&product_list_limit=48",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T08:55:07Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Ball joint front lower arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора шаровая переднего нижнего рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ստորին լծակի գնդային հենարան (շարավոյ)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-EL000",
+      "code_norm": "54501EL000",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4013A491",
+      "code_norm": "4013A491",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4013A492",
+      "code_norm": "4013A492",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "54500W070P",
+      "code_norm": "54500W070P",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "54501W070P",
+      "code_norm": "54501W070P",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-1KA0A",
+      "code_norm": "401601KA0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-1KA0B",
+      "code_norm": "401601KA0B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-3SB0A",
+      "code_norm": "401603SB0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-ED00A",
+      "code_norm": "40160ED00A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-EE500",
+      "code_norm": "40160EE500",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-EE530",
+      "code_norm": "40160EE530",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-EL000",
+      "code_norm": "40160EL000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-EN001",
+      "code_norm": "40160EN001",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-ET000",
+      "code_norm": "40160ET000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-1FU0A",
+      "code_norm": "545001FU0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-1FU0B",
+      "code_norm": "545001FU0B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-1JY0A",
+      "code_norm": "545001JY0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-1KA0A",
+      "code_norm": "545001KA0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-1KA0B",
+      "code_norm": "545001KA0B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-1KA1B",
+      "code_norm": "545001KA1B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-1KK0A",
+      "code_norm": "545001KK0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-1KK0B",
+      "code_norm": "545001KK0B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-3DN0A",
+      "code_norm": "545003DN0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-3NF0A",
+      "code_norm": "545003NF0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-3SB0A",
+      "code_norm": "545003SB0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-3SH1A",
+      "code_norm": "545003SH1A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-3SH2C",
+      "code_norm": "545003SH2C",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-3ST0A",
+      "code_norm": "545003ST0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-3YW0A",
+      "code_norm": "545003YW0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4DA0A",
+      "code_norm": "545004DA0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4FU0A",
+      "code_norm": "545004FU0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4MD0A",
+      "code_norm": "545004MD0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4MD5A",
+      "code_norm": "545004MD5A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-5TA0A",
+      "code_norm": "545005TA0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-6LB0A",
+      "code_norm": "545006LB0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-6LT0B",
+      "code_norm": "545006LT0B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-9AM1B",
+      "code_norm": "545009AM1B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-BA60A",
+      "code_norm": "54500BA60A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-BX80A",
+      "code_norm": "54500BX80A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-ED000",
+      "code_norm": "54500ED000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-ED00A",
+      "code_norm": "54500ED00A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-ED50A",
+      "code_norm": "54500ED50A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-EE500",
+      "code_norm": "54500EE500",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-EL000",
+      "code_norm": "54500EL000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-EL00A",
+      "code_norm": "54500EL00A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-EL00D",
+      "code_norm": "54500EL00D",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-EN001",
+      "code_norm": "54500EN001",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-EN00B",
+      "code_norm": "54500EN00B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-ET000",
+      "code_norm": "54500ET000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-ET00B",
+      "code_norm": "54500ET00B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-EW000",
+      "code_norm": "54500EW000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-JX31A",
+      "code_norm": "54500JX31A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-JX31B",
+      "code_norm": "54500JX31B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-1FU0A",
+      "code_norm": "545011FU0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-1FU0B",
+      "code_norm": "545011FU0B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-1JY0A",
+      "code_norm": "545011JY0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-1KA0A",
+      "code_norm": "545011KA0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-1KA0B",
+      "code_norm": "545011KA0B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-1KA1B",
+      "code_norm": "545011KA1B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-1KK0A",
+      "code_norm": "545011KK0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-1KK0B",
+      "code_norm": "545011KK0B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-3DN0A",
+      "code_norm": "545013DN0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-3NF0A",
+      "code_norm": "545013NF0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-3SB0A",
+      "code_norm": "545013SB0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-3SH1A",
+      "code_norm": "545013SH1A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-3SH2C",
+      "code_norm": "545013SH2C",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-3ST0A",
+      "code_norm": "545013ST0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-3YW0A",
+      "code_norm": "545013YW0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4DA0A",
+      "code_norm": "545014DA0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4FU0A",
+      "code_norm": "545014FU0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4MD0A",
+      "code_norm": "545014MD0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4MD5A",
+      "code_norm": "545014MD5A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-5TA0A",
+      "code_norm": "545015TA0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-6LB0A",
+      "code_norm": "545016LB0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-6LT0B",
+      "code_norm": "545016LT0B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-9AM1B",
+      "code_norm": "545019AM1B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-BA60A",
+      "code_norm": "54501BA60A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-BX80A",
+      "code_norm": "54501BX80A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-ED000",
+      "code_norm": "54501ED000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-ED00A",
+      "code_norm": "54501ED00A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-ED50A",
+      "code_norm": "54501ED50A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-EE500",
+      "code_norm": "54501EE500",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-EL00A",
+      "code_norm": "54501EL00A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-EL00D",
+      "code_norm": "54501EL00D",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-EN001",
+      "code_norm": "54501EN001",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-EN00B",
+      "code_norm": "54501EN00B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-ET000",
+      "code_norm": "54501ET000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-ET00B",
+      "code_norm": "54501ET00B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-EW000",
+      "code_norm": "54501EW000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-JX31A",
+      "code_norm": "54501JX31A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-JX31B",
+      "code_norm": "54501JX31B",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "8200346941",
+      "code_norm": "8200346941",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "8200346942",
+      "code_norm": "8200346942",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "8200615057",
+      "code_norm": "8200615057",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "8200615058",
+      "code_norm": "8200615058",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CB0331",
+      "code_norm": "CB0331",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CBN-70",
+      "code_norm": "CBN70",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SB-4952",
+      "code_norm": "SB4952",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SB-B322",
+      "code_norm": "SBB322",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CB0688",
+      "code_norm": "CB0688",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "44545 01",
+      "code_norm": "4454501",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GMB",
+      "code": "0104-1265",
+      "code_norm": "01041265",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S081392",
+      "code_norm": "S081392",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK621577",
+      "code_norm": "RK621577",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK621156",
+      "code_norm": "RK621156",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK620374",
+      "code_norm": "RK620374",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K500223",
+      "code_norm": "K500223",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK621157",
+      "code_norm": "RK621157",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK620566",
+      "code_norm": "RK620566",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K500350",
+      "code_norm": "K500350",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK621576",
+      "code_norm": "RK621576",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK620567",
+      "code_norm": "RK620567",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK620373",
+      "code_norm": "RK620373",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K500051",
+      "code_norm": "K500051",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "93-92349",
+      "code_norm": "9392349",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBJ-6541",
+      "code_norm": "SBJ6541",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ALTE AUTOMOTIVE",
+      "code": "87258AL",
+      "code_norm": "87258AL",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KRAFT AUTOMOTIVE",
+      "code": "4224003",
+      "code_norm": "4224003",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "XPANDER",
+      "chassis": "NC0W",
+      "year_from": 2017,
+      "month_from": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "XPANDER",
+      "chassis": "NC0W",
+      "year_from": 2018,
+      "month_from": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "XPANDER",
+      "chassis": "NC0W",
+      "year_from": 2021,
+      "month_from": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "AD/AD EXPERT",
+      "chassis": "VY12",
+      "year_from": 2006,
+      "month_from": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY",
+      "chassis": "G11",
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY",
+      "chassis": "G11",
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY",
+      "chassis": "G11TW",
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY",
+      "chassis": "G11Z",
+      "year_from": 2006,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE CUBIC",
+      "chassis": "GZ11",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "year_from": 2008,
+      "month_from": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "year_from": 2009,
+      "month_from": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "year_from": 2011,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "D50/R50/R50X",
+      "chassis": "VN10C",
+      "year_from": 2012,
+      "month_from": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "E30",
+      "chassis": "VNZE0",
+      "year_from": 2013,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ESQ",
+      "chassis": "JF15",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GRAND LIVINA",
+      "chassis": "L10TW",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GRAND LIVINA PH",
+      "chassis": "L10P",
+      "year_from": 2008,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GRAND LIVINA VT",
+      "chassis": "L10H",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GRANDLIVINA INN",
+      "chassis": "L10N",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GRANDLIVINA MLY",
+      "chassis": "L10L",
+      "year_from": 2007,
+      "month_from": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "year_from": 2010,
+      "month_from": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "year_from": 2010,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "year_from": 2010,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "year_from": 2011,
+      "month_from": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE INN MAKE",
+      "chassis": "F15N",
+      "year_from": 2011,
+      "month_from": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE JPN MAKE",
+      "chassis": "F15",
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE JPN MAKE",
+      "chassis": "F15",
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": 2011,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE UK MAKE",
+      "chassis": "F15E",
+      "year_from": 2010,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE UK MAKE",
+      "chassis": "F15E",
+      "year_from": 2012,
+      "month_from": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LAFESTA",
+      "chassis": "B30",
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LAFESTA",
+      "chassis": "B30",
+      "year_from": 2005,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LANNIA",
+      "chassis": "U15Z",
+      "year_from": 2015,
+      "month_from": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LATIO MLY MAKE",
+      "chassis": "C11L",
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LATIO",
+      "chassis": "SC11",
+      "year_from": 2006,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF UK MAKE",
+      "chassis": "ZE0E",
+      "year_from": 2013,
+      "month_from": 2,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF UK MAKE",
+      "chassis": "ZE0E",
+      "year_from": 2013,
+      "month_from": 8,
+      "year_to": 2019,
+      "month_to": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF UK MAKE",
+      "chassis": "ZE1E",
+      "year_from": 2017,
+      "month_from": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF UK MAKE",
+      "chassis": "ZE1E",
+      "year_from": 2019,
+      "month_from": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF US MAKE",
+      "chassis": "ZE0U",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF US MAKE",
+      "chassis": "ZE0U",
+      "year_from": 2013,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF US MAKE",
+      "chassis": "ZE1U",
+      "year_from": 2017,
+      "month_from": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF US MAKE",
+      "chassis": "ZE1U",
+      "year_from": 2018,
+      "month_from": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE0",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE0",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE0",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE0",
+      "year_from": 2010,
+      "month_from": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE0",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE0",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE0",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE1",
+      "year_from": 2018,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA BRA MAKE",
+      "chassis": "L10B",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA BRA MAKE",
+      "chassis": "L10BB",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA C-GEAR",
+      "chassis": "NL10Z",
+      "year_from": 2008,
+      "month_from": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA GENISS",
+      "chassis": "L10Z",
+      "year_from": 2006,
+      "month_from": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA INN MAKE",
+      "chassis": "L11N",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": 2016,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA INN MAKE",
+      "chassis": "TL10N",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA PRC MAKE",
+      "chassis": "L11Z",
+      "year_from": 2013,
+      "month_from": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA SAF MAKE",
+      "chassis": "NL10S",
+      "year_from": 2008,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA SFA MAKE",
+      "chassis": "L10S",
+      "year_from": 2007,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA X-GEAR",
+      "chassis": "L11W",
+      "year_from": 2014,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA X-GEAR",
+      "chassis": "L11WW",
+      "year_from": 2017,
+      "month_from": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINAXGEAR INN",
+      "chassis": "NTL10N",
+      "year_from": 2008,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINAXGEAR MLY",
+      "chassis": "NTL10L",
+      "year_from": 2011,
+      "month_from": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 IND MAKE",
+      "chassis": "M20K",
+      "year_from": 2012,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 INN MAKE",
+      "chassis": "M20N",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2016,
+      "month_to": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 INN MAKE",
+      "chassis": "M20NN",
+      "year_from": 2016,
+      "month_from": 5,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200",
+      "chassis": "M20",
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 MLY MAKE",
+      "chassis": "M20L",
+      "year_from": 2011,
+      "month_from": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 PRC MAKE",
+      "chassis": "M20F",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2017,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 PRC MAKE",
+      "chassis": "M20FF",
+      "year_from": 2017,
+      "month_from": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 SPAINMAKE",
+      "chassis": "M20M",
+      "year_from": 2009,
+      "month_from": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 SPAINMAKE",
+      "chassis": "M20M",
+      "year_from": 2012,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 SPAINMAKE",
+      "chassis": "M20M",
+      "year_from": 2013,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 VANETTE",
+      "chassis": "M20",
+      "year_from": 2009,
+      "month_from": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR",
+      "chassis": "C13M",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR HB THI",
+      "chassis": "C12T",
+      "year_from": 2013,
+      "month_from": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR SED THI",
+      "chassis": "B17T",
+      "year_from": 2012,
+      "month_from": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR THI MAKE",
+      "chassis": "C12T",
+      "year_from": 2013,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR THI MAKE",
+      "chassis": "C12TT",
+      "year_from": 2017,
+      "month_from": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA",
+      "chassis": "B16U",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA",
+      "chassis": "B16X",
+      "year_from": 2006,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA",
+      "chassis": "B17U",
+      "year_from": 2012,
+      "month_from": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA",
+      "chassis": "B17U",
+      "year_from": 2012,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA RUS MAKE",
+      "chassis": "B17R",
+      "year_from": 2014,
+      "month_from": 8,
+      "year_to": 2016,
+      "month_to": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA RUS MAKE",
+      "chassis": "B17RR",
+      "year_from": 2016,
+      "month_from": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA TWN MAKE",
+      "chassis": "B17W",
+      "year_from": 2013,
+      "month_from": 8,
+      "year_to": 2017,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA TWN MAKE",
+      "chassis": "B17WW",
+      "year_from": 2017,
+      "month_from": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA/SYLPHY T",
+      "chassis": "B17T",
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": 2017,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA/SYLPHY T",
+      "chassis": "B17TT",
+      "year_from": 2017,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C25",
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C26",
+      "year_from": 2010,
+      "month_from": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C27",
+      "year_from": 2018,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA INN MAKE",
+      "chassis": "C26N",
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA INN MAKE",
+      "chassis": "C26NN",
+      "year_from": 2016,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "MLC26",
+      "year_from": 2013,
+      "month_from": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA MLY MAKE",
+      "chassis": "C26L",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA MLY MAKE",
+      "chassis": "C26LL",
+      "year_from": 2016,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA MLY MAKE",
+      "chassis": "C27L",
+      "year_from": 2018,
+      "month_from": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SYLPHY",
+      "chassis": "B17",
+      "year_from": 2012,
+      "month_from": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SYLPHY EGP MAKE",
+      "chassis": "B17G",
+      "year_from": 2015,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SYLPHY EGP MAKE",
+      "chassis": "B17GG",
+      "year_from": 2016,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SYLPHY",
+      "chassis": "G11L",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SYLPHY PRC MAKE",
+      "chassis": "B17Z",
+      "year_from": 2012,
+      "month_from": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SYLPHY ZE0",
+      "chassis": "BE0Z",
+      "year_from": 2018,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SYLPHY/SENTRA T",
+      "chassis": "B17T",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SYLPHY/SENTRA T",
+      "chassis": "B17TT",
+      "year_from": 2017,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA",
+      "chassis": "C11",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA",
+      "chassis": "C11X",
+      "year_from": 2007,
+      "month_from": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA JPN MAKE",
+      "chassis": "C11",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA JPN MAKE",
+      "chassis": "C11",
+      "year_from": 2005,
+      "month_from": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA JPN MAKE",
+      "chassis": "C11",
+      "year_from": 2006,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA LATIO",
+      "chassis": "SC11",
+      "year_from": 2004,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA LATIO",
+      "chassis": "SC11",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA LATIO",
+      "chassis": "SC11",
+      "year_from": 2005,
+      "month_from": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA LATIO THI",
+      "chassis": "SC11T",
+      "year_from": 2006,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA MEX MAKE",
+      "chassis": "C11X",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA PRC MAKE",
+      "chassis": "C11Z",
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA PRC MAKE",
+      "chassis": "C12Z",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA PRC MAKE",
+      "chassis": "C13Z",
+      "year_from": 2016,
+      "month_from": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA RUS MAKE",
+      "chassis": "C13R",
+      "year_from": 2015,
+      "month_from": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA SAF MAKE",
+      "chassis": "C11S",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA SAF MAKE",
+      "chassis": "SC11S",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA SEDAN",
+      "chassis": "SC11X",
+      "year_from": 2007,
+      "month_from": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA SEDAN",
+      "chassis": "SC11X",
+      "year_from": 2007,
+      "month_from": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA THI MAKE",
+      "chassis": "C11T",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA THI MAKE",
+      "chassis": "C12T",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": 2017,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA THI MAKE",
+      "chassis": "C12TT",
+      "year_from": 2017,
+      "month_from": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA THI MAKE",
+      "chassis": "SC11T",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2011,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA TWN MAKE",
+      "chassis": "C11TW",
+      "year_from": 2006,
+      "month_from": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA TWN MAKE",
+      "chassis": "C12W",
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": 2017,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA TWN MAKE",
+      "chassis": "C12WW",
+      "year_from": 2017,
+      "month_from": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA/LATIO THI",
+      "chassis": "C11T",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "VERSA",
+      "chassis": "C11X",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "VERSA SEDAN",
+      "chassis": "SC11X",
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2011,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "WINGROAD",
+      "chassis": "Y12",
+      "year_from": 2005,
+      "month_from": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "year_from": 2005,
+      "month_from": 2,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS",
+      "year_from": 2004,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS",
+      "chassis": "F/JP0",
+      "year_from": 2004,
+      "year_to": 2009,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "XPANDER",
+      "chassis": "NC_",
+      "modification": "1.5 MIVEC (NC1W, NC2W)",
+      "engine_code": "4A91",
+      "engine_cc": 1499,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2017,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "XPANDER CROSS",
+      "chassis": "NC_",
+      "modification": "1.5 MIVEC (NC1W, NC2W)",
+      "engine_code": "4A91",
+      "engine_cc": 1499,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2019,
+      "month_from": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY / SYLPHY III",
+      "chassis": "B17",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "year_from": 2013,
+      "month_from": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY / SYLPHY III",
+      "chassis": "B17",
+      "modification": "1.8",
+      "engine_code": "MRA8DE",
+      "engine_cc": 1798,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 270, K9K",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "year_from": 2010,
+      "month_from": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 270, K9K",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "year_from": 2009,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "modification": "1.6 16V",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.2 DIG-T",
+      "engine_code": "HRA2DDT",
+      "engine_cc": 1197,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "year_from": 2014,
+      "month_from": 5,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T 4x4",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO 4x4",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 69,
+      "power_hp": 94,
+      "fuel": "petrol",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO RS",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "year_from": 2014,
+      "month_from": 8,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO RS 4x4",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 157,
+      "power_hp": 214,
+      "fuel": "petrol",
+      "year_from": 2014,
+      "month_from": 8,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 896, K9K 410, K9K 646, K9K 636",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "petrol",
+      "year_from": 2018,
+      "month_from": 7,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 LPG",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol/LPG",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 LPG",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol/LPG",
+      "year_from": 2018,
+      "month_from": 9,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 CVTC",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "year_from": 2014,
+      "month_from": 8,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE Van",
+      "chassis": "F15",
+      "modification": "CVTC",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE Van",
+      "chassis": "F15",
+      "modification": "1.6",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE Van",
+      "chassis": "F15",
+      "modification": "dCi",
+      "engine_code": "K9K 636",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE0",
+      "modification": "Electric",
+      "engine_code": "EM57, EM61",
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "electric",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE1",
+      "modification": "Electric",
+      "engine_code": "EM57",
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "electric",
+      "year_from": 2017,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LEAF",
+      "chassis": "ZE1",
+      "modification": "Electric",
+      "engine_code": "EM57",
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "electric",
+      "year_from": 2019,
+      "month_from": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 Van",
+      "modification": "1.5 dCi 90 (M20, M20N, M20M)",
+      "engine_code": "K9K 892",
+      "engine_cc": 1461,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2011,
+      "month_from": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 Van",
+      "modification": "1.5 dCi 110 (M20, M20N, M20M)",
+      "engine_code": "K9K 646, K9K 636",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2011,
+      "month_from": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 Van",
+      "modification": "1.5 dCi 85 (M20, M20N, M20M)",
+      "engine_code": "K9K 400, K9K 628, K9K 608",
+      "engine_cc": 1461,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2010,
+      "month_from": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 Van",
+      "modification": "1.6 16V (VM20, M20N, M20, M20L, M20M)",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2010,
+      "month_from": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 Van",
+      "modification": "e-NV (ME0N)",
+      "engine_code": "EM57",
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "electric",
+      "body": "van",
+      "year_from": 2014,
+      "month_from": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 Van",
+      "modification": "1.5 dCi 105 (M20N)",
+      "engine_code": "K9K",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 / EVALIA Bus",
+      "modification": "1.5 dCi 90 (M20, M20M)",
+      "engine_code": "K9K 892",
+      "engine_cc": 1461,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "bus",
+      "year_from": 2011,
+      "month_from": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 / EVALIA Bus",
+      "modification": "1.5 dCi 110 (M20, M20M)",
+      "engine_code": "K9K 646, K9K 636",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "bus",
+      "year_from": 2011,
+      "month_from": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 / EVALIA Bus",
+      "modification": "1.5 dCi 85 (M20, M20M, M20K, M20KK)",
+      "engine_code": "K9K 400, K9K 628, K9K 608",
+      "engine_cc": 1461,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "diesel",
+      "body": "bus",
+      "year_from": 2010,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 / EVALIA Bus",
+      "modification": "1.6 16V (M20, M20M)",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 2010,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 / EVALIA Bus",
+      "modification": "e-NV (ME0M)",
+      "engine_code": "EM57",
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "electric",
+      "body": "bus",
+      "year_from": 2014,
+      "month_from": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR Hatchback",
+      "chassis": "C13",
+      "modification": "1.2 DIG-T",
+      "engine_code": "HRA2DDT",
+      "engine_cc": 1197,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR Hatchback",
+      "chassis": "C13",
+      "modification": "1.6 DIG-T",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2015,
+      "month_from": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR Hatchback",
+      "chassis": "C13",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA VI",
+      "chassis": "B16",
+      "modification": "2.0",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA VII",
+      "chassis": "B17",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "year_from": 2014,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA VII",
+      "chassis": "B17",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "petrol",
+      "year_from": 2013,
+      "month_from": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA VII",
+      "chassis": "B17",
+      "modification": "1.8",
+      "engine_code": "MRA8DE",
+      "engine_cc": 1798,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Saloon",
+      "chassis": "SC11",
+      "modification": "1.6 (C11L)",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Saloon",
+      "chassis": "SC11",
+      "modification": "1.8",
+      "engine_code": "MR18DE",
+      "engine_cc": 1798,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Saloon",
+      "chassis": "SC11",
+      "modification": "1.8",
+      "engine_code": "MR18DE",
+      "engine_cc": 1798,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Saloon",
+      "chassis": "SC11",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K, K9K 278",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C11",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C11",
+      "modification": "1.8 (JC11)",
+      "engine_code": "MR18DE",
+      "engine_cc": 1798,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C11",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K, K9K 278",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C11",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K",
+      "engine_cc": 1461,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C11",
+      "modification": "1.8",
+      "engine_code": "MR18DE",
+      "engine_cc": 1798,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C12",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2012,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C12",
+      "modification": "1.6",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2013,
+      "month_from": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C12",
+      "modification": "1.6 CVTC",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C12",
+      "modification": "1.8",
+      "engine_code": "MRA8DE",
+      "engine_cc": 1798,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2012,
+      "month_from": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.2 16V Hi-Flex (BR1U, CR1U)",
+      "engine_code": "D4F 740",
+      "engine_cc": 1149,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol/LPG",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.2 Ethanol (CR1U, BR1U)",
+      "engine_code": "D4F 742",
+      "engine_cc": 1149,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol/ethanol",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.2 16V",
+      "engine_code": "D4F 786",
+      "engine_cc": 1149,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.2 16V (BR02, BR0J, BR11, CR02, CR0J, CR11)",
+      "engine_code": "D4F 764, D4F 740, D4F 706",
+      "engine_cc": 1149,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.2 16V",
+      "engine_code": "D4F 764",
+      "engine_cc": 1149,
+      "power_kw": 58,
+      "power_hp": 78,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.2 16V (BR0R, BR1D, BR1L, CR0R)",
+      "engine_code": "D4F 740",
+      "engine_cc": 1149,
+      "power_kw": 48,
+      "power_hp": 65,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.2 16V (BR0P, CR0P)",
+      "engine_code": "D4F 784",
+      "engine_cc": 1149,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 5,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.2 (BR01, BR03, BR0E, CR0E)",
+      "engine_code": "D4F 764",
+      "engine_cc": 1149,
+      "power_kw": 57,
+      "power_hp": 78,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.2 16V",
+      "engine_code": "D4F 764",
+      "engine_cc": 1149,
+      "power_kw": 43,
+      "power_hp": 58,
+      "fuel": "petrol",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.4 16V",
+      "engine_code": "K4J 780",
+      "engine_cc": 1390,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.6 16V (BR09, BR0T, CR09, CR0T)",
+      "engine_code": "K4M 804",
+      "engine_cc": 1598,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.6 16V (BR05, BR0B, BR0Y, BR15, BR1J, BR1M, BR1Y, CR0B,...",
+      "engine_code": "K4M 800, K4M 801",
+      "engine_cc": 1598,
+      "power_kw": 82,
+      "power_hp": 112,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.6 16V GT (BR10, CR10)",
+      "engine_code": "K4M 862",
+      "engine_cc": 1598,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "petrol",
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "2.0 16V Sport (CR0N, CR1P)",
+      "engine_code": "F4R 830, F4R 832",
+      "engine_cc": 1998,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol",
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "2.0 16V (BR0C, BR0K, CR0C, CR0K)",
+      "engine_code": "M4R 700, M4R 701",
+      "engine_cc": 1997,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "2.0 16V Sport",
+      "engine_code": "F4R 832",
+      "engine_cc": 1998,
+      "power_kw": 148,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.5 dCi (C/BR0G, C/BR1G)",
+      "engine_code": "K9K 714, K9K 768",
+      "engine_cc": 1461,
+      "power_kw": 50,
+      "power_hp": 68,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.5 dCi (BR17, CR17)",
+      "engine_code": "K9K 766",
+      "engine_cc": 1461,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.5 dCi (BR0H, CR0H, CR1S, BR1S)",
+      "engine_code": "K9K 764, K9K 774",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.5 dCi (BR1C, CR1C)",
+      "engine_code": "K9K 772",
+      "engine_cc": 1461,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 752",
+      "engine_cc": 1461,
+      "power_kw": 47,
+      "power_hp": 64,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 750",
+      "engine_cc": 1461,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "diesel",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 768, K9K 752",
+      "engine_cc": 1461,
+      "power_kw": 48,
+      "power_hp": 65,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 770",
+      "engine_cc": 1461,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III",
+      "chassis": "BR0/1, CR0/1",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 766, K9K 770",
+      "engine_cc": 1461,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "diesel",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.2 16V",
+      "engine_code": "D4F 786",
+      "engine_cc": 1149,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.2 16V (KR02, KR0J)",
+      "engine_code": "D4F 740",
+      "engine_cc": 1149,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol",
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.2 16V (KR0E)",
+      "engine_code": "D4F 764",
+      "engine_cc": 1149,
+      "power_kw": 58,
+      "power_hp": 78,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.2 16V (KR0P)",
+      "engine_code": "D4F 784",
+      "engine_cc": 1149,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.4 16V",
+      "engine_code": "K4J 780",
+      "engine_cc": 1390,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.6 16V (KR0B)",
+      "engine_code": "K4M 800, K4M 801",
+      "engine_cc": 1598,
+      "power_kw": 82,
+      "power_hp": 112,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.6 16V (KR10)",
+      "engine_code": "K4M 862",
+      "engine_cc": 1598,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.5 dCi (KR0G)",
+      "engine_code": "K9K 714, K9K 768",
+      "engine_cc": 1461,
+      "power_kw": 50,
+      "power_hp": 68,
+      "fuel": "diesel",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.5 dCi (KR0F)",
+      "engine_code": "K9K 766",
+      "engine_cc": 1461,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "diesel",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.5 dCi (KR1C, KR1N)",
+      "engine_code": "K9K 772",
+      "engine_cc": 1461,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "diesel",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.5 dCi (KR0H, KR1S)",
+      "engine_code": "K9K 764, K9K 774",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 770",
+      "engine_cc": 1461,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 770, K9K 772",
+      "engine_cc": 1461,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "diesel",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 752",
+      "engine_cc": 1461,
+      "power_kw": 48,
+      "power_hp": 65,
+      "fuel": "diesel",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.2 16V Hi-Flex (KR0S)",
+      "engine_code": "D4F 740",
+      "engine_cc": 1149,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol/ethanol",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Grandtour",
+      "chassis": "KR0/1_",
+      "modification": "1.6 16V",
+      "engine_code": "K4M 804",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Hatchback Van",
+      "chassis": "SB_, SR_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 768",
+      "engine_cc": 1461,
+      "power_kw": 50,
+      "power_hp": 68,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Hatchback Van",
+      "chassis": "SB_, SR_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 764, K9K 772",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "CLIO III Hatchback Van",
+      "chassis": "SB_, SR_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 766",
+      "engine_cc": 1461,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2010,
+      "month_to": 7,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.5 dCi 75",
+      "engine_code": "K9K 770",
+      "engine_cc": 1461,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.5 dCi 90",
+      "engine_code": "K9K 770, K9K 750",
+      "engine_cc": 1461,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.5 dCi (FP0G, JP0G)",
+      "engine_code": "K9K 768",
+      "engine_cc": 1461,
+      "power_kw": 50,
+      "power_hp": 68,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.5 dCi (FP0F, JP0F)",
+      "engine_code": "K9K 766, K9K 772, K9K 760",
+      "engine_cc": 1461,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.5 dCi (JP0G, JP0H)",
+      "engine_code": "K9K 764",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.5 dCi (JP02)",
+      "engine_code": "K9K 772",
+      "engine_cc": 1461,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 5,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.5 dCi (FP0E, JP0E)",
+      "engine_code": "K9K 768, K9K 752",
+      "engine_cc": 1461,
+      "power_kw": 48,
+      "power_hp": 65,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.5 dCi (FP0D, JP0D)",
+      "engine_code": "K9K 750",
+      "engine_cc": 1461,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.2",
+      "engine_code": "D4F 786",
+      "engine_cc": 1149,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.2 (JP0C, JP0K, FP0C, FP0K, FP0P, JP0P, JP0T)",
+      "engine_code": "D4F 740",
+      "engine_cc": 1149,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.2 (FP0C, FP0K, FP0P)",
+      "engine_code": "D4F 740",
+      "engine_cc": 1149,
+      "power_kw": 48,
+      "power_hp": 65,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.2 16V (JP0W)",
+      "engine_code": "D4F 784",
+      "engine_cc": 1149,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 5,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.2 (JP0S)",
+      "engine_code": "D4F 764",
+      "engine_cc": 1149,
+      "power_kw": 58,
+      "power_hp": 78,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.4 (JP01, JP0J)",
+      "engine_code": "K4J 780, K4J 770",
+      "engine_cc": 1390,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.6 (JP0L, JP0V)",
+      "engine_code": "K4M 794",
+      "engine_cc": 1598,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.6 (JP03, JP0B, JP0U, JP0Y, JP1G)",
+      "engine_code": "K4M 790, K4M 791, K4M 800, K4M 801",
+      "engine_cc": 1598,
+      "power_kw": 82,
+      "power_hp": 112,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "MODUS / GRAND MODUS",
+      "chassis": "F/JP0_",
+      "modification": "1.2 16V Hi-Flex",
+      "engine_code": "D4F 740",
+      "engine_cc": 1149,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol/ethanol",
+      "body": "hatchback",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback (DFAC)",
+      "chassis": "C12",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2011,
+      "year_to": 2015,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0220C11/1.jpg",
+      "image_url": "https://static.febest.de/images/big/s/s4puez5_p0.jpg",
+      "source_id": "s1",
+      "sha256": "65d80977b60139a1abe3ac0dc028b7e393c6e40ebd40459abfa6d5e1aacb074a",
+      "bytes": 215860
+    },
+    {
+      "file": "photos/FEBEST/0220C11/2.png",
+      "image_url": "https://static.febest.de/images/s/s4puez5_s0.png",
+      "source_id": "s1",
+      "sha256": "a025695f7284fab91763e437193a405eba0de5b585719e6190d3662b3b967d5e",
+      "bytes": 15527
+    },
+    {
+      "file": "photos/FEBEST/0220C11/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/baea35dde52c3eab80d8766ba508e58e150fdfac.jpg",
+      "source_id": "s3",
+      "sha256": "1f71e65844d3b12e441f0c1811ae7f39643c82e4470695b562b9204a6382ae98",
+      "bytes": 11770
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-19 in Jora's Chrome: febest.de (s1, s2; search form cleared and code 0220-C11 typed by hand, result showed 0220-C11, 1 result), gutap.am (s3; tabs Оригинальные номера and Применяемость with RENAULT, NISSAN, NISSAN (DFAC) and all 11 model rows expanded), trodo.com (s4 product page with all 11 vehicle groups and all 21 model rows expanded; s6 search by OE 40160EL000, 6 results, all ball joints), amayama.com (s5). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0220-C11 \"BALL JOINT FRONT LOWER ARM\" / \"ОПОРА ШАРОВАЯ ПЕРЕДНЕГО НИЖНЕГО РЫЧАГА\". The dealer description matches exactly. EAN 4056111031644 and bore diameter 38 mm on both gutap.am (s3) and trodo.com (s4). Not side-specific: OE lists contain both 54500- (RH) and 54501- (LH) numbers, and the FEBEST drawing shows the joint on the lower arm.",
+    "OE numbers: febest.de (s1) lists only #54501-EL000, where \"#\" means \"Assembled unit OE number\". amayama.com (s5) names 54501-EL000 \"LINK COMPL-TRANSVERSE, LH\" (genuine Nissan lower arm assembly, left) and lists FEBEST 0220C11 \"BALL JOINT\" as an aftermarket alternative. So the many NISSAN 54500-xxxxx / 54501-xxxxx numbers from gutap.am and trodo.com are most likely lower control arm ASSEMBLY numbers (54500 = right, 54501 = left, same family as 54501-EL000), not the ball joint alone; only 54501-EL000 was checked one by one. The NISSAN 40160-xxxxx numbers (40160-EL000, -ED00A, -EE500, -EE530, -ET000, -EN001, -3SB0A, -1KA0A, -1KA0B) are the ball joint numbers. The part type of MITSUBISHI 4013A491/4013A492/54500W070P/54501W070P and RENAULT 8200346941/8200346942/8200615057/8200615058 was not checked; they may also be arm assemblies. amayama.com pages for 40160EL000 and 40160ED00A showed \"Product not found\". gutap.am (s3) and trodo.com (s4) show the same 95 OE numbers.",
+    "Analogs: CTR CB0331 and CTR CBN-70 appear on both gutap.am and trodo.com. 555 conflict: trodo.com (s4) lists 555 SB 4952, gutap.am (s3) lists 555 SB-B322; both kept, unverified. MOOG codes come from trodo.com's \"OE Numbers\" block only. s6 (trodo.com search by 40160EL000) adds RTS 93-92349, KAVO PARTS SBJ-6541, ALTE AUTOMOTIVE 87258AL, KRAFT AUTOMOTIVE 4224003 (same site as s4, so unverified). The gutap.am \"Аналоги и заменители\" list also contains arm bushes (STELLOX 77-01783-SX, FEBEST MAB-076, MAB-106, MAB-106S, JIKIU BH23024, BH23029, BH23033) and complete arms (NAKAMOTO C02-MIT-19060011/-12, GSP S064057/S064058, CTR CQ1290L/CQ1290R); these are not ball joints and were not stored. Each analog may cover a different set of cars; check fitment before swapping.",
+    "Fitment from two kinds of data. febest.de (s1): rows per chassis code and market, market tags ([GE], [JP], [GR], [GL], [US], [CA], [EL], [ER], [AR], [EU]) dropped; rows that became identical after dropping the tag were merged (157 lines -> 139 rows). An empty end date on febest.de is stored as year_to null. RENAULT CLIO III and MODUS rows have no chassis on febest.de; RENAULT MODUS F/JP0 has years only (2004-2009).",
+    "TecDoc rows (trodo.com s4 + gutap.am s3): trodo.com gives kW, PS, cc, months and all rows; gutap.am gives hp, engine, cc and years only. 36 of 37 gutap.am rows match a trodo.com row (same model, hp, engine code, start year) and are verified. Rows on trodo.com only (unverified): MITSUBISHI XPANDER / XPANDER CROSS 1.5 (4A91), BLUEBIRD SYLPHY 1.8 MRA8DE, all JUKE (F15) car rows, JUKE Van 1.6 MR16DDT, LEAF (ZE0), all NV200 Van rows, PULSAR (C13), SENTRA VII 1.6 113 PS and 1.8, all TIIDA (SC11) and (C11) rows, TIIDA C12 1.6 MR16DDT and 1.8 MRA8DE, all CLIO III and CLIO III Grandtour rows, CLIO III Hatchback Van 1.5 dCi 68 PS. gutap.am only (unverified): NISSAN (DFAC) TIIDA C12 1.6 HR16DE 126 hp 2011-2015.",
+    "Year differences: gutap.am shows open-ended rows as ending \"11.2026\" (today); stored as year_to from trodo.com. RENAULT MODUS: gutap.am to 11.2026, trodo.com to 12/2013, febest.de to 2012.11 (EU) or 2009 (F/JP0). trodo.com writes engine_cc 0 for electric cars; stored as null. trodo.com model codes like \"NV200 Van (10-0)\" are TecDoc year codes, not chassis, so chassis is empty there; NV200 chassis codes are in the modification (M20, M20N, M20M...). The CLIO III 1.6 16V 82 kW row modification is cut off on trodo.com (\"CR0B,...\") and stored as shown.",
+    "Doubt: febest.de lists Japanese-market and Asian models (AD, BLUEBIRD SYLPHY G11, CUBE CUBIC, LAFESTA, LIVINA, GRAND LIVINA, SERENA C25-C27, WINGROAD, SYLPHY, ESQ, LANNIA, D50/R50, E30) that the TecDoc sites do not list, and the TecDoc sites list RENAULT CLIO III / Grandtour engine versions that febest.de covers only as \"CLIO III 2005.02-2014.07 [EU]\". Check the VIN for these.",
+    "Position: s1 \"front lower arm\", s3 \"Передняя нижняя ось\", s4 \"Lower Front Axle\"; stored as \"front axle, lower\".",
+    "Photos: 1 = FEBEST product photo from febest.de (s1, static.febest.de big image), 2 = FEBEST drawing from febest.de showing 0220-C11 on the lower arm together with NAB-134, NAB-135 and boot NBJB-C11, 3 = first frame of the gutap.am 360° photo set (s3, alt text \"FEBEST 0220-C11\", served from picture.new.by): ball joint with two rings and FEBEST ruler. Downloaded per Jora's decision of 2026-11-18 (static.febest.de is blocked in robots.txt).",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/en/catalog?code=0220-C11 (Chrome; first showed another researcher's code 0182-ACV40RRH; pressed Clear, typed 0220-C11, Find: 1 result 0220-C11 BALL JOINT FRONT LOWER ARM, #54501-EL000)",
+      "at": "2026-11-19T08:43:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/ball_joint_front_lower_arm-0220_c11 (Chrome)",
+      "at": "2026-11-19T08:44:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/ball_joint_front_lower_arm-0220_c11 (Chrome; plus one curl of the same page to read image URLs)",
+      "at": "2026-11-19T08:44:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0220C11/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with all makes and model rows expanded; plus one curl to read image URLs)",
+      "at": "2026-11-19T08:45:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200220-C11 (Chrome; 1 result)",
+      "at": "2026-11-19T08:45:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/ball-joint-febest-0220-c11 (Chrome; all 11 vehicle groups and 21 model rows expanded, OE Numbers read; tab was lost once and the page reopened)",
+      "at": "2026-11-19T08:52:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/40160el000 (Chrome; Product not found)",
+      "at": "2026-11-19T08:52:38Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54501el000 (Chrome; LINK COMPL-TRANSVERSE,LH, lists FEBEST 0220C11 BALL JOINT as alternative)",
+      "at": "2026-11-19T08:52:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/40160ed00a (Chrome; Product not found)",
+      "at": "2026-11-19T08:53:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=40160EL000&product_list_order=price&product_list_limit=48 (Chrome; 1 - 6 of 6, all ball joints)",
+      "at": "2026-11-19T08:55:07Z",
+      "useful": true
+    }
+  ]
+}

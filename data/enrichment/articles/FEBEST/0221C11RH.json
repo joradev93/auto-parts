@@ -1,0 +1,2064 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0221C11RH",
+    "code_norm": "0221C11RH",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Наконечник рулевой правый"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T08:55:58Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod_end_right-0221_c11rh",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T08:53:04Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/steering_tie_rod_end_right-0221_c11rh",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T08:53:49Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0221C11RH/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T08:50:25Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/tie-rod-end-febest-0221-c11rh",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T08:51:07Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=485203U025&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T08:52:21Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=D8520EW00A&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T08:54:04Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/nissan/485203u025",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T08:52:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/nissan/d8520ew00a",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T08:52:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod end, right",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Наконечник рулевой правый",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձողի ծայրակալ, աջ (ռուլավոյ նականեչնիկ)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, right",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "D8520-EW00A",
+      "code_norm": "D8520EW00A",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "48520-3U025",
+      "code_norm": "485203U025",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXauto",
+      "code": "C4129R",
+      "code_norm": "C4129R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "ME-4951R",
+      "code_norm": "ME4951R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CEN-115",
+      "code_norm": "CEN115",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "36-16 020 0028",
+      "code_norm": "36160200028",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "52534",
+      "code_norm": "52534",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "OCAP",
+      "code": "0282665",
+      "code_norm": "0282665",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STE-6556",
+      "code_norm": "STE6556",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4821106",
+      "code_norm": "N4821106",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SASIC",
+      "code": "7676038",
+      "code_norm": "7676038",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FTR5449",
+      "code_norm": "FTR5449",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CTR2109",
+      "code_norm": "CTR2109",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "91-02365-1",
+      "code_norm": "91023651",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BTR5449",
+      "code_norm": "BTR5449",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "I11060YMT",
+      "code_norm": "I11060YMT",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS1092R",
+      "code_norm": "PS1092R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CORTECO",
+      "code": "49399408",
+      "code_norm": "49399408",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CE0507",
+      "code_norm": "CE0507",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GMB",
+      "code": "0702-0911",
+      "code_norm": "07020911",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDY 812002",
+      "code_norm": "VKDY812002",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SE-4951R",
+      "code_norm": "SE4951R",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "35295 01",
+      "code_norm": "3529501",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CONTITECH",
+      "code": "STE1023",
+      "code_norm": "STE1023",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "42731",
+      "code_norm": "42731",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KTR1199",
+      "code_norm": "KTR1199",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BOSCH",
+      "code": "0 986 140 578",
+      "code_norm": "0986140578",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BOSCH",
+      "code": "0 986 140 579",
+      "code_norm": "0986140579",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "SKZ-NS-060",
+      "code_norm": "SKZNS060",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0221-C11R",
+      "code_norm": "0221C11R",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "42-01356",
+      "code_norm": "4201356",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "22-20679",
+      "code_norm": "2220679",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "TR-N-801",
+      "code_norm": "TRN801",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADN187181",
+      "code_norm": "ADN187181",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "51-00014A-SX",
+      "code_norm": "5100014ASX",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "51-00014-SX",
+      "code_norm": "5100014SX",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "N-801",
+      "code_norm": "N801",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G1-1551",
+      "code_norm": "G11551",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "41134",
+      "code_norm": "41134",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "840 1189 10",
+      "code_norm": "840118910",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "5032282",
+      "code_norm": "5032282",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "TI-166R",
+      "code_norm": "TI166R",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "69-0776",
+      "code_norm": "690776",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "230811",
+      "code_norm": "230811",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "111-01-166R",
+      "code_norm": "11101166R",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D130408",
+      "code_norm": "D130408",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9010100",
+      "code_norm": "9010100",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "SR6345",
+      "code_norm": "SR6345",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "452 481",
+      "code_norm": "452481",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OMG SRL",
+      "code": "G10.5594",
+      "code_norm": "G105594",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "AD/AD EXPERT",
+      "chassis": "VY12",
+      "year_from": 2006,
+      "month_from": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY",
+      "chassis": "G11",
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY",
+      "chassis": "G11",
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY",
+      "chassis": "G11TW",
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY",
+      "chassis": "G11Z",
+      "year_from": 2006,
+      "month_from": 8,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE CUBIC",
+      "chassis": "GZ11",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z11",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "year_from": 2008,
+      "month_from": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "year_from": 2009,
+      "month_from": 2,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "year_from": 2011,
+      "month_from": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GRAND LIVINA",
+      "chassis": "L10TW",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GRAND LIVINA PH",
+      "chassis": "L10P",
+      "year_from": 2008,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GRANDLIVINA INN",
+      "chassis": "L10N",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GRANDLIVINA MLY",
+      "chassis": "L10L",
+      "year_from": 2007,
+      "month_from": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LATIO MLY MAKE",
+      "chassis": "C11L",
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 8,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LATIO",
+      "chassis": "SC11",
+      "year_from": 2006,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA C-GEAR",
+      "chassis": "NL10Z",
+      "year_from": 2008,
+      "month_from": 3,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA GENISS",
+      "chassis": "L10Z",
+      "year_from": 2006,
+      "month_from": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA INN MAKE",
+      "chassis": "L11N",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": 2016,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA INN MAKE",
+      "chassis": "L11NN",
+      "year_from": 2016,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 2,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA INN MAKE",
+      "chassis": "TL10N",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA SAF MAKE",
+      "chassis": "NL10S",
+      "year_from": 2008,
+      "month_from": 8,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINA SFA MAKE",
+      "chassis": "L10S",
+      "year_from": 2007,
+      "month_from": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINAXGEAR INN",
+      "chassis": "NTL10N",
+      "year_from": 2008,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LIVINAXGEAR MLY",
+      "chassis": "NTL10L",
+      "year_from": 2011,
+      "month_from": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MARCH",
+      "chassis": "K12",
+      "year_from": 2002,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MARCH",
+      "chassis": "K12",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MICRA",
+      "chassis": "K12",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NOTE",
+      "chassis": "E11",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200",
+      "chassis": "M20",
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 MLY MAKE",
+      "chassis": "M20L",
+      "year_from": 2011,
+      "month_from": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 SPAINMAKE",
+      "chassis": "M20M",
+      "year_from": 2009,
+      "month_from": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 SPAINMAKE",
+      "chassis": "M20M",
+      "year_from": 2012,
+      "month_from": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 SPAINMAKE",
+      "chassis": "M20M",
+      "year_from": 2013,
+      "month_from": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 VANETTE",
+      "chassis": "M20",
+      "year_from": 2009,
+      "month_from": 5,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SYLPHY",
+      "chassis": "G11L",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 5,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA",
+      "chassis": "C11",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA",
+      "chassis": "C11X",
+      "year_from": 2007,
+      "month_from": 3,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA JPN MAKE",
+      "chassis": "C11",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA JPN MAKE",
+      "chassis": "C11",
+      "year_from": 2005,
+      "month_from": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA JPN MAKE",
+      "chassis": "C11",
+      "year_from": 2006,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA LATIO",
+      "chassis": "SC11",
+      "year_from": 2004,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA LATIO",
+      "chassis": "SC11",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA LATIO",
+      "chassis": "SC11",
+      "year_from": 2005,
+      "month_from": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA LATIO THI",
+      "chassis": "SC11T",
+      "year_from": 2006,
+      "month_from": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA MEX MAKE",
+      "chassis": "C11X",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA PRC MAKE",
+      "chassis": "C11Z",
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 4,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA SAF MAKE",
+      "chassis": "C11S",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA SAF MAKE",
+      "chassis": "SC11S",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA SEDAN",
+      "chassis": "SC11X",
+      "year_from": 2007,
+      "month_from": 1,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA SEDAN",
+      "chassis": "SC11X",
+      "year_from": 2007,
+      "month_from": 2,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA THI MAKE",
+      "chassis": "C11T",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA THI MAKE",
+      "chassis": "SC11T",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2011,
+      "month_to": 9,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA TWN MAKE",
+      "chassis": "C11TW",
+      "year_from": 2006,
+      "month_from": 4,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA/LATIO THI",
+      "chassis": "C11T",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "VERSA",
+      "chassis": "C11X",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "VERSA SEDAN",
+      "chassis": "SC11X",
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2011,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "WINGROAD",
+      "chassis": "Y12",
+      "year_from": 2005,
+      "month_from": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z11",
+      "modification": "1.4",
+      "engine_code": "CR14DE",
+      "engine_cc": 1386,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z11",
+      "modification": "1.5",
+      "engine_code": "HR15DE",
+      "engine_cc": 1498,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 11,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 270; K9K",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "Hatchback",
+      "year_from": 2010,
+      "month_from": 3,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 270; K9K",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "body": "Hatchback",
+      "year_from": 2009,
+      "month_from": 10,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CUBE",
+      "chassis": "Z12",
+      "modification": "1.6 16V",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "Hatchback",
+      "year_from": 2009,
+      "month_from": 8,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MICRA III",
+      "chassis": "K12",
+      "modification": "1.2 16V",
+      "engine_code": "CG12DE; CR12DE",
+      "engine_cc": 1240,
+      "power_kw": 59,
+      "power_hp": 80,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MICRA III",
+      "chassis": "K12",
+      "modification": "1.2 16V",
+      "engine_code": "CG12DE; CR12DE",
+      "engine_cc": 1240,
+      "power_kw": 48,
+      "power_hp": 65,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MICRA III",
+      "chassis": "K12",
+      "modification": "1.4 16V",
+      "engine_code": "CR14DE",
+      "engine_cc": 1386,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MICRA III",
+      "chassis": "K12",
+      "modification": "1.2 LPG",
+      "engine_code": "CR12DE",
+      "engine_cc": 1240,
+      "power_kw": 59,
+      "power_hp": 80,
+      "fuel": "petrol/LPG",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MICRA C+C III",
+      "chassis": "K12",
+      "modification": "1.4 16V",
+      "engine_code": "CR14DE",
+      "engine_cc": 1386,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "petrol",
+      "body": "Convertible",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 1,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NOTE",
+      "chassis": "E11, NE11",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "Van",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NOTE",
+      "chassis": "E11, NE11",
+      "modification": "1.5",
+      "engine_code": "HR15DE",
+      "engine_cc": 1498,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 Van",
+      "modification": "1.5 dCi 85 (M20, M20N, M20M)",
+      "engine_code": "K9K 400; K9K 628; K9K 608",
+      "engine_cc": 1461,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "diesel",
+      "body": "Van",
+      "year_from": 2010,
+      "month_from": 2,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 Van",
+      "modification": "1.6 16V (VM20, M20N, M20, M20L, M20M)",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "Van",
+      "year_from": 2010,
+      "month_from": 2,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 / EVALIA Bus",
+      "modification": "1.6 16V (M20, M20M)",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "Bus",
+      "year_from": 2010,
+      "month_from": 7,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Saloon",
+      "chassis": "SC11",
+      "modification": "1.6 (C11L)",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Saloon",
+      "chassis": "SC11",
+      "modification": "1.8",
+      "engine_code": "MR18DE",
+      "engine_cc": 1798,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Saloon",
+      "chassis": "SC11",
+      "modification": "1.8",
+      "engine_code": "MR18DE",
+      "engine_cc": 1798,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Saloon",
+      "chassis": "SC11",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K; K9K 278",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "body": "Saloon",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C11",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "Hatchback",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C11",
+      "modification": "1.8 (JC11)",
+      "engine_code": "MR18DE",
+      "engine_cc": 1798,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "Hatchback",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C11",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K; K9K 278",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "body": "Hatchback",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C11",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K",
+      "engine_cc": 1461,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "diesel",
+      "body": "Hatchback",
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TIIDA Hatchback",
+      "chassis": "C11",
+      "modification": "1.8",
+      "engine_code": "MR18DE",
+      "engine_cc": 1798,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "Hatchback",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 6,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN (DFAC)",
+      "model": "TIIDA седан",
+      "chassis": "C11",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_hp": 107,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 2005,
+      "position": "front axle, right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0221C11RH/1.jpg",
+      "image_url": "https://static.febest.de/images/big/n/nvn4tt7_p0.jpg",
+      "source_id": "s1",
+      "sha256": "d6ae35daa597805ef702ba0210b79d99f2641b24016944ad11a60fb6a9438f8b",
+      "bytes": 172488
+    },
+    {
+      "file": "photos/FEBEST/0221C11RH/2.png",
+      "image_url": "https://static.febest.de/images/n/nvn4tt7_s0.png",
+      "source_id": "s1",
+      "sha256": "4721ad70d41f65b0aa80221c5f04ee408cd68717d712100395cee5e8d8052258",
+      "bytes": 8229
+    },
+    {
+      "file": "photos/FEBEST/0221C11RH/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/18160ce17f7a08f19c4ece6db72ffb3baaa1a496.jpg",
+      "source_id": "s3",
+      "sha256": "3e8bf62042fc4aae5a09f24e816e5b4162d51d93ca6588877ec18a00500a92d2",
+      "bytes": 6907
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-19 in Jora's Chrome: febest.de (s1, s2; search form cleared, code 0221-C11RH typed, result row 0221-C11RH STEERING TIE ROD END RIGHT / D8520-EW00A checked before opening the detail page), gutap.am (s3, tabs Характеристики, Оригинальные номера, Применяемость with NISSAN and NISSAN (DFAC) groups and all 6 model rows expanded, analogs list of 20), trodo.com (s4 product page with all 5 vehicle groups and all 9 model rows expanded; s5 search by OE 485203U025, 2 pages, 29 results; s6 search by OE D8520EW00A, 2 pages, 48 results), amayama.com (s7, s8, read with read_page/find). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0221-C11RH \"STEERING TIE ROD END RIGHT\" / \"НАКОНЕЧНИК РУЛЕВОЙ ПРАВЫЙ\" (outer tie rod end, front right) with OE D8520-EW00A. Dealer description \"Наконечник рулевой правый\" matches. EAN 4056111061344 on both gutap.am (s3) and trodo.com (s4); position \"передний мост справа\" (s3) / \"Front Axle Right\" (s4). The febest.de drawing (photo 2) shows 0221-C11LH / 0221-C11RH at the outer end of the steering rack, with inner tie rod 0222-C11 and rack boot NRKB-C11.",
+    "OE numbers: febest.de (s1) shows only NISSAN D8520-EW00A. gutap.am (s3) and trodo.com (s4) both list NISSAN D8520-EW00A and 48520-3U025. amayama.com names both \"SOCKET KIT, TIE ROD OUTER\" (48520-3U025 0.63 kg, s7; D8520-EW00A 0.59 kg, s8) and lists FEBEST 0221C11RH and CTR CEN115 as aftermarket alternatives on both pages; amayama does not state the side. Left-side numbers (NISSAN D8640-EW00A, 48640-3U025, febest.de 0221-C11LH) are not stored.",
+    "Analogs: gutap.am (s3) list of 20, trodo.com (s4) \"OE Numbers\" block (CTR CE0507, CTR CEN 115, stored as analogs), and the tie rod ends trodo.com finds for the two OE numbers (s5, s6). Only items trodo.com shows with a right or both-side fitting position (\"Front Axle Right\", \"Right Front\", \"Front Axle Left, Front Axle Right\", \"outer, Left, Right\") or with only \"Front Axle\" (TALOSA 42-01356, DYS 22-20679, STELLOX 51-00014A-SX) are stored. Left out as left-side parts (trodo shows \"Front Axle Left\" only, or the code is the L version): 555 SE-4951L, MOOG NI-ES-5643, DELPHI TA2451, FEBI BILSTEIN 42740, ALTE AUTOMOTIVE 86401AL, NTY SKZ-NS-051, BGA SR6344, METZGER 54015301, SWAG 82 94 2740, CORTECO 49399406, BLUE PRINT ADN187190, GSP S070765, OMG SRL G10.5595, MONROE L14135, Oyodo 10K1057-OYO. Also left out: control arm kit MAPCO 53358 (not a tie rod end) and MAGNETI MARELLI 301191605860 (trodo shows \"Front Axle Right\" but \"Rod/Strut: Camber Link\", doubtful).",
+    "A.B.S. 230812 conflict: gutap.am (s3) lists A.B.S. 230812 as an analog of 0221-C11RH, but trodo.com (s5) shows A.B.S. 230812 as \"Front Axle Left, outer\" and A.B.S. 230811 as \"Front Axle Right, outer\" (s6). Because the left side must not be stored, A.B.S. 230812 is left out and A.B.S. 230811 (trodo only) is stored unverified.",
+    "The trodo.com search by D8520EW00A (s6) returns many left-side tie rod ends together with right-side ones, so a search hit there is a weaker link than a gutap.am analog. Several stored items are marked for both sides by trodo.com (SKF VKDY 812002 paired with VKDY 812003, BOSCH 0 986 140 579 paired with 0 986 140 578, NK 5032282 paired with 5032281, NIPPARTS N4821106, MEYLE 36-16 020 0028, FAG 840 1189 10, 555 SE-4951R); paired article numbers are not stored. Analogs shown by one site only stay unverified; check side and fitment before swapping.",
+    "Fitment from two kinds of data. febest.de (s1) gives 67 market rows (model, frame, production dates, market code in brackets: JP, GR, GL, EL, ER, AR, CA, US); rows with the same model, frame and dates in two markets are merged into one row: CUBE Z12 2009.02 [CA, US]; CUBE Z12 2009.08 [EL, ER]; NV200 M20 2009.08-2010.05 [EL, ER]; NV200 SPAINMAKE M20M 2009.11 [EL, ER]; TIIDA C11X 2007.03 [EL, ER]; TIIDA SEDAN SC11X 2007.02 [EL, ER]; VERSA C11X 2006.05-2013.04 [CA, US]; VERSA SEDAN SC11X 2006.12-2011.06 [CA, US]. Rows without an end date on febest.de are stored open. Model names (e.g. \"TIIDA JPN MAKE\", \"NV200 SPAINMAKE\", \"LIVINA SAF MAKE\") are kept as febest.de writes them (production plant variants).",
+    "TecDoc-style rows (trodo.com s4, gutap.am s3): trodo.com shows 21 modifications, gutap.am 11. 10 rows match on model, modification and hp and are verified (CUBE Z12 x3, MICRA C+C III 1.4, NOTE 1.6, NV200/EVALIA Bus 1.6, TIIDA Hatchback C11 1.6, 1.8 JC11, 1.5 dCi 106 hp, 1.8 106 hp). Rows only on trodo.com stay unverified (CUBE Z11 x2, MICRA III K12 x4, NOTE 1.5 HR15DE, NV200 Van x2, TIIDA Saloon SC11 x4, TIIDA Hatchback 1.5 dCi 103 PS). Row only on gutap.am, unverified: NISSAN (DFAC) TIIDA седан (C11) 1.6 HR16DE 107 hp from 2005 (DFAC = Dongfeng Nissan, China); make written as gutap.am shows it. The brand catalog febest.de (s1) covers CUBE Z11/Z12, MARCH/MICRA K12, NOTE E11, NV200 M20, TIIDA C11 and TIIDA LATIO/SEDAN SC11 at frame level. gutap.am gives hp and years only; kW and months come from trodo.com; years agree on all matched rows. gutap.am end date \"11.2026\" (today) and trodo.com \"0/0\" are stored as open. Body from gutap.am (Наклонная задняя часть = Hatchback, Кабриолет = Convertible, вэн = Van, Автобус = Bus, седан = Saloon) or from the trodo.com model name (Saloon, Van); left empty where neither gives it. trodo.com engine codes such as \"K9K 270; K9K\" are kept as written.",
+    "amayama.com \"may fit to\" lists (not stored as rows): 48520-3U025 (s7) Bluebird Sylphy, Cube, Cube Cubic, Grand Livina, Latio, Livina, March, Note, Tiida, Tiida Latio, Wingroad, engines CR12DE, CR14DE, HR15DE, HR16DE, MR18DE, MR20DE; D8520-EW00A (s8) adds AD / AD Expert, Livina X-Gear, NV200, Sylphy, Tiida Sedan, Vanette, Versa. These agree with the febest.de model list.",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) FEBEST GmbH, Lautzenhausen 55483, phone +49. Country of manufacture not found.",
+    "Photos: 1 = FEBEST product photo from febest.de (s1, static.febest.de big image); 2 = FEBEST drawing from febest.de (s1) showing 0221-C11LH / 0221-C11RH on the steering rack; 3 = product photo with FEBEST ruler from the gutap.am page (s3, alt \"FEBEST 0221-C11RH\", served from picture.new.by). Downloaded per Jora's 2026-11-18 decision although static.febest.de is robots-blocked. The trodo.com and amayama.com images were not downloaded.",
+    "Time stamps are the last real date -u reading taken before each step (several pages were read after one reading)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0221C11RH/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with NISSAN, NISSAN (DFAC) and all model rows expanded)",
+      "at": "2026-11-19T08:50:25Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST+0221-C11RH (Chrome; 1 result)",
+      "at": "2026-11-19T08:51:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-end-febest-0221-c11rh (Chrome; 5 vehicle groups and 9 model rows expanded, OE Numbers)",
+      "at": "2026-11-19T08:51:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=485203U025&product_list_limit=48&product_list_order=price (Chrome; pages 1-2, 29 results)",
+      "at": "2026-11-19T08:52:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/485203u025 (Chrome, read_page)",
+      "at": "2026-11-19T08:52:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/d8520ew00a (Chrome, find)",
+      "at": "2026-11-19T08:52:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0221-C11RH (Chrome; form kept another researcher's code 0221-J10RH; pressed Clear, typed 0221-C11RH, Find: Total 1, 0221-C11RH STEERING TIE ROD END RIGHT, D8520-EW00A)",
+      "at": "2026-11-19T08:53:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod_end_right-0221_c11rh (Chrome; 67 compatible model rows)",
+      "at": "2026-11-19T08:53:04Z",
+      "useful": true
+    },
+    {
+      "what": "curl https://febest.de/en/details/steering_tie_rod_end_right-0221_c11rh and https://gutap.am/detail/0221C11RH/febest/ (image URLs only)",
+      "at": "2026-11-19T08:53:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/steering_tie_rod_end_right-0221_c11rh (Chrome; Russian name)",
+      "at": "2026-11-19T08:53:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=D8520EW00A&product_list_limit=48&product_list_order=price (Chrome; pages 1-2, 48 results, mixed left and right)",
+      "at": "2026-11-19T08:54:04Z",
+      "useful": true
+    }
+  ]
+}

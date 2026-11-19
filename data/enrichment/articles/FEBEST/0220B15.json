@@ -1,0 +1,1542 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0220B15",
+    "code_norm": "0220B15",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "ОПОРА ШАРОВАЯ"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T08:48:19Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/ball_joint_front_lower_arm-0220_b15",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T08:44:08Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/ball_joint_front_lower_arm-0220_b15",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T08:44:08Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0220B15/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T08:44:43Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/ball-joint-febest-0220-b15",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T08:46:00Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/401604M400",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T08:46:00Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Ball joint front lower arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора шаровая переднего нижнего рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ստորին լծակի գնդային հենարան (շառավոյ)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-4M400",
+      "code_norm": "401604M400",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "40160-4M700",
+      "code_norm": "401604M700",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4M400",
+      "code_norm": "545004M400",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4M401",
+      "code_norm": "545004M401",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4M410",
+      "code_norm": "545004M410",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4M411",
+      "code_norm": "545004M411",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4M500",
+      "code_norm": "545004M500",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4M501",
+      "code_norm": "545004M501",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4M700",
+      "code_norm": "545004M700",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4M701",
+      "code_norm": "545004M701",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-4Z005",
+      "code_norm": "545004Z005",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-95F0A",
+      "code_norm": "5450095F0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-BM400",
+      "code_norm": "54500BM400",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-BM410",
+      "code_norm": "54500BM410",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-BN300",
+      "code_norm": "54500BN300",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-FN600",
+      "code_norm": "54500FN600",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4M400",
+      "code_norm": "545014M400",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4M401",
+      "code_norm": "545014M401",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4M410",
+      "code_norm": "545014M410",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4M411",
+      "code_norm": "545014M411",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4M500",
+      "code_norm": "545014M500",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4M501",
+      "code_norm": "545014M501",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4M700",
+      "code_norm": "545014M700",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4M701",
+      "code_norm": "545014M701",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-4Z005",
+      "code_norm": "545014Z005",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-95F0A",
+      "code_norm": "5450195F0A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-BM400",
+      "code_norm": "54501BM400",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-BM410",
+      "code_norm": "54501BM410",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-BN301",
+      "code_norm": "54501BN301",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-FN600",
+      "code_norm": "54501FN600",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SAMSUNG",
+      "code": "44401 31700",
+      "code_norm": "4440131700",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SAMSUNG",
+      "code": "44402 31700",
+      "code_norm": "4440231700",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CB0314",
+      "code_norm": "CB0314",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CBN-30",
+      "code_norm": "CBN30",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MONROE",
+      "code": "L14060",
+      "code_norm": "L14060",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRISCAN",
+      "code": "8500 14060",
+      "code_norm": "850014060",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "NI-BJ-2783",
+      "code_norm": "NIBJ2783",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "LB-130",
+      "code_norm": "LB130",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JBJ182",
+      "code_norm": "JBJ182",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AISIN",
+      "code": "JBJNI-003",
+      "code_norm": "JBJNI003",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "53-01-130",
+      "code_norm": "5301130",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS1163",
+      "code_norm": "SS1163",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "BJ10011",
+      "code_norm": "BJ10011",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAWE",
+      "code": "8500 14060",
+      "code_norm": "850014060",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BBJ5228",
+      "code_norm": "BBJ5228",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "53130",
+      "code_norm": "53130",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTE",
+      "code": "CBJ06005",
+      "code_norm": "CBJ06005",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ÜRO PARTS",
+      "code": "0003301007",
+      "code_norm": "0003301007",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9040052",
+      "code_norm": "9040052",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MILES",
+      "code": "DB35015",
+      "code_norm": "DB35015",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOBILAND",
+      "code": "130101420",
+      "code_norm": "130101420",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MB-4592",
+      "code_norm": "MB4592",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CBSS 2",
+      "code_norm": "CBSS2",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CB0352",
+      "code_norm": "CB0352",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K90434",
+      "code_norm": "K90434",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK620358",
+      "code_norm": "RK620358",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK620359",
+      "code_norm": "RK620359",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "41788",
+      "code_norm": "41788",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "ALMERA",
+      "chassis": "B10RS",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA JPN MAKE",
+      "chassis": "N16",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA",
+      "chassis": "N16E",
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2005,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA",
+      "chassis": "N16E",
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2005,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA UK MAKE",
+      "chassis": "N16E",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY",
+      "chassis": "G10",
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD",
+      "chassis": "U14",
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PRESEA",
+      "chassis": "R11",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2000,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PRIMERA",
+      "chassis": "P11",
+      "year_from": 1996,
+      "month_from": 12,
+      "year_to": 2001,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR",
+      "chassis": "N16",
+      "year_from": 1999,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR",
+      "chassis": "N16",
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PULSAR",
+      "chassis": "N16",
+      "year_from": 2000,
+      "month_from": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA",
+      "chassis": "B15U",
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA",
+      "chassis": "B15X",
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SUNNY",
+      "chassis": "B15",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SUNNY EGP MAKE",
+      "chassis": "N16G",
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SUNNY",
+      "chassis": "G10",
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 2,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SUNNY/ALMERA",
+      "chassis": "B10RS",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "WINGROAD/AD",
+      "chassis": "Y11",
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II Hatchback",
+      "chassis": "N16",
+      "modification": "1.5",
+      "engine_code": "QG15DE",
+      "engine_cc": 1498,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2000,
+      "month_from": 3,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II Hatchback",
+      "chassis": "N16",
+      "modification": "1.5",
+      "engine_code": "QG15DE",
+      "engine_cc": 1497,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II Hatchback",
+      "chassis": "N16",
+      "modification": "1.8",
+      "engine_code": "QG18DE",
+      "engine_cc": 1769,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2002,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II Hatchback",
+      "chassis": "N16",
+      "modification": "1.8",
+      "engine_code": "QG18DE",
+      "engine_cc": 1769,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II Hatchback",
+      "chassis": "N16",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 722",
+      "engine_cc": 1461,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II Hatchback",
+      "chassis": "N16",
+      "modification": "2.2 Di",
+      "engine_code": "YD22DDT",
+      "engine_cc": 2184,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2000,
+      "month_from": 3,
+      "year_to": 2003,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II Hatchback",
+      "chassis": "N16",
+      "modification": "2.2 dCi",
+      "engine_code": "YD22DDT",
+      "engine_cc": 2184,
+      "power_kw": 82,
+      "power_hp": 112,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II Hatchback",
+      "chassis": "N16",
+      "modification": "2.2 dCi",
+      "engine_code": "YD22DDT",
+      "engine_cc": 2184,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II",
+      "chassis": "N16",
+      "modification": "1.8",
+      "engine_code": "QG18DE",
+      "engine_cc": 1769,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2002,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II",
+      "chassis": "N16",
+      "modification": "1.8",
+      "engine_code": "QG18DE",
+      "engine_cc": 1769,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II",
+      "chassis": "N16",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 722",
+      "engine_cc": 1461,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II",
+      "chassis": "N16",
+      "modification": "2.2 Di",
+      "engine_code": "YD22DDT",
+      "engine_cc": 2184,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II",
+      "chassis": "N16",
+      "modification": "2.2 dCi",
+      "engine_code": "YD22DDT",
+      "engine_cc": 2184,
+      "power_kw": 82,
+      "power_hp": 112,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II",
+      "chassis": "N16",
+      "modification": "1.5",
+      "engine_code": "QG15DE",
+      "engine_cc": 1498,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA II",
+      "chassis": "N16",
+      "modification": "1.5",
+      "engine_code": "QG15DE",
+      "engine_cc": 1497,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALMERA Classic",
+      "chassis": "B10",
+      "modification": "1.6 16V",
+      "engine_code": "QG16DE",
+      "engine_cc": 1597,
+      "power_kw": 79,
+      "power_hp": 107,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 3,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "BLUEBIRD SYLPHY I",
+      "chassis": "G10, N16",
+      "modification": "1.6",
+      "engine_code": "QG16DE",
+      "engine_cc": 1597,
+      "power_kw": 87,
+      "power_hp": 118,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA V",
+      "chassis": "B15",
+      "modification": "1.8",
+      "engine_code": "QG18DE",
+      "engine_cc": 1769,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA V",
+      "chassis": "B15",
+      "modification": "2.0",
+      "engine_code": "SR20DE",
+      "engine_cc": 1998,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA V",
+      "chassis": "B15",
+      "modification": "1.8",
+      "engine_code": "QG18DE",
+      "engine_cc": 1769,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SENTRA V",
+      "chassis": "B15",
+      "modification": "2.0",
+      "engine_code": "SR20DE",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SUNNY IV Saloon",
+      "chassis": "N16",
+      "modification": "1.6",
+      "engine_code": "QG16DE",
+      "engine_cc": 1597,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0220B15/1.jpg",
+      "image_url": "https://picture.new.by/images/4674/90b9b1115e3e68b0b4bdddb350ceb3d6db5ac5e8.jpg",
+      "source_id": "s3",
+      "sha256": "978714d514dc68dd0255fe77552a0a90edaf5386c4bda09ccfd2c2cb8b84c989",
+      "bytes": 9084
+    },
+    {
+      "file": "photos/FEBEST/0220B15/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/0262e0efa4ffce3d17c1a5a4c5190a8623d8fdc8.jpg",
+      "source_id": "s3",
+      "sha256": "0517a230ff0300ad922e561b2410d85f791ee3855b042c33160f4dfa10df184e",
+      "bytes": 24442
+    },
+    {
+      "file": "photos/FEBEST/0220B15/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/5d3f7495b8b8e4f544a2329383b3348dba75bffe.jpg",
+      "source_id": "s3",
+      "sha256": "7f24e1cb0a8ccefb58b253f3ca642237d51b14a809dc0360c50656b8c8ff1f10",
+      "bytes": 30598
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-19 in Jora's Chrome: febest.de (s1, s2; search form cleared and code 0220-B15 typed, result 'Total 1' showed 0220-B15), gutap.am (s3, tabs Оригинальные номера and Применяемость with NISSAN and all 3 model rows expanded, analogs list), trodo.com (s4, all 4 vehicle groups and all 6 model rows expanded), amayama.com (s5; also 54500-4M401 page, see below). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "Identification: febest.de names 0220-B15 \"BALL JOINT FRONT LOWER ARM\" / \"ОПОРА ШАРОВАЯ ПЕРЕДНЕГО НИЖНЕГО РЫЧАГА\". Dealer description \"ОПОРА ШАРОВАЯ\" matches. EAN 4056111023946 on both gutap.am (s3) and trodo.com (s4). No side: febest.de gives no left/right, and the OE lists hold both 54500-xxxxx and 54501-xxxxx arm numbers.",
+    "OE numbers: febest.de (s1) shows only #54500-4M401, where '#' means an assembled-unit OE number. amayama.com (page https://www.amayama.com/en/part/nissan/545004M401, read 2026-11-19) names 54500-4M401 \"LINK COMPLETE, TRANSVERSE RH\", i.e. the whole front lower arm. All NISSAN 54500-xxxxx / 54501-xxxxx numbers here are lower arm ASSEMBLY numbers (the ball joint is part of the arm); they are kept only to find this joint by the arm number, do not sell the joint as the whole arm. NISSAN 40160-4M400 and 40160-4M700 are the ball joint numbers proper; amayama.com (s5) lists 40160-4M400 as Genuine Nissan with FEBEST 0220B15 \"BALL JOINT\" as an aftermarket alternative. gutap.am (s3) and trodo.com (s4) show the same 30 NISSAN numbers and SAMSUNG 44401-31700 / 44402-31700 (Renault Samsung; models not shown).",
+    "Analogs: gutap.am (s3) 'Аналоги и заменители' list (20 items). trodo.com (s4) lists CTR, MOOG and SIDEM codes under 'OE Numbers'; stored as analogs. Only CTR CB0314 and CTR CBN-30 / CBN 30 appear on both. MOOG K90434, RK620358, RK620359 come from trodo.com only. Analogs shown by one site only stay unverified. Each analog may cover a different set of cars; check fitment before swapping.",
+    "Fitment from two kinds of data. febest.de (s1) rows per market; rows with the same model, chassis and years were merged: ALMERA JPN MAKE N16 [EL]+[ER], ALMERA N16E 2001.04-2005.08 [AR]+[GL], ALMERA UK MAKE N16E [EL]+[ER], SENTRA B15U [CA]+[US]. Other market tags of s1: ALMERA B10RS [EL], ALMERA N16E 2001.03-2005.10 [GR], BLUEBIRD SYLPHY G10 [JP], BLUEBIRD U14 [JP], PRESEA R11 [JP], PRIMERA P11 [GL], PULSAR N16 [GR] 1999.11-2011.12 / [GL] 1999.12-2011.12 / [AR] from 2000.05 (no end), SENTRA B15X [GL], SUNNY B15 [JP], SUNNY EGP MAKE N16G [GL], SUNNY G10 [GR], SUNNY/ALMERA B10RS [GL], WINGROAD/AD Y11 [JP]. Model names such as 'ALMERA JPN MAKE' and 'SUNNY EGP MAKE' are kept as s1 writes them.",
+    "TecDoc rows (trodo.com s4 + gutap.am s3): gutap.am gives hp, engine, cc, drive, body and years only; kW and months come from trodo.com. gutap.am lists only ALMERA II (N16) sedan (7 rows), ALMERA Classic (B10) and BLUEBIRD SYLPHY I (G10, N16); these rows are verified. Rows on trodo.com only (unverified): all 8 ALMERA II Hatchback (N16) rows (incl. 2.2 dCi 136 PS, not on gutap.am), 4 SENTRA V (B15) rows (body not given) and SUNNY IV Saloon (N16) 1.6. ALMERA Classic (B10): trodo.com writes the end date as '0/0' and gutap.am as '11.2026' (today), so year_to is left empty. gutap.am years start 2000 for ALMERA II 1.5 90 hp and 2.2 Di; trodo.com gives 07/2000 for the sedan and 03/2000 for the hatchback.",
+    "Doubt: trodo.com (s4) lists SUNNY IV Saloon (N16) 1.6 QG16DE 09/1997-12/1999; N16 cars are from 1999-2000 on (febest.de: PULSAR N16 from 1999.11), so these years look wrong in the TecDoc data. Check the VIN.",
+    "Doubt: febest.de (s1) also lists older chassis (BLUEBIRD U14, PRESEA R11, PRIMERA P11, SUNNY B15, WINGROAD Y11) that the TecDoc sites do not show; trust s1 (brand catalog), but check by VIN for these.",
+    "Position: s1 \"front lower arm\", s3 \"Передняя нижняя ось\", s4 \"Lower Front Axle\".",
+    "Photos are from the gutap.am product page (s3, alt text \"FEBEST 0220-B15\"), served from picture.new.by. 1 = first frame of the 50-frame 360° photo set (ball joint with nut, cotter pin, rings and FEBEST ruler), 2 = FEBEST product photo, 3 = FEBEST drawing showing 0220-B15 on the front lower arm with bushings NAB-001, NAB-003S, NAB-003B. The trodo.com, febest.de and amayama.com images were not downloaded (gutap set is the same FEBEST material, max 3 photos).",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE. gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/en/catalog?code=0220-B15 (Chrome; first showed another researcher's code 0182-ACV40RRH, then Clear, typed 0220-B15, Total 1: 0220-B15 BALL JOINT FRONT LOWER ARM #54500-4M401)",
+      "at": "2026-11-19T08:44:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/ball_joint_front_lower_arm-0220_b15 (Chrome)",
+      "at": "2026-11-19T08:44:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/ball_joint_front_lower_arm-0220_b15 (Chrome)",
+      "at": "2026-11-19T08:44:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0220B15/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with NISSAN and 3 model rows expanded, analogs list; plus one curl of the page to find picture.new.by image URLs)",
+      "at": "2026-11-19T08:44:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200220-B15 (Chrome; 1 result)",
+      "at": "2026-11-19T08:46:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/ball-joint-febest-0220-b15 (Chrome; 4 vehicle groups and 6 model rows expanded, OE numbers)",
+      "at": "2026-11-19T08:46:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/401604M400 (Chrome, read_page; Genuine Nissan 40160-4M400, FEBEST 0220B15 BALL JOINT as aftermarket alternative; compatibility table not rendered)",
+      "at": "2026-11-19T08:46:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/545004M401 (Chrome, screenshot; LINK COMPLETE, TRANSVERSE RH, original replacement 545004M400)",
+      "at": "2026-11-19T08:46:25Z",
+      "useful": true
+    }
+  ]
+}

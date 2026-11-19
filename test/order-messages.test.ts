@@ -40,6 +40,7 @@ const ORDER: Order = {
   searchedCode: '3003435120',
   matchKind: 'exact',
   customerTitle: null,
+  chatVehicleId: null,
 };
 
 const buttonData = (markup: unknown): string[] =>
@@ -194,4 +195,22 @@ test('admin lines for a vehicle order and the VIN', () => {
   assert.ok(!adminOrderText(ORDER, 'ZZ_A', 'notified', null).includes('VIN:'));
   const summary = summaryText(vehicle);
   assert.ok(summary.includes('MEYLE\nОпора') && !summary.includes('3003435120') && !summary.includes('4RUNNER'), summary);
+});
+
+test('admin lines for an order with the car from the VIN', () => {
+  const vehicle: Order = { ...ORDER, matchKind: 'vehicle', searchedCode: 'TOYOTA CAMRY 2012 · brake pads', customerTitle: 'Колодки' };
+  const car = { label: 'Toyota Camry 2012, 2AR-FE', source: 'vpic' as const, rejected: null };
+  const text = adminOrderText(vehicle, 'ZZ_A', 'notified', '4T1BF1FK0CU123456', car);
+  assert.ok(text.includes('🚗 Подобрано по VIN: Toyota Camry 2012, 2AR-FE (NHTSA)'), text);
+  assert.ok(!text.includes('уточните VIN'), text);
+  assert.ok(text.includes('VIN: 4T1BF1FK0CU123456'), text);
+  const src = (source: 'admin' | 'customers' | 'customer') => adminOrderText(vehicle, 'ZZ_A', 'notified', null, { ...car, source });
+  assert.ok(src('admin').includes('(подтверждено)'));
+  assert.ok(src('customers').includes('(2 клиента)'));
+  assert.ok(src('customer').includes('(со слов клиента)'));
+  const rejected = adminOrderText(vehicle, 'ZZ_A', 'notified', null, { ...car, source: 'customer', rejected: 'Toyota Camry 2012 (vpic)' });
+  assert.ok(rejected.includes('⚠️ Клиент сказал, что расшифровка неверна: Toyota Camry 2012 (vpic)'), rejected);
+  const exact = adminOrderText(ORDER, 'ZZ_A', 'notified', '4T1BF1FK0CU123456', car);
+  assert.ok(exact.includes('VIN: 4T1BF1FK0CU123456\n🚗 По VIN: Toyota Camry 2012, 2AR-FE (NHTSA)'), exact);
+  assert.ok(!exact.includes('Подобрано'), exact);
 });

@@ -19,7 +19,8 @@
     "enrich:check": "tsx scripts/enrich-check.ts",
     "enrich:todo": "tsx --env-file-if-exists=.env scripts/enrich-todo.ts",
     "enrich:photo": "tsx scripts/enrich-photo.ts",
-    "enrich:load": "tsx --env-file-if-exists=.env scripts/enrich-load.ts"
+    "enrich:load": "tsx --env-file-if-exists=.env scripts/enrich-load.ts",
+    "vin:decode": "tsx --env-file-if-exists=.env scripts/vin-decode.ts"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.10.0",

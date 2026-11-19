@@ -13,14 +13,21 @@ import {
   adminOrderText,
   dealerAnswerMarkup,
   dealerOrderText,
+  staffMarkup,
   fill,
   isCancelText,
   promptMessage,
   summaryKey,
   type CustomerAction,
   type Markup,
+  type AdminCar,
 } from './messages.ts';
 import * as store from './order-store.ts';
+import { carLabel } from '../vin/car-note.ts';
+import { getChatVehicleById, getPattern, savePattern } from '../vin/vin-store.ts';
+import { canonicalMake } from '../search/search-by-vehicle.ts';
+import { modelFamilies } from '../search/model-family.ts';
+import type { InlineKeyboard } from 'grammy';
 import type { Order, OrderStatus } from './order-store.ts';
 
 export const MAX_SENT_ORDERS_PER_DAY = 10;
@@ -70,7 +77,14 @@ export interface OrderService {
    * the summaryKey of the summary whose button was pressed.
    */
   handleButton(chat: ChatInfo, orderId: number, a: CustomerAction, key?: string): Promise<string | undefined>;
-  answer(byChatId: number, orderId: number, answer: 'accepted' | 'rejected'): Promise<{ callbackText: string; pressedSuffix?: string }>;
+  /** `markup`: the buttons left on the pressed message (an admin's "car is right"). */
+  answer(
+    byChatId: number,
+    orderId: number,
+    answer: 'accepted' | 'rejected',
+  ): Promise<{ callbackText: string; pressedSuffix?: string; markup?: InlineKeyboard }>;
+  /** Admin "✅ Машина верная": the order's VIN car becomes the pattern's car (source admin). */
+  confirmCar(byChatId: number, orderId: number): Promise<{ callbackText: string; markup?: InlineKeyboard }>;
   cancelDrafts(chatId: number): Promise<void>;
   /** Reply text when the /start payload links an admin or dealer chat, else null. */
   linkFromStart(chatId: number, payload: string): Promise<string | null>;
@@ -176,6 +190,7 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
         searchLogId: log.searchLogId,
         searchedCode: log.query.trim(),
         matchKind: 'vehicle',
+        chatVehicleId: log.chatVehicleId,
         customerTitle: productId === null ? null : pickName(await store.getProductNames(db, productId), lang),
       };
     }
@@ -214,16 +229,62 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
     await sender.send(o.chatId, msg.text, msg.markup);
   }
 
+  /** The order's VIN car for Jora's message, or null. */
+  async function adminCar(o: Order): Promise<AdminCar | null> {
+    if (o.chatVehicleId === null) return null;
+    const v = await getChatVehicleById(db, o.chatVehicleId);
+    return v ? { label: carLabel(v), source: v.source, rejected: v.rejected } : null;
+  }
+
+  /** True when the order's VIN car is only the customer's word and no stronger source knows the pattern. */
+  async function needsCarConfirm(o: Order): Promise<boolean> {
+    if (o.chatVehicleId === null) return false;
+    const v = await getChatVehicleById(db, o.chatVehicleId);
+    if (!v || (v.source !== 'customer' && v.source !== 'local') || !v.make || !v.model) return false;
+    const p = await getPattern(db, v.pattern);
+    return !p || p.source === 'vpic_none';
+  }
+
+  /**
+   * Rule C: a customer-named car is learned for its VIN pattern when another
+   * sent order, from another chat and another phone, named the same car.
+   */
+  // Phones are compared by digits: "+37491…" and "37491…" are one customer.
+  const digits = (phone: string) => phone.replace(/\D/g, '');
+
+  async function learnFromCustomers(o: Order): Promise<void> {
+    if (o.chatVehicleId === null) return;
+    const v = await getChatVehicleById(db, o.chatVehicleId);
+    if (!v || v.source !== 'customer' || !v.make || !v.model || v.year === null) return;
+    const families = new Set(modelFamilies(v.model));
+    const agrees = (await store.getPatternOrders(db, v.pattern)).some(
+      (r) =>
+        r.orderId !== o.id &&
+        r.chatId !== o.chatId &&
+        r.phone !== null &&
+        digits(r.phone) !== digits(o.phone ?? '') &&
+        r.source === 'customer' &&
+        r.make !== null &&
+        canonicalMake(r.make) === canonicalMake(v.make!) &&
+        r.year === v.year &&
+        r.model !== null &&
+        modelFamilies(r.model).some((f) => families.has(f)),
+    );
+    if (agrees) await savePattern(db, v.pattern, v, 'customers', now());
+  }
+
   async function notifyNewOrder(o: Order): Promise<void> {
     const dealer = await store.getDealer(db, o.dealerId);
     let delivery: 'notified' | 'not_connected' | 'failed' = 'not_connected';
     if (dealer.chatId !== null) {
-      delivery = (await trySend(dealer.chatId, dealerOrderText(o), dealerAnswerMarkup(o.id))) ? 'notified' : 'failed';
+      delivery = (await trySend(dealer.chatId, dealerOrderText(o), staffMarkup(o, false, false))) ? 'notified' : 'failed';
     }
     const admins = await store.listAdminChats(db);
     if (admins.length === 0) console.warn(`Order ${o.id}: no admin chat is connected (use the admin link).`);
     const vin = await store.getLatestVin(db, o.chatId, new Date(now().getTime() - VIN_WINDOW_MS));
-    for (const admin of admins) await trySend(admin, adminOrderText(o, dealer.code, delivery, vin), dealerAnswerMarkup(o.id));
+    const car = await adminCar(o);
+    const markup = staffMarkup(o, true, await needsCarConfirm(o));
+    for (const admin of admins) await trySend(admin, adminOrderText(o, dealer.code, delivery, vin, car), markup);
   }
 
   async function confirm(o: Order, chat: ChatInfo, key: string | undefined): Promise<string | undefined> {
@@ -267,6 +328,7 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
     const sentOrder = await store.getOrder(db, o.id);
     if (!sentOrder) throw new Error(`Order ${o.id} vanished after sending`);
     await trySend(o.chatId, fill(ORDER_TEXTS.received[o.lang], { n: o.id }), REMOVE_KEYBOARD);
+    await learnFromCustomers(sentOrder).catch((err) => console.error(`Failed to learn the car of order ${o.id}:`, err));
     await notifyNewOrder(sentOrder);
     return undefined;
   }
@@ -365,7 +427,20 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
         for (const admin of admins) await trySend(admin, note);
       }
       const suffix = answer === 'accepted' ? STAFF_TEXTS.acceptedSuffix : STAFF_TEXTS.rejectedSuffix;
-      return { callbackText: suffix, pressedSuffix: suffix };
+      // An admin's message keeps its "car is right" button after the answer.
+      const markup = isAdmin ? staffMarkup({ id: order.id, status: answer }, true, await needsCarConfirm(order)) : undefined;
+      return { callbackText: suffix, pressedSuffix: suffix, ...(markup ? { markup } : {}) };
+    },
+
+    async confirmCar(byChatId, orderId) {
+      const admins = await store.listAdminChats(db);
+      if (!admins.includes(byChatId)) return { callbackText: STAFF_TEXTS.noAccess };
+      const order = await store.getOrder(db, orderId);
+      const v = order?.chatVehicleId ? await getChatVehicleById(db, order.chatVehicleId) : null;
+      if (!order || !v) return { callbackText: STAFF_TEXTS.notActive };
+      await savePattern(db, v.pattern, v, 'admin', now());
+      const markup = staffMarkup(order, true, false);
+      return { callbackText: STAFF_TEXTS.carConfirmed, ...(markup ? { markup } : {}) };
     },
 
     async cancelDrafts(chatId) {

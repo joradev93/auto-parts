@@ -8,6 +8,7 @@ import { getActiveConversation } from '../src/ai/conversation-store.ts';
 import { SYSTEM_PROMPT } from '../src/ai/system-prompt.ts';
 import { TOOLS, newTurnCards, runTool, type ToolContext, type TurnCards } from '../src/ai/tools.ts';
 import { refreshDerived } from '../src/enrichment/load.ts';
+import { createChatVehicle, getChatVehicle, getChatVehicleById, type ChatVehicle } from '../src/vin/vin-store.ts';
 
 const CHAT = -999002;
 let conn: PoolConnection;
@@ -293,7 +294,7 @@ test('vehicle search adds vehicle cards and asks for the alert', async () => {
   assert.ok(body.items.every((i: { match: string }) => i.match === 'vehicle'));
   assert.equal(cards.offers.length, 2);
   assert.ok(cards.offers.every((o) => o.result.match === 'vehicle'));
-  assert.deepEqual(cards.vehicle, { more: 0 });
+  assert.deepEqual(cards.vehicle, { more: 0, byVin: false });
   assert.equal(cards.lang, 'hy');
 });
 
@@ -301,7 +302,7 @@ test('page 2 shows the next offers and more counts down', async () => {
   await addCarParts(12);
   const p1 = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards)));
   assert.deepEqual([p1.found, p1.shown, p1.more], [12, 10, 2]);
-  assert.deepEqual(cards.vehicle, { more: 2 });
+  assert.deepEqual(cards.vehicle, { more: 2, byVin: false });
   const next = newTurnCards();
   const p2 = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput({ page: 2 })), ctx, next)));
   assert.deepEqual([p2.found, p2.shown, p2.more], [12, 2, 0]);
@@ -387,4 +388,138 @@ test('the tool schemas have at most 16 union-typed parameters (API limit)', () =
 
 test('SYSTEM_PROMPT leaves the VIN/code request after car cards to the bot', () => {
   assert.match(SYSTEM_PROMPT, /do not ask for the VIN or the part code yourself/);
+});
+
+/** A VIN row of this chat in the DB, loaded as the tool context's chat car. */
+async function chatCar(over: Partial<ChatVehicle> = {}): Promise<ChatVehicle> {
+  const base = {
+    chatId: CHAT,
+    vin: 'ZZZZZZZZ1ZZ000001',
+    pattern: 'ZZZZZZZZZZ',
+    make: 'ZZMAKE',
+    model: 'ZZRUNNER',
+    year: 2012,
+    engine: null,
+    chassis: null,
+    fuel: null,
+    body: null,
+    source: 'vpic' as const,
+    status: 'confirmed' as const,
+    pendingText: null,
+    rejected: null,
+    ...over,
+  };
+  await createChatVehicle(conn, base, new Date());
+  const car = await getChatVehicle(conn, CHAT, new Date());
+  assert.ok(car);
+  return car;
+}
+
+test('model unknown: the customer\'s model fills the chat car as a claim', async () => {
+  await addCarParts(1);
+  ctx.chatCar = await chatCar({ status: 'need_model', model: null, source: 'local' });
+  await runTool(toolUse('search_by_vehicle', vehicleInput({ model: 'ZZ Runner' })), ctx, cards);
+  const row = await getChatVehicleById(conn, ctx.chatCar.id);
+  assert.deepEqual([row?.status, row?.source, row?.model, row?.year], ['confirmed', 'customer', 'ZZ Runner', 2012]);
+  assert.equal(cards.vehicle?.byVin, true);
+});
+
+test('another make does not fill a model-unknown chat car', async () => {
+  await addCarParts(1);
+  ctx.chatCar = await chatCar({ status: 'need_model', make: 'OTHERMAKE', model: null, source: 'local' });
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  assert.equal((await getChatVehicleById(conn, ctx.chatCar.id))?.status, 'need_model');
+  assert.equal(cards.vehicle?.byVin, false);
+});
+
+test('not confirmed and the customer names another car: claim, with the decoded car kept as rejected', async () => {
+  await addCarParts(1);
+  ctx.chatCar = await chatCar({ status: 'asked', model: 'ZZOTHER', year: 2012 });
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  const row = await getChatVehicleById(conn, ctx.chatCar.id);
+  assert.deepEqual([row?.status, row?.source, row?.model], ['confirmed', 'customer', 'zz runner']);
+  assert.equal(row?.rejected, 'Zzmake ZZOTHER 2012 (vpic)');
+  assert.equal(cards.vehicle?.byVin, true);
+});
+
+test('confirmed chat car: cards for that car are by VIN, for another model not', async () => {
+  await addCarParts(1);
+  ctx.chatCar = await chatCar();
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  assert.equal(cards.vehicle?.byVin, true);
+  const body = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, newTurnCards())));
+  assert.match(body.note, /picked by the VIN/);
+
+  const other = newTurnCards();
+  ctx.chatCar = { ...ctx.chatCar, model: 'ZZOTHER' };
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, other);
+  assert.equal(other.vehicle?.byVin, false);
+  assert.equal((await getChatVehicleById(conn, ctx.chatCar.id))?.model, 'ZZRUNNER'); // confirmed rows are not changed
+});
+
+test('no chat car: byVin false and nothing stored', async () => {
+  await addCarParts(1);
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  assert.equal(cards.vehicle?.byVin, false);
+});
+
+test('show_parts keeps byVin of the vehicle search', async () => {
+  await addCarParts(1);
+  ctx.chatCar = await chatCar();
+  const r = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput({ part_type: null })), ctx, cards)));
+  await runTool(toolUse('show_parts', { refs: [r.candidates[0].ref], reply_language: 'hy' }), ctx, cards);
+  assert.equal(cards.vehicle?.byVin, true);
+});
+
+test('SYSTEM_PROMPT explains the car line from the VIN', () => {
+  assert.match(SYSTEM_PROMPT, /Car from the customer's VIN, confirmed/);
+  assert.match(SYSTEM_PROMPT, /not confirmed yet/);
+  assert.match(SYSTEM_PROMPT, /model unknown/);
+  assert.match(SYSTEM_PROMPT, /Never repeat the VIN/);
+});
+
+test('a search for the VIN car stores its id in search_log; another car stores none', async () => {
+  await addCarParts(1);
+  ctx.chatCar = await chatCar();
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  const last = async () => {
+    const [rows] = await conn.query<RowDataPacket[]>('SELECT chat_vehicle_id FROM search_log WHERE telegram_chat_id = ? ORDER BY id DESC LIMIT 1', [CHAT]);
+    return rows[0]?.chat_vehicle_id ?? null;
+  };
+  assert.equal(await last(), ctx.chatCar.id);
+  ctx.chatCar = { ...ctx.chatCar, model: 'ZZOTHER' };
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, newTurnCards());
+  assert.equal(await last(), null);
+});
+
+test('the chat already sent a VIN: "nothing found" and candidates ask only for the part code', async () => {
+  await addCarParts(1);
+  ctx.chatCar = await chatCar();
+  const none = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput({ model: 'nothing here' })), ctx, cards)));
+  assert.doesNotMatch(none.note, /part code or the VIN/);
+  assert.match(none.note, /part code/);
+  const candidates = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput({ part_type: 'tie rod' })), ctx, newTurnCards())));
+  assert.ok(candidates.candidates);
+  assert.doesNotMatch(candidates.note, /part code or the VIN/);
+});
+
+test('SYSTEM_PROMPT: with a car line from the VIN, never ask for the VIN again', () => {
+  assert.match(SYSTEM_PROMPT, /never ask for the VIN again/);
+});
+
+test('SYSTEM_PROMPT rule 2 asks for the VIN only when the customer has not sent it', () => {
+  assert.doesNotMatch(SYSTEM_PROMPT, /Nothing found -> ask for the part code or the car VIN\./);
+  assert.doesNotMatch(SYSTEM_PROMPT, /if none is, ask for the part code or the VIN\./);
+  assert.match(SYSTEM_PROMPT, /Nothing found -> ask for the part code \(and the car VIN only if the customer has not sent it\)/);
+});
+
+test('with a VIN car, "nothing found" tells the AI not to mention the VIN', async () => {
+  await addCarParts(1);
+  ctx.chatCar = await chatCar();
+  const none = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput({ model: 'nothing here' })), ctx, cards)));
+  assert.match(none.note, /already sent the VIN/);
+});
+
+test('SYSTEM_PROMPT: the language rule covers refusals and off-topic replies', () => {
+  assert.match(SYSTEM_PROMPT, /also when you refuse or answer an off-topic message/);
 });

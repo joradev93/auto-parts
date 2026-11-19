@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0188GXE10",
+    "code_norm": "0188GXE10",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Ролик обводной ремня грм"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T08:47:25Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/pulley_idler_timing_belt-0188_gxe10",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T08:44:08Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/pulley_idler_timing_belt-0188_gxe10",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T08:44:22Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0188GXE10/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T08:44:37Z",
+      "gave": [
+        "name.ru",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/deflection-guide-pulley-timing-belt-febest-0188-gxe10",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T08:45:33Z",
+      "gave": [
+        "name.en",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/toyota/1350588570",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T08:45:48Z",
+      "gave": [
+        "cross_refs",
+        "photos"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Timing belt idler pulley",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    "ru": {
+      "value": "Ролик обводной ремня ГРМ",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Գազաբաշխման (ԳԲՄ) փոկի շրջանցող գլանիկ (ռոլիկ)",
+      "translated_from": "en"
+    }
+  },
+  "position": null,
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3",
+        "s4"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "13505-88570",
+      "code_norm": "1350588570",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "PB-3041",
+      "code_norm": "PB3041",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA/ALTEZZA GITA",
+      "chassis": "GXE1#, JCE1#, SXE10",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 7,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA",
+      "chassis": "_E1_",
+      "modification": "2.0 VVTi (SXE10)",
+      "engine_code": "3S-GE",
+      "engine_cc": 1998,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA",
+      "chassis": "_E1_",
+      "modification": "2.0 VVTi (SXE10)",
+      "engine_code": "3S-GE",
+      "engine_cc": 1998,
+      "power_kw": 154,
+      "power_hp": 209,
+      "fuel": "petrol",
+      "body": "Saloon",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 11,
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0188GXE10/1.jpg",
+      "image_url": "https://static.febest.de/images/big/t/t2s5341_p0.jpg",
+      "source_id": "s1",
+      "sha256": "37c05daa85b07152eca01b1c8dcd8cfff43889a29d6d745bdaacfe03e16cbb7b",
+      "bytes": 167655
+    },
+    {
+      "file": "photos/FEBEST/0188GXE10/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/63e0606be45a33d546f4df258330313e6af246f5.jpg",
+      "source_id": "s3",
+      "sha256": "5a2898d4119ece7733ad6330ce1ac7bc548cffa6c547e578fd43d4f160f84011",
+      "bytes": 24120
+    },
+    {
+      "file": "photos/FEBEST/0188GXE10/3.jpg",
+      "image_url": "https://static.amayama.com/amayama2/1676005370354_big.jpg",
+      "source_id": "s5",
+      "sha256": "887911d4448239a5719943d87fb16be5ce1add7165c00c6e21144fda9c901742",
+      "bytes": 42112
+    }
+  ],
+  "notes": [
+    "Identification: febest.de names 0188-GXE10 \"PULLEY IDLER TIMING BELT\" / \"РОЛИК ОБВОДНОЙ РЕМНЯ ГРМ\" (s1, s2); gutap.am \"Ролик обводной ремня ГРМ\" (s3); trodo.com \"Deflection/Guide Pulley, timing belt\" in category Timing belt idler pulleys (s4). The dealer description matches. EAN 4056111075662 and inner diameter 25 mm on both gutap.am (s3) and trodo.com (s4). No fitting position given by any source (position null).",
+    "Researched 2026-11-19 in Jora's Chrome: febest.de (s1, s2; the search form first showed another researcher's code 0182-ACV40RRH, so Clear was pressed and 0188-GXE10 typed; result shows 0188-GXE10, 1 item), gutap.am (s3; tabs Оригинальные номера and Применяемость with TOYOTA and the ALTEZZA (_E1_) row expanded; analog list; one curl of the page for photo URLs), trodo.com (s4; TOYOTA ALTEZZA group and ALTEZZA (_E1_) row expanded, 2 modifications), amayama.com (s5, read with read_page). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs.",
+    "OE 13505-88570 is an assembly number: febest.de (s1) marks it with \"#\" (= assembled unit OE number), and amayama.com (s5) names it \"IDLER SUB-ASSY, TIMING BELT, NO.1\" (its photos show the pulley with a bracket). The FEBEST part is the pulley only, so the genuine Toyota part is a larger unit. amayama.com lists FEBEST 0188GXE10 as an aftermarket alternative of 13505-88570 (named \"BEARING\" there) and gives fitment Toyota Altezza, engine 3SGE.",
+    "Analogs: gutap.am (s3) lists 3 items; only LYNXAUTO PB-3041 (\"Ролик обводной ремня ГРМ\") is stored (unverified, one source; trodo.com search for \"LYNXAUTO PB-3041\" found nothing). Not stored: ASVA TYBP-004 (named \"Натяжной ролик клинового ремня\", a V-belt tensioner pulley) and SNR GA369.25 (named \"Ролик обводной ремня генератора\", an alternator belt idler) - other part types. trodo.com OE search for 1350588570 showed \"No products found\", so no analogs from there.",
+    "Fitment: febest.de (s1) gives one market row, TOYOTA ALTEZZA/ALTEZZA GITA GXE1#, JCE1#, SXE10, 1998.10-2005.07 [JP] (\"#\" is a wildcard digit as written by s1). TecDoc rows (trodo.com s4, gutap.am s3) give only ALTEZZA (_E1_) 2.0 VVTi (SXE10) 3S-GE, 200 PS and 209 PS; kW, cc and months from trodo.com, body (седан = Saloon) from gutap.am, both say petrol; gutap.am also says rear-wheel drive. Year conflict: trodo.com starts the 200 PS row in 10/1998, gutap.am says 1999; trodo.com years stored, both end 2005. amayama.com (s5) shows OE 13505-88570 only for Toyota Altezza with engine 3SGE.",
+    "Doubt: febest.de also lists chassis GXE1# (1G-FE engine) and JCE1# (2JZ-GE engine), but the TecDoc data (s3, s4) and amayama.com (s5) show only SXE10 with 3S-GE. Before selling for a GXE10 or JCE10 Altezza, check the engine.",
+    "Photos: 1 = febest.de product image (static.febest.de, watermarked), 2 = gutap.am product photo (picture.new.by, alt text \"FEBEST 0188-GXE10\"), 3 = amayama.com photo linked as \"Photo for FEBEST 0188GXE10\" (static.amayama.com); 1 and 3 look like the same FEBEST product photo. Downloaded per Jora's 2026-11-18 decision although febest.de/amayama images are robots- or terms-restricted.",
+    "Brand country Germany: trodo.com (s4) manufacturer FEBEST Autoteile GmbH, Berlin, DE; gutap.am (s3) shows FEBEST GmbH, Lautzenhausen (55483). Country of manufacture not found."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=0188-GXE10 (Chrome; form first showed another researcher's code 0182-ACV40RRH, so Clear pressed and 0188-GXE10 typed; 1 result PULLEY IDLER TIMING BELT, OE #13505-88570)",
+      "at": "2026-11-19T08:44:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/pulley_idler_timing_belt-0188_gxe10 (Chrome; 1 compatible model row; image URLs read with one curl of the page)",
+      "at": "2026-11-19T08:44:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/pulley_idler_timing_belt-0188_gxe10 (Chrome; РОЛИК ОБВОДНОЙ РЕМНЯ ГРМ)",
+      "at": "2026-11-19T08:44:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0188GXE10/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with TOYOTA and ALTEZZA (_E1_) expanded, analog list; one curl of the page for photo URLs)",
+      "at": "2026-11-19T08:44:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result/?q=febest+0188-GXE10 (Chrome; 1 result)",
+      "at": "2026-11-19T08:45:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/deflection-guide-pulley-timing-belt-febest-0188-gxe10 (Chrome; TOYOTA ALTEZZA group and ALTEZZA (_E1_) row expanded, OE numbers)",
+      "at": "2026-11-19T08:45:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/1350588570 (Chrome; read_page)",
+      "at": "2026-11-19T08:45:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/oem/1350588570 (Chrome; No products found)",
+      "at": "2026-11-19T08:46:15Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result/?q=13505-88570 (Chrome; no exact match, only unrelated items)",
+      "at": "2026-11-19T08:46:15Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result/?q=LYNXAUTO+PB-3041 (Chrome; only unrelated JAPANPARTS fuel pumps)",
+      "at": "2026-11-19T08:46:34Z",
+      "useful": false
+    }
+  ]
+}

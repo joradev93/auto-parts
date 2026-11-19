@@ -1,0 +1,550 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0320RR1R",
+    "code_norm": "0320RR1R",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Опора шаровая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-19T09:17:18Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/ball_joint_rear_arm-0320_rr1r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:15:14Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/ru/details/ball_joint_rear_arm-0320_rr1r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-19T09:15:14Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/0320RR1R/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T09:15:38Z",
+      "gave": [
+        "position",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/ball-joint-febest-0320-rr1r",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-19T09:16:24Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/honda/52390sjk023",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:17:18Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/honda/52400sjk023",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-19T09:17:18Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/febest/0320rr1r",
+      "site": "amayama.com",
+      "kind": "shop",
+      "fetched_at": "2026-11-19T09:17:18Z",
+      "gave": [
+        "photos"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Ball joint rear arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора шаровая заднего рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լծակի գնդային հենարան (շարավոյ)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52390-SJK-023",
+      "code_norm": "52390SJK023",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52400-SJK-023",
+      "code_norm": "52400SJK023",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52390-SJK-013",
+      "code_norm": "52390SJK013",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52400-SJK-013",
+      "code_norm": "52400SJK013",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52390-SYK-003",
+      "code_norm": "52390SYK003",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52400-SYK-003",
+      "code_norm": "52400SYK003",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52390-STK-A01",
+      "code_norm": "52390STKA01",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52400-STK-A01",
+      "code_norm": "52400STKA01",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0320-RR1",
+      "code_norm": "0320RR1",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "AC-264",
+      "code_norm": "AC264",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "JB28012",
+      "code_norm": "JB28012",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ETS",
+      "code": "56.BJ.304",
+      "code_norm": "56BJ304",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "27-28154",
+      "code_norm": "2728154",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "47-13734",
+      "code_norm": "4713734",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "BJ-AC-264",
+      "code_norm": "BJAC264",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PS30887",
+      "code_norm": "PS30887",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "ACURA",
+      "model": "RDX",
+      "chassis": "TB1",
+      "year_from": 2007,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIG",
+      "chassis": "RR1",
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIG",
+      "chassis": "RR2",
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIG",
+      "chassis": "RR5",
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIG",
+      "chassis": "RR6",
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR1",
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR2",
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR3",
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR4",
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ACURA",
+      "model": "RDX",
+      "modification": "2.3 Turbo All-wheel Drive",
+      "engine_code": "K23A1",
+      "engine_cc": 2300,
+      "power_kw": 179,
+      "power_hp": 243,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ACURA",
+      "model": "RDX",
+      "modification": "2.3 Turbo",
+      "engine_code": "K23A1",
+      "engine_cc": 2300,
+      "power_kw": 179,
+      "power_hp": 243,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "modification": "2.4 i-VTEC (RR1)",
+      "engine_code": "K24A1",
+      "engine_cc": 2354,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0320RR1R/1.jpg",
+      "image_url": "https://static.febest.de/images/big/t/t23hqg3_p0.jpg",
+      "source_id": "s1",
+      "sha256": "6e68a81020d59ff674dc0fcdb244f879ee3fe824a79d77c92cd543bdfc11a513",
+      "bytes": 258038
+    },
+    {
+      "file": "photos/FEBEST/0320RR1R/2.png",
+      "image_url": "https://static.febest.de/images/t/t23hqg3_s0.png",
+      "source_id": "s1",
+      "sha256": "93775fe607d261ab6c8dc0e7cfa7c590defb86bd5ee81b0381513ef391dd4cc7",
+      "bytes": 29666
+    },
+    {
+      "file": "photos/FEBEST/0320RR1R/3.jpg",
+      "image_url": "https://static.amayama.com/amayama2/1676004963553_big.jpg",
+      "source_id": "s7",
+      "sha256": "a61ccb10324a894323bd8c2fd16b70b7388da17d6f4f8c319591b1f5dec52351",
+      "bytes": 55583
+    }
+  ],
+  "notes": [
+    "Researched 2026-11-19 in Jora's Chrome: febest.de (s1, s2; the search form already showed 0320-RR1R and the result row was 0320-RR1R, 1 result), gutap.am (s3; tabs Цены и характеристики, Оригинальные номера, Применяемость with ACURA and RDX expanded), trodo.com (s4; both vehicle groups ACURA RDX and HONDA ELYSION and both model rows expanded, OE Numbers read), amayama.com (s5, s6, s7). gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent catalogs. fetched_at times are the first date -u readings taken right after each group of pages was read.",
+    "Identification: febest.de names 0320-RR1R \"BALL JOINT REAR ARM\" / \"ОПОРА ШАРОВАЯ ЗАДНЕГО РЫЧАГА\". The dealer description \"Опора шаровая\" matches. EAN 4056111095424 on both gutap.am (s3) and trodo.com (s4). The FEBEST drawing (photo 2) shows 0320-RR1R in the rear UPPER arm, next to arm bush HAB-218.",
+    "Side: not side-specific. The trailing R in the code means rear, not right: amayama.com lists FEBEST 0320RR1R \"BALL JOINT\" as an aftermarket alternative on BOTH genuine Honda arms 52390-SJK-023 (s5) and 52400-SJK-023 (s6), and gutap.am/trodo.com list both 52390-xxx and 52400-xxx numbers. So OE numbers of both arms are kept.",
+    "OE numbers are ARM ASSEMBLY numbers, not the ball joint alone: febest.de (s1) lists only #52390-SJK-023, where \"#\" means \"Assembled unit OE number\"; amayama.com names 52390-SJK-023 (s5) and 52400-SJK-023 (s6) \"ARM, SUSPENSION\" (Honda Elysion, engines J30A, K24A). The other 52390-/52400- numbers (SJK-013, SYK-003, STK-A01) come from gutap.am and trodo.com and are most likely arm assemblies of the same family (STK = Acura RDX); their part type was not checked one by one. Honda does not seem to sell this ball joint separately, so these numbers find the right part but are not the ball joint itself.",
+    "Analogs: only gutap.am (s3) \"Аналоги и заменители\" lists them, so all are unverified: ASVA 0320-RR1, TEKNOROT AC-264, JIKIU JB28012, ETS 56.BJ.304, DYS 27-28154, TALOSA 47-13734, RODRUNNER BJ-AC-264, PATRON PS30887 (all named \"Шаровая опора\"). The same list also has complete arms (DYS 26-28150, 26-28151, TALOSA 46-13730, 46-13731, SH AUTO PARTS SH-13023, SH-13024) and arm bush FEBEST HAB-218; these are not ball joints and were not stored. trodo.com searches by OE 52390SJK023 and 52390STKA01 found only FEBEST 0320-RR1R and FEBEST HAB-218. Each analog may cover a different set of cars; check fitment before swapping.",
+    "Fitment: febest.de (s1) gives chassis codes only, market tags ([US], [JP]) dropped: ACURA RDX TB1 from 2007, HONDA ELYSION RR1-RR4 and ELYSION PRESTIG (written so on febest.de) RR1, RR2, RR5, RR6, no years for Elysion. TecDoc rows: ACURA RDX 2.3 Turbo (FWD and AWD) K23A1 179 kW/243 PS 04/2006-12/2012 on both trodo.com and gutap.am (verified; gutap.am gives years 2006-2012 only). HONDA ELYSION (RR) 2.4 i-VTEC (RR1) K24A1 118 kW/160 PS from 05/2004 only on trodo.com (end date shown as \"0/0\", stored as open); gutap.am lists only ACURA, so this row is unverified by TecDoc sites, but febest.de lists ELYSION RR1.",
+    "Year difference: febest.de starts ACURA RDX TB1 at 2007, the TecDoc sites at 04/2006 (RDX model year 2007 started production in 2006). Both kept.",
+    "Position: s1 \"rear arm\", s3 \"Задний мост\", s4 \"Rear Axle\"; stored as \"rear axle\". The FEBEST drawing shows the upper rear arm, but no source states \"upper\" in text.",
+    "Photos: 1 = FEBEST product photo from febest.de (s1, static.febest.de big image), 2 = FEBEST drawing from febest.de showing 0320-RR1R in the rear upper arm with HAB-217, HAB-218, HAB-219 and HAB-037, 3 = product photo of FEBEST 0320RR1R from amayama.com (s7). Downloaded per Jora's decision of 2026-11-18 (static.febest.de is blocked in robots.txt; amayama has a copyright clause).",
+    "Brand country Germany: gutap.am (s3) manufacturer FEBEST GmbH, Lautzenhausen (55483), phone +49. Country of manufacture not found."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/en/catalog?code=0320-RR1R (Chrome; form showed code 0320-RR1R, result: 0320-RR1R BALL JOINT REAR ARM, #52390-SJK-023, Total 1)",
+      "at": "2026-11-19T09:15:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/ball_joint_rear_arm-0320_rr1r (Chrome; plus one curl of the same page to read image URLs)",
+      "at": "2026-11-19T09:15:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/ball_joint_rear_arm-0320_rr1r (Chrome)",
+      "at": "2026-11-19T09:15:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/0320RR1R/febest/ (Chrome; tabs Цены и характеристики, Оригинальные номера, Применяемость with ACURA and RDX expanded; plus one curl to read image URLs, not used)",
+      "at": "2026-11-19T09:15:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200320-RR1R (Chrome; 1 result)",
+      "at": "2026-11-19T09:16:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/ball-joint-febest-0320-rr1r (Chrome; groups ACURA RDX and HONDA ELYSION and model rows ACURA RDX (06-12), HONDA ELYSION (RR) expanded; OE Numbers read)",
+      "at": "2026-11-19T09:16:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52390sjk023 (Chrome, read_page)",
+      "at": "2026-11-19T09:17:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52400sjk023 (Chrome)",
+      "at": "2026-11-19T09:17:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/febest/0320rr1r (Chrome)",
+      "at": "2026-11-19T09:17:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52390SJK023&product_list_order=price&product_list_limit=48 (Chrome; only FEBEST 0320-RR1R and FEBEST HAB-218)",
+      "at": "2026-11-19T09:17:18Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52390STKA01&product_list_order=price&product_list_limit=48 (Chrome; only FEBEST 0320-RR1R and FEBEST HAB-218)",
+      "at": "2026-11-19T09:17:18Z",
+      "useful": false
+    }
+  ]
+}

@@ -155,3 +155,11 @@ test('a generation number or the make inside the model still finds the car', asy
   assert.deepEqual(products(await searchByVehicle(conn, q({ model: 'zz runner 55' }), MARKUP)), [ids.ZZV1]);
   assert.deepEqual(products(await searchByVehicle(conn, q({ model: 'ZZMake ZZ Runner' }), MARKUP)), [ids.ZZV1]);
 });
+
+test('a chassis list narrows by any of its codes', async () => {
+  const r = await searchByVehicle(conn, q({ chassis: 'XXX1, GRN285' }), MARKUP);
+  assert.deepEqual(products(r), [ids.ZZV1]);
+  assert.deepEqual(r.droppedFilters, []);
+  const slash = await searchByVehicle(conn, q({ chassis: 'XXX1/GRN285' }), MARKUP);
+  assert.deepEqual(slash.droppedFilters, []);
+});

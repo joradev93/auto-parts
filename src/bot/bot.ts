@@ -3,9 +3,11 @@
 import { sequentialize } from '@grammyjs/runner';
 import { Bot, type Context } from 'grammy';
 import type { AiTurnResult } from '../ai/turn.ts';
-import { ORDER_TEXTS, fill, type CustomerAction } from '../orders/messages.ts';
+import { ORDER_TEXTS, STAFF_TEXTS, fill, type CustomerAction } from '../orders/messages.ts';
 import type { ChatInfo, MessageInput, OrderService } from '../orders/service.ts';
 import type { CodeSearchResult } from '../search/search-by-code.ts';
+import { findVin } from '../vin/vin.ts';
+import type { VinService } from '../vin/service.ts';
 import { codeCandidate, hasDigit, isSingleWord } from './format.ts';
 import { fallbackText, splitForTelegram } from './reply.ts';
 import { TEXTS, clientLang, type Lang } from './texts.ts';
@@ -22,6 +24,8 @@ export interface BotDeps {
   runAiTurn: (chatId: number, text: string) => Promise<AiTurnResult>;
   closeConversations: (chatId: number) => Promise<void>;
   orders: OrderService;
+  /** VIN decoding, confirm buttons and the AI car note (src/vin/service.ts). */
+  vin: VinService;
 }
 
 
@@ -80,6 +84,42 @@ export function createBot(deps: BotDeps): Bot {
     }
   }
 
+  /**
+   * One AI turn and its answer: typing, the thinking message (deleted after),
+   * text, cards, the alert after vehicle cards, and the fallback text.
+   * Can take a few seconds: "typing" fades after ~5 s, so a short message
+   * stays until the answer.
+   */
+  async function aiTurn(ctx: Context, chatId: number, lang: Lang, text: string): Promise<void> {
+    await ctx.replyWithChatAction('typing');
+    const thinking = await ctx.reply(TEXTS.thinking[lang]).catch(() => null);
+    try {
+      const turn = await deps.runAiTurn(chatId, text);
+      // Only a turn that went through has the VIN text in its history.
+      if (turn.outcome === 'ok') await deps.vin.pendingDelivered(chatId);
+      for (const chunk of turn.text ? splitForTelegram(turn.text) : []) {
+        await ctx.reply(chunk);
+      }
+      const cardLang = turn.cards.lang ?? lang;
+      for (const o of turn.cards.offers) await deps.sendCard(chatId, o.result, cardLang, o.searchLogId);
+      if (turn.cards.vehicle && turn.cards.offers.length > 0) {
+        // Found by car, not by code: ask for the VIN or the code to be sure,
+        // or, for the customer's VIN car, say that we check it before sending.
+        const more = turn.cards.vehicle.more > 0 ? `\n${fill(TEXTS.moreResults[cardLang], { n: turn.cards.vehicle.more })}` : '';
+        const alert = turn.cards.vehicle.byVin ? TEXTS.vehicleAlertVin : TEXTS.vehicleAlert;
+        await ctx.reply(alert[cardLang] + more);
+      }
+      const fallback = fallbackText(turn.outcome, lang, turn.text !== null || turn.cards.offers.length > 0);
+      if (fallback) await ctx.reply(fallback);
+    } finally {
+      if (thinking?.message_id) {
+        await ctx.api
+          .deleteMessage(chatId, thinking.message_id)
+          .catch((err) => console.error(`Failed to delete the thinking message in chat ${chatId}:`, err));
+      }
+    }
+  }
+
   bot.on('message:text', async (ctx) => {
     const lang = clientLang(ctx);
     const chatId = ctx.chat.id;
@@ -88,6 +128,18 @@ export function createBot(deps: BotDeps): Bot {
     try {
       // A customer in the middle of an order: the text answers its question.
       if (await toOrderFlow(ctx, { kind: 'text', text })) return;
+
+      // A VIN is decoded here, never searched as a part code.
+      const found = findVin(text);
+      if (found) {
+        // Decoding may wait up to 4 s for NHTSA.
+        await ctx.replyWithChatAction('typing').catch(() => undefined);
+        const reply = await deps.vin.onVin(chatInfo(ctx), found.vin, found.rest);
+        if (reply.text) await ctx.reply(reply.text, reply.markup ? { reply_markup: reply.markup } : undefined);
+        // The same VIN again for a confirmed car: on with the AI.
+        if (reply.runAi) await aiTurn(ctx, chatId, lang, await deps.vin.aiText(chatId, '', lang));
+        return;
+      }
 
       // Direct path: a bare code that we have in stock needs no AI.
       const code = codeCandidate(text);
@@ -112,31 +164,8 @@ export function createBot(deps: BotDeps): Bot {
         }
       }
 
-      // Everything else is understood by the AI. It can take a few seconds:
-      // "typing" fades after ~5 s, so a short message stays until the answer.
-      await ctx.replyWithChatAction('typing');
-      const thinking = await ctx.reply(TEXTS.thinking[lang]).catch(() => null);
-      try {
-        const turn = await deps.runAiTurn(chatId, text);
-        for (const chunk of turn.text ? splitForTelegram(turn.text) : []) {
-          await ctx.reply(chunk);
-        }
-        const cardLang = turn.cards.lang ?? lang;
-        for (const o of turn.cards.offers) await deps.sendCard(chatId, o.result, cardLang, o.searchLogId);
-        if (turn.cards.vehicle && turn.cards.offers.length > 0) {
-          // Found by car, not by code: ask for the VIN or the code to be sure.
-          const more = turn.cards.vehicle.more > 0 ? `\n${fill(TEXTS.moreResults[cardLang], { n: turn.cards.vehicle.more })}` : '';
-          await ctx.reply(TEXTS.vehicleAlert[cardLang] + more);
-        }
-        const fallback = fallbackText(turn.outcome, lang, turn.text !== null || turn.cards.offers.length > 0);
-        if (fallback) await ctx.reply(fallback);
-      } finally {
-        if (thinking?.message_id) {
-          await ctx.api
-            .deleteMessage(chatId, thinking.message_id)
-            .catch((err) => console.error(`Failed to delete the thinking message in chat ${chatId}:`, err));
-        }
-      }
+      // Everything else is understood by the AI, with the car note of the chat's VIN.
+      await aiTurn(ctx, chatId, lang, await deps.vin.aiText(chatId, text));
     } catch (err) {
       console.error(`Failed to handle message in chat ${chatId}:`, err);
       await ctx.reply(TEXTS.aiUnavailable[lang]).catch(() => undefined);
@@ -159,6 +188,23 @@ export function createBot(deps: BotDeps): Bot {
     }
     await ctx.answerCallbackQuery(answer ? { text: answer } : undefined).catch(() => undefined);
   }
+
+  // "Is this your car?" buttons under a decoded VIN: v:<chatVehicleId>:y|n.
+  bot.callbackQuery(/^v:(\d+):([yn])$/, async (ctx) => {
+    const chat = chatInfo(ctx);
+    try {
+      const reply = await deps.vin.onButton(chat, Number(ctx.match[1]), ctx.match[2] === 'y');
+      await ctx.answerCallbackQuery().catch(() => undefined);
+      if (!reply) return;
+      await ctx.editMessageReplyMarkup().catch((err) => console.error('Failed to remove the VIN buttons:', err));
+      if (reply.text) await ctx.reply(reply.text);
+      if (reply.runAi) await aiTurn(ctx, chat.chatId, chat.lang, await deps.vin.aiText(chat.chatId, '', chat.lang));
+    } catch (err) {
+      console.error(`Failed to handle VIN button "${ctx.callbackQuery.data}" in chat ${chat.chatId}:`, err);
+      await ctx.answerCallbackQuery().catch(() => undefined);
+      await ctx.reply(TEXTS.aiUnavailable[chat.lang]).catch(() => undefined);
+    }
+  });
 
   // "Order" under a search card: order:<offerId>:<lang>:<searchLogId>.
   // Old cards have no language and/or no search part.
@@ -184,10 +230,23 @@ export function createBot(deps: BotDeps): Bot {
       const message = ctx.callbackQuery.message;
       const original = message && 'text' in message ? message.text : undefined;
       if (res.pressedSuffix && original !== undefined) {
-        // Editing without reply_markup also removes the buttons.
+        // Editing without reply_markup removes the buttons; an admin keeps "car is right".
         await ctx
-          .editMessageText(`${original}\n\n${res.pressedSuffix}`)
+          .editMessageText(`${original}\n\n${res.pressedSuffix}`, res.markup ? { reply_markup: res.markup } : undefined)
           .catch((err) => console.error('Failed to edit the answered order message:', err));
+      }
+      return res.callbackText;
+    }),
+  );
+
+  // Admin: the car the customer named for their VIN is right (vc:<orderId>).
+  bot.callbackQuery(/^vc:(\d+)$/, (ctx) =>
+    orderCallback(ctx, async () => {
+      const res = await orders.confirmCar(ctx.chat!.id, Number(ctx.match[1]));
+      if (res.callbackText === STAFF_TEXTS.carConfirmed) {
+        await ctx
+          .editMessageReplyMarkup(res.markup ? { reply_markup: res.markup } : undefined)
+          .catch((err) => console.error('Failed to update the order buttons:', err));
       }
       return res.callbackText;
     }),

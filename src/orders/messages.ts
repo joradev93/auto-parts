@@ -1,4 +1,5 @@
 // Texts and keyboards of the order flow. Customer texts exist in hy / ru / en;
+import type { CarSource } from '../vin/vin-store.ts';
 // dealer and admin (Jora) texts are Russian only.
 //
 // The dealer message must never contain the customer's phone, address, name or
@@ -193,6 +194,8 @@ export const STAFF_TEXTS = {
   rejectButton: '❌ Нет в наличии',
   acceptedSuffix: '✅ Принят',
   rejectedSuffix: '❌ Нет в наличии',
+  carConfirmButton: '✅ Машина верная',
+  carConfirmed: 'Машина сохранена для этого VIN.',
   noAccess: 'Нет доступа',
   alreadyAccepted: 'Заказ уже: принят',
   alreadyRejected: 'Заказ уже: нет в наличии',
@@ -226,6 +229,20 @@ export function dealerAnswerMarkup(orderId: number): InlineKeyboard {
   return new InlineKeyboard().text(STAFF_TEXTS.acceptButton, `da:${orderId}`).text(STAFF_TEXTS.rejectButton, `dr:${orderId}`);
 }
 
+/**
+ * Buttons of an order message for the dealer or an admin: accept / out of
+ * stock while the order waits for an answer, plus "car is right" for an admin
+ * when the car from the VIN is only the customer's word. Undefined: no buttons.
+ */
+export function staffMarkup(o: Pick<Order, 'id' | 'status'>, forAdmin: boolean, needsCarConfirm: boolean): InlineKeyboard | undefined {
+  const sent = o.status === 'sent';
+  const car = forAdmin && needsCarConfirm;
+  if (!sent && !car) return undefined;
+  const kb = sent ? dealerAnswerMarkup(o.id) : new InlineKeyboard();
+  if (car) kb.row().text(STAFF_TEXTS.carConfirmButton, `vc:${o.id}`);
+  return kb;
+}
+
 /** True for the cancel label of any language, with or without the emoji. */
 export function isCancelText(text: string): boolean {
   const norm = (s: string) => s.replace('❌', '').trim().toLowerCase();
@@ -250,13 +267,33 @@ function customerPartLines(o: Order): string[] {
   return [o.brand, ...title];
 }
 
-/** Admin line saying the customer searched another code (analog orders only). */
-function searchedLine(o: Order): string[] {
+/** The chat's car from the VIN, for Jora's order message. */
+export interface AdminCar {
+  label: string;
+  source: CarSource;
+  /** The decoded car the customer said was wrong, e.g. "Toyota Camry 2012 (vpic)". */
+  rejected: string | null;
+}
+
+const CAR_SOURCE: Record<CarSource, string> = {
+  vpic: 'NHTSA',
+  admin: 'подтверждено',
+  customers: '2 клиента',
+  customer: 'со слов клиента',
+  local: 'не проверено',
+};
+
+/** Admin line saying the customer searched another code, or which car a vehicle order was picked for. */
+function searchedLine(o: Order, car: AdminCar | null): string[] {
   if (o.matchKind === 'analog') return [`Клиент искал: ${o.searchedCode} (аналог)`];
   if (o.matchKind === 'analog_unverified') return [`⚠️ Клиент искал: ${o.searchedCode} (непроверенный аналог — проверьте)`];
+  if (o.matchKind === 'vehicle' && car) return [`🚗 Подобрано по VIN: ${car.label} (${CAR_SOURCE[car.source]})`, ...rejectedLine(car)];
   if (o.matchKind === 'vehicle') return [`⚠️ Подобрано по машине: ${o.searchedCode} — уточните VIN`];
   return [];
 }
+
+const rejectedLine = (car: AdminCar): string[] =>
+  car.rejected ? [`⚠️ Клиент сказал, что расшифровка неверна: ${car.rejected}`] : [];
 const lineTotal = (unit: number, qty: number) => `${formatAmd(unit)} × ${qty} = ${formatAmd(unit * qty)}`;
 
 export function summaryText(o: Order): string {
@@ -348,6 +385,7 @@ export function adminOrderText(
   dealerCode: string,
   delivery: 'notified' | 'not_connected' | 'failed',
   vin: string | null = null,
+  car: AdminCar | null = null,
 ): string {
   const qty = o.qty ?? 0;
   const client = [o.customerName ?? '—', ...(o.customerUsername ? [`@${o.customerUsername}`] : [])].join(' ');
@@ -355,7 +393,7 @@ export function adminOrderText(
   return [
     `🆕 Заказ №${o.id} — ${dealerCode}`,
     ...partLines(o),
-    ...searchedLine(o),
+    ...searchedLine(o, car),
     `Количество: ${qty}`,
     `Цена дилера: ${lineTotal(o.dealerPriceAmd, qty)}`,
     `Цена клиенту: ${lineTotal(o.customerPriceAmd, qty)} (наценка ${Number(o.markupPercent)}%)`,
@@ -363,6 +401,7 @@ export function adminOrderText(
     `Телефон: ${o.phone ?? ''}`,
     `Адрес: ${o.address ?? ''}`,
     ...(vin ? [`VIN: ${vin}`] : []),
+    ...(car && o.matchKind !== 'vehicle' ? [`🚗 По VIN: ${car.label} (${CAR_SOURCE[car.source]})`, ...rejectedLine(car)] : []),
     `Дилер: ${dealer}`,
   ].join('\n');
 }
