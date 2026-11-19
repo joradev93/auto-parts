@@ -1,7 +1,7 @@
 import path from 'node:path';
 import { run } from '@grammyjs/runner';
 import type { Bot } from 'grammy';
-import { createAnthropicClient } from '../ai/client.ts';
+import { createAnthropicClient, streamingMessagesApi } from '../ai/client.ts';
 import { parseAiConfig } from '../ai/config.ts';
 import { closeConversations } from '../ai/conversation-store.ts';
 import { logSearch } from '../ai/request-store.ts';
@@ -39,8 +39,9 @@ const searchGuard = createSearchGuard({
   },
 });
 
-// Search result cards: photos are read from the enrichment folder, uploaded once,
-// then sent by their Telegram file_id. `bot` exists by the time a card is sent.
+// Search result cards: generated images (src/cards/), uploaded once per bot and
+// content, then sent by their Telegram file_id. Photos come from the enrichment
+// folder. `bot` exists (and is initialized) by the time a card is sent.
 const cards: CardSenderDeps = {
   api: {
     sendMessage: (chatId, text, other) => bot.api.sendMessage(chatId, text, other),
@@ -48,6 +49,7 @@ const cards: CardSenderDeps = {
   },
   db: pool,
   photoRoot: path.resolve(import.meta.dirname, '../..', ENRICHMENT_ROOT),
+  botId: () => bot.botInfo.id,
 };
 
 // The order service sends through the bot's API; `bot` exists by the time it sends.
@@ -72,12 +74,12 @@ const bot: Bot = createBot({
   sendCard: (chatId, r, lang, searchLogId) => sendOfferCard(cards, chatId, r, lang, searchLogId),
   allowSearch: (chatId, who) => searchGuard.allow(chatId, who),
   closeConversations: (chatId) => closeConversations(pool, chatId, new Date()),
-  runAiTurn: async (chatId, text) => {
+  runAiTurn: async (chatId, text, hooks) => {
     const conn = await pool.getConnection();
     try {
       return await runAiTurn(
         {
-          api: anthropic.messages,
+          api: streamingMessagesApi(anthropic),
           conn,
           config: aiConfig,
           defaultMarkupPercent,
@@ -86,6 +88,7 @@ const bot: Bot = createBot({
         },
         chatId,
         text,
+        hooks,
       );
     } finally {
       conn.release();

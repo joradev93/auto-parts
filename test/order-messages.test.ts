@@ -9,6 +9,7 @@ import {
   dealerOrderText,
   isCancelText,
   promptMessage,
+  staffMarkup,
   summaryKey,
   summaryText,
 } from '../src/orders/messages.ts';
@@ -213,4 +214,53 @@ test('admin lines for an order with the car from the VIN', () => {
   const exact = adminOrderText(ORDER, 'ZZ_A', 'notified', '4T1BF1FK0CU123456', car);
   assert.ok(exact.includes('VIN: 4T1BF1FK0CU123456\n🚗 По VIN: Toyota Camry 2012, 2AR-FE (NHTSA)'), exact);
   assert.ok(!exact.includes('Подобрано'), exact);
+});
+
+// --- button colors (Bot API 9.4 `style`) ---------------------------------------
+
+/** [callback_data or text, style] of every button, row by row. */
+const styles = (markup: unknown): [string, string | undefined][] =>
+  (
+    (markup as { inline_keyboard?: { text: string; callback_data?: string; style?: string }[][] }).inline_keyboard ??
+    (markup as { keyboard: { text: string; style?: string }[][] }).keyboard
+  )
+    .flat()
+    .map((b: { text: string; callback_data?: string; style?: string }): [string, string | undefined] => [b.callback_data ?? b.text, b.style]);
+
+test('card order button is green', () => {
+  assert.deepEqual(styles(cardMarkup(7, 'ru', 55)), [['order:7:ru:55', 'success']]);
+});
+
+test('dealer answer: accept green, out of stock red', () => {
+  assert.deepEqual(styles(dealerAnswerMarkup(57)), [
+    ['da:57', 'success'],
+    ['dr:57', 'danger'],
+  ]);
+});
+
+test('admin "car is right" button is green', () => {
+  assert.deepEqual(styles(staffMarkup({ id: 57, status: 'accepted' }, true, true)), [['vc:57', 'success']]);
+});
+
+test('summary: confirm green, edit blue, cancel red', () => {
+  const [confirm, edit, cancel] = styles(promptMessage('summary', ORDER).markup);
+  assert.equal(confirm?.[1], 'success');
+  assert.deepEqual(edit, [customerData(57, 'ed'), 'primary']);
+  assert.deepEqual(cancel, [customerData(57, 'x'), 'danger']);
+});
+
+test('quantity buttons stay default; cancel is red', () => {
+  assert.deepEqual(styles(promptMessage('askQty', ORDER).markup), [
+    [customerData(57, 'q1'), undefined],
+    [customerData(57, 'q2'), undefined],
+    [customerData(57, 'q4'), undefined],
+    [customerData(57, 'qo'), undefined],
+    [customerData(57, 'x'), 'danger'],
+  ]);
+  assert.deepEqual(styles(promptMessage('askAddress', ORDER).markup), [[customerData(57, 'x'), 'danger']]);
+});
+
+test('edit menu and the reply keyboard stay default', () => {
+  for (const [, style] of styles(promptMessage('editMenu', ORDER).markup)) assert.equal(style, undefined);
+  for (const [, style] of styles(promptMessage('askContact', ORDER).markup)) assert.equal(style, undefined);
 });

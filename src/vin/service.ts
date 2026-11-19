@@ -53,7 +53,7 @@ function withoutVins(text: string): string {
 /** What the bot asks about a VIN row: confirm the car, or name the model / the car. */
 function question(row: ChatVehicle, lang: Lang): VinReply {
   if (row.status === 'asked') {
-    const markup = new InlineKeyboard().text(TEXTS.vinYes[lang], `v:${row.id}:y`).text(TEXTS.vinNo[lang], `v:${row.id}:n`);
+    const markup = new InlineKeyboard().text(TEXTS.vinYes[lang], `v:${row.id}:y`).success().text(TEXTS.vinNo[lang], `v:${row.id}:n`);
     return { text: fill(TEXTS.vinConfirm[lang], { car: carLabel(row) }), markup };
   }
   if (row.make === null) return { text: (row.rejected ? TEXTS.vinWrongAskCar : TEXTS.vinAskCar)[lang] };

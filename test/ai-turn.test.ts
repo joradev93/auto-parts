@@ -25,14 +25,21 @@ const CONFIG: AiConfig = {
 type Params = Anthropic.Messages.MessageCreateParamsNonStreaming;
 type Step = Anthropic.Messages.Message | Error;
 
+/** Scripted streaming client: each text block of a response is streamed as two deltas. */
 class FakeApi implements MessagesApi {
   calls: Params[] = [];
   constructor(private steps: Step[]) {}
-  async create(params: Params): Promise<Anthropic.Messages.Message> {
+  async stream(params: Params, onText: (delta: string) => void): Promise<Anthropic.Messages.Message> {
     this.calls.push(structuredClone(params));
     const step = this.steps.shift();
     if (!step) throw new Error('FakeApi: no scripted response left');
     if (step instanceof Error) throw step;
+    for (const block of step.content) {
+      if (block.type !== 'text') continue;
+      const half = Math.ceil(block.text.length / 2);
+      onText(block.text.slice(0, half));
+      onText(block.text.slice(half));
+    }
     return step;
   }
 }
@@ -268,4 +275,54 @@ test('400 from the API closes the conversation; other errors keep it', async () 
   await runAiTurn(deps(api), CHAT, 'opel'); // 400: conversation closed
   await runAiTurn(deps(api), CHAT, 'barev');
   assert.deepEqual(api.calls[3]!.messages, [{ role: 'user', content: 'barev' }]);
+});
+
+// --- streaming hooks ------------------------------------------------------------
+
+test('hooks: onRoundStart per API call, onText gets the deltas of each round', async () => {
+  const api = new FakeApi([
+    message('tool_use', [text('Ищу'), search('t1', 'ZZT001')]),
+    message('end_turn', [text('Нашёл')]),
+  ]);
+  const rounds: string[] = [];
+  const r = await runAiTurn(deps(api), CHAT, 'ZZT001', {
+    onRoundStart: () => rounds.push(''),
+    onText: (d) => {
+      rounds[rounds.length - 1] += d;
+    },
+  });
+  assert.deepEqual(rounds, ['Ищу', 'Нашёл']);
+  assert.equal(r.text, 'Нашёл');
+  assert.equal(r.cards.offers.length, 1);
+});
+
+test('no hooks: the turn works as before', async () => {
+  const api = new FakeApi([message('tool_use', [text('Ищу'), search('t1', 'ZZT001')]), message('end_turn', [text('Нашёл')])]);
+  const r = await runAiTurn(deps(api), CHAT, 'ZZT001');
+  assert.equal(r.outcome, 'ok');
+  assert.equal(r.text, 'Нашёл');
+});
+
+test('a stream that fails after some text: outcome error, nothing stored, next turn is valid', async () => {
+  // Text deltas already reached the hooks, then the connection broke.
+  const api: MessagesApi & { calls: number } = {
+    calls: 0,
+    async stream(_params, onText) {
+      this.calls++;
+      if (this.calls === 1) {
+        onText('Գտ');
+        throw new Anthropic.APIConnectionError({ message: 'socket hang up' });
+      }
+      onText('Բարև');
+      return message('end_turn', [text('Բարև')]);
+    },
+  };
+  const seen: string[] = [];
+  const r = await runAiTurn(deps(api), CHAT, 'kalodka', { onText: (d) => seen.push(d) });
+  assert.equal(r.outcome, 'error');
+  assert.equal(r.text, null);
+  assert.deepEqual(seen, ['Գտ']);
+  const next = await runAiTurn(deps(api), CHAT, 'barev');
+  assert.equal(next.outcome, 'ok');
+  assert.equal(next.text, 'Բարև');
 });

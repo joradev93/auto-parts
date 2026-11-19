@@ -6,6 +6,7 @@ import type { Update, UserFromGetMe } from 'grammy/types';
 import { newTurnCards } from '../src/ai/tools.ts';
 import type { AiTurnResult } from '../src/ai/turn.ts';
 import { createBot, type BotDeps } from '../src/bot/bot.ts';
+import { DRAFT_THROTTLE_MS } from '../src/bot/draft.ts';
 import { TEXTS } from '../src/bot/texts.ts';
 import { ORDER_TEXTS } from '../src/orders/messages.ts';
 import type { OrderService } from '../src/orders/service.ts';
@@ -63,7 +64,7 @@ function fakeOrders(seen: { orders: unknown[][] }, over: Partial<OrderService> =
   };
 }
 
-function setup(over: Partial<BotDeps> = {}, orders: Partial<OrderService> = {}) {
+function setup(over: Partial<BotDeps> = {}, orders: Partial<OrderService> = {}, opts: { failDraft?: boolean } = {}) {
   const calls: ApiCall[] = [];
   const seen = {
     searched: [] as string[],
@@ -117,6 +118,9 @@ function setup(over: Partial<BotDeps> = {}, orders: Partial<OrderService> = {}) 
   let messageId = 900;
   bot.api.config.use(async (_prev, method, payload) => {
     calls.push({ method, payload: payload as Record<string, unknown> });
+    if (method === 'sendMessageDraft' && opts.failDraft) {
+      return { ok: false, error_code: 400, description: 'Bad Request: drafts are not supported' } as never;
+    }
     if (method === 'sendMessage') {
       const chat = { id: (payload as { chat_id: number }).chat_id, type: 'private' };
       return { ok: true, result: { message_id: ++messageId, date: 0, chat } } as never;
@@ -504,8 +508,8 @@ test('code cards get no alert', async () => {
   assert.ok(!sent().includes(TEXTS.vehicleAlert.ru));
 });
 
-test('the AI path shows the thinking message and deletes it after the answer', async () => {
-  const { bot, calls } = setup();
+test('draft refused: the thinking message is shown and deleted after the answer', async () => {
+  const { bot, calls } = setup({}, {}, { failDraft: true });
   await bot.handleUpdate(textUpdate('kalodka'));
   const thinking = calls.findIndex((c) => c.method === 'sendMessage' && c.payload.text === TEXTS.thinking.hy);
   assert.ok(thinking >= 0);
@@ -515,11 +519,15 @@ test('the AI path shows the thinking message and deletes it after the answer', a
 });
 
 test('the thinking message is deleted also when the AI turn throws', async () => {
-  const { bot, calls, sent } = setup({
-    runAiTurn: async () => {
-      throw new Error('boom');
+  const { bot, calls, sent } = setup(
+    {
+      runAiTurn: async () => {
+        throw new Error('boom');
+      },
     },
-  });
+    {},
+    { failDraft: true },
+  );
   await bot.handleUpdate(textUpdate('kalodka'));
   assert.ok(calls.some((c) => c.method === 'deleteMessage'));
   assert.equal(sent().at(-1), TEXTS.aiUnavailable.hy);
@@ -529,6 +537,65 @@ test('a direct code hit sends no thinking message', async () => {
   const { bot, calls } = setup({ searchByCode: async () => [OFFER] });
   await bot.handleUpdate(textUpdate('300-343-5120'));
   assert.ok(!calls.some((c) => c.payload.text === TEXTS.thinking.hy));
+  assert.ok(!calls.some((c) => c.method === 'sendMessageDraft'));
+});
+
+// --- AI reply in a Telegram draft (sendMessageDraft) ------------------------------
+
+test('private chat AI turn: draft placeholder first, no thinking message, then the reply', async () => {
+  const { bot, calls, sent } = setup();
+  await bot.handleUpdate(textUpdate('kalodka'));
+  const draft = calls.find((c) => c.method === 'sendMessageDraft');
+  assert.equal(draft?.payload.text, '');
+  assert.equal(draft?.payload.chat_id, 100);
+  assert.ok(Number(draft?.payload.draft_id) > 0);
+  assert.equal(draft?.payload.can_stop, false); // no "stop" button: the bot does not handle it
+  assert.ok(!calls.some((c) => c.payload.text === TEXTS.thinking.hy));
+  assert.ok(!calls.some((c) => c.method === 'deleteMessage'));
+  assert.deepEqual(sent(), ['AI']);
+});
+
+test('streamed text reaches the draft', async () => {
+  const { bot, calls } = setup({
+    runAiTurn: async (_chatId, _text, hooks) => {
+      hooks?.onRoundStart?.();
+      await new Promise((resolve) => setTimeout(resolve, DRAFT_THROTTLE_MS + 50));
+      hooks?.onText?.('Բա');
+      hooks?.onText?.('րև');
+      return turn({ text: 'Բարև' });
+    },
+  });
+  await bot.handleUpdate(textUpdate('barev'));
+  const drafts = calls.filter((c) => c.method === 'sendMessageDraft').map((c) => c.payload.text);
+  assert.equal(drafts[0], '');
+  assert.ok(drafts.includes('Բա'), JSON.stringify(drafts));
+});
+
+test('draft refused: final text and cards are still sent', async () => {
+  const { bot, seen, sent } = setup(
+    { runAiTurn: async () => turn({ text: 'ok', cards: { ...newTurnCards(), lang: 'hy', offers: [{ result: OFFER, searchLogId: 5 }] } }) },
+    {},
+    { failDraft: true },
+  );
+  await bot.handleUpdate(textUpdate('ZZT-001 kalodka'));
+  assert.deepEqual(sent(), ['ok']);
+  assert.equal(seen.cards.length, 1);
+});
+
+test('group chat AI turn uses the thinking message, not a draft', async () => {
+  const { bot, calls } = setup();
+  await bot.handleUpdate({
+    update_id: ++updateId,
+    message: {
+      message_id: ++updateId,
+      date: 0,
+      chat: { id: -100, type: 'group', title: 'G' },
+      from: { id: 100, is_bot: false, first_name: 'C', language_code: 'hy' },
+      text: 'kalodka',
+    },
+  } as Update);
+  assert.ok(!calls.some((c) => c.method === 'sendMessageDraft'));
+  assert.ok(calls.some((c) => c.payload.text === TEXTS.thinking.hy));
 });
 
 test('a VIN is decoded, never searched as a code or counted', async () => {
@@ -656,4 +723,23 @@ test('a VIN reply that asks for the AI runs it with the note', async () => {
   const { bot, seen } = setup({ vin: { ...withNote(probe.deps.vin), onVin: async () => ({ text: '', runAi: true }) } });
   await bot.handleUpdate(textUpdate('JTMBFREV1HJ123456 filtr', 100, 'ru'));
   assert.deepEqual(seen.ai, ['[note ru]\n']);
+});
+
+test('no draft update after the reply starts, even while slow cards are sent', async () => {
+  const { bot, calls } = setup({
+    runAiTurn: async (_chatId, _text, hooks) => {
+      await new Promise((resolve) => setTimeout(resolve, DRAFT_THROTTLE_MS + 50));
+      hooks?.onText?.('Գտ'); // pushed at once
+      hooks?.onText?.('ա'); // throttled: would fire ~500 ms later
+      return turn({ text: 'Գտա', cards: { ...newTurnCards(), lang: 'hy', offers: [{ result: OFFER, searchLogId: 5 }] } });
+    },
+    sendCard: async () => {
+      await new Promise((resolve) => setTimeout(resolve, DRAFT_THROTTLE_MS + 100));
+    },
+  });
+  await bot.handleUpdate(textUpdate('kalodka'));
+  const reply = calls.findIndex((c) => c.method === 'sendMessage');
+  assert.ok(reply >= 0);
+  const lateDrafts = calls.slice(reply).filter((c) => c.method === 'sendMessageDraft');
+  assert.deepEqual(lateDrafts, []);
 });

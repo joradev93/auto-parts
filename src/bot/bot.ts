@@ -2,12 +2,13 @@
 // so the routing is tested without Telegram, the DB or the Claude API.
 import { sequentialize } from '@grammyjs/runner';
 import { Bot, type Context } from 'grammy';
-import type { AiTurnResult } from '../ai/turn.ts';
+import type { AiTurnHooks, AiTurnResult } from '../ai/turn.ts';
 import { ORDER_TEXTS, STAFF_TEXTS, fill, type CustomerAction } from '../orders/messages.ts';
 import type { ChatInfo, MessageInput, OrderService } from '../orders/service.ts';
 import type { CodeSearchResult } from '../search/search-by-code.ts';
 import { findVin } from '../vin/vin.ts';
 import type { VinService } from '../vin/service.ts';
+import { createDraftStreamer } from './draft.ts';
 import { codeCandidate, hasDigit, isSingleWord } from './format.ts';
 import { fallbackText, splitForTelegram } from './reply.ts';
 import { TEXTS, clientLang, type Lang } from './texts.ts';
@@ -21,7 +22,8 @@ export interface BotDeps {
   allowSearch: (chatId: number, who: { name: string | null; username: string | null }) => Promise<boolean>;
   /** Sends one search result card (photo or text) with its order button. */
   sendCard: (chatId: number, r: CodeSearchResult, lang: Lang, searchLogId: number | null) => Promise<void>;
-  runAiTurn: (chatId: number, text: string) => Promise<AiTurnResult>;
+  /** One AI turn; `hooks` stream its text into the Telegram draft. */
+  runAiTurn: (chatId: number, text: string, hooks?: AiTurnHooks) => Promise<AiTurnResult>;
   closeConversations: (chatId: number) => Promise<void>;
   orders: OrderService;
   /** VIN decoding, confirm buttons and the AI car note (src/vin/service.ts). */
@@ -85,16 +87,26 @@ export function createBot(deps: BotDeps): Bot {
   }
 
   /**
-   * One AI turn and its answer: typing, the thinking message (deleted after),
-   * text, cards, the alert after vehicle cards, and the fallback text.
-   * Can take a few seconds: "typing" fades after ~5 s, so a short message
-   * stays until the answer.
+   * One AI turn and its answer: a live draft (or the thinking message), text,
+   * cards, the alert after vehicle cards, and the fallback text.
+   * In a private chat the reply is shown in a Telegram draft while Claude
+   * writes it: an empty draft is the "Thinking…" placeholder. Elsewhere, or
+   * if Telegram refuses the draft, a short thinking message stays until the
+   * answer and is deleted after it ("typing" alone fades after ~5 s).
    */
   async function aiTurn(ctx: Context, chatId: number, lang: Lang, text: string): Promise<void> {
     await ctx.replyWithChatAction('typing');
-    const thinking = await ctx.reply(TEXTS.thinking[lang]).catch(() => null);
+    // Any non-zero id unique for this turn in the chat.
+    const draftId = ctx.msg?.message_id || (Date.now() % 2 ** 31) + 1;
+    const draft = createDraftStreamer((t) => ctx.api.sendMessageDraft(chatId, draftId, t, { can_stop: false }));
+    const drafting = ctx.chat?.type === 'private' && (await draft.start());
+    const thinking = drafting ? null : await ctx.reply(TEXTS.thinking[lang]).catch(() => null);
+    const hooks: AiTurnHooks = drafting ? { onRoundStart: draft.roundStart, onText: draft.text } : {};
     try {
-      const turn = await deps.runAiTurn(chatId, text);
+      const turn = await deps.runAiTurn(chatId, text, hooks);
+      // No draft update may reach Telegram after the real reply: it would show
+      // the answer again under it.
+      await draft.stop();
       // Only a turn that went through has the VIN text in its history.
       if (turn.outcome === 'ok') await deps.vin.pendingDelivered(chatId);
       for (const chunk of turn.text ? splitForTelegram(turn.text) : []) {
@@ -112,6 +124,7 @@ export function createBot(deps: BotDeps): Bot {
       const fallback = fallbackText(turn.outcome, lang, turn.text !== null || turn.cards.offers.length > 0);
       if (fallback) await ctx.reply(fallback);
     } finally {
+      await draft.stop();
       if (thinking?.message_id) {
         await ctx.api
           .deleteMessage(chatId, thinking.message_id)

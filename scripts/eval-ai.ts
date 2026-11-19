@@ -8,6 +8,7 @@ import path from 'node:path';
 import { parseArgs } from 'node:util';
 import Anthropic from '@anthropic-ai/sdk';
 import { parseAiConfig } from '../src/ai/config.ts';
+import { streamingMessagesApi } from '../src/ai/client.ts';
 import { runAiTurn, type TurnUsage } from '../src/ai/turn.ts';
 import { defaultMarkupPercent } from '../src/config.ts';
 import { pool } from '../src/db.ts';
@@ -35,7 +36,7 @@ if (args.thinking !== 'on' && args.thinking !== 'off') {
 const root = path.resolve(import.meta.dirname, '..');
 const cases = JSON.parse(await readFile(path.join(root, 'eval/ai-messages.json'), 'utf8')) as EvalCase[];
 const config = parseAiConfig({ ...process.env, AI_THINKING: args.thinking });
-const api = new Anthropic().messages;
+const api = streamingMessagesApi(new Anthropic());
 
 const cell = (s: string) => s.replace(/\|/g, '\\|').replace(/\n/g, '<br>');
 const total: TurnUsage = { inputTokens: 0, outputTokens: 0, cacheReadTokens: 0, cacheWriteTokens: 0 };

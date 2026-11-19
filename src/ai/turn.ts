@@ -18,9 +18,24 @@ import { getChatVehicle } from '../vin/vin-store.ts';
 const MAX_API_CALLS_PER_TURN = 4;
 const MAX_TOKENS = 2048;
 
-/** The part of the Anthropic client the loop needs; tests pass a fake. */
+/**
+ * The part of the Anthropic client the loop needs: one streamed call that
+ * reports text deltas and resolves with the final message. Tests pass a fake;
+ * the real one is streamingMessagesApi() in client.ts.
+ */
 export interface MessagesApi {
-  create(params: Anthropic.Messages.MessageCreateParamsNonStreaming): Promise<Anthropic.Messages.Message>;
+  stream(
+    params: Anthropic.Messages.MessageCreateParamsNonStreaming,
+    onText: (delta: string) => void,
+  ): Promise<Anthropic.Messages.Message>;
+}
+
+/** Optional live view of a turn, for streaming the reply into a Telegram draft. */
+export interface AiTurnHooks {
+  /** A new API call starts: text shown so far was a preamble to a tool call. */
+  onRoundStart?: () => void;
+  /** Text delta of the current API call. */
+  onText?: (delta: string) => void;
 }
 
 export type TurnOutcome = 'ok' | 'limit' | 'error' | 'refusal' | 'loop_cap';
@@ -82,7 +97,12 @@ function joinText(content: Anthropic.Messages.ContentBlock[]): string | null {
   return text === '' ? null : text;
 }
 
-export async function runAiTurn(deps: AiTurnDeps, chatId: number, userText: string): Promise<AiTurnResult> {
+export async function runAiTurn(
+  deps: AiTurnDeps,
+  chatId: number,
+  userText: string,
+  hooks: AiTurnHooks = {},
+): Promise<AiTurnResult> {
   const { api, conn, config } = deps;
   const cards: TurnCards = newTurnCards();
   const toolCalls: string[] = [];
@@ -115,7 +135,8 @@ export async function runAiTurn(deps: AiTurnDeps, chatId: number, userText: stri
 
     for (let call = 0; call < MAX_API_CALLS_PER_TURN; call++) {
       const history = await loadHistory(conn, conversationId);
-      const response = await api.create(buildRequest(config, history));
+      hooks.onRoundStart?.();
+      const response = await api.stream(buildRequest(config, history), (delta) => hooks.onText?.(delta));
       usage.inputTokens += response.usage.input_tokens;
       usage.outputTokens += response.usage.output_tokens;
       usage.cacheReadTokens += response.usage.cache_read_input_tokens ?? 0;

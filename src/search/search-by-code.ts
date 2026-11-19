@@ -23,7 +23,7 @@ export interface CodeSearchResult {
   dealerTitle: string | null;
   brandCountry: string | null; // English
   madeIn: string | null; // English
-  photo: { id: number; file: string; telegramFileId: string | null } | null;
+  photo: { id: number; file: string; sha256: string; telegramFileId: string | null } | null;
   priceAmd: number; // customer price (dealer price + markup)
 }
 
@@ -42,7 +42,7 @@ export const OFFER_COLUMNS = `
   COALESCE(p.description, o.dealer_title) AS dealer_title,
   o.price_amd, d.markup_percent,
   i.name_hy, i.name_ru, i.name_en, i.brand_country, i.made_in,
-  ph.id AS photo_id, ph.file AS photo_file, ph.telegram_file_id`;
+  ph.id AS photo_id, ph.file AS photo_file, ph.sha256 AS photo_sha256, ph.telegram_file_id`;
 export const OFFER_JOINS = `
   JOIN offers o  ON o.product_id = p.id
   JOIN dealers d ON d.id = o.dealer_id
@@ -69,7 +69,9 @@ export function toResult(r: RowDataPacket, match: MatchKind, displayCode: string
     dealerTitle: exact ? ((r.dealer_title as string | null) ?? null) : null,
     brandCountry: r.brand_country ?? null,
     madeIn: r.made_in ?? null,
-    photo: r.photo_id ? { id: r.photo_id as number, file: r.photo_file as string, telegramFileId: r.telegram_file_id ?? null } : null,
+    photo: r.photo_id
+      ? { id: r.photo_id as number, file: r.photo_file as string, sha256: r.photo_sha256 as string, telegramFileId: r.telegram_file_id ?? null }
+      : null,
     priceAmd: customerPriceAmd(r.price_amd as number, markup),
   };
 }

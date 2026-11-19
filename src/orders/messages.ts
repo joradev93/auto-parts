@@ -218,7 +218,7 @@ export const fill = (text: string, values: Record<string, string | number>): str
  */
 export function cardMarkup(offerId: number, lang: Lang, searchLogId: number | null): InlineKeyboard {
   const search = searchLogId === null ? '' : `:${searchLogId}`;
-  return new InlineKeyboard().text(TEXTS.orderButton[lang], `order:${offerId}:${lang}${search}`);
+  return new InlineKeyboard().text(TEXTS.orderButton[lang], `order:${offerId}:${lang}${search}`).success();
 }
 
 export function customerData(orderId: number, a: CustomerAction): string {
@@ -226,7 +226,11 @@ export function customerData(orderId: number, a: CustomerAction): string {
 }
 
 export function dealerAnswerMarkup(orderId: number): InlineKeyboard {
-  return new InlineKeyboard().text(STAFF_TEXTS.acceptButton, `da:${orderId}`).text(STAFF_TEXTS.rejectButton, `dr:${orderId}`);
+  return new InlineKeyboard()
+    .text(STAFF_TEXTS.acceptButton, `da:${orderId}`)
+    .success()
+    .text(STAFF_TEXTS.rejectButton, `dr:${orderId}`)
+    .danger();
 }
 
 /**
@@ -239,7 +243,7 @@ export function staffMarkup(o: Pick<Order, 'id' | 'status'>, forAdmin: boolean, 
   const car = forAdmin && needsCarConfirm;
   if (!sent && !car) return undefined;
   const kb = sent ? dealerAnswerMarkup(o.id) : new InlineKeyboard();
-  if (car) kb.row().text(STAFF_TEXTS.carConfirmButton, `vc:${o.id}`);
+  if (car) kb.row().text(STAFF_TEXTS.carConfirmButton, `vc:${o.id}`).success();
   return kb;
 }
 
@@ -323,7 +327,7 @@ export function promptMessage(p: Prompt, o: Order): { text: string; markup: Mark
   const t = ORDER_TEXTS;
   const lang = o.lang;
   const data = (a: CustomerAction) => customerData(o.id, a);
-  const cancelOnly = () => new InlineKeyboard().text(t.cancelButton[lang], data('x'));
+  const cancelOnly = () => new InlineKeyboard().text(t.cancelButton[lang], data('x')).danger();
   const qtyKeyboard = () =>
     new InlineKeyboard()
       .text('1', data('q1'))
@@ -331,7 +335,8 @@ export function promptMessage(p: Prompt, o: Order): { text: string; markup: Mark
       .text('4', data('q4'))
       .text(t.qtyOtherButton[lang], data('qo'))
       .row()
-      .text(t.cancelButton[lang], data('x'));
+      .text(t.cancelButton[lang], data('x'))
+      .danger();
   const contactKeyboard = () =>
     new Keyboard().requestContact(t.sendPhoneButton[lang]).row().text(t.cancelButton[lang]).resized().oneTime();
 
@@ -351,8 +356,11 @@ export function promptMessage(p: Prompt, o: Order): { text: string; markup: Mark
         text: summaryText(o),
         markup: new InlineKeyboard()
           .text(t.confirmButton[lang], `${data('ok')}:${summaryKey(o)}`)
+          .success()
           .text(t.editButton[lang], data('ed'))
-          .text(t.cancelButton[lang], data('x')),
+          .primary()
+          .text(t.cancelButton[lang], data('x'))
+          .danger(),
       };
     case 'editMenu':
       return {

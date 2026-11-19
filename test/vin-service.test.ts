@@ -76,6 +76,9 @@ test('a decoded car is shown with yes/no buttons; the text with the VIN is kept'
     [TEXTS.vinNo.ru, `v:${row?.id}:n`],
   ]);
   assert.deepEqual([row?.status, row?.source, row?.pendingText, row?.vin], ['asked', 'vpic', 'kalodka', CAMRY]);
+  // "Yes" is green, "No" keeps the default style.
+  const styles = (r.markup as { inline_keyboard: { style?: string }[][] }).inline_keyboard.flat().map((b) => b.style);
+  assert.deepEqual(styles, ['success', undefined]);
 });
 
 test('a Chinese VIN: make and year, ask for the model, no vPIC call', async () => {

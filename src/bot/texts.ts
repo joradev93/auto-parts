@@ -43,6 +43,18 @@ export const TEXTS = {
     en: 'Made in',
   },
   // Card of an analog found through an unverified cross-reference.
+  /** Short form of unverifiedBadge for the card image (the full sentence goes in the caption). */
+  unverifiedShort: {
+    hy: 'չհաստատված',
+    ru: 'не подтверждено',
+    en: 'not confirmed',
+  },
+  /** Card image placeholder when the product has no photo. */
+  noPhoto: {
+    hy: 'լուսանկար չկա',
+    ru: 'нет фото',
+    en: 'no photo',
+  },
   unverifiedBadge: {
     hy: '⚠️ Ձեր կոդի հետ համապատասխանությունը հաստատված չէ։ Կճշտենք, երբ զանգենք պատվերի համար։',
     ru: '⚠️ Совпадение с вашим кодом не подтверждено. Мы уточним, когда позвоним по заказу.',
