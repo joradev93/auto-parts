@@ -71,7 +71,7 @@ const contentOf = (r: Anthropic.Messages.ToolResultBlockParam) => r.content as s
 test('TOOLS are strict and closed', () => {
   assert.deepEqual(
     TOOLS.map((t) => t.name),
-    ['search_by_code', 'search_by_vehicle', 'show_parts', 'save_request'],
+    ['search_by_code', 'search_by_vehicle', 'set_car', 'show_parts', 'save_request'],
   );
   for (const t of TOOLS) {
     assert.equal(t.strict, true, t.name);
@@ -522,4 +522,44 @@ test('with a VIN car, "nothing found" tells the AI not to mention the VIN', asyn
 
 test('SYSTEM_PROMPT: the language rule covers refusals and off-topic replies', () => {
   assert.match(SYSTEM_PROMPT, /also when you refuse or answer an off-topic message/);
+});
+
+test('cards found for the VIN car: the note forbids asking for the VIN', async () => {
+  await addCarParts(1);
+  ctx.chatCar = await chatCar();
+  const body = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards)));
+  assert.match(body.note, /do not ask for the VIN/);
+});
+
+test('set_car: a model-only answer fills the model-unknown chat car, with no search', async () => {
+  ctx.chatCar = await chatCar({ status: 'need_model', model: null, source: 'local' });
+  const body = JSON.parse(contentOf(await runTool(toolUse('set_car', { make: 'ZZMAKE', model: 'ZZ Runner', year: 2012 }), ctx, cards)));
+  assert.equal(body.saved, true);
+  const row = await getChatVehicleById(conn, ctx.chatCar.id);
+  assert.deepEqual([row?.status, row?.source, row?.model, row?.year], ['confirmed', 'customer', 'ZZ Runner', 2012]);
+  assert.equal(cards.offers.length, 0);
+  assert.equal(cards.vehicle, null);
+});
+
+test('set_car: another make, a confirmed car or no chat car is not changed', async () => {
+  const set = async () =>
+    JSON.parse(contentOf(await runTool(toolUse('set_car', { make: 'OTHERMAKE', model: 'X', year: 2012 }), ctx, cards)));
+  assert.equal((await set()).saved, false); // no chat car
+  ctx.chatCar = await chatCar({ status: 'need_model', model: null, source: 'local' });
+  assert.equal((await set()).saved, false);
+  assert.equal((await getChatVehicleById(conn, ctx.chatCar.id))?.status, 'need_model');
+  ctx.chatCar = await chatCar();
+  assert.equal((await set()).saved, false);
+  assert.equal((await getChatVehicleById(conn, ctx.chatCar.id))?.model, 'ZZRUNNER');
+});
+
+test('set_car is a strict tool with make, model and year only', () => {
+  const tool = TOOLS.find((t) => t.name === 'set_car');
+  assert.ok(tool);
+  assert.equal(tool.strict, true);
+  assert.deepEqual(tool.input_schema.required, ['make', 'model', 'year']);
+});
+
+test('SYSTEM_PROMPT: a model-only answer for a model-unknown VIN car calls set_car', () => {
+  assert.match(SYSTEM_PROMPT, /names the model but no part -> call set_car/);
 });

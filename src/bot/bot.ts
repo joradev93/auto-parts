@@ -90,7 +90,7 @@ export function createBot(deps: BotDeps): Bot {
    * One AI turn and its answer: a live draft (or the thinking message), text,
    * cards, the alert after vehicle cards, and the fallback text.
    * In a private chat the reply is shown in a Telegram draft while Claude
-   * writes it: an empty draft is the "Thinking…" placeholder. Elsewhere, or
+   * writes it, starting with a "🤔" placeholder. Elsewhere, or
    * if Telegram refuses the draft, a short thinking message stays until the
    * answer and is deleted after it ("typing" alone fades after ~5 s).
    */
@@ -150,7 +150,7 @@ export function createBot(deps: BotDeps): Bot {
         const reply = await deps.vin.onVin(chatInfo(ctx), found.vin, found.rest);
         if (reply.text) await ctx.reply(reply.text, reply.markup ? { reply_markup: reply.markup } : undefined);
         // The same VIN again for a confirmed car: on with the AI.
-        if (reply.runAi) await aiTurn(ctx, chatId, lang, await deps.vin.aiText(chatId, '', lang));
+        if (reply.runAi) await aiTurn(ctx, chatId, reply.lang ?? lang, await deps.vin.aiText(chatId, '', reply.lang ?? null));
         return;
       }
 
@@ -178,7 +178,7 @@ export function createBot(deps: BotDeps): Bot {
       }
 
       // Everything else is understood by the AI, with the car note of the chat's VIN.
-      await aiTurn(ctx, chatId, lang, await deps.vin.aiText(chatId, text));
+      await aiTurn(ctx, chatId, lang, await deps.vin.aiText(chatId, text, undefined, lang));
     } catch (err) {
       console.error(`Failed to handle message in chat ${chatId}:`, err);
       await ctx.reply(TEXTS.aiUnavailable[lang]).catch(() => undefined);
@@ -211,7 +211,8 @@ export function createBot(deps: BotDeps): Bot {
       if (!reply) return;
       await ctx.editMessageReplyMarkup().catch((err) => console.error('Failed to remove the VIN buttons:', err));
       if (reply.text) await ctx.reply(reply.text);
-      if (reply.runAi) await aiTurn(ctx, chat.chatId, chat.lang, await deps.vin.aiText(chat.chatId, '', chat.lang));
+      // The language of the text sent with the VIN; none: the AI keeps the conversation language.
+      if (reply.runAi) await aiTurn(ctx, chat.chatId, reply.lang ?? chat.lang, await deps.vin.aiText(chat.chatId, '', reply.lang ?? null));
     } catch (err) {
       console.error(`Failed to handle VIN button "${ctx.callbackQuery.data}" in chat ${chat.chatId}:`, err);
       await ctx.answerCallbackQuery().catch(() => undefined);

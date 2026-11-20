@@ -35,3 +35,20 @@ test('new AI texts exist and Armenian uses Armenian letters', async () => {
     assert.match(t[key]?.hy ?? '', /[Ա-֏]/, `${key}.hy`);
   }
 });
+
+test('the VIN "no" button is short', async () => {
+  const { TEXTS } = await import('../src/bot/texts.ts');
+  assert.deepEqual(TEXTS.vinNo, { hy: '✏️ Ոչ', ru: '✏️ Нет', en: '✏️ No' });
+});
+
+test('textLang: the language of a short customer text', async () => {
+  const { textLang } = await import('../src/bot/texts.ts');
+  assert.equal(textLang('нужен наконечник рулевой тяги'), 'ru');
+  assert.equal(textLang('Ունե՞ք արգելակային կոճղակներ'), 'hy');
+  assert.equal(textLang('need a stabilizer link'), 'en');
+  assert.equal(textLang('Do you have brake pads for it?'), 'en');
+  assert.equal(textLang('sharavoy unes?'), 'hy'); // Armenian in Latin letters
+  assert.equal(textLang('nakonechnik'), 'hy');
+  assert.equal(textLang(''), null);
+  assert.equal(textLang('  4 '), null);
+});

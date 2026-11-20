@@ -10,7 +10,7 @@ import type { Queryable } from '../search/search-by-code.ts';
 import { carLabel, carNote } from './car-note.ts';
 import { decodeVin } from './decoder.ts';
 import { checkDigitRequired, checkDigitValid, findVin, patternKey } from './vin.ts';
-import type { Lang } from '../bot/texts.ts';
+import { textLang, type Lang } from '../bot/texts.ts';
 import { countChatVehiclesToday, createChatVehicle, getChatVehicle, updateChatVehicle, type ChatVehicle } from './vin-store.ts';
 import type { FetchFn } from './vpic.ts';
 
@@ -22,6 +22,8 @@ export interface VinReply {
   markup?: InlineKeyboard;
   /** True: run an AI turn with the car note (after "yes"). */
   runAi?: boolean;
+  /** With runAi: the language of the text sent with the VIN; null when there was none. */
+  lang?: Lang | null;
 }
 
 export interface VinService {
@@ -30,10 +32,14 @@ export interface VinService {
   onButton(chat: ChatInfo, rowId: number, yes: boolean): Promise<VinReply | null>;
   /**
    * The AI user message: the car note of the chat's VIN row (if any) + the text.
-   * `pressedYes`: the customer's language after "yes", when there is no text
-   * of theirs to show the AI which language to answer in.
+   * `pressedYes`: set after "yes" (no text of the customer's own in this
+   * message): the language of the text sent with the VIN, or null when there
+   * was none (the AI keeps the language of the conversation).
+   * `clientLang`: the Telegram client language. With it, a row that waits for
+   * the model gets a hint in which language the bot asked for the model: an
+   * answer like "Yuan Plus" shows no language of its own.
    */
-  aiText(chatId: number, text: string, pressedYes?: Lang): Promise<string>;
+  aiText(chatId: number, text: string, pressedYes?: Lang | null, clientLang?: Lang): Promise<string>;
   /**
    * The AI turn with the note went through: the text sent with the VIN is not
    * repeated in later notes. Not called after a failed turn, so it is not lost.
@@ -77,16 +83,18 @@ export function createVinService(deps: VinServiceDeps): VinService {
 
   return {
     async onVin(chat, vin, rest) {
-      const { lang } = chat;
-      if (checkDigitRequired(vin) && !checkDigitValid(vin)) return { text: TEXTS.vinBadCheck[lang] };
       const pendingText = withoutVins(rest) || null;
+      // Replies follow the language of the customer's words, else the Telegram client language.
+      const textLanguage = textLang(pendingText ?? '');
+      const lang = textLanguage ?? chat.lang;
+      if (checkDigitRequired(vin) && !checkDigitValid(vin)) return { text: TEXTS.vinBadCheck[lang] };
 
       // The same VIN again: keep its row (no new decode, no cap). A confirmed
       // car goes straight to the AI with the new text; otherwise the same question.
       const newest = await getChatVehicle(db, chat.chatId, now());
       if (newest && newest.vin === vin) {
         if (pendingText) await updateChatVehicle(db, newest.id, { pendingText, pendingUsed: false }, now());
-        return newest.status === 'confirmed' ? { text: '', runAi: true } : question(newest, lang);
+        return newest.status === 'confirmed' ? { text: '', runAi: true, lang: textLanguage } : question(newest, lang);
       }
 
       if (!(await isAdmin(chat.chatId)) && (await countChatVehiclesToday(db, chat.chatId, now())) >= VIN_DECODES_PER_DAY) {
@@ -112,9 +120,10 @@ export function createVinService(deps: VinServiceDeps): VinService {
     async onButton(chat, rowId, yes) {
       const newest = await getChatVehicle(db, chat.chatId, now());
       if (!newest || newest.id !== rowId || newest.status !== 'asked') return null;
+      const textLanguage = textLang(newest.pendingText ?? '');
       if (yes) {
         await updateChatVehicle(db, rowId, { status: 'confirmed' }, now());
-        return { text: '', runAi: true };
+        return { text: '', runAi: true, lang: textLanguage };
       }
       // The decoded car is wrong: forget it (kept only as `rejected` for Jora),
       // so the car the customer names next takes its place, whatever the make.
@@ -125,14 +134,24 @@ export function createVinService(deps: VinServiceDeps): VinService {
         { status: 'need_model', rejected, make: null, model: null, year: null, engine: null, chassis: null },
         now(),
       );
-      return { text: TEXTS.vinWrongAskCar[chat.lang] };
+      return { text: TEXTS.vinWrongAskCar[textLanguage ?? chat.lang] };
     },
 
-    async aiText(chatId, text, pressedYes) {
+    async aiText(chatId, text, pressedYes, clientLang) {
       const row = await getChatVehicle(db, chatId, now());
       if (!row) return text;
-      const note = carNote(row);
-      const yes = pressedYes ? `[The customer pressed "yes" for this car. Reply in ${LANGUAGE_NAME[pressedYes]}.]\n` : '';
+      let note = carNote(row);
+      if (row.status === 'need_model' && pressedYes === undefined && clientLang) {
+        // The same language rule as the question in onVin.
+        const asked = LANGUAGE_NAME[textLang(row.pendingText ?? '') ?? clientLang];
+        note += `[We asked for the model in ${asked}. If the customer's message is only a car name, reply in ${asked}.]\n`;
+      }
+      const yes =
+        pressedYes === undefined
+          ? ''
+          : pressedYes === null
+            ? '[The customer pressed "yes" for this car.]\n'
+            : `[The customer pressed "yes" for this car. Reply in ${LANGUAGE_NAME[pressedYes]}.]\n`;
       return note + yes + text;
     },
 

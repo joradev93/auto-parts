@@ -87,7 +87,8 @@ Sync into our DB on a schedule (e.g. hourly); never query dealer systems per use
 ## Minimal architecture (MVP)
 1. Telegram bot: Node.js + grammY, long polling (runs on local machine, no domain needed).
 2. AI layer: Claude API with tools: search_by_code (code + the brand the customer wrote),
-   search_by_vehicle (+ show_parts for candidates without a part type), save_request
+   search_by_vehicle (+ show_parts for candidates without a part type),
+   set_car (the model the customer named for a VIN car without a model), save_request
    (orders are a plain bot flow, not an AI tool). Part types come from a keyword dictionary
    (src/enrichment/part-types.ts); `npm run enrich:load` lists names without a type.
    VIN decoding lives in src/vin/ (no AI); `npm run vin:decode -- <VIN>` shows each step.

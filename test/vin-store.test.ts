@@ -51,7 +51,7 @@ beforeEach(async () => {
   conn = await pool.getConnection();
   await conn.beginTransaction();
   // Real VIN patterns may already be cached by the running bot.
-  await conn.query("DELETE FROM vin_patterns WHERE pattern IN ('4T1BF1FKCU', 'VF3XXXXXXX', 'ZZZZZZZZZZ')");
+  await conn.query("DELETE FROM vin_patterns WHERE pattern IN ('4T1BF1FKCU', 'VF3XXXXXXX', 'ZZZZZZZZZZ', 'LGXCE4CBR2')");
   calls = 0;
   body = camry;
   fail = false;

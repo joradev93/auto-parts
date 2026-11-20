@@ -6,7 +6,7 @@ import type { Update, UserFromGetMe } from 'grammy/types';
 import { newTurnCards } from '../src/ai/tools.ts';
 import type { AiTurnResult } from '../src/ai/turn.ts';
 import { createBot, type BotDeps } from '../src/bot/bot.ts';
-import { DRAFT_THROTTLE_MS } from '../src/bot/draft.ts';
+import { DRAFT_PLACEHOLDER, DRAFT_THROTTLE_MS } from '../src/bot/draft.ts';
 import { TEXTS } from '../src/bot/texts.ts';
 import { ORDER_TEXTS } from '../src/orders/messages.ts';
 import type { OrderService } from '../src/orders/service.ts';
@@ -546,7 +546,7 @@ test('private chat AI turn: draft placeholder first, no thinking message, then t
   const { bot, calls, sent } = setup();
   await bot.handleUpdate(textUpdate('kalodka'));
   const draft = calls.find((c) => c.method === 'sendMessageDraft');
-  assert.equal(draft?.payload.text, '');
+  assert.equal(draft?.payload.text, DRAFT_PLACEHOLDER);
   assert.equal(draft?.payload.chat_id, 100);
   assert.ok(Number(draft?.payload.draft_id) > 0);
   assert.equal(draft?.payload.can_stop, false); // no "stop" button: the bot does not handle it
@@ -567,7 +567,7 @@ test('streamed text reaches the draft', async () => {
   });
   await bot.handleUpdate(textUpdate('barev'));
   const drafts = calls.filter((c) => c.method === 'sendMessageDraft').map((c) => c.payload.text);
-  assert.equal(drafts[0], '');
+  assert.equal(drafts[0], DRAFT_PLACEHOLDER);
   assert.ok(drafts.includes('Բա'), JSON.stringify(drafts));
 });
 
@@ -633,7 +633,7 @@ test('VIN yes runs the AI with the note and removes the buttons', async () => {
   const { bot, seen, calls } = setup({ vin: withNote(probe.deps.vin) });
   await bot.handleUpdate(callbackUpdate('v:5:y'));
   assert.deepEqual(probe.seen.vin, [['onButton', 5, true], ['pendingDelivered', 100]]);
-  assert.deepEqual(seen.ai, ['[note ru]\n']);
+  assert.deepEqual(seen.ai, ['[note]\n']);
   assert.ok(calls.some((c) => c.method === 'editMessageReplyMarkup'));
   assert.ok(calls.some((c) => c.method === 'answerCallbackQuery'));
 });
@@ -722,7 +722,7 @@ test('a VIN reply that asks for the AI runs it with the note', async () => {
   const probe = setup();
   const { bot, seen } = setup({ vin: { ...withNote(probe.deps.vin), onVin: async () => ({ text: '', runAi: true }) } });
   await bot.handleUpdate(textUpdate('JTMBFREV1HJ123456 filtr', 100, 'ru'));
-  assert.deepEqual(seen.ai, ['[note ru]\n']);
+  assert.deepEqual(seen.ai, ['[note]\n']);
 });
 
 test('no draft update after the reply starts, even while slow cards are sent', async () => {
@@ -742,4 +742,20 @@ test('no draft update after the reply starts, even while slow cards are sent', a
   assert.ok(reply >= 0);
   const lateDrafts = calls.slice(reply).filter((c) => c.method === 'sendMessageDraft');
   assert.deepEqual(lateDrafts, []);
+});
+
+test('after "yes" the AI and the thinking text use the language of the VIN text', async () => {
+  const probe = setup();
+  const { bot, seen } = setup({ vin: { ...withNote(probe.deps.vin), onButton: async () => ({ text: '', runAi: true, lang: 'en' }) } });
+  await bot.handleUpdate(callbackUpdate('v:5:y'));
+  assert.deepEqual(seen.ai, ['[note en]\n']);
+});
+
+test('free text reaches the VIN note with the Telegram client language', async () => {
+  const probe = setup();
+  const langs: unknown[] = [];
+  const vin: VinService = { ...probe.deps.vin, aiText: async (_c, t, _yes, clientLang) => (langs.push(clientLang), t) };
+  const { bot } = setup({ vin });
+  await bot.handleUpdate(textUpdate('Yuan Plus', 100, 'ru'));
+  assert.deepEqual(langs, ['ru']);
 });

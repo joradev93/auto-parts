@@ -3,7 +3,9 @@
 // never reach the customer. Timers are mocked.
 import { afterEach, beforeEach, mock, test } from 'node:test';
 import assert from 'node:assert/strict';
-import { DRAFT_KEEPALIVE_MS, DRAFT_MAX_CHARS, DRAFT_THROTTLE_MS, createDraftStreamer } from '../src/bot/draft.ts';
+import { DRAFT_KEEPALIVE_MS, DRAFT_MAX_CHARS, DRAFT_PLACEHOLDER, DRAFT_THROTTLE_MS, createDraftStreamer } from '../src/bot/draft.ts';
+
+const P = DRAFT_PLACEHOLDER;
 
 beforeEach(() => {
   mock.timers.enable({ apis: ['setTimeout', 'setInterval', 'Date'] });
@@ -30,11 +32,11 @@ test('timings are the agreed ones', () => {
   assert.equal(DRAFT_KEEPALIVE_MS, 20_000);
 });
 
-test('start sends the empty placeholder and reports success', async () => {
+test('start sends the 🤔 placeholder and reports success', async () => {
   const { sent, send } = recorder();
   const d = createDraftStreamer(send);
   assert.equal(await d.start(), true);
-  assert.deepEqual(sent, ['']);
+  assert.deepEqual(sent, [P]);
   d.stop();
 });
 
@@ -54,10 +56,10 @@ test('text is throttled; the last text is always pushed', async () => {
   d.text(', ');
   d.text('Արամ');
   await flush();
-  assert.deepEqual(sent, ['', 'Բա']);
+  assert.deepEqual(sent, [P, 'Բա']);
   mock.timers.tick(DRAFT_THROTTLE_MS);
   await flush();
-  assert.deepEqual(sent, ['', 'Բա', 'Բարև, Արամ']);
+  assert.deepEqual(sent, [P, 'Բա', 'Բարև, Արամ']);
   d.stop();
 });
 
@@ -74,7 +76,7 @@ test('roundStart resets the draft to the placeholder', async () => {
   mock.timers.tick(DRAFT_THROTTLE_MS);
   d.text('Нашёл');
   await flush();
-  assert.deepEqual(sent, ['', 'Ищу', '', 'Нашёл']);
+  assert.deepEqual(sent, [P, 'Ищу', P, 'Нашёл']);
   d.stop();
 });
 
@@ -87,7 +89,7 @@ test('keep-alive re-sends the current text after 20 s without a push', async () 
   await flush();
   mock.timers.tick(DRAFT_KEEPALIVE_MS);
   await flush();
-  assert.deepEqual(sent, ['', 'Ищу', 'Ищу']);
+  assert.deepEqual(sent, [P, 'Ищу', 'Ищу']);
   d.stop();
 });
 
@@ -103,7 +105,7 @@ test('a send error stops further pushes and never throws', async () => {
   d.roundStart();
   mock.timers.tick(DRAFT_KEEPALIVE_MS);
   await flush();
-  assert.deepEqual(sent, ['', 'a']);
+  assert.deepEqual(sent, [P, 'a']);
   d.stop();
 });
 
@@ -115,7 +117,7 @@ test('stop clears timers: nothing is pushed after it', async () => {
   d.stop();
   mock.timers.tick(DRAFT_KEEPALIVE_MS * 2);
   await flush();
-  assert.deepEqual(sent, ['']);
+  assert.deepEqual(sent, [P]);
 });
 
 test('roundStart with no text yet sends nothing (the placeholder is already shown)', async () => {
@@ -126,10 +128,10 @@ test('roundStart with no text yet sends nothing (the placeholder is already show
   d.roundStart();
   mock.timers.tick(DRAFT_THROTTLE_MS);
   await flush();
-  assert.deepEqual(sent, ['']);
+  assert.deepEqual(sent, [P]);
   d.text('a'); // not delayed by a needless placeholder push
   await flush();
-  assert.deepEqual(sent, ['', 'a']);
+  assert.deepEqual(sent, [P, 'a']);
   d.stop();
 });
 
@@ -169,11 +171,11 @@ test('no update is sent while the previous one is in flight; then the latest tex
   d.text('c');
   mock.timers.tick(DRAFT_THROTTLE_MS);
   await flush();
-  assert.deepEqual(sent, ['', 'a']);
+  assert.deepEqual(sent, [P, 'a']);
   release();
   await flush();
   await flush();
-  assert.deepEqual(sent, ['', 'a', 'abc']);
+  assert.deepEqual(sent, [P, 'a', 'abc']);
   await d.stop();
 });
 
@@ -187,4 +189,9 @@ test('text over 4096 characters is cut to 4096 in the draft', async () => {
   assert.equal(sent.at(-1)?.length, DRAFT_MAX_CHARS);
   assert.equal(DRAFT_MAX_CHARS, 4096);
   await d.stop();
+});
+
+// Telegram draws its own animated dots after a draft; our own dots made two sets.
+test('the placeholder is the thinking emoji only, the same in every language', () => {
+  assert.equal(DRAFT_PLACEHOLDER, '🤔');
 });

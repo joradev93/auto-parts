@@ -11,6 +11,26 @@ export function clientLang(ctx: Context): Lang {
   return code.startsWith('ru') ? 'ru' : 'hy';
 }
 
+// Common English words: Latin text with one of them is English; other Latin
+// text is Armenian written in Latin letters ("sharavoy unes?").
+const ENGLISH_WORDS = new Set([
+  'a', 'an', 'the', 'need', 'needs', 'want', 'have', 'has', 'do', 'does', 'you', 'i', 'my', 'for', 'is', 'are',
+  'please', 'with', 'and', 'or', 'of', 'to', 'it', 'this', 'that', 'what', 'how', 'can', 'front', 'rear', 'left', 'right',
+]);
+
+/**
+ * The language of a short customer text, or null when it has no words.
+ * Armenian letters -> hy, Cyrillic -> ru, Latin with an English word -> en,
+ * other Latin -> hy (Armenian in Latin letters).
+ */
+export function textLang(text: string): Lang | null {
+  if (/[\u0531-\u058F]/.test(text)) return 'hy';
+  if (/[\u0400-\u04FF]/.test(text)) return 'ru';
+  const words = text.toLowerCase().match(/[a-z]+/g) ?? [];
+  if (words.length === 0) return null;
+  return words.some((w) => ENGLISH_WORDS.has(w)) ? 'en' : 'hy';
+}
+
 export const TEXTS = {
   start: {
     hy: 'Բարև։ Գրեք պահեստամասի կոդը կամ մեքենան և թե ինչ պահեստամաս է պետք, ու ես կգտնեմ տարբերակներ և գներ։',
@@ -89,9 +109,9 @@ export const TEXTS = {
     en: '✅ Yes',
   },
   vinNo: {
-    hy: '✏️ Ոչ, այլ մեքենա',
-    ru: '✏️ Нет, другая',
-    en: '✏️ No, another car',
+    hy: '✏️ Ոչ',
+    ru: '✏️ Нет',
+    en: '✏️ No',
   },
   vinAskModel: {
     hy: '🚗 {car}։ Ո՞ր մոդելն է։',

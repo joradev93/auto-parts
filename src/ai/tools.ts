@@ -86,6 +86,23 @@ export const TOOLS: Anthropic.Messages.Tool[] = [
     },
   },
   {
+    name: 'set_car',
+    description:
+      'Save the car the customer named for their VIN when the line in square brackets says "model unknown" and the ' +
+      'customer named the model but no part yet. Nothing is searched or shown. The result says whether it was saved.',
+    strict: true,
+    input_schema: {
+      type: 'object',
+      properties: {
+        make: { type: 'string', description: 'Car make in Latin letters, from the line in square brackets.' },
+        model: { type: 'string', description: 'Car model in Latin letters, without the make, as the customer named it.' },
+        year: { type: 'integer', description: 'Model year: the customer\'s if written, else the one from the line.' },
+      },
+      required: ['make', 'model', 'year'],
+      additionalProperties: false,
+    },
+  },
+  {
     name: 'show_parts',
     description: 'Show the candidates you picked (refs from search_by_vehicle in this turn) to the customer as cards.',
     strict: true,
@@ -252,7 +269,7 @@ const MAX_QUERY_LENGTH = 255; // search_log.query
 const SHOWN_NOTE =
   'Shown as cards, followed by our message asking for the VIN or the part code. Say one short line; do not ask for the VIN or code yourself. Do not repeat prices.';
 const SHOWN_BY_VIN_NOTE =
-  'Shown as cards, followed by our message that the part was picked by the VIN and will be checked before sending. Say one short line. Do not repeat prices.';
+  'Shown as cards, followed by our message that the part was picked by the VIN and will be checked before sending. Say one short line. Do not repeat prices; do not ask for the VIN or the part code (the customer already sent the VIN).';
 
 /**
  * The customer named the car for their VIN row (model unknown or decoded car rejected,
@@ -410,6 +427,21 @@ async function saveRequestTool(input: Input, ctx: ToolContext): Promise<string> 
   return JSON.stringify({ request_id: requestId });
 }
 
+/** The customer answered the "which model?" question for their VIN car with the model only. */
+async function setCarTool(input: Input, ctx: ToolContext): Promise<string> {
+  const make = str(input, 'make').trim().slice(0, 64);
+  const model = str(input, 'model').trim().slice(0, 128);
+  const year = intOrNull(input, 'year');
+  if (make === '' || model === '') throw new ToolInputError('make and model must not be empty');
+  if (year === null || year < MIN_YEAR || year > MAX_YEAR) throw new ToolInputError(`year must be ${MIN_YEAR}-${MAX_YEAR}`);
+  const before = ctx.chatCar ?? null;
+  const after = await claimChatCar(ctx, { make, model, year });
+  if (after === null || after === before) {
+    return JSON.stringify({ saved: false, note: 'Not saved: there is no car without a model from this customer\'s VIN, or the make differs.' });
+  }
+  return JSON.stringify({ saved: true, car: carLabel(after), note: 'If no part was named yet in this conversation, ask which part they need.' });
+}
+
 /** Runs one tool call. Never throws: failures become is_error results. */
 export async function runTool(
   block: Anthropic.Messages.ToolUseBlock,
@@ -430,6 +462,8 @@ export async function runTool(
         return result(await searchTool(input, ctx, cards));
       case 'search_by_vehicle':
         return result(await vehicleTool(input, ctx, cards));
+      case 'set_car':
+        return result(await setCarTool(input, ctx));
       case 'show_parts':
         return result(await showPartsTool(input, ctx, cards));
       case 'save_request':

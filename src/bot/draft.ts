@@ -1,6 +1,8 @@
 // Shows an AI reply in a Telegram draft while it is generated (Bot API
-// sendMessageDraft, private chats only): an empty draft is the animated
-// "Thinking…" placeholder, then the text grows as Claude streams it. A draft
+// sendMessageDraft, private chats only): a "🤔" placeholder first, then the
+// text grows as Claude streams it. Telegram adds its own animated dots after a
+// draft, so the placeholder has none. (An empty draft would show Telegram's own
+// placeholder, an empty bubble with dots, which Jora found ugly.) A draft
 // lives about 30 s and disappears when the bot sends the real message.
 // Draft problems are logged once and never reach the customer: the final
 // message is sent by the caller either way.
@@ -9,6 +11,8 @@
 export const DRAFT_THROTTLE_MS = 500;
 /** Without updates (long tool calls) the draft is sent again after this many ms. */
 export const DRAFT_KEEPALIVE_MS = 20_000;
+/** Draft text before the reply starts, and between API rounds. Same in every language. */
+export const DRAFT_PLACEHOLDER = '🤔';
 /** sendMessageDraft takes at most this many characters; longer text is cut in the draft only. */
 export const DRAFT_MAX_CHARS = 4096;
 
@@ -24,8 +28,9 @@ export interface DraftStreamer {
 }
 
 export function createDraftStreamer(send: (text: string) => Promise<unknown>): DraftStreamer {
+  /** Reply text so far; empty means the placeholder is shown. */
   let current = '';
-  /** The text Telegram shows now. */
+  /** The reply text Telegram shows now ('' = the placeholder). */
   let shown = '';
   let lastPushAt = 0;
   let pending: ReturnType<typeof setTimeout> | null = null;
@@ -65,7 +70,7 @@ export function createDraftStreamer(send: (text: string) => Promise<unknown>): D
     sending = true;
     let sent: Promise<unknown>;
     try {
-      sent = send(current.slice(0, DRAFT_MAX_CHARS));
+      sent = send(current === '' ? DRAFT_PLACEHOLDER : current.slice(0, DRAFT_MAX_CHARS));
     } catch (err) {
       sent = Promise.reject(err);
     }
@@ -94,7 +99,7 @@ export function createDraftStreamer(send: (text: string) => Promise<unknown>): D
   return {
     async start() {
       try {
-        await send('');
+        await send(DRAFT_PLACEHOLDER);
       } catch (err) {
         fail(err);
         return false;

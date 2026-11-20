@@ -35,7 +35,7 @@ const fetchFn: FetchFn = async (url) => {
 beforeEach(async () => {
   conn = await pool.getConnection();
   await conn.beginTransaction();
-  await conn.query("DELETE FROM vin_patterns WHERE pattern IN ('4T1BF1FKCU', 'WBAXXXXXHX', 'QQQXXXXXHX')");
+  await conn.query("DELETE FROM vin_patterns WHERE pattern IN ('4T1BF1FKCU', 'WBAXXXXXHX', 'QQQXXXXXHX', 'LGXCE4CBR2')");
   await conn.query('INSERT INTO admins (telegram_chat_id, created_at) VALUES (?, ?)', [ADMIN, T0]);
   calls = 0;
   clock = T0;
@@ -69,11 +69,12 @@ const buttons = (markup: unknown) =>
 
 test('a decoded car is shown with yes/no buttons; the text with the VIN is kept', async () => {
   const r = await vin.onVin(chat(), CAMRY, 'kalodka');
-  assert.equal(r.text, fill(TEXTS.vinConfirm.ru, { car: 'Toyota Camry 2012, 2AR-FE' }));
+  // "kalodka" is Armenian in Latin letters: the question is in Armenian.
+  assert.equal(r.text, fill(TEXTS.vinConfirm.hy, { car: 'Toyota Camry 2012, 2AR-FE' }));
   const row = await getChatVehicle(conn, CHAT, clock);
   assert.deepEqual(buttons(r.markup), [
-    [TEXTS.vinYes.ru, `v:${row?.id}:y`],
-    [TEXTS.vinNo.ru, `v:${row?.id}:n`],
+    [TEXTS.vinYes.hy, `v:${row?.id}:y`],
+    [TEXTS.vinNo.hy, `v:${row?.id}:n`],
   ]);
   assert.deepEqual([row?.status, row?.source, row?.pendingText, row?.vin], ['asked', 'vpic', 'kalodka', CAMRY]);
   // "Yes" is green, "No" keeps the default style.
@@ -124,7 +125,7 @@ test('yes confirms and asks for an AI turn; the AI text starts with the note onc
   await vin.onVin(chat(), CAMRY, 'kalodka');
   const row = await getChatVehicle(conn, CHAT, clock);
   const r = await vin.onButton(chat(), row!.id, true);
-  assert.deepEqual(r, { text: '', runAi: true });
+  assert.deepEqual(r, { text: '', runAi: true, lang: 'hy' }); // "kalodka": Armenian in Latin letters
   assert.equal((await getChatVehicle(conn, CHAT, clock))?.status, 'confirmed');
 
   const first = await vin.aiText(CHAT, '');
@@ -199,12 +200,12 @@ const rowCount = async () => {
 test('the same VIN again while not answered: the same question and buttons, no new row', async () => {
   const first = await vin.onVin(chat(), CAMRY, '');
   later(5);
-  const again = await vin.onVin(chat(), CAMRY, 'kalodka');
+  const again = await vin.onVin(chat(), CAMRY, 'колодки');
   assert.equal(again.text, first.text);
   assert.deepEqual(buttons(again.markup), buttons(first.markup));
   assert.equal(await rowCount(), 1);
   assert.equal(calls, 1);
-  assert.equal((await getChatVehicle(conn, CHAT, clock))?.pendingText, 'kalodka');
+  assert.equal((await getChatVehicle(conn, CHAT, clock))?.pendingText, 'колодки');
 });
 
 test('the same VIN again after "yes": straight to the AI with the new text', async () => {
@@ -213,7 +214,7 @@ test('the same VIN again after "yes": straight to the AI with the new text', asy
   await vin.onButton(chat(), row!.id, true);
   await vin.pendingDelivered(CHAT);
   later(5);
-  assert.deepEqual(await vin.onVin(chat(), CAMRY, 'filtr'), { text: '', runAi: true });
+  assert.deepEqual(await vin.onVin(chat(), CAMRY, 'filtr'), { text: '', runAi: true, lang: 'hy' });
   const after = await getChatVehicle(conn, CHAT, clock);
   assert.deepEqual([after?.id, after?.status, after?.pendingText, after?.pendingUsed], [row!.id, 'confirmed', 'filtr', false]);
   assert.equal(await rowCount(), 1);
@@ -234,4 +235,58 @@ test('the same VIN again does not use the daily cap', async () => {
   assert.equal(await rowCount(), 1);
   later(1);
   assert.notEqual((await vin.onVin(chat(), camryNo(1), '')).text, TEXTS.searchLimit.ru);
+});
+
+test('the VIN question follows the language of the text sent with the VIN', async () => {
+  const en = await vin.onVin(chat(), CAMRY, 'need a stabilizer link');
+  assert.equal(en.text, fill(TEXTS.vinConfirm.en, { car: 'Toyota Camry 2012, 2AR-FE' }));
+  assert.deepEqual(buttons(en.markup).map(([t]) => t), [TEXTS.vinYes.en, TEXTS.vinNo.en]);
+  later(5);
+  const hyChat: ChatInfo = { ...chat(), lang: 'hy' };
+  const ru = await vin.onVin(hyChat, camryNo(1), 'нужен наконечник');
+  assert.equal(ru.text, fill(TEXTS.vinConfirm.ru, { car: 'Toyota Camry 2012, 2AR-FE' }));
+  later(5);
+  const alone = await vin.onVin(hyChat, camryNo(2), '');
+  assert.equal(alone.text, fill(TEXTS.vinConfirm.hy, { car: 'Toyota Camry 2012, 2AR-FE' }));
+});
+
+test('"yes" gives the language of the text sent with the VIN, or none', async () => {
+  await vin.onVin(chat(), CAMRY, 'need a stabilizer link');
+  const row = await getChatVehicle(conn, CHAT, clock);
+  assert.deepEqual(await vin.onButton(chat(), row!.id, true), { text: '', runAi: true, lang: 'en' });
+  later(5);
+  await vin.onVin(chat(), camryNo(1), '');
+  const alone = await getChatVehicle(conn, CHAT, clock);
+  assert.deepEqual(await vin.onButton(chat(), alone!.id, true), { text: '', runAi: true, lang: null });
+  const text = await vin.aiText(CHAT, '', null);
+  assert.ok(text.endsWith('[The customer pressed "yes" for this car.]\n'), text);
+});
+
+test('"no" answers in the language of the text sent with the VIN', async () => {
+  await vin.onVin(chat(), CAMRY, 'need a stabilizer link');
+  const row = await getChatVehicle(conn, CHAT, clock);
+  assert.deepEqual(await vin.onButton(chat(), row!.id, false), { text: TEXTS.vinWrongAskCar.en });
+});
+
+test('model unknown: the AI text names the language the model was asked in', async () => {
+  const BYD = 'LGXCE4CB1R2065480';
+  await vin.onVin({ ...chat(), lang: 'hy' }, BYD, '');
+  const text = await vin.aiText(CHAT, 'Yuan Plus', undefined, 'hy');
+  assert.ok(
+    text.includes("[We asked for the model in Armenian. If the customer's message is only a car name, reply in Armenian.]\n"),
+    text,
+  );
+  assert.ok(text.endsWith('\nYuan Plus'), text);
+});
+
+test('model unknown: the text sent with the VIN sets the language of the question', async () => {
+  await vin.onVin({ ...chat(), lang: 'hy' }, 'LGXCE4CB1R2065480', 'нужны колодки');
+  assert.ok((await vin.aiText(CHAT, 'Yuan Plus', undefined, 'hy')).includes('We asked for the model in Russian.'));
+});
+
+test('no language hint for a known car or without the client language', async () => {
+  await vin.onVin(chat(), CAMRY, '');
+  assert.doesNotMatch(await vin.aiText(CHAT, 'kalodka', undefined, 'ru'), /We asked for the model/);
+  await vin.onVin(chat(), 'LGXCE4CB1R2065480', '');
+  assert.doesNotMatch(await vin.aiText(CHAT, 'Yuan Plus'), /We asked for the model/);
 });
