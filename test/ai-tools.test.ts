@@ -29,10 +29,13 @@ beforeEach(async () => {
     'INSERT INTO offers (dealer_id, product_id, qty, price_amd, synced_at) VALUES (?, ?, 3, 800, NOW())',
     [d.insertId, p.insertId],
   );
-  const conversationId = await getActiveConversation(conn, CHAT, new Date(), {
-    idleMinutes: 30,
-    maxMessagesPerConversation: 40,
-  });
+  const conversationId = await getActiveConversation(
+    conn,
+    CHAT,
+    new Date(),
+    { idleMinutes: 30, maxMessagesPerConversation: 40 },
+    'test',
+  );
   ctx = { db: conn, chatId: CHAT, conversationId, defaultMarkupPercent: 15 };
   cards = newTurnCards();
 });
@@ -562,4 +565,8 @@ test('set_car is a strict tool with make, model and year only', () => {
 
 test('SYSTEM_PROMPT: a model-only answer for a model-unknown VIN car calls set_car', () => {
   assert.match(SYSTEM_PROMPT, /names the model but no part -> call set_car/);
+});
+
+test('SYSTEM_PROMPT: no greeting unless the customer greets', () => {
+  assert.match(SYSTEM_PROMPT, /Do not greet the customer/);
 });

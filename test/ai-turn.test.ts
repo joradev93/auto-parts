@@ -9,7 +9,7 @@ import type { AiConfig } from '../src/ai/config.ts';
 import { appendMessages, getActiveConversation } from '../src/ai/conversation-store.ts';
 import { SYSTEM_PROMPT } from '../src/ai/system-prompt.ts';
 import { TOOLS } from '../src/ai/tools.ts';
-import { buildRequest, runAiTurn, type AiTurnDeps, type MessagesApi } from '../src/ai/turn.ts';
+import { buildRequest, promptVersion, runAiTurn, type AiTurnDeps, type MessagesApi } from '../src/ai/turn.ts';
 
 const CHAT = -999003;
 const NOW = new Date('2026-11-17T12:00:00Z');
@@ -207,7 +207,7 @@ test('API error on 2nd call -> error; next turn history is valid', async () => {
 });
 
 test('daily limit -> limit, api not called', async () => {
-  const conversationId = await getActiveConversation(conn, CHAT, NOW, CONFIG);
+  const conversationId = await getActiveConversation(conn, CHAT, NOW, CONFIG, promptVersion(CONFIG));
   await appendMessages(conn, conversationId, NOW, [
     { kind: 'user_text', message: { role: 'user', content: 'a' } },
     { kind: 'assistant', message: { role: 'assistant', content: 'ok' } },
@@ -325,4 +325,23 @@ test('a stream that fails after some text: outcome error, nothing stored, next t
   const next = await runAiTurn(deps(api), CHAT, 'barev');
   assert.equal(next.outcome, 'ok');
   assert.equal(next.text, 'Բարև');
+});
+
+test('promptVersion: stable, and changes with the model or thinking', () => {
+  assert.equal(promptVersion(CONFIG), promptVersion({ ...CONFIG }));
+  assert.match(promptVersion(CONFIG), /^[0-9a-f]{16}$/);
+  assert.notEqual(promptVersion({ ...CONFIG, model: 'claude-sonnet-5-5' }), promptVersion(CONFIG));
+  assert.notEqual(promptVersion({ ...CONFIG, thinking: false }), promptVersion(CONFIG));
+  assert.equal(promptVersion({ ...CONFIG, idleMinutes: 5 }), promptVersion(CONFIG)); // not part of the request
+});
+
+test('a conversation from an older prompt is not replayed', async () => {
+  const old = await getActiveConversation(conn, CHAT, NOW, CONFIG, 'older-prompt');
+  await appendMessages(conn, old, NOW, [
+    { kind: 'user_text', message: { role: 'user', content: 'a' } },
+    { kind: 'assistant', message: { role: 'assistant', content: [thinking, text('ok')] as Anthropic.Messages.ContentBlockParam[] } },
+  ]);
+  const api = new FakeApi([message('end_turn', [text('Ուղարկեք կոդը')])]);
+  await runAiTurn(deps(api), CHAT, 'kalodka');
+  assert.deepEqual(api.calls[0]?.messages, [{ role: 'user', content: 'kalodka' }]);
 });

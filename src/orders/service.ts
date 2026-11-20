@@ -200,7 +200,8 @@ export function createOrderService(deps: OrderServiceDeps): OrderService {
       searchLogId: log.searchLogId,
       searchedCode: r.match === 'exact' ? log.query.trim() : r.displayCode,
       matchKind: r.match,
-      customerTitle: r.match === 'exact' ? null : cardTitle(r, lang),
+      // Exact: our name, else the dealer description (the customer searched this article).
+      customerTitle: cardTitle(r, lang),
     };
   }
 

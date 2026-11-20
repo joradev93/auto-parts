@@ -1,7 +1,8 @@
 // Append-only storage of the Claude API conversation per Telegram chat.
 // History is never edited or trimmed: replayed thinking blocks are rejected by
 // the API if anything before them changed. A conversation ends instead (idle
-// timeout, /start, or message limit) and the next turn starts a new one.
+// timeout, /start, message limit, or a new prompt version) and the next turn
+// starts a new one.
 //
 // No function here opens a transaction: MySQL implicitly commits an open
 // transaction on BEGIN, which would break callers (and tests) that manage one.
@@ -12,15 +13,21 @@ import type { AiConfig } from './config.ts';
 
 export type MessageKind = 'user_text' | 'assistant' | 'tool_results';
 
-/** Returns the chat's active conversation id, creating one if needed. */
+/**
+ * Returns the chat's active conversation id, creating one if needed.
+ * `promptVersion` identifies the system prompt, tools, model and thinking
+ * setting: a conversation started with another version is closed, because the
+ * API rejects its thinking blocks after such a change.
+ */
 export async function getActiveConversation(
   db: Queryable,
   chatId: number,
   now: Date,
   cfg: Pick<AiConfig, 'idleMinutes' | 'maxMessagesPerConversation'>,
+  promptVersion: string,
 ): Promise<number> {
   const [rows] = await db.query<RowDataPacket[]>(
-    `SELECT c.id, c.last_activity_at,
+    `SELECT c.id, c.last_activity_at, c.prompt_version,
             (SELECT COUNT(*) FROM ai_messages m WHERE m.conversation_id = c.id) AS message_count
        FROM ai_conversations c
       WHERE c.telegram_chat_id = ? AND c.closed_at IS NULL
@@ -32,14 +39,16 @@ export async function getActiveConversation(
   if (current) {
     const idleMs = now.getTime() - (current.last_activity_at as Date).getTime();
     const active =
-      idleMs < cfg.idleMinutes * 60_000 && Number(current.message_count) < cfg.maxMessagesPerConversation;
+      idleMs < cfg.idleMinutes * 60_000 &&
+      Number(current.message_count) < cfg.maxMessagesPerConversation &&
+      current.prompt_version === promptVersion;
     if (active) return current.id as number;
     await db.query('UPDATE ai_conversations SET closed_at = ? WHERE id = ?', [now, current.id]);
   }
 
   const [res] = await db.query<ResultSetHeader>(
-    'INSERT INTO ai_conversations (telegram_chat_id, started_at, last_activity_at) VALUES (?, ?, ?)',
-    [chatId, now, now],
+    'INSERT INTO ai_conversations (telegram_chat_id, started_at, last_activity_at, prompt_version) VALUES (?, ?, ?, ?)',
+    [chatId, now, now, promptVersion],
   );
   return res.insertId;
 }

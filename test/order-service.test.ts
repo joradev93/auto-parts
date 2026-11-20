@@ -809,3 +809,14 @@ test('the same phone written with and without + is one customer for rule C', asy
   await orderAs(OTHER, '37491123456');
   assert.equal(await getPattern(conn, PATTERN), null);
 });
+
+test('an exact order from a logged search keeps our name in the customer language', async () => {
+  const [rows] = await conn.query<RowDataPacket[]>('SELECT product_id FROM offers WHERE id = ?', [offerA]);
+  await conn.query(
+    `INSERT INTO product_info (product_id, status, name_ru, name_hy, is_car_maker, researched_at, file_sha256, loaded_at)
+     VALUES (?, 'done', 'Колодки тормозные', 'Արգելակային կոճղակներ', 0, NOW(), ?, NOW())`,
+    [rows[0]!.product_id, 'b'.repeat(64)],
+  );
+  await svc.startOrder(chat, offerA, 'hy', await searchLog(CUSTOMER, 'ZZT-001'));
+  assert.equal((await draft()).customerTitle, 'Արգելակային կոճղակներ');
+});

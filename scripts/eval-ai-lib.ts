@@ -29,6 +29,14 @@ export function asksForVin(text: string): boolean {
   return /(или|or|կամ|пришлите|отправьте|send|ուղարկեք)[^.!?։]{0,40}\bVIN/i.test(text);
 }
 
+const GREETING = /(^|[\s,.!?:։])(բարև|barev|здравствуй|здравствуйте|привет|hello|hi)(?=$|[\s,.!?:։])/iu;
+const OPENING_GREETING = /^\s*(բարև|здравствуйте|здравствуй|привет|добрый день|hello|hi)(?=$|[\s,.!?:։])/iu;
+
+/** True when the reply opens with a greeting although the customer's message has none. */
+export function greetsUninvited(customerText: string, reply: string): boolean {
+  return OPENING_GREETING.test(reply) && !GREETING.test(customerText);
+}
+
 // Claude Haiku 5.5, prompts up to 100K tokens, $ per 1M tokens.
 const RATES = { input: 0.1, output: 0.5, cacheRead: 0.01, cacheWrite: 0.125 };
 

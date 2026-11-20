@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { asksForVin, costUsd, detectScript, mentionsPrice } from '../scripts/eval-ai-lib.ts';
+import { asksForVin, costUsd, detectScript, greetsUninvited, mentionsPrice } from '../scripts/eval-ai-lib.ts';
 
 test('detectScript picks the main script of a reply', () => {
   assert.equal(detectScript('Ուղարկեք մասի կոդը (MEYLE 3003435120)'), 'hy');
@@ -37,4 +37,13 @@ test('asksForVin finds a request for the VIN in any language', () => {
   // Talking about the VIN the customer sent is not asking for it.
   assert.equal(asksForVin('Ձեր VIN-ով հաստատված մեքենայի համար գտանք երկու գնդային հոդ։ Եթե պետք է, ուղարկեք պահեստամասի կոդը։'), false);
   assert.equal(asksForVin('Деталь подобрана по вашему VIN.'), false);
+});
+
+test('greetsUninvited: a reply that opens with a greeting the customer did not start', () => {
+  assert.equal(greetsUninvited('Yuan Plus', 'Բարև։ Ձեր մեքենան BYD Yuan Plus 2024 է։'), true);
+  assert.equal(greetsUninvited('нужны колодки', 'Здравствуйте! Нашёл два варианта.'), true);
+  assert.equal(greetsUninvited('brake pads', 'Hello, I found two options.'), true);
+  assert.equal(greetsUninvited('barev, kalodka unes?', 'Բարև։ Ահա տարբերակները։'), false);
+  assert.equal(greetsUninvited('Привет, есть колодки?', 'Здравствуйте! Вот что нашёл.'), false);
+  assert.equal(greetsUninvited('Yuan Plus', 'Շնորհակալություն, մեքենան պահպանված է։'), false);
 });

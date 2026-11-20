@@ -264,3 +264,12 @@ test('edit menu and the reply keyboard stay default', () => {
   for (const [, style] of styles(promptMessage('editMenu', ORDER).markup)) assert.equal(style, undefined);
   for (const [, style] of styles(promptMessage('askContact', ORDER).markup)) assert.equal(style, undefined);
 });
+
+test('summary of a confirmed exact order shows our name in the customer language; staff see the dealer description', () => {
+  const o = { ...ORDER, lang: 'hy' as const, customerTitle: 'Արգելակային կոճղակների մաշվածության տվիչ' };
+  const summary = summaryText(o);
+  assert.ok(summary.includes('MEYLE 3003435120\nԱրգելակային կոճղակների մաշվածության տվիչ'), summary);
+  assert.doesNotMatch(summary, /Датчик износа/);
+  assert.ok(adminOrderText(o, 'ZZ_A', 'notified').includes('Датчик износа колодок задний'));
+  assert.ok(dealerOrderText(o).includes('Датчик износа колодок задний'));
+});

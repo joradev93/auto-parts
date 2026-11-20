@@ -54,39 +54,39 @@ const fields = (over: Partial<RequestFields> = {}): RequestFields => ({
 });
 
 test('creates a conversation and reuses it while active', async () => {
-  const a = await getActiveConversation(conn, CHAT, T0, CFG);
+  const a = await getActiveConversation(conn, CHAT, T0, CFG, 'v1');
   await appendMessages(conn, a, T0, [{ kind: 'user_text', message: userText('hi') }]);
-  const b = await getActiveConversation(conn, CHAT, minutes(5), CFG);
+  const b = await getActiveConversation(conn, CHAT, minutes(5), CFG, 'v1');
   assert.equal(b, a);
 });
 
 test('starts a new conversation after idle minutes', async () => {
-  const a = await getActiveConversation(conn, CHAT, T0, CFG);
+  const a = await getActiveConversation(conn, CHAT, T0, CFG, 'v1');
   await appendMessages(conn, a, T0, [{ kind: 'user_text', message: userText('hi') }]);
-  const b = await getActiveConversation(conn, CHAT, minutes(31), CFG);
+  const b = await getActiveConversation(conn, CHAT, minutes(31), CFG, 'v1');
   assert.notEqual(b, a);
 });
 
 test('starts a new conversation after /start close', async () => {
-  const a = await getActiveConversation(conn, CHAT, T0, CFG);
+  const a = await getActiveConversation(conn, CHAT, T0, CFG, 'v1');
   await closeConversations(conn, CHAT, minutes(1));
-  const b = await getActiveConversation(conn, CHAT, minutes(2), CFG);
+  const b = await getActiveConversation(conn, CHAT, minutes(2), CFG, 'v1');
   assert.notEqual(b, a);
 });
 
 test('starts a new conversation over 40 messages', async () => {
-  const a = await getActiveConversation(conn, CHAT, T0, CFG);
+  const a = await getActiveConversation(conn, CHAT, T0, CFG, 'v1');
   const items = Array.from({ length: 40 }, (_, i) => ({
     kind: 'user_text' as const,
     message: userText(`m${i}`),
   }));
   await appendMessages(conn, a, T0, items);
-  const b = await getActiveConversation(conn, CHAT, minutes(1), CFG);
+  const b = await getActiveConversation(conn, CHAT, minutes(1), CFG, 'v1');
   assert.notEqual(b, a);
 });
 
 test('appendMessages keeps order and exact content', async () => {
-  const id = await getActiveConversation(conn, CHAT, T0, CFG);
+  const id = await getActiveConversation(conn, CHAT, T0, CFG, 'v1');
   const assistant: Anthropic.Messages.MessageParam = {
     role: 'assistant',
     content: [
@@ -104,7 +104,7 @@ test('appendMessages keeps order and exact content', async () => {
 });
 
 test('countUserTurnsSince counts only answered customer messages', async () => {
-  const id = await getActiveConversation(conn, CHAT, T0, CFG);
+  const id = await getActiveConversation(conn, CHAT, T0, CFG, 'v1');
   await appendMessages(conn, id, T0, [
     { kind: 'user_text', message: userText('one') },
     { kind: 'assistant', message: { role: 'assistant', content: 'x' } },
@@ -117,7 +117,7 @@ test('countUserTurnsSince counts only answered customer messages', async () => {
 });
 
 test('saveRequest inserts, then updates the same row', async () => {
-  const conv = await getActiveConversation(conn, CHAT, T0, CFG);
+  const conv = await getActiveConversation(conn, CHAT, T0, CFG, 'v1');
   const id1 = await saveRequest(conn, conv, CHAT, null, fields({ make: 'Opel', part: 'brake pads', raw_text: 'a' }));
   const id2 = await saveRequest(conn, conv, CHAT, id1, fields({ vin: 'WVWZZZ1KZ6W000001', raw_text: 'b' }));
   assert.equal(id2, id1);
@@ -130,10 +130,10 @@ test('saveRequest inserts, then updates the same row', async () => {
 });
 
 test('saveRequest with a foreign request_id inserts a new row', async () => {
-  const convA = await getActiveConversation(conn, CHAT, T0, CFG);
+  const convA = await getActiveConversation(conn, CHAT, T0, CFG, 'v1');
   const idA = await saveRequest(conn, convA, CHAT, null, fields());
   await closeConversations(conn, CHAT, minutes(1));
-  const convB = await getActiveConversation(conn, CHAT, minutes(2), CFG);
+  const convB = await getActiveConversation(conn, CHAT, minutes(2), CFG, 'v1');
 
   const idB = await saveRequest(conn, convB, CHAT, idA, fields({ vin: 'X' }));
   assert.notEqual(idB, idA);
@@ -142,7 +142,7 @@ test('saveRequest with a foreign request_id inserts a new row', async () => {
 });
 
 test('saveRequest with a non-existing request_id inserts a new row', async () => {
-  const conv = await getActiveConversation(conn, CHAT, T0, CFG);
+  const conv = await getActiveConversation(conn, CHAT, T0, CFG, 'v1');
   const id = await saveRequest(conn, conv, CHAT, 999_999_999, fields());
   assert.notEqual(id, 999_999_999);
 });
@@ -157,4 +157,23 @@ test('logSearch writes a row', async () => {
     rows.map((r) => ({ ...r })),
     [{ source: 'direct', code_norm: 'O3002', results_count: 1 }],
   );
+});
+
+test('starts a new conversation when the prompt version changes', async () => {
+  const a = await getActiveConversation(conn, CHAT, T0, CFG, 'v1');
+  await appendMessages(conn, a, T0, [{ kind: 'user_text', message: userText('hi') }]);
+  const b = await getActiveConversation(conn, CHAT, minutes(5), CFG, 'v2');
+  assert.notEqual(b, a);
+  const [rows] = await conn.query<RowDataPacket[]>('SELECT closed_at FROM ai_conversations WHERE id = ?', [a]);
+  assert.ok(rows[0]?.closed_at, 'the old conversation is closed');
+  assert.equal(await getActiveConversation(conn, CHAT, minutes(6), CFG, 'v2'), b);
+});
+
+test('a conversation stored without a prompt version is not continued', async () => {
+  await conn.query(
+    'INSERT INTO ai_conversations (telegram_chat_id, started_at, last_activity_at) VALUES (?, ?, ?)',
+    [CHAT, T0, T0],
+  );
+  const [rows] = await conn.query<RowDataPacket[]>('SELECT MAX(id) AS id FROM ai_conversations WHERE telegram_chat_id = ?', [CHAT]);
+  assert.notEqual(await getActiveConversation(conn, CHAT, minutes(1), CFG, 'v1'), rows[0]!.id);
 });

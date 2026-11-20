@@ -257,13 +257,17 @@ export function isCancelText(text: string): boolean {
 const partLines = (o: Order): string[] => [`${o.brand} ${o.codeRaw}`, ...(o.title ? [o.title] : [])];
 
 /**
- * Part lines for the customer. The dealer article (and its description, which
- * may contain it) is shown only for an exact match confirmed by the customer's
- * own search. An analog shows the code the customer searched and our brand; an
- * unconfirmed order (old or stripped button) shows the brand and name only.
+ * Part lines for the customer. The dealer article is shown only for an exact
+ * match confirmed by the customer's own search, with our name in the order
+ * language (the dealer description only when we have no name). An analog
+ * shows the code the customer searched and our brand; an unconfirmed order
+ * (old or stripped button) shows the brand and name only.
  */
 function customerPartLines(o: Order): string[] {
-  if (o.matchKind === 'exact' && o.searchLogId !== null) return partLines(o);
+  if (o.matchKind === 'exact' && o.searchLogId !== null) {
+    const name = o.customerTitle ?? o.title;
+    return [`${o.brand} ${o.codeRaw}`, ...(name ? [name] : [])];
+  }
   const title = o.customerTitle ? [o.customerTitle] : [];
   // Found by car: no code at all (the search text is for Jora, not a code).
   if (o.matchKind === 'vehicle') return [o.brand, ...title];

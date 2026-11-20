@@ -1,6 +1,7 @@
 // One AI turn: a customer message goes to Claude with our tools, tool calls
 // are executed against our DB, and the loop runs until Claude answers.
 // History is append-only (see conversation-store.ts).
+import { createHash } from 'node:crypto';
 import Anthropic from '@anthropic-ai/sdk';
 import type { PoolConnection } from 'mysql2/promise';
 import type { AiConfig } from './config.ts';
@@ -82,6 +83,16 @@ export function buildRequest(
   };
 }
 
+/**
+ * Version of everything a replayed thinking block is bound to besides the
+ * history: model, system prompt, tools and thinking setting. A conversation
+ * started with another version is not continued (see getActiveConversation).
+ */
+export function promptVersion(config: AiConfig): string {
+  const { model, system, tools, thinking } = buildRequest(config, []);
+  return createHash('sha256').update(JSON.stringify({ model, system, tools, thinking })).digest('hex').slice(0, 16);
+}
+
 function startOfLocalDay(d: Date): Date {
   const start = new Date(d);
   start.setHours(0, 0, 0, 0);
@@ -120,7 +131,7 @@ export async function runAiTurn(
     const turnsToday = await countUserTurnsSince(conn, chatId, startOfLocalDay(startedAt));
     if (turnsToday >= config.dailyTurnsPerChat) return result('limit');
 
-    const conversationId = await getActiveConversation(conn, chatId, startedAt, config);
+    const conversationId = await getActiveConversation(conn, chatId, startedAt, config, promptVersion(config));
     await appendMessages(conn, conversationId, startedAt, [
       { kind: 'user_text', message: { role: 'user', content: userText } },
     ]);

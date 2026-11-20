@@ -12,7 +12,7 @@ import { streamingMessagesApi } from '../src/ai/client.ts';
 import { runAiTurn, type TurnUsage } from '../src/ai/turn.ts';
 import { defaultMarkupPercent } from '../src/config.ts';
 import { pool } from '../src/db.ts';
-import { asksForVin, costUsd, detectScript, mentionsPrice, type Script } from './eval-ai-lib.ts';
+import { asksForVin, costUsd, detectScript, greetsUninvited, mentionsPrice, type Script } from './eval-ai-lib.ts';
 import { createChatVehicle } from '../src/vin/vin-store.ts';
 
 interface EvalCase {
@@ -74,12 +74,15 @@ for (const [index, c] of cases.entries()) {
     let lastReply = '';
     let lastCards = 0;
     let outcome = '';
+    let greetOk = true;
 
     for (const turnText of c.turns) {
       const r = await runAiTurn(deps, chatId, turnText);
       for (const k of Object.keys(usage) as (keyof TurnUsage)[]) usage[k] += r.usage[k];
       tools.push(...r.toolCalls);
       lastReply = r.text ?? '';
+      // The text after the system lines in square brackets is the customer's own.
+      if (greetsUninvited(turnText.replace(/^\[.*\]$/gm, ''), lastReply)) greetOk = false;
       lastCards = r.cards.offers.length;
       outcome = r.outcome;
       replies.push(`> ${turnText}\n${r.text ?? `(${r.outcome})`}${r.cards.offers.length ? ` [+${r.cards.offers.length} card(s)]` : ''}`);
@@ -89,13 +92,13 @@ for (const [index, c] of cases.entries()) {
     const toolOk = c.expect.tool ? tools.includes(c.expect.tool) : true;
     const priceOk = !replies.some((r) => mentionsPrice(r.replace(/^> .*$/m, '')));
     const vinOk = !c.chatCar || !asksForVin(lastReply);
-    const ok = outcome === 'ok' && langOk && toolOk && priceOk && vinOk;
+    const ok = outcome === 'ok' && langOk && toolOk && priceOk && vinOk && greetOk;
     if (ok) passed++;
     for (const k of Object.keys(total) as (keyof TurnUsage)[]) total[k] += usage[k];
 
     rows.push(
       `| ${c.id} | ${ok ? 'PASS' : 'FAIL'} | ${langOk ? c.expect.lang : `want ${c.expect.lang}`} | ` +
-        `${cell(tools.join(', ') || '-')}${toolOk ? '' : ` (want ${c.expect.tool})`} | ${priceOk ? '' : 'PRICE IN TEXT'}${vinOk ? '' : ' ASKS FOR VIN AGAIN'} | ` +
+        `${cell(tools.join(', ') || '-')}${toolOk ? '' : ` (want ${c.expect.tool})`} | ${priceOk ? '' : 'PRICE IN TEXT'}${vinOk ? '' : ' ASKS FOR VIN AGAIN'}${greetOk ? '' : ' GREETS'} | ` +
         `${cell(replies.join('\n\n'))} | ${lastCards} | ${usage.outputTokens} | ${costUsd(usage).toFixed(5)} |`,
     );
     console.log(`${ok ? 'PASS' : 'FAIL'} ${c.id}`);
