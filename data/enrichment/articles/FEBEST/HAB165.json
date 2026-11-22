@@ -1,0 +1,630 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HAB165",
+    "code_norm": "HAB165",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "САЙЛЕНТБЛОК ЗАДНЕГО РЫЧАГА"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:09:37Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_arm_bushing-hab_165",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:06:19Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/imprint",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:08:12Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/HAB165/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:05:45Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-165",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:07:13Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52360STXA00&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:07:35Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://partsouq.com/en/search/all?q=52360STXA00",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:07:51Z",
+      "gave": [
+        "cross_refs",
+        "made_in"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear arm bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower arm, inner",
+    "source_ids": [
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s6"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-STX-A00",
+      "code_norm": "52360STXA00",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-STX-A01",
+      "code_norm": "52360STXA01",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52350-STX-A00",
+      "code_norm": "52350STXA00",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52350-STX-A01",
+      "code_norm": "52350STXA01",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0301-YF4R3",
+      "code_norm": "0301YF4R3",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0721",
+      "code_norm": "GV0721",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH28116",
+      "code_norm": "BH28116",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-HD-038C",
+      "code_norm": "ZTTHD038C",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "535612",
+      "code_norm": "535612",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE12250",
+      "code_norm": "PSE12250",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-535612",
+      "code_norm": "GSP535612",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF2507",
+      "code_norm": "TEF2507",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-02384-SX",
+      "code_norm": "7702384SX",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-6951",
+      "code_norm": "GM6951",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "ACURA",
+      "model": "MDX",
+      "chassis": "YD2",
+      "modification": "3.7 AWD",
+      "engine_code": "J37A2",
+      "engine_cc": 3664,
+      "power_kw": 220,
+      "power_hp": 299,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle, lower arm, inner",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ACURA",
+      "model": "MDX",
+      "chassis": "YD2",
+      "modification": "3.7 AWD",
+      "engine_code": "J37A2",
+      "engine_cc": 3664,
+      "power_kw": 224,
+      "power_hp": 305,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle, lower arm, inner",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ACURA",
+      "model": "MDX",
+      "chassis": "YD2",
+      "modification": "3.7 AWD",
+      "engine_code": "J37A1",
+      "engine_cc": 3664,
+      "power_kw": null,
+      "power_hp": 309,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower arm, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "ACURA",
+      "model": "MDX",
+      "chassis": "YD2",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": null,
+      "modification": "3.5 4WD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": 186,
+      "power_hp": 253,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower arm, inner",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": null,
+      "modification": "3.5 4WD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower arm, inner",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": null,
+      "modification": "3.5 4WD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": 189,
+      "power_hp": 257,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle, lower arm, inner",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": null,
+      "modification": "3.5 2WD (front-wheel drive)",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": null,
+      "power_hp": 253,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower arm, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": "YF3",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": "YF4",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": "YF4",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": "YF4",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HAB165/1.jpg",
+      "image_url": "https://static.febest.de/images/big/g/g5s01na_p0.jpg",
+      "source_id": "s1",
+      "sha256": "c66730c649f269eb3866b6b9e42f239e15aa3c7dc41392e7c0233f639100380a",
+      "bytes": 211134
+    },
+    {
+      "file": "photos/FEBEST/HAB165/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhab-165%2Fhab-165.jpg",
+      "source_id": "s4",
+      "sha256": "545c3dad595d9e384819c5d0c04bded3ef6aec118e8b73d9845dc124590093a2",
+      "bytes": 137446
+    },
+    {
+      "file": "photos/FEBEST/HAB165/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/7aeae300075b8abb556aabe4f3168f892bf260ab.jpg",
+      "source_id": "s3",
+      "sha256": "6c8d12536f6c628ae49a8d69a753e5658adf288238b3196fd15bad815101c511",
+      "bytes": 5380
+    }
+  ],
+  "notes": [
+    "Dealer description (rear arm bushing) matches the sources: FEBEST calls it REAR ARM BUSHING; trodo gives fitting position \"inner, Rear Axle Lower\".",
+    "All Honda OE numbers (52350-STX-A00/A01, 52360-STX-A00/A01) are rear lower arm ASSEMBLY numbers, not the bushing alone: febest.de marks 52360-STX-A00 with \"#\" = assembled unit OE number. Keep them only to find the bushing by the arm number.",
+    "No left/right side for the bushing itself: trodo lists the analog ASVA 0301-YF4R3 for \"Rear Axle, both sides\". gutap and trodo list both 52350-STX and 52360-STX arm numbers (probably the two sides of the same arm); amayama.com did not find either number, so the side of each arm number is not confirmed.",
+    "Left out as analogs because they are whole arms, not bushings: DELPHI TC7583, TC7584 and SH AUTO PARTS SH-13013, SH-13014, SH-85133, SH-85134 (gutap names them \"Рычаг подвески\"); MOOG RK643286 and RK643287 (trodo OE list, part type not shown, same list as the DELPHI arm).",
+    "MDR GSP-535612 and GSP 535612 carry the same number; kept both as gutap lists them.",
+    "febest.de fitment rows are per chassis and market only (US, EU, GN, SEA); gutap and trodo rows are per engine. Both gutap and trodo probably come from TecDoc data.",
+    "Year notes: gutap gives Acura MDX J37A2 from 2006, trodo from 10/2006; febest.de gives MDX YD2 from 2007 (US). Honda Pilot: gutap 2008, trodo 09/2008, febest.de 2009."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HAB165/febest/",
+      "at": "2026-11-21T10:05:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HAB-165 (form shows HAB-165, result HAB-165)",
+      "at": "2026-11-21T10:06:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_arm_bushing-hab_165",
+      "at": "2026-11-21T10:06:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20HAB-165&product_list_limit=48&product_list_order=price (result list read at the first visit; time stamp from re-opening the page)",
+      "at": "2026-11-21T10:09:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-165",
+      "at": "2026-11-21T10:07:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52360stxa00 (not found)",
+      "at": "2026-11-21T10:07:33Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52350stxa00 (not found)",
+      "at": "2026-11-21T10:07:34Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52360STXA00&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:07:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52350STXA00&product_list_limit=48&product_list_order=price (only FEBEST HAB-165)",
+      "at": "2026-11-21T10:07:47Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=52360STXA00",
+      "at": "2026-11-21T10:07:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/about",
+      "at": "2026-11-21T10:08:07Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/imprint",
+      "at": "2026-11-21T10:08:12Z",
+      "useful": true
+    }
+  ]
+}

@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HSB-HRVF24",
+    "code_norm": "HSBHRVF24",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "ВТУЛКА СТАБИЛИЗАТОРА"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:27:42Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_d24_2-hsb_hrvf24",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:26:33Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HSBHRVF24/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:25:24Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-hsb-hrvf24",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:25:55Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/51306s2h003",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:26:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush D24.2",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ստաբիլիզատորի վտուլկա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51306-S2H-003",
+      "code_norm": "51306S2H003",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVHO-45",
+      "code_norm": "CVHO45",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0276",
+      "code_norm": "GV0276",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "42032",
+      "code_norm": "42032",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "85 94 2032",
+      "code_norm": "85942032",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-4122",
+      "code_norm": "RU4122",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-2037",
+      "code_norm": "SBS2037",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4274006",
+      "code_norm": "N4274006",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-4122",
+      "code_norm": "GOM4122",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MALÒ",
+      "code": "52511",
+      "code_norm": "52511",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADH28048",
+      "code_norm": "ADH28048",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ4122",
+      "code_norm": "GOJ4122",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J74028YMT",
+      "code_norm": "J74028YMT",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "B8238",
+      "code_norm": "B8238",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0307-HRVF24",
+      "code_norm": "0307HRVF24",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "MEM-84122",
+      "code_norm": "MEM84122",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00942-SX",
+      "code_norm": "7900942SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MP-1171",
+      "code_norm": "MP1171",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZGS-HD-066",
+      "code_norm": "ZGSHD066",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL28035",
+      "code_norm": "BL28035",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": "D16W1",
+      "engine_cc": 1590,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "SUV",
+      "month_from": 3,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH_",
+      "modification": "1.6 16V 4WD (GH2, GH4)",
+      "year_from": 1999,
+      "year_to": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": "D16W5",
+      "engine_cc": 1590,
+      "power_kw": 91,
+      "power_hp": 124,
+      "fuel": "petrol",
+      "body": "SUV",
+      "month_from": 10,
+      "month_to": 9,
+      "position": "front axle",
+      "chassis": "GH_",
+      "modification": "1.6 16V 4WD (GH2, GH4)",
+      "year_from": 1999,
+      "year_to": 2005,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": "D16W1",
+      "engine_cc": 1590,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "SUV",
+      "month_from": 3,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH_",
+      "modification": "1.6 16V (GH1, GH3)",
+      "year_from": 1999,
+      "year_to": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH1",
+      "modification": "3D [JP]",
+      "year_from": null,
+      "year_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH2",
+      "modification": "3D [JP]",
+      "year_from": null,
+      "year_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH1",
+      "modification": "[GN]",
+      "year_from": 1999,
+      "year_to": 2002,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH1",
+      "modification": "[SEA]",
+      "year_from": 1999,
+      "year_to": 2002,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH1",
+      "modification": "[EU]",
+      "year_from": 1999,
+      "year_to": 2003,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH2",
+      "modification": "[GN]",
+      "year_from": 1999,
+      "year_to": 2002,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH2",
+      "modification": "[SEA]",
+      "year_from": 1999,
+      "year_to": 2002,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH2",
+      "modification": "[EU]",
+      "year_from": 1999,
+      "year_to": 2003,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH3",
+      "modification": "[EU]",
+      "year_from": 2000,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH3",
+      "modification": "[GN]",
+      "year_from": 2000,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH3",
+      "modification": "[SEA]",
+      "year_from": 2000,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH4",
+      "modification": "[EU]",
+      "year_from": 2000,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH4",
+      "modification": "[GN]",
+      "year_from": 2000,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "front axle",
+      "chassis": "GH4",
+      "modification": "[SEA]",
+      "year_from": 2000,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HSBHRVF24/1.jpg",
+      "sha256": "08deb8175fa2a96411cc50c2aacbec8f4c0ccea4feff986857ad736793677589",
+      "bytes": 185670,
+      "image_url": "https://static.febest.de/images/big/g/g2xjuq3_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HSBHRVF24/2.jpg",
+      "sha256": "941e39a74ca487f5f1547540be3fc3d6e3491ab8bb180e1eb6e10efac9cbfcff",
+      "bytes": 139258,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhsb-hrvf24%2Fhsb-hrvf24.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/HSBHRVF24/3.jpg",
+      "sha256": "35413da5c8bac4f22155e4a6a54876849f753f5551637b13849325919911eabf",
+      "bytes": 6123,
+      "image_url": "https://picture.new.by/images/4674/a0f3538d758cb2d782c0c9da2712ef59763b478e.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Dealer description matches: FEBEST, gutap.am and trodo.com all show a stabilizer bar bush; febest.de and trodo.com give the front axle.",
+    "Inner diameter: febest.de name says D24.2 mm, trodo.com says 24 mm.",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "trodo.com lists CTR CVHO 45 and CTR GV0276 under \"OE numbers\"; they are CTR aftermarket codes, stored as analogs. gutap.am names CTR CVHO-45 an arm bush (\"Сайлентблок рычага\"), but amayama.com lists CTR CVHO45 as an alternative for Honda 51306-S2H-003.",
+    "gutap.am analog list also shows AISIN JABHO-004 named as an arm bush (\"Сайлентблок рычага\"); left out because the part type does not match.",
+    "amayama.com lists FEBEST HSB-HRVF25 as another alternative for 51306-S2H-003; not stored (same brand, other article, size not checked).",
+    "Open year_to: gutap.am shows \"1999 — 11.2026\" and trodo.com \"03/1999-0/0\" for the D16W1 versions; stored as null. febest.de gives market years per chassis (EU GH1/GH2 1999-2003, GN/SEA 1999-2002, GH3/GH4 2000-2005); the JP 3-door rows have no years.",
+    "amayama.com says Honda 51306-S2H-003 is out of production; it lists HR-V engines D16A, D16W1, D16W2 without per-modification data (not stored as fitment)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HSBHRVF24/febest/",
+      "at": "2026-11-21T10:25:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HSB-HRVF24&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:25:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-hsb-hrvf24",
+      "at": "2026-11-21T10:25:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=HSB-HRVF24 (form showed HSB-HRVF24, Total 1)",
+      "at": "2026-11-21T10:26:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_d24_2-hsb_hrvf24",
+      "at": "2026-11-21T10:26:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51306s2h003",
+      "at": "2026-11-21T10:26:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51306S2H003&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:27:00Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51306%20S2H%20003&product_list_limit=48&product_list_order=price (unrelated results)",
+      "at": "2026-11-21T10:27:10Z",
+      "useful": false
+    }
+  ]
+}

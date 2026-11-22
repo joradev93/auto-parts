@@ -12,7 +12,7 @@ import {
   getActiveConversation,
   loadHistory,
 } from './conversation-store.ts';
-import { SYSTEM_PROMPT } from './system-prompt.ts';
+import { systemPrompt } from './system-prompt.ts';
 import { TOOLS, newTurnCards, runTool, type TurnCards } from './tools.ts';
 import { getChatVehicle } from '../vin/vin-store.ts';
 
@@ -73,7 +73,7 @@ export function buildRequest(
   return {
     model: config.model,
     max_tokens: MAX_TOKENS,
-    system: [{ type: 'text', text: SYSTEM_PROMPT }],
+    system: [{ type: 'text', text: systemPrompt(config.supportPhone) }],
     tools: TOOLS,
     messages: history,
     thinking: config.thinking ? { type: 'adaptive' } : { type: 'disabled' },

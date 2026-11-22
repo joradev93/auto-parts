@@ -1,0 +1,881 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "LRSBDIIIR",
+    "code_norm": "LRSBDIIIR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:55:15Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/LRSBDIIIR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:52:08Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/catalog?code=LRSB-DIIIR",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:52:29Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d21_5-lrsb_diiir",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:52:59Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/bearing-bush-stabiliser-febest-lrsb-diiir",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:53:20Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=LR015336&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:53:37Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=RGX500060&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:53:39Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D21.5",
+      "source_ids": [
+        "s3",
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստաբիլիզատորի վտուլկա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "LAND ROVER",
+      "code": "LR015336",
+      "code_norm": "LR015336",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "LAND ROVER",
+      "code": "RGX500060",
+      "code_norm": "RGX500060",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "53-14 715 0000",
+      "code_norm": "53147150000",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD1495W",
+      "code_norm": "TD1495W",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "F8-8096",
+      "code_norm": "F88096",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "LR-SB-12553",
+      "code_norm": "LRSB12553",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "865900",
+      "code_norm": "865900",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "271426",
+      "code_norm": "271426",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JP GROUP",
+      "code": "3750450100",
+      "code_norm": "3750450100",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADJ138033",
+      "code_norm": "ADJ138033",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "38677",
+      "code_norm": "38677",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDS 457500",
+      "code_norm": "VKDS457500",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZGS-LR-008",
+      "code_norm": "ZGSLR008",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METZGER",
+      "code": "52112509",
+      "code_norm": "52112509",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GATES",
+      "code": "AWS1159",
+      "code_norm": "AWS1159",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "REINHOCH",
+      "code": "RH17-5013",
+      "code_norm": "RH175013",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED83991",
+      "code_norm": "TED83991",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "2507-DIIIR",
+      "code_norm": "2507DIIIR",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV160TZ",
+      "code_norm": "ZV160TZ",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "QUINTON HAZELL",
+      "code": "EMB7262",
+      "code_norm": "EMB7262",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS8443K",
+      "code_norm": "SS8443K",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CSRM3082",
+      "code_norm": "CSRM3082",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY III",
+      "chassis": "L319",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV",
+      "chassis": "L319",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY III",
+      "chassis": "L319",
+      "modification": "4.0 4x4",
+      "engine_code": "406PN",
+      "engine_cc": 3999,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 2,
+      "year_to": 2009,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY III",
+      "chassis": "L319",
+      "modification": "4.0 4x4",
+      "engine_code": "40VSER",
+      "engine_cc": 3999,
+      "power_kw": null,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY III",
+      "chassis": "L319",
+      "modification": "4.0 V6 4x4",
+      "engine_code": "406PN",
+      "engine_cc": 4009,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 10,
+      "year_to": 2009,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY III",
+      "chassis": "L319",
+      "modification": "4.4 4x4",
+      "engine_code": "448PN",
+      "engine_cc": 4394,
+      "power_kw": 220,
+      "power_hp": 299,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 7,
+      "year_to": 2009,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY III",
+      "chassis": "L319",
+      "modification": "2.7 TD 4x4",
+      "engine_code": "276DT",
+      "engine_cc": 2720,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 7,
+      "year_to": 2009,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY III VAN",
+      "chassis": "L319",
+      "modification": "2.7 TD 4x4",
+      "engine_code": "276DT",
+      "engine_cc": 2720,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV",
+      "chassis": "L319",
+      "modification": "2.7 TD 4x4",
+      "engine_code": "276DT",
+      "engine_cc": 2720,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV",
+      "chassis": "L319",
+      "modification": "3.0 TD 4x4",
+      "engine_code": "306DT",
+      "engine_cc": 2993,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV",
+      "chassis": "L319",
+      "modification": "3.0 SDV6 4x4",
+      "engine_code": "306DT",
+      "engine_cc": 2993,
+      "power_kw": 188,
+      "power_hp": 256,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV",
+      "chassis": "L319",
+      "modification": "3.0 TD 4x4",
+      "engine_code": "306DT",
+      "engine_cc": 2993,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV",
+      "chassis": "L319",
+      "modification": "3.0 TD 4x4",
+      "engine_code": "306DT",
+      "engine_cc": 2993,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV",
+      "chassis": "L319",
+      "modification": "3.0 TD 4x4",
+      "engine_code": "306DT",
+      "engine_cc": 2993,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV",
+      "chassis": "L319",
+      "modification": "3.0 4x4",
+      "engine_code": "306PS",
+      "engine_cc": 2995,
+      "power_kw": 250,
+      "power_hp": 340,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 8,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV",
+      "chassis": "L319",
+      "modification": "5.0 V8 4x4",
+      "engine_code": "508PN",
+      "engine_cc": 4999,
+      "power_kw": 276,
+      "power_hp": 375,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV VAN",
+      "chassis": "L319",
+      "modification": "3.0 TD 4x4",
+      "engine_code": "306DT",
+      "engine_cc": 2993,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV VAN",
+      "chassis": "L319",
+      "modification": "3.0 TD 4x4",
+      "engine_code": "306DT",
+      "engine_cc": 2993,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "LAND ROVER",
+      "model": "DISCOVERY IV VAN",
+      "chassis": "L319",
+      "modification": "3.0 TD 4x4",
+      "engine_code": "306DT",
+      "engine_cc": 2993,
+      "power_kw": 188,
+      "power_hp": 256,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/LRSBDIIIR/1.jpg",
+      "image_url": "https://static.febest.de/images/big/e/e6ub1g7_p0.jpg",
+      "source_id": "s3",
+      "sha256": "9a4c2f68ca75377509658c2b9a79d3c6835430482df18410f3dfc42ed8dad952",
+      "bytes": 164116
+    },
+    {
+      "file": "photos/FEBEST/LRSBDIIIR/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/b9875d3cbdb91bbb7865b591ab0e7ece134590fe.jpg",
+      "source_id": "s1",
+      "sha256": "214bf75691f992df694054a040930a5a134f1c57207279beffaa138bf2bfb535",
+      "bytes": 21346
+    },
+    {
+      "file": "photos/FEBEST/LRSBDIIIR/3.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Flrsb-diiir%2Flrsb-diiir.jpg",
+      "source_id": "s4",
+      "sha256": "89ebc7b4881026713e5eb94fbec6e19b2dad845e726f426a9a95f86c9e705378",
+      "bytes": 131079
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code LRSB-DIIIR. febest.de: rear stabilizer bar bush, bar diameter 21.5 mm; fits Discovery 3 (2005-2009) and Discovery 4 (2010-). The two model-level fitment rows come from febest.de; per-modification rows come from gutap.am and trodo.com.",
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "Engine code conflict for Discovery III 4.0 4x4 (3999 cc, 218 hp): trodo.com gives 406PN, gutap.am gives 40VSER. Kept as two rows.",
+    "Year conflict: febest.de starts Discovery III in 2005, trodo.com and gutap.am list some Discovery III modifications from 2004.",
+    "trodo.com shows EAN 4056111065045 and the FEBEST LRSB-DIIIR fitting position Rear Axle.",
+    "Analogs: all analogs from trodo.com OE search (LR015336 / RGX500060) are listed there with a rear axle fitting position. QUINTON HAZELL EMB7262, FAI AUTOPARTS SS8443K and COMLINE CSRM3082 come only from the gutap.am analog list; trodo.com searches for these codes return rear stabilizer bushings, so they are kept unverified.",
+    "Left out from the gutap.am analog list: FIRST LINE FSK7072K and BORG & BECK BSK7072K (stabilizer link repair kits), BGA BU4230 and BU9907 (control arm bushes), and OSSCA 46283, SPIDAN CHASSIS PARTS 412105, METALCAUCHO 50996 (axle not confirmed by a second source; trodo.com search found nothing for them)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/LRSBDIIIR/febest/",
+      "at": "2026-11-21T10:52:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=LRSB-DIIIR",
+      "at": "2026-11-21T10:52:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d21_5-lrsb_diiir",
+      "at": "2026-11-21T10:52:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=LRSB-DIIIR&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:53:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bearing-bush-stabiliser-febest-lrsb-diiir",
+      "at": "2026-11-21T10:53:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=LR015336&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:53:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=RGX500060&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:53:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=EMB7262&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:54:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=SS8443K&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:54:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=CSRM3082&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:54:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=46283&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:54:26Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=412105&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:54:29Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=METALCAUCHO+50996&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:54:32Z",
+      "useful": false
+    }
+  ]
+}

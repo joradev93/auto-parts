@@ -1,0 +1,5882 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "KSBSOUL",
+    "code_norm": "KSBSOUL",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка переднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:59:53Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_d20-ksb_soul",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:53:15Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/KSBSOUL/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:52:11Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-ksb-soul",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:53:57Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=548132K000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:55:27Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush D20",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունացուցիչի ռետինե վտուլկա D20",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "54813-2K000",
+      "code_norm": "548132K000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "54813-3X000",
+      "code_norm": "548133X000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "54813-3X001",
+      "code_norm": "548133X001",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "54813-1J000",
+      "code_norm": "548131J000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "54812-1C000",
+      "code_norm": "548121C000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0295",
+      "code_norm": "GV0295",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0294",
+      "code_norm": "GV0294",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVKH 159",
+      "code_norm": "CVKH159",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVKH 160",
+      "code_norm": "CVKH160",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-4059",
+      "code_norm": "SBS4059",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "185199",
+      "code_norm": "185199",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4260312",
+      "code_norm": "J4260312",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-K91",
+      "code_norm": "RUK91",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADBP800549",
+      "code_norm": "ADBP800549",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-K91",
+      "code_norm": "GOMK91",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJK91",
+      "code_norm": "GOJK91",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "70Z0346-OYO",
+      "code_norm": "70Z0346OYO",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00345-SX",
+      "code_norm": "7900345SX",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00813-SX",
+      "code_norm": "7900813SX",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "41547",
+      "code_norm": "41547",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4260505",
+      "code_norm": "J4260505",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD1277W",
+      "code_norm": "TD1277W",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-H57",
+      "code_norm": "RUH57",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-3004",
+      "code_norm": "SBS3004",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "271250",
+      "code_norm": "271250",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-H57",
+      "code_norm": "GOMH57",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "BS10097",
+      "code_norm": "BS10097",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADG08036",
+      "code_norm": "ADG08036",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "517311",
+      "code_norm": "517311",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJH57",
+      "code_norm": "GOJH57",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BSG",
+      "code": "BSG 40-700-142",
+      "code_norm": "BSG40700142",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C8813",
+      "code_norm": "C8813",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVKH-42",
+      "code_norm": "CVKH42",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "BU2708",
+      "code_norm": "BU2708",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0037",
+      "code_norm": "GV0037",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS1860",
+      "code_norm": "DSS1860",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "DCC010729",
+      "code_norm": "DCC010729",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.5 CRDi",
+      "engine_code": "D3EA",
+      "engine_cc": 1493,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2003,
+      "month_from": 3,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.6",
+      "engine_code": "G4ED",
+      "engine_cc": 1599,
+      "power_kw": 77,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.3 i",
+      "engine_code": "G4EA",
+      "engine_cc": 1341,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.1",
+      "engine_code": "G4HD",
+      "engine_cc": 1086,
+      "power_kw": 46,
+      "power_hp": 63,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.3",
+      "engine_code": "G4EA",
+      "engine_cc": 1341,
+      "power_kw": 63,
+      "power_hp": 85,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.1",
+      "engine_code": "G4HD",
+      "engine_cc": 1086,
+      "power_kw": null,
+      "power_hp": 67,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.4 i",
+      "engine_code": "G4EE",
+      "engine_cc": 1399,
+      "power_kw": 71,
+      "power_hp": 97,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.5 CRDi",
+      "engine_code": "D4FA",
+      "engine_cc": 1493,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.5 CRDi GLS",
+      "engine_code": "D4FA",
+      "engine_cc": 1493,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.6",
+      "engine_code": "G4ED",
+      "engine_cc": 1599,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT III",
+      "chassis": "MC",
+      "modification": "1.4 GL",
+      "engine_code": "G4EE",
+      "engine_cc": 1399,
+      "power_kw": 71,
+      "power_hp": 97,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT III",
+      "chassis": "MC",
+      "modification": "1.6 GLS",
+      "engine_code": "G4ED",
+      "engine_cc": 1599,
+      "power_kw": 82,
+      "power_hp": 112,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "PDE, PD, PDEN",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2016,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "PDE, PD, PDEN",
+      "modification": "1.0 T-GDI",
+      "engine_code": "G3LC, G3LE",
+      "engine_cc": 998,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2016,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "PDE, PD, PDEN",
+      "modification": "1.4 T-GDI",
+      "engine_code": "G4LD",
+      "engine_cc": 1353,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2016,
+      "month_from": 11,
+      "year_to": 2020,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "PDE, PD, PDEN",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2016,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "PDE, PD, PDEN",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2016,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "PDE, PD, PDEN",
+      "modification": "1.4 MPI",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2016,
+      "month_from": 11,
+      "year_to": 2020,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i10 I",
+      "chassis": "PA",
+      "modification": "1.2",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i10 I",
+      "chassis": "PA",
+      "modification": "1.2",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 57,
+      "power_hp": 78,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA IV",
+      "chassis": "HD",
+      "modification": "1.6 CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA V",
+      "chassis": "MD, UD",
+      "modification": "1.8",
+      "engine_code": "G4NB",
+      "engine_cc": 1797,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA V",
+      "chassis": "MD, UD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2011,
+      "month_from": 2,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA V",
+      "chassis": "MD, UD",
+      "modification": "1.6",
+      "engine_code": "G4FG",
+      "engine_cc": 1591,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA V",
+      "chassis": "MD, UD",
+      "modification": "1.6",
+      "engine_code": "G4FG",
+      "engine_cc": 1591,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA VI",
+      "chassis": "AD, ADA",
+      "modification": "2.0",
+      "engine_code": "G4NA",
+      "engine_cc": 1999,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": 2020,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 ACTIVE",
+      "chassis": "IB, GB",
+      "modification": "1.4 CRDI",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2015,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 ACTIVE",
+      "chassis": "IB, GB",
+      "modification": "1.4 CVVT",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2015,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 ACTIVE",
+      "chassis": "IB, GB",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": null,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2018,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.2",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": 2020,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.2",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 62,
+      "power_hp": 84,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": 2020,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.1 CRDi",
+      "engine_code": "D3FA",
+      "engine_cc": 1120,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.0 T-GDI",
+      "engine_code": "G3LC",
+      "engine_cc": 998,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2016,
+      "month_from": 1,
+      "year_to": 2020,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.0 T-GDI",
+      "engine_code": "G3LC",
+      "engine_cc": 998,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2016,
+      "month_from": 1,
+      "year_to": 2020,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "coupe",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB",
+      "modification": "1.0 T-GDI",
+      "engine_code": "G3LC",
+      "engine_cc": 998,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2016,
+      "month_from": 1,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB",
+      "modification": "1.0 T-GDI",
+      "engine_code": "G3LC",
+      "engine_cc": 998,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2016,
+      "month_from": 1,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB",
+      "modification": "1.2",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 62,
+      "power_hp": 84,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB",
+      "modification": "1.1 CRDi",
+      "engine_code": "D3FA",
+      "engine_cc": 1120,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "coupe",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix20",
+      "chassis": "JC",
+      "modification": "1.4",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix20",
+      "chassis": "JC",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix20",
+      "chassis": "JC",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix20",
+      "chassis": "JC",
+      "modification": "1.6 CRDI",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix20",
+      "chassis": "JC",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 57,
+      "power_hp": 78,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix20",
+      "chassis": "JC",
+      "modification": "1.6 CRDI",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.4",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 91,
+      "power_hp": 123,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.6 CRDI",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.4",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 79,
+      "power_hp": 107,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "SOLARIS",
+      "chassis": "HCR, HCI",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": null,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2017,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "SOLARIS",
+      "chassis": "HCR, HCI",
+      "modification": "1.6",
+      "engine_code": "G4FG",
+      "engine_cc": 1591,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2017,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "SOLARIS",
+      "chassis": "HCR, HCI",
+      "modification": "1.6",
+      "engine_code": "G4FG",
+      "engine_cc": 1591,
+      "power_kw": 89,
+      "power_hp": 121,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2017,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT V",
+      "chassis": "HC",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": null,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2018,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VELOSTER",
+      "chassis": "FS",
+      "modification": "1.6 GDI",
+      "engine_code": "G4FD",
+      "engine_cc": 1591,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2011,
+      "month_from": 3,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VELOSTER",
+      "chassis": "FS",
+      "modification": "1.6 T-GDI",
+      "engine_code": "G4FJ",
+      "engine_cc": 1591,
+      "power_kw": 137,
+      "power_hp": 186,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VELOSTER",
+      "chassis": "FS",
+      "modification": "1.6 GDi",
+      "engine_code": "G4FD",
+      "engine_cc": 1591,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VELOSTER",
+      "chassis": "FS",
+      "modification": "1.6 MPI",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": null,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL I",
+      "chassis": "AM",
+      "modification": "1.6 CRDi 115",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 2,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL I",
+      "chassis": "AM",
+      "modification": "1.6 CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL I",
+      "chassis": "AM",
+      "modification": "1.6 GDI",
+      "engine_code": "G4FD",
+      "engine_cc": 1591,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL I",
+      "chassis": "AM",
+      "modification": "1.6 CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL I",
+      "chassis": "AM",
+      "modification": "1.6 CRDi 128",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 94,
+      "power_hp": 126,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 2,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL I",
+      "chassis": "AM",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 91,
+      "power_hp": 124,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL I",
+      "chassis": "AM",
+      "modification": "1.6 CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "1.4 CRDi 75",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 57,
+      "power_hp": 78,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": 2019,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "1.4 CVVT",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": 2019,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "1.6 CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": 2019,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "1.4 CRDi 90",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": 2019,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "1.6 CRDi 128",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": 2019,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "1.4 CRDi 75",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": 2019,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "1.6 CRDi 115",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": 2019,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.6 CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 90,
+      "power_hp": 123,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.4 CVVT",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 79,
+      "power_hp": 107,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.25 CVVT",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.4 CVVT",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.2 CVVT",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 64,
+      "power_hp": 87,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2015,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.6 GDI",
+      "engine_code": "G4FD",
+      "engine_cc": 1591,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.4",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 79,
+      "power_hp": 107,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 91,
+      "power_hp": 124,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.6 CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT IV",
+      "chassis": "RB",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2015,
+      "month_from": 9,
+      "year_to": 2019,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT V",
+      "chassis": "HC",
+      "modification": "1.6",
+      "engine_code": "G4FG",
+      "engine_cc": 1591,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2018,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT V",
+      "chassis": "HC",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2018,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "CRETA",
+      "chassis": "SU2_",
+      "modification": "1.5 MPi (SU2I)",
+      "engine_code": "G4FL",
+      "engine_cc": 1497,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2020,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA V",
+      "chassis": "MD, UD",
+      "modification": "1.6",
+      "engine_code": "G4FG",
+      "engine_cc": 1591,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": 2016,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.1",
+      "engine_code": "G4HG",
+      "engine_cc": 1086,
+      "power_kw": 49,
+      "power_hp": 67,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.3",
+      "engine_code": "G4EA",
+      "engine_cc": 1341,
+      "power_kw": 61,
+      "power_hp": 83,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": "TB",
+      "modification": "1.5 CRDi GLS",
+      "engine_code": "D4FA",
+      "engine_cc": 1493,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2004,
+      "month_from": 7,
+      "year_to": 2005,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i10 I",
+      "chassis": "PA",
+      "modification": "1.2",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 64,
+      "power_hp": 87,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2018,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.1 CRDi",
+      "engine_code": "D3FA",
+      "engine_cc": 1120,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.2",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 57,
+      "power_hp": 78,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.2",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.4",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.2 LPG",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.2",
+      "engine_code": "G4AG",
+      "engine_cc": 1197,
+      "power_kw": 56,
+      "power_hp": 76,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 I",
+      "chassis": "PB, PBT",
+      "modification": "1.4 LPG",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.2 LPG",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2019,
+      "month_from": 1,
+      "year_to": 2020,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.2 LPGI",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 61,
+      "power_hp": 83,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.2 MPI",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.1 CRDi",
+      "engine_code": "D3FA",
+      "engine_cc": 1120,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.0 T-GDi",
+      "engine_code": "G3LC",
+      "engine_cc": 998,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2016,
+      "month_from": 1,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.2 MPI",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 62,
+      "power_hp": 84,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.4 MPi",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 II",
+      "chassis": "GB, IB",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2021,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 ACTIVE",
+      "chassis": "IB, GB",
+      "modification": "1.0 T-GDI",
+      "engine_code": "G3LC",
+      "engine_cc": 998,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2015,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 ACTIVE",
+      "chassis": "IB, GB",
+      "modification": "1.0 T-GDI",
+      "engine_code": "G3LC",
+      "engine_cc": 998,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2015,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i20 III",
+      "chassis": "BC3, BI3",
+      "modification": "1.6 T-GDi N",
+      "engine_code": "G4FP, G4FV",
+      "engine_cc": 1598,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2020,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.4",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 12,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6",
+      "engine_code": "G4FC, G4FG",
+      "engine_cc": 1591,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6 GDI",
+      "engine_code": "G4FD",
+      "engine_cc": 1591,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 12,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6 T-GDI",
+      "engine_code": "G4FJ",
+      "engine_cc": 1591,
+      "power_kw": 137,
+      "power_hp": 186,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 12,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.4 LPG",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.8",
+      "engine_code": "G4NB",
+      "engine_cc": 1797,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6 16V Flex",
+      "engine_code": "F4FC",
+      "engine_cc": 1591,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "petrol/ethanol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 11,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "FD",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2011,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "FD",
+      "modification": "2.0",
+      "engine_code": "G4GC",
+      "engine_cc": 1975,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2011,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "FD",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "FD",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "FD",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "FD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "FD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "FD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.4",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2014,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6",
+      "engine_code": "G4FC, G4FG",
+      "engine_cc": 1591,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6 GDI",
+      "engine_code": "G4FD",
+      "engine_cc": 1591,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6",
+      "engine_code": "G4FD",
+      "engine_cc": 1591,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2017,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "13-0",
+      "modification": "1.4",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "13-0",
+      "modification": "1.4",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2014,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "13-0",
+      "modification": "1.6 GDI",
+      "engine_code": "G4FD",
+      "engine_cc": 1591,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "13-0",
+      "modification": "1.6 T-GDI",
+      "engine_code": "G4FJ",
+      "engine_cc": 1591,
+      "power_kw": 137,
+      "power_hp": 186,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "13-0",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": 2017,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "13-0",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "13-0",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "13-0",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "coupe",
+      "year_from": 2014,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "13-0",
+      "modification": "1.6 MPI",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GDE, GD",
+      "modification": "1.4 MPI",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "estate van",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2017,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GDE, GD",
+      "modification": "1.6 GDI",
+      "engine_code": "G4FD",
+      "engine_cc": 1591,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "estate van",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GDE",
+      "modification": "1.4 MPI",
+      "engine_code": "G4LC",
+      "engine_cc": 1368,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2017,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "GDE",
+      "modification": "1.6 GDI",
+      "engine_code": "G4FD",
+      "engine_cc": 1591,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "PDE",
+      "modification": "1.0 T-GDi",
+      "engine_code": "G3LC",
+      "engine_cc": 998,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2016,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "i30",
+      "chassis": "PDE",
+      "modification": "1.4 T-GDi",
+      "engine_code": "G4LD",
+      "engine_cc": 1353,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2016,
+      "month_from": 11,
+      "year_to": 2020,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix20",
+      "chassis": "JC",
+      "modification": "1.4",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix20",
+      "chassis": "JC",
+      "modification": "1.4 LPG",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix20",
+      "chassis": "JC",
+      "modification": "1.6 LPG",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "STARGAZER",
+      "chassis": "KS",
+      "modification": "1.5 MPI",
+      "engine_code": "G4FL",
+      "engine_cc": 1497,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2022,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VELOSTER",
+      "chassis": "FS",
+      "modification": "1.6 MPI",
+      "engine_code": "G4FC, G4FG",
+      "engine_cc": 1591,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VELOSTER",
+      "chassis": "FS",
+      "modification": "1.6 MPI",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VENUE",
+      "chassis": "QX, QXI",
+      "modification": "T-GDi (QXI)",
+      "engine_code": "G3LC",
+      "engine_cc": 998,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2019,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VENUE",
+      "chassis": "QX, QXI",
+      "modification": "1.6 (QX)",
+      "engine_code": "G4FM",
+      "engine_cc": 1598,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2019,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.2 CVVT",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 62,
+      "power_hp": 84,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.25 CVVT",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.4 CVVT",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.4 CVVT",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 79,
+      "power_hp": 107,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.6 CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 90,
+      "power_hp": 123,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.1 CRDi",
+      "engine_code": "D3FA",
+      "engine_cc": 1120,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.4 CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.25 LPG",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.2",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 51,
+      "power_hp": 69,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.25",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 64,
+      "power_hp": 87,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.25 CVVT",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.25 CVVT",
+      "engine_code": "G4LA",
+      "engine_cc": 1248,
+      "power_kw": 65,
+      "power_hp": 88,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "RIO III",
+      "chassis": "UB",
+      "modification": "1.1 CRDi",
+      "engine_code": "D3FA",
+      "engine_cc": 1120,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "hatchback van",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "SONET",
+      "chassis": "QY",
+      "modification": "1.5 MPI",
+      "engine_code": "G4FL",
+      "engine_cc": 1497,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2020,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL I",
+      "chassis": "AM",
+      "modification": "2.0",
+      "engine_code": "G4GC",
+      "engine_cc": 1975,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL I",
+      "chassis": "AM",
+      "modification": "1.6 LPG",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL I",
+      "chassis": "AM",
+      "modification": "1.6 LPG",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 87,
+      "power_hp": 118,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "1.4 LPG",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": 2019,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "CVVT",
+      "engine_code": "G4FA",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": "YN",
+      "modification": "CRDi",
+      "engine_code": "D4FC",
+      "engine_cc": 1396,
+      "power_kw": 57,
+      "power_hp": 77,
+      "fuel": "diesel",
+      "body": "hatchback van",
+      "year_from": 2015,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT",
+      "chassis": null,
+      "modification": "FEBEST catalog group ACCENT 11",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT",
+      "chassis": null,
+      "modification": "FEBEST catalog group ACCENT 15",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ACCENT/SOLARIS",
+      "chassis": null,
+      "modification": "FEBEST catalog group ACCENT/SOLARIS 14",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "AVANTE",
+      "chassis": null,
+      "modification": "FEBEST catalog group AVANTE 11",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "AVANTE",
+      "chassis": null,
+      "modification": "FEBEST catalog group AVANTE 14",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "CLICK",
+      "chassis": null,
+      "modification": "FEBEST catalog group CLICK 02",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "CRETA",
+      "chassis": null,
+      "modification": "FEBEST catalog group CRETA 22",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2021,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA",
+      "chassis": null,
+      "modification": "FEBEST catalog group ELANTRA 11",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA",
+      "chassis": null,
+      "modification": "FEBEST catalog group ELANTRA 14",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA ELECTRIC",
+      "chassis": null,
+      "modification": "FEBEST catalog group ELANTRA ELECTRIC 18",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ELANTRA/I30",
+      "chassis": null,
+      "modification": "FEBEST catalog group ELANTRA/I30 12",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ",
+      "chassis": null,
+      "modification": "FEBEST catalog group GETZ 02",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "GETZ/CLICK",
+      "chassis": null,
+      "modification": "FEBEST catalog group GETZ/CLICK 02",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "I10",
+      "chassis": null,
+      "modification": "FEBEST catalog group I10 07",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "I20",
+      "chassis": null,
+      "modification": "FEBEST catalog group I20 08",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "I20",
+      "chassis": null,
+      "modification": "FEBEST catalog group I20 10",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "I20",
+      "chassis": null,
+      "modification": "FEBEST catalog group I20 12",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "I20",
+      "chassis": null,
+      "modification": "FEBEST catalog group I20 15",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "I20",
+      "chassis": null,
+      "modification": "FEBEST catalog group I20 18",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": null,
+      "year_to": 2021,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "I30",
+      "chassis": null,
+      "modification": "FEBEST catalog group I30 12",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "I30",
+      "chassis": null,
+      "modification": "FEBEST catalog group I30 15",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "I30/ELANTRA",
+      "chassis": null,
+      "modification": "FEBEST catalog group I30/ELANTRA 12",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "IX20",
+      "chassis": null,
+      "modification": "FEBEST catalog group IX20 11",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "IX20",
+      "chassis": null,
+      "modification": "FEBEST catalog group IX20 16",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "SOLARIS",
+      "chassis": null,
+      "modification": "FEBEST catalog group SOLARIS 11",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "SOLARIS",
+      "chassis": null,
+      "modification": "FEBEST catalog group SOLARIS 14",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "STARGAZER",
+      "chassis": null,
+      "modification": "FEBEST catalog group STARGAZER 22",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2022,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "TB",
+      "chassis": null,
+      "modification": "FEBEST catalog group TB 02",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VELOSTER",
+      "chassis": null,
+      "modification": "FEBEST catalog group VELOSTER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VELOSTER",
+      "chassis": null,
+      "modification": "FEBEST catalog group VELOSTER 11",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VELOSTER",
+      "chassis": null,
+      "modification": "FEBEST catalog group VELOSTER 15",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VENU",
+      "chassis": null,
+      "modification": "FEBEST catalog group VENU 19",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": null,
+      "year_to": 2022,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VENUE",
+      "chassis": null,
+      "modification": "FEBEST catalog group VENUE 19",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": null,
+      "year_to": 2022,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VENUE",
+      "chassis": null,
+      "modification": "FEBEST catalog group VENUE 22",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2022,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VERNA",
+      "chassis": null,
+      "modification": "FEBEST catalog group VERNA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "VERNA",
+      "chassis": null,
+      "modification": "FEBEST catalog group VERNA 15",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO",
+      "chassis": null,
+      "modification": "FEBEST catalog group RIO 00",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO",
+      "chassis": null,
+      "modification": "FEBEST catalog group RIO 05",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO",
+      "chassis": null,
+      "modification": "FEBEST catalog group RIO 12",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO",
+      "chassis": null,
+      "modification": "FEBEST catalog group RIO 15",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO",
+      "chassis": null,
+      "modification": "FEBEST catalog group RIO 17",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": null,
+      "year_to": 2020,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO",
+      "chassis": null,
+      "modification": "FEBEST catalog group RIO 18",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": null,
+      "year_to": 2020,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO",
+      "chassis": null,
+      "modification": "FEBEST catalog group RIO",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "RIO/STONIC",
+      "chassis": null,
+      "modification": "FEBEST catalog group RIO/STONIC 17",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2020,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SELTOS",
+      "chassis": null,
+      "modification": "FEBEST catalog group SELTOS 19",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": null,
+      "year_to": 2020,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SELTOS",
+      "chassis": null,
+      "modification": "FEBEST catalog group SELTOS 20",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": null,
+      "year_to": 2021,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SONET",
+      "chassis": null,
+      "modification": "FEBEST catalog group SONET 21",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2020,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SONET",
+      "chassis": null,
+      "modification": "FEBEST catalog group SONET 23",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2023,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL",
+      "chassis": null,
+      "modification": "FEBEST catalog group SOUL 08",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL",
+      "chassis": null,
+      "modification": "FEBEST catalog group SOUL 10",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL",
+      "chassis": null,
+      "modification": "FEBEST catalog group SOUL 12",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL",
+      "chassis": null,
+      "modification": "FEBEST catalog group SOUL 13",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL",
+      "chassis": null,
+      "modification": "FEBEST catalog group SOUL 16",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL",
+      "chassis": null,
+      "modification": "FEBEST catalog group SOUL 19",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": null,
+      "year_to": 2021,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SOUL ELECTRIC",
+      "chassis": null,
+      "modification": "FEBEST catalog group SOUL ELECTRIC 19",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": null,
+      "year_to": 2021,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "VENGA",
+      "chassis": null,
+      "modification": "FEBEST catalog group VENGA 10",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/KSBSOUL/1.jpg",
+      "image_url": "https://static.febest.de/images/big/r/r4syou6_p0.jpg",
+      "source_id": "s1",
+      "sha256": "b9b9725414c706ca5d7875ad8774564741aaeac433b20a1433f8b21f7ec4b71c",
+      "bytes": 132787
+    },
+    {
+      "file": "photos/FEBEST/KSBSOUL/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/bda3fe6d262af228b5217d532f0286b02bddeb3b.jpg",
+      "source_id": "s2",
+      "sha256": "fdf3562a8e7eba81b4f2e7bfd1d4358b386fd3f6b3183f4a44dadcbf263d5050",
+      "bytes": 6614
+    }
+  ],
+  "notes": [
+    "febest.de lists only Hyundai OE 54813-2K000 for KSB-SOUL (inner diameter 20 mm). The 21.5 mm version is a different article, KSB-SOULF (OE 54813-2K100); do not mix them.",
+    "The other Hyundai OE numbers (54813-3X000, 54813-3X001, 54813-1J000, 54812-1C000) come from gutap.am and trodo.com only (both probably TecDoc data); febest.de does not confirm them for the 20 mm bush.",
+    "febest.de fitment is given as Hyundai/Kia EPC catalog groups (e.g. \"ACCENT 11\", \"SOUL 08\") with many market variants; variants were merged into one row per group with the widest year range. A group open to the present has year_to null.",
+    "gutap.am and trodo.com fitment probably both come from TecDoc data. gutap.am \"ACCENT i25 IV седан (RB)\" was stored as model \"ACCENT IV\" (same chassis RB as trodo.com). Merged rows use trodo.com years and months; gutap.am open-ended rows end in 11.2026 (current date).",
+    "Analogs from gutap.am (FEBI 41547, JAPANPARTS RU-H57, ASHIKA GOM-H57 ...) do not overlap with the analogs trodo.com lists for OE 54813-2K000 / 54813-3X000 (JAPANPARTS RU-K91, ASHIKA GOM-K91, JAPKO GOJK91, STELLOX 79-00345-SX ...); all analogs are unverified. The diameter of the analogs was not checked. gutap.am also listed stabilizer link repair kits (FIRST LINE FSK6763K, BORG & BECK BSK6763K); they were not stored.",
+    "trodo.com shows CTR GV0295, GV0294, CVKH 159, CVKH 160 in the OE number list of KSB-SOUL; gutap.am lists different CTR codes (CVKH-42, GV0037). Kept both, unverified.",
+    "Small conflicts between gutap.am and trodo.com, kept as separate unverified rows: Getz TB 1.1 67 hp engine G4HD (gutap.am) vs G4HG (trodo.com); Veloster FS 1.6 MPI 132 hp engine G4FC (gutap.am) vs G4FC, G4FG (trodo.com); gutap.am has rows trodo.com does not show (i20 Active 1.4 99 hp 2018-, Solaris HCR 1.4 G4LC, Accent V HC 1.4 101 hp).",
+    "trodo.com lists FEBI BILSTEIN 185199 and BLUE PRINT ADBP800549 as \"outer\" and KAVO PARTS SBS-4059 as \"inner\" front stabilizer mounting; KSB-SOUL itself is only \"Front Axle\"."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/KSBSOUL/febest/",
+      "at": "2026-11-21T10:52:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=KSB-SOUL (form cleared, KSB-SOUL typed; found KSB-SOUL and KSB-SOULF)",
+      "at": "2026-11-21T10:52:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_d20-ksb_soul",
+      "at": "2026-11-21T10:53:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=KSB-SOUL&product_list_limit=48&product_list_order=price, then product https://www.trodo.com/stabiliser-mounting-febest-ksb-soul",
+      "at": "2026-11-21T10:53:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=548133X000&product_list_limit=48&product_list_order=price (17 front stabilizer mountings incl. KSB-SOUL)",
+      "at": "2026-11-21T10:54:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=548132K000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:55:27Z",
+      "useful": true
+    }
+  ]
+}

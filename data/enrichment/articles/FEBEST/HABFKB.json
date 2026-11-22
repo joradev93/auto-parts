@@ -1,0 +1,682 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HABFKB",
+    "code_norm": "HABFKB",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задний переднего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:16:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_bushing_front_control_arm-hab_fkb",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:14:49Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HABFKB/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:13:00Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-fkb",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:13:34Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/51350smge07",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:15:05Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/honda/51360smge07",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:15:07Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/honda/51396smge05",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:15:03Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/honda/51395smge05",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:15:27Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/catalogsearch/result?q=51395SMGE05&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:16:53Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear bushing, front control arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի լծակի հետևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower control arm, rear bushing",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51350-SMG-E07",
+      "code_norm": "51350SMGE07",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51360-SMG-E07",
+      "code_norm": "51360SMGE07",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51395-SMG-E00",
+      "code_norm": "51395SMGE00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51395-SMG-E01",
+      "code_norm": "51395SMGE01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51395-SMG-E02",
+      "code_norm": "51395SMGE02",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51395-SMG-E03",
+      "code_norm": "51395SMGE03",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51395-SMG-E04",
+      "code_norm": "51395SMGE04",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51395-SMG-E05",
+      "code_norm": "51395SMGE05",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51396-SMG-E00",
+      "code_norm": "51396SMGE00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51396-SMG-E01",
+      "code_norm": "51396SMGE01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51396-SMG-E02",
+      "code_norm": "51396SMGE02",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51396-SMG-E03",
+      "code_norm": "51396SMGE03",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51396-SMG-E04",
+      "code_norm": "51396SMGE04",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51396-SMG-E05",
+      "code_norm": "51396SMGE05",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9437",
+      "code_norm": "C9437",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "31-14 610 0014/HD",
+      "code_norm": "31146100014HD",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00266586",
+      "code_norm": "00266586",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FK1",
+      "modification": "market EU",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FK2",
+      "modification": "market EU",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FK2",
+      "modification": "market GN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FK2",
+      "modification": "market SEA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FK3",
+      "modification": "market EU",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FN1",
+      "modification": "market EU",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FN2",
+      "modification": "market EU",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FN3",
+      "modification": "market EU",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FN4",
+      "modification": "market EU",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VIII Hatchback",
+      "chassis": "FN, FK",
+      "modification": "1.8 (FN1, FK2)",
+      "engine_code": "R18A2",
+      "engine_cc": 1799,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VIII Hatchback",
+      "chassis": "FN, FK",
+      "modification": "2.2 CTDi (FK3)",
+      "engine_code": "N22A2",
+      "engine_cc": 2204,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower arm, rear bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HABFKB/1.jpg",
+      "sha256": "9126a52ef3e7392d8e8842b38126e5c4be8e0399256bbcc403d829c2f4c99e6b",
+      "bytes": 192538,
+      "image_url": "https://static.febest.de/images/big/l/l3zpsx4_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HABFKB/2.jpg",
+      "sha256": "c6a8e5387b1184bd02e713f6a486a6bf3ed6140d45a7ce5bfebf95c3e57f0231",
+      "bytes": 145874,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhab-fkb%2Fhab-fkb.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/HABFKB/3.jpg",
+      "sha256": "167c40caeb428c9aa9f86bc184f62efc84f596c123918c57c939e84c6d494deb",
+      "bytes": 25320,
+      "image_url": "https://picture.new.by/images/4674/43da8ec38a68745e674b0a98d3f2e0532afda067.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "The part is the rubber bushing only. The part itself has no side: febest.de and trodo.com give only \"front axle, lower, rear\".",
+    "All HONDA OE numbers are assembly numbers, not the bushing alone: 51350-SMG-E07 = Arm Comp., R. Fr. Lower and 51360-SMG-E07 = Arm Comp., L. Fr. Lower (amayama.com); 51395-SMG-E0x = Bracket Comp., R. Fr. Compliance and 51396-SMG-E0x = Bracket Comp., L. Fr. Compliance (amayama.com checked for E05 of each). Both sides are kept because the bushing fits both sides. febest.de itself lists only 51350-SMG-E07 (marked as assembled unit).",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "Analogs MEYLE 31-14 610 0014/HD and TEDGUM 00266586 were found only by searching trodo.com for the shared bracket assembly number 51395-SMG-E05 (no side, rear lower front axle bushing). Not checked on a second source.",
+    "LYNXAUTO C9437 is listed by trodo.com only, in the OE numbers block of HAB-FKB. Its product page was not found on trodo.com.",
+    "Not stored: gutap.am analogs are mostly complete control arms (assemblies). FENOX CAB60005, FENOX CAB50055 and DAYCO DSS2416 searched on trodo.com show only side-specific arms or brackets, so their type is unclear. Side-specific analogs found by 51395/51396 numbers (bracket assemblies such as FEBEST HAB-FKLH, ASVA 0301-FKBL/0301-FKBR) are not stored.",
+    "Fitment years: febest.de gives FK/FN 2006-2011 (EU) and FK2 2009-2016 for GN/SEA markets; gutap.am and trodo.com give Civic VIII Hatchback 09/2005-12/2011."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HABFKB/febest/",
+      "at": "2026-11-21T10:13:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HAB-FKB&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:13:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-fkb",
+      "at": "2026-11-21T10:13:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=HAB-FKB (form showed HAB-FKB, result HAB-FKB)",
+      "at": "2026-11-21T10:14:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_bushing_front_control_arm-hab_fkb",
+      "at": "2026-11-21T10:14:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51395smge01 (not found)",
+      "at": "2026-11-21T10:15:02Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51396smge01 (not found)",
+      "at": "2026-11-21T10:15:02Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51396smge05",
+      "at": "2026-11-21T10:15:03Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51350smge07",
+      "at": "2026-11-21T10:15:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51360smge07",
+      "at": "2026-11-21T10:15:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51395smge05",
+      "at": "2026-11-21T10:15:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51395SMGE05&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:16:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51396SMGE05&product_list_limit=48&product_list_order=price (only left-side analogs)",
+      "at": "2026-11-21T10:16:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=C9437&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:16:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=CAB60005&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:16:56Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=CAB50055&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:16:56Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=DSS2416&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:16:56Z",
+      "useful": false
+    }
+  ]
+}

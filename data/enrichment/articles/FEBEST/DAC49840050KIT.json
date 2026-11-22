@@ -1,0 +1,1500 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "DAC49840050KIT",
+    "code_norm": "DAC49840050KIT",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Подшипник ступичный задний ремкомплект"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:04:23Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/catalog?code=DAC49840050-KIT",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:59:33Z",
+      "gave": [
+        "name.en",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/rear_wheel_bearing_repair_kit_49x84x50-dac49840050_kit",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:00:05Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/DAC49840050KIT/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:59:08Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/wheel-bearing-kit-febest-dac49840050-kit",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:01:26Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=9036949002&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:02:15Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=9036949001&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:02:18Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/toyota/9036949002",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:02:41Z",
+      "gave": [
+        "cross_refs",
+        "position"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear wheel bearing repair kit 49x84x50",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Комплект ступичного подшипника",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի անիվի առանցքակալի վերանորոգման հավաքածու",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s2",
+      "s4",
+      "s7"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "90369-49002",
+      "code_norm": "9036949002",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "90369-49001",
+      "code_norm": "9036949001",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "90520-77001",
+      "code_norm": "9052077001",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "982504",
+      "code_norm": "982504",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "KLT-TY-044",
+      "code_norm": "KLTTY044",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "713 6189 20",
+      "code_norm": "713618920",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KRAFT AUTOMOTIVE",
+      "code": "4103938",
+      "code_norm": "4103938",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MGA",
+      "code": "KR3864",
+      "code_norm": "KR3864",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "REPKIT",
+      "code": "RKB2521",
+      "code_norm": "RKB2521",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KM INTERNATIONAL",
+      "code": "RK1892",
+      "code_norm": "RK1892",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CALIBER",
+      "code": "RC1892",
+      "code_norm": "RC1892",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AUTOTEAM",
+      "code": "RA1892",
+      "code_norm": "RA1892",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AUTOKIT",
+      "code": "01.97926",
+      "code_norm": "0197926",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "GK6959",
+      "code_norm": "GK6959",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "764556",
+      "code_norm": "764556",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GENERAL RICAMBI",
+      "code": "WB0219",
+      "code_norm": "WB0219",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NSK",
+      "code": "KH10347",
+      "code_norm": "KH10347",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NSK",
+      "code": "ZA-49BWD02-A-CA10-01",
+      "code_norm": "ZA49BWD02ACA1001",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RUVILLE",
+      "code": "221533",
+      "code_norm": "221533",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "RL-2085",
+      "code_norm": "RL2085",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NSK",
+      "code": "ZA-49BWD02",
+      "code_norm": "ZA49BWD02",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "903 831",
+      "code_norm": "903831",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "EBI",
+      "code": "EBK2242",
+      "code_norm": "EBK2242",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKBA 6959",
+      "code_norm": "VKBA6959",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SNR",
+      "code": "R169.89",
+      "code_norm": "R16989",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADT38342",
+      "code_norm": "ADT38342",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "WBK-9046",
+      "code_norm": "WBK9046",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "44-22044",
+      "code_norm": "4422044",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BTA",
+      "code": "H22044BTA",
+      "code_norm": "H22044BTA",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "DAC49840050",
+      "code_norm": "DAC49840050",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "33-0987",
+      "code_norm": "330987",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KOYO",
+      "code": "DAC4984WCS71",
+      "code_norm": "DAC4984WCS71",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NSK",
+      "code": "49BWD02 A CA101",
+      "code_norm": "49BWD02ACA101",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "LEXUS",
+      "model": "IS SportCross",
+      "chassis": "JCE10",
+      "modification": "300 (JCE10_, JCE10R)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": null,
+      "power_hp": 213,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2001,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "IS SportCross",
+      "chassis": "GXE10",
+      "modification": "200 (GXE10_, GXE10R)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": null,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "IS I",
+      "chassis": "GXE10",
+      "modification": "200 (GXE10)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1999,
+      "month_from": 4,
+      "year_to": 2005,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "IS I",
+      "chassis": "JCE10",
+      "modification": "300 (JCE10)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 157,
+      "power_hp": 213,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "JZS160",
+      "modification": "300 (JZS160_, JZS160R)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 163,
+      "power_hp": 222,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2000,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "JZS160",
+      "modification": "300 (JZS160_, JZS160R)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 161,
+      "power_hp": 219,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "UZS160",
+      "modification": "400 (UZS160_, UZS160R)",
+      "engine_code": "1UZ-FE",
+      "engine_cc": 3969,
+      "power_kw": 216,
+      "power_hp": 294,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1997,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "GS",
+      "chassis": "UZS161",
+      "modification": "430 (UZS161_, UZS161R)",
+      "engine_code": "3UZ-FE",
+      "engine_cc": 4293,
+      "power_kw": 208,
+      "power_hp": 283,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "SC",
+      "chassis": "UZZ40",
+      "modification": "430 (UZZ40_)",
+      "engine_code": "3UZ-FE",
+      "engine_cc": 4293,
+      "power_kw": 244,
+      "power_hp": 332,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "SC",
+      "chassis": "UZZ40",
+      "modification": "430 (UZZ40_, UZZ40R)",
+      "engine_code": "3UZ-FE",
+      "engine_cc": 4293,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "LEXUS",
+      "model": "SC",
+      "chassis": "UZZ40",
+      "modification": "430 (UZZ40_)",
+      "engine_code": "3UZ-FE",
+      "engine_cc": 4293,
+      "power_kw": 215,
+      "power_hp": 292,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA",
+      "chassis": "SXE10",
+      "modification": "2.0 VVTi (SXE10)",
+      "engine_code": "3S-GE",
+      "engine_cc": 1998,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA",
+      "chassis": "SXE10",
+      "modification": "2.0 VVTi (SXE10)",
+      "engine_code": "3S-GE",
+      "engine_cc": 1998,
+      "power_kw": 154,
+      "power_hp": 209,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA GITA",
+      "chassis": "GXE15",
+      "modification": "2.0 4WD (GXE15)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": null,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2001,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA GITA",
+      "chassis": "JCE10",
+      "modification": "3.0 (JCE10)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2005,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA GITA",
+      "chassis": "GXE10",
+      "modification": "2.0 (GXE10)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": null,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2001,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ALTEZZA GITA",
+      "chassis": "GXE15",
+      "modification": "2.0 (GXE15)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": null,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2001,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "BREVIS",
+      "chassis": "JCG15",
+      "modification": "2.5 4WD (JCG15)",
+      "engine_code": "1JZ-FSE",
+      "engine_cc": 2491,
+      "power_kw": null,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "BREVIS",
+      "chassis": "JCG11",
+      "modification": "3.0 (JCG11)",
+      "engine_code": "2JZ-FSE",
+      "engine_cc": 2997,
+      "power_kw": null,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "JZS160",
+      "modification": "3.0 (JZS160)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2004,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ARISTO",
+      "chassis": "JZS161",
+      "modification": "3.0 (JZS161)",
+      "engine_code": "2JZ-GTE",
+      "engine_cc": 2997,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2004,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROGRES",
+      "chassis": "JCG10",
+      "modification": "2.5 (JCG10)",
+      "engine_code": "1JZ-FSE",
+      "engine_cc": 2491,
+      "power_kw": null,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROGRES",
+      "chassis": "JCG11",
+      "modification": "3.0 (JCG11)",
+      "engine_code": "2JZ-FSE",
+      "engine_cc": 2997,
+      "power_kw": null,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROGRES",
+      "chassis": "JCG15",
+      "modification": "2.5 4WD (JCG15)",
+      "engine_code": "1JZ-FSE",
+      "engine_cc": 2491,
+      "power_kw": null,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "PROGRES",
+      "chassis": "JCG11",
+      "modification": "3.0 (JCG11)",
+      "engine_code": "2JZ-GE",
+      "engine_cc": 2997,
+      "power_kw": null,
+      "power_hp": 215,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VEROSSA",
+      "chassis": "JZX110",
+      "modification": "2.5 VVTi (JZX110)",
+      "engine_code": "1JZ-FSE",
+      "engine_cc": 2491,
+      "power_kw": null,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VEROSSA",
+      "chassis": "GX110",
+      "modification": "2.0 VVTi (GX110)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": null,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VEROSSA",
+      "chassis": "GX115",
+      "modification": "2.0 VVTi 4WD (GX115)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": null,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "VEROSSA",
+      "chassis": "JZX110",
+      "modification": "2.5 VVTi (JZX110)",
+      "engine_code": "1JZ-GTE",
+      "engine_cc": 2491,
+      "power_kw": null,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II",
+      "chassis": "JZX115",
+      "modification": "2.5 4WD (JZX115)",
+      "engine_code": "1JZ-GE",
+      "engine_cc": 2491,
+      "power_kw": null,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II",
+      "chassis": "JZX110",
+      "modification": "2.5 (JZX110)",
+      "engine_code": "1JZ-GTE",
+      "engine_cc": 2491,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II",
+      "chassis": "JZX110",
+      "modification": "2.5 (JZX110)",
+      "engine_code": "1JZ-FSE",
+      "engine_cc": 2491,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II",
+      "chassis": "GX110",
+      "modification": "2.0 (GX110)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": null,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II",
+      "chassis": "JZX115",
+      "modification": "2.5 4WD (JZX115)",
+      "engine_code": "1JZ-GE",
+      "engine_cc": 2491,
+      "power_kw": 144,
+      "power_hp": 196,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II",
+      "chassis": "GX115",
+      "modification": "2.0 4WD (GX115)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": null,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II Wagon",
+      "chassis": "JZX110",
+      "modification": "2.5 (JZX110)",
+      "engine_code": "1JZ-FSE",
+      "engine_cc": 2491,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II Wagon",
+      "chassis": "GX110",
+      "modification": "2.0 VVTi (GX110)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": null,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "MARK II Wagon",
+      "chassis": "GX115",
+      "modification": "2.0 VVTi 4WD (GX115)",
+      "engine_code": "1G-FE",
+      "engine_cc": 1988,
+      "power_kw": null,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "CROWN / CROWN MAJESTA",
+      "chassis": "GS171, JKS175, JZS17#, UZS17#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "ORIGIN",
+      "chassis": "JCG17",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2001,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SOARER",
+      "chassis": "UZZ40",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2010,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "SIENNA",
+      "chassis": "ASL30, GSL3#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2020,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/DAC49840050KIT/1.jpg",
+      "image_url": "https://static.febest.de/images/big/k/k1hccf2_p0.jpg",
+      "source_id": "s2",
+      "sha256": "d7fed1e7f9500c72de1f99e1d4ae0d685a4e632afb36d2d394d2ff179ce9cf75",
+      "bytes": 177255
+    },
+    {
+      "file": "photos/FEBEST/DAC49840050KIT/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/b6d53b1f7418cc6c954ef7439fa0c9fcb631fad7.jpg",
+      "source_id": "s3",
+      "sha256": "8656a82f0dfadd4cec00ba510735c8fb2d33cb17d11b07495780b1360ce58250",
+      "bytes": 9358
+    },
+    {
+      "file": "photos/FEBEST/DAC49840050KIT/3.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fdac49840050-kit%2Fdac49840050-kit.jpg",
+      "source_id": "s4",
+      "sha256": "277a1a7b3b768a20f5cfd29fa2ecbe5cf097587695dd5380577243e5abac0b25",
+      "bytes": 87168
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as DAC49840050-KIT; bearing size 49x84x50 mm per febest.de. Dealer description (rear wheel bearing repair kit) matches the sources.",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "Toyota 90369-49002 (amayama: bearing for rear axle shaft LH and RH) is used on both sides, so no side restriction.",
+    "Toyota 90520-77001 is listed by febest.de only as a \"unit component OE number\" (marked *), i.e. a component of the kit, not the whole kit.",
+    "KOYO DAC4984WCS71 and NSK 49BWD02 A CA101 are listed by trodo.com under OE numbers; they are bearing makers' numbers, stored as analogs. NSK ZA-49BWD02, NSK ZA-49BWD02-A-CA10-01, NK 764556 and ASVA DAC49840050 are listed as a bearing only (may not include the kit parts).",
+    "Analogs from s5/s6 were found by searching trodo.com by the Toyota OE number; all listed fitting position Rear Axle.",
+    "febest.de (s2) gives fitment by model and frame only; it is cited on the per-modification rows from gutap.am/trodo.com whose frame and years it covers.",
+    "trodo.com did not load the rows of LEXUS IS SportCross (_E1_); those rows come from gutap.am.",
+    "Doubt: febest.de also lists TOYOTA SIENNA ASL30, GSL3# 2010-2020 [US]; gutap.am, trodo.com and amayama.com (model list for 90369-49002) do not list the Sienna. TOYOTA CROWN, ORIGIN and SOARER are listed by febest.de and amayama.com but not by gutap.am/trodo.com."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/DAC49840050KIT/febest/",
+      "at": "2026-11-21T09:59:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=DAC49840050-KIT (form shows DAC49840050-KIT)",
+      "at": "2026-11-21T09:59:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_wheel_bearing_repair_kit_49x84x50-dac49840050_kit",
+      "at": "2026-11-21T10:00:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=DAC49840050-KIT&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:00:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/wheel-bearing-kit-febest-dac49840050-kit",
+      "at": "2026-11-21T10:01:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=90369-49002&product_list_limit=48&product_list_order=price (unrelated results)",
+      "at": "2026-11-21T10:02:01Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=90369-49001&product_list_limit=48&product_list_order=price (unrelated results)",
+      "at": "2026-11-21T10:02:04Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=9036949002&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:02:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=9036949001&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:02:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/9036949002",
+      "at": "2026-11-21T10:02:41Z",
+      "useful": true
+    }
+  ]
+}

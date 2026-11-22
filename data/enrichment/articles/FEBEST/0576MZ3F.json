@@ -1,0 +1,4852 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0576MZ3F",
+    "code_norm": "0576MZ3F",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Поршень суппорта тормозного переднего"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T09:24:12Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_caliper_piston_d57-0576_mz3f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:18:02Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/0576MZ3F/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:15:32Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/piston-brake-caliper-febest-0576-mz3f",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:20:35Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=BPYK3365X&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:22:36Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mazda/bpyk3365x",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:22:54Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/mazda/bpyk3365xa",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:23:10Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front caliper piston D57",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Поршень тормозного суппорта",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի արգելակային սուպորտի մխոց",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "BPYK-33-65X",
+      "code_norm": "BPYK3365X",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "BPYK-33-65XA",
+      "code_norm": "BPYK3365XA",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "3M5Z 2221 BB",
+      "code_norm": "3M5Z2221BB",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "1682876",
+      "code_norm": "1682876",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "1459585",
+      "code_norm": "1459585",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "1223615",
+      "code_norm": "1223615",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "CN15 2B294 BA",
+      "code_norm": "CN152B294BA",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "1802059",
+      "code_norm": "1802059",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "1492840",
+      "code_norm": "1492840",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "1223616",
+      "code_norm": "1223616",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "CN15 2B302 BA",
+      "code_norm": "CN152B302BA",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "1802060",
+      "code_norm": "1802060",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "1682875",
+      "code_norm": "1682875",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "1459583",
+      "code_norm": "1459583",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "CV6Z 2B121 A",
+      "code_norm": "CV6Z2B121A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "45001 SEA E01",
+      "code_norm": "45001SEAE01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "45002 SEA E01",
+      "code_norm": "45002SEAE01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "VOLVO",
+      "code": "8603939",
+      "code_norm": "8603939",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "VOLVO",
+      "code": "8602907",
+      "code_norm": "8602907",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "VOLVO",
+      "code": "8602908",
+      "code_norm": "8602908",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "VOLVO",
+      "code": "36000484",
+      "code_norm": "36000484",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "VOLVO",
+      "code": "8603938",
+      "code_norm": "8603938",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "VOLVO",
+      "code": "36000485",
+      "code_norm": "36000485",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FRENKIT",
+      "code": "P575507",
+      "code_norm": "P575507",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J3292102",
+      "code_norm": "J3292102",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "2.0 TDCi",
+      "engine_code": "G6DC, G6DE, G6DF",
+      "engine_cc": 1997,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "1.8",
+      "engine_code": "CSDA, CSDB",
+      "engine_cc": 1798,
+      "power_kw": null,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "1.6 TDCi",
+      "engine_code": "G8DA, G8DB, G8DD, G8DE, G8DF",
+      "engine_cc": 1560,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "2.0 TDCi",
+      "engine_code": "G6DA, G6DB, G6DD, G6DG",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "1.6",
+      "engine_code": "HWDA, HWDB, SHDA, SHDB, SHDC",
+      "engine_cc": 1596,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "2.0",
+      "engine_code": "AODA, AODB, AODE, SYDA",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2004,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "1.8",
+      "engine_code": "Q7DA, QQDA, QQDB",
+      "engine_cc": 1798,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "1.6 Ti",
+      "engine_code": "HXDA, SIDA",
+      "engine_cc": 1596,
+      "power_kw": null,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2004,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "1.6 TDCi",
+      "engine_code": "HHDA, HHDB",
+      "engine_cc": 1560,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2005,
+      "month_from": 2,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "1.8 TDCi",
+      "engine_code": "KKDA, KKDB",
+      "engine_cc": 1753,
+      "power_kw": null,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "1.8 Flexifuel",
+      "engine_code": "Q7DA",
+      "engine_cc": 1798,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "DM2",
+      "modification": "1.8",
+      "engine_code": "QQDC",
+      "engine_cc": 1798,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS II Estate Van",
+      "chassis": null,
+      "modification": "1.6 Ti-VCT",
+      "engine_code": "HXDA, HXDB, SIDA",
+      "engine_cc": 1596,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "estate van",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS II Estate Van",
+      "chassis": null,
+      "modification": "1.6 TDCi",
+      "engine_code": "HHDA",
+      "engine_cc": 1560,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "estate van",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS III Hatchback Van",
+      "chassis": null,
+      "modification": "1.5 EcoBoost",
+      "engine_code": "M8DA, M8DB",
+      "engine_cc": 1498,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2014,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS III Hatchback Van",
+      "chassis": null,
+      "modification": "1.6 Ti",
+      "engine_code": "IQDA, IQDB",
+      "engine_cc": 1596,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "hatchback van",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2020,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "1.8",
+      "engine_code": "QQDC",
+      "engine_cc": 1798,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "2.0 TDCi",
+      "engine_code": "G6DC, G6DE, G6DF",
+      "engine_cc": 1997,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "1.6 TDCi",
+      "engine_code": "G8DC, MTDA",
+      "engine_cc": 1560,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "1.6",
+      "engine_code": "HWDA, HWDB, SHDA, SHDB, SHDC",
+      "engine_cc": 1596,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "1.8",
+      "engine_code": "QQDA, QQDB",
+      "engine_cc": 1798,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "1.8 Flexifuel",
+      "engine_code": "Q7DA",
+      "engine_cc": 1798,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "2.0",
+      "engine_code": "AODA, AODB, AODE, SYDA",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "1.6 TDCi",
+      "engine_code": "GPDA, HHDA, HHDB",
+      "engine_cc": 1560,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "1.6 TDCi",
+      "engine_code": "G8DA, G8DB, G8DD",
+      "engine_cc": 1560,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "2.0 TDCi",
+      "engine_code": "G6DA, G6DB, G6DD, G6DG",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "2.0 TDCi",
+      "engine_code": "IXDA",
+      "engine_cc": 1997,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "1.8 TDCi",
+      "engine_code": "KKDA, KKDB",
+      "engine_cc": 1753,
+      "power_kw": null,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "2.0 CNG",
+      "engine_code": "SYDA",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2009,
+      "month_from": 4,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "2.0 LPG",
+      "engine_code": "SYDA",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "DM2",
+      "modification": "1.6",
+      "engine_code": "HXDB, SIDA, HXDA",
+      "engine_cc": 1596,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": 2010,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX II Van",
+      "chassis": null,
+      "modification": "1.5 EcoBoost",
+      "engine_code": "M8DB, M8DF",
+      "engine_cc": 1498,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2015,
+      "month_from": 3,
+      "year_to": 2019,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX II Van",
+      "chassis": null,
+      "modification": "1.5 EcoBoost",
+      "engine_code": "M9DB",
+      "engine_cc": 1498,
+      "power_kw": 134,
+      "power_hp": 182,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2015,
+      "month_from": 3,
+      "year_to": 2019,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX II Van",
+      "chassis": null,
+      "modification": "1.5 TDCi ECOnetic",
+      "engine_code": "AEDA",
+      "engine_cc": 1499,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2015,
+      "month_from": 3,
+      "year_to": 2019,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX II Van",
+      "chassis": null,
+      "modification": "1.5 TDCi",
+      "engine_code": "XWDA, XWDE, XWDB, XWDC, XWDD",
+      "engine_cc": 1499,
+      "power_kw": null,
+      "power_hp": 120,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2015,
+      "month_from": 3,
+      "year_to": 2019,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX II Van",
+      "chassis": null,
+      "modification": "1.6 EcoBoost",
+      "engine_code": "JTDA, JTDB",
+      "engine_cc": 1596,
+      "power_kw": 134,
+      "power_hp": 182,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2019,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "KUGA I Van",
+      "chassis": null,
+      "modification": "TDCi",
+      "engine_code": "UFDA",
+      "engine_cc": 1997,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "KUGA I Van",
+      "chassis": null,
+      "modification": "TDCi 4x4",
+      "engine_code": "TXDA",
+      "engine_cc": 1997,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "KUGA II Van",
+      "chassis": null,
+      "modification": "1.5 EcoBoost",
+      "engine_code": "M8MA",
+      "engine_cc": 1499,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV van",
+      "year_from": 2014,
+      "month_from": 9,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "KUGA II Van",
+      "chassis": null,
+      "modification": "2.0 TDCi",
+      "engine_code": "T7MA, T7MB",
+      "engine_cc": 1997,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2014,
+      "month_from": 9,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "KUGA II Van",
+      "chassis": null,
+      "modification": "1.5 TDCi",
+      "engine_code": "XWMB, XWMC",
+      "engine_cc": 1499,
+      "power_kw": null,
+      "power_hp": 120,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2019,
+      "month_from": 1,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT COURIER",
+      "chassis": "B460",
+      "modification": "1.6 TDCi",
+      "engine_code": "T3CA, T3CB, T3CC",
+      "engine_cc": 1560,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2014,
+      "month_from": 2,
+      "year_to": 2023,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT COURIER",
+      "chassis": "B460",
+      "modification": "1.5 TDCi",
+      "engine_code": "UGCA, UGCB, XUCC, XUCD, XUCE, XWCA, XWCB",
+      "engine_cc": 1499,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2014,
+      "month_from": 2,
+      "year_to": 2023,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT COURIER",
+      "chassis": "B460",
+      "modification": "1.0 EcoBoost",
+      "engine_code": "SFCA, SFCB, SFCC, SFCD, SFCE, SFCF",
+      "engine_cc": 998,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2014,
+      "month_from": 2,
+      "year_to": 2023,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT COURIER",
+      "chassis": "B460",
+      "modification": "1.5 TDCi",
+      "engine_code": "XVCA, XVCB, XVCC, XVCD",
+      "engine_cc": 1499,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2023,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT COURIER",
+      "chassis": "B460",
+      "modification": "1.5 EcoBlue",
+      "engine_code": "XXCA, XXCB, XXCC",
+      "engine_cc": 1499,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2018,
+      "month_from": 4,
+      "year_to": 2023,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TOURNEO COURIER",
+      "chassis": "B460",
+      "modification": "1.0 EcoBoost",
+      "engine_code": "SFCA, SFCB, SFCC, SFCD, SFCE, SFCF",
+      "engine_cc": 998,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2014,
+      "month_from": 2,
+      "year_to": 2023,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TOURNEO COURIER",
+      "chassis": "B460",
+      "modification": "1.5 TDCi",
+      "engine_code": "UGCA, UGCB, XUCC, XUCD, XUCE, XWCA, XWCB",
+      "engine_cc": 1499,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2014,
+      "month_from": 2,
+      "year_to": 2023,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TOURNEO COURIER",
+      "chassis": "B460",
+      "modification": "1.6 TDCi",
+      "engine_code": "T3CA, T3CB, T3CC",
+      "engine_cc": 1560,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2014,
+      "month_from": 2,
+      "year_to": 2023,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TOURNEO COURIER",
+      "chassis": "B460",
+      "modification": "1.5 TDCi",
+      "engine_code": "XVCA, XVCB, XVCC, XVCD",
+      "engine_cc": 1499,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2015,
+      "month_from": 5,
+      "year_to": 2023,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TOURNEO COURIER",
+      "chassis": "B460",
+      "modification": "1.5 EcoBlue",
+      "engine_code": "XXCA, XXCB, XXCC",
+      "engine_cc": 1499,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2018,
+      "month_from": 4,
+      "year_to": 2023,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII",
+      "chassis": "CL, CN",
+      "modification": "2.0 (CL7)",
+      "engine_code": "K20A6",
+      "engine_cc": 1998,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII",
+      "chassis": "CL, CN",
+      "modification": "2.4 (CL9)",
+      "engine_code": "K24A, K24A3",
+      "engine_cc": 2354,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII",
+      "chassis": "CL, CN",
+      "modification": "2.0 AWD (CL8)",
+      "engine_code": "K20A6",
+      "engine_cc": 1998,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3 Saloon",
+      "chassis": "BL",
+      "modification": "1.6 MZR CD (BL14)",
+      "engine_code": "Y650, Y655",
+      "engine_cc": 1560,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3 Saloon",
+      "chassis": "BL",
+      "modification": "1.6 MZR (BL12)",
+      "engine_code": "Z668, Z682, Z683",
+      "engine_cc": 1598,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2014,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3 Saloon",
+      "chassis": "BL",
+      "modification": "2.0 MZR (BL12, BLEFP)",
+      "engine_code": "LF5H, LF5W",
+      "engine_cc": 1999,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3 Saloon",
+      "chassis": "BL",
+      "modification": "2.0 MZR DISI (BL12)",
+      "engine_code": "LFZ2",
+      "engine_cc": 1999,
+      "power_kw": 111,
+      "power_hp": 151,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3 Saloon",
+      "chassis": "BL",
+      "modification": "2.2 MZR CD (BL10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3 Saloon",
+      "chassis": "BL",
+      "modification": "2.2 MZR CD (BL10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3 Saloon",
+      "chassis": "BL",
+      "modification": "1.6 MZR CD (BL12)",
+      "engine_code": "Y642",
+      "engine_cc": 1560,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "5",
+      "chassis": "CW",
+      "modification": "1.6 CD",
+      "engine_code": "Y650, Y655, Y6Y1",
+      "engine_cc": 1560,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "5",
+      "chassis": "CW",
+      "modification": "2.0 (CWEFW)",
+      "engine_code": "LF-ZB",
+      "engine_cc": 1999,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "5",
+      "chassis": "CW",
+      "modification": "2.0 (CWEFW)",
+      "engine_code": "LF-ZB",
+      "engine_cc": 1999,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "5",
+      "chassis": "CW",
+      "modification": "1.8 MZR",
+      "engine_code": "L850",
+      "engine_cc": 1798,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "D3",
+      "engine_code": "D 5204 T5",
+      "engine_cc": 1984,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "D4",
+      "engine_code": "D 5204 T",
+      "engine_cc": 1984,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "D2",
+      "engine_code": "D 4162 T",
+      "engine_cc": 1560,
+      "power_kw": null,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "2.0 F",
+      "engine_code": "B 4204 S4",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "2.4",
+      "engine_code": "B 5244 S5",
+      "engine_cc": 2435,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "2.4",
+      "engine_code": "B 5244 S4",
+      "engine_cc": 2435,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "T5",
+      "engine_code": "B 5254 T3",
+      "engine_cc": 2521,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "2.0 D",
+      "engine_code": "D 4204 T",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "T5 AWD",
+      "engine_code": "B 5254 T3",
+      "engine_cc": 2521,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "1.8",
+      "engine_code": "B 4184 S11",
+      "engine_cc": 1798,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "1.6",
+      "engine_code": "B 4164 S3",
+      "engine_cc": 1596,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "1.6 D",
+      "engine_code": "D 4164 T",
+      "engine_cc": 1560,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "2.0",
+      "engine_code": "B 4204 S3",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "D5",
+      "engine_code": "D 5244 T13, D 5244 T8",
+      "engine_cc": 2400,
+      "power_kw": 132,
+      "power_hp": 179,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "T5",
+      "engine_code": "B 5254 T7",
+      "engine_cc": 2521,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "T5 AWD",
+      "engine_code": "B 5254 T7",
+      "engine_cc": 2521,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40 II",
+      "chassis": "544",
+      "modification": "1.8 FlexFuel",
+      "engine_code": "B 4184 S8",
+      "engine_cc": 1798,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "D4",
+      "engine_code": "D 5204 T",
+      "engine_cc": 1984,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "D3",
+      "engine_code": "D 5204 T5",
+      "engine_cc": 1984,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "2.4",
+      "engine_code": "B 5244 S5",
+      "engine_cc": 2435,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "2.4",
+      "engine_code": "B 5244 S4",
+      "engine_cc": 2435,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "T5",
+      "engine_code": "B 5254 T3",
+      "engine_cc": 2521,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "2.0 D",
+      "engine_code": "D 4204 T",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "T5 AWD",
+      "engine_code": "B 5254 T3",
+      "engine_cc": 2521,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "1.8",
+      "engine_code": "B 4184 S11",
+      "engine_cc": 1798,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "1.6",
+      "engine_code": "B 4164 S3",
+      "engine_cc": 1596,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "1.6 D",
+      "engine_code": "D 4164 T",
+      "engine_cc": 1560,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "2.0",
+      "engine_code": "B 4204 S3",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "D5",
+      "engine_code": "D 5244 T13, D 5244 T8",
+      "engine_cc": 2400,
+      "power_kw": 132,
+      "power_hp": 179,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "T5",
+      "engine_code": "B 5254 T7",
+      "engine_cc": 2521,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "T5 AWD",
+      "engine_code": "B 5254 T7",
+      "engine_cc": 2521,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "1.8 FlexFuel",
+      "engine_code": "B 4184 S8",
+      "engine_cc": 1798,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "2.4 Tdi",
+      "engine_code": "D 5244 T9",
+      "engine_cc": 2400,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2007,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "D2",
+      "engine_code": "D 4162 T",
+      "engine_cc": 1560,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "2.0 FlexFuel",
+      "engine_code": "B 4204 S4",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "1.6 D",
+      "engine_code": "D 4164 T",
+      "engine_cc": 1560,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": "545",
+      "modification": "2.0 D4",
+      "engine_code": "D 4204 T2",
+      "engine_cc": 1998,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C70 II Convertible",
+      "chassis": "542",
+      "modification": "D3",
+      "engine_code": "D 5204 T5",
+      "engine_cc": 1984,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "convertible",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C70 II Convertible",
+      "chassis": "542",
+      "modification": "D4",
+      "engine_code": "D 5204 T",
+      "engine_cc": 1984,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "convertible",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C70 II Convertible",
+      "chassis": "542",
+      "modification": "2.4",
+      "engine_code": "B 5244 S5",
+      "engine_cc": 2435,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C70 II Convertible",
+      "chassis": "542",
+      "modification": "2.4 i",
+      "engine_code": "B 5244 S4",
+      "engine_cc": 2435,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C70 II Convertible",
+      "chassis": "542",
+      "modification": "T5",
+      "engine_code": "B 5254 T3",
+      "engine_cc": 2521,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C70 II Convertible",
+      "chassis": "542",
+      "modification": "D5",
+      "engine_code": "D 5244 T13, D 5244 T8",
+      "engine_cc": 2400,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "diesel",
+      "body": "convertible",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C70 II Convertible",
+      "chassis": "542",
+      "modification": "T5",
+      "engine_code": "B 5254 T7",
+      "engine_cc": 2521,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C70 II Convertible",
+      "chassis": "542",
+      "modification": "2.0 D",
+      "engine_code": "D 4204 T",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "convertible",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C70 II Convertible",
+      "chassis": "542",
+      "modification": "2.4 D",
+      "engine_code": "D 5244 T9",
+      "engine_cc": 2400,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "convertible",
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "D2",
+      "engine_code": "D 4162 T",
+      "engine_cc": 1560,
+      "power_kw": null,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "D3",
+      "engine_code": "D 5204 T5",
+      "engine_cc": 1984,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "D4",
+      "engine_code": "D 5204 T",
+      "engine_cc": 1984,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "1.6",
+      "engine_code": "B 4164 S3",
+      "engine_cc": 1596,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "1.8",
+      "engine_code": "B 4184 S11",
+      "engine_cc": 1798,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "2.0",
+      "engine_code": "B 4204 S3",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "2.4 i",
+      "engine_code": "B 5244 S4",
+      "engine_cc": 2435,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "T5",
+      "engine_code": "B 5254 T3",
+      "engine_cc": 2521,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "1.6 D",
+      "engine_code": "D 4164 T",
+      "engine_cc": 1560,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "2.0 D",
+      "engine_code": "D 4204 T",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "D5",
+      "engine_code": "D 5244 T13, D 5244 T8",
+      "engine_cc": 2400,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "T5",
+      "engine_code": "B 5254 T7",
+      "engine_cc": 2521,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "1.8 FlexFuel",
+      "engine_code": "B 4184 S8",
+      "engine_cc": 1798,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "D5",
+      "engine_code": "D 5244 T9",
+      "engine_cc": 2400,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "2.0 FlexFuel",
+      "engine_code": "B 4204 S4",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "Electric",
+      "engine_code": "E400V1",
+      "engine_cc": null,
+      "power_kw": 82,
+      "power_hp": 112,
+      "fuel": "electric",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": "533",
+      "modification": "Electric",
+      "engine_code": "E400V1",
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": 120,
+      "fuel": "electric",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T4 AWD",
+      "engine_code": "B 5204 T8",
+      "engine_cc": 1984,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T5 AWD",
+      "engine_code": "B 5204 T9",
+      "engine_cc": 1984,
+      "power_kw": 157,
+      "power_hp": 214,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T5 AWD",
+      "engine_code": "B 5254 T12",
+      "engine_cc": 2497,
+      "power_kw": 187,
+      "power_hp": 254,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T5 AWD",
+      "engine_code": "B 4204 T11, B 4204 T41",
+      "engine_cc": 1969,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T4 AWD",
+      "engine_code": "B 4204 T21",
+      "engine_cc": 1969,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T5 AWD",
+      "engine_code": null,
+      "engine_cc": 2497,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "D4",
+      "engine_code": "D 4204 T14",
+      "engine_cc": 1969,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": 5,
+      "year_to": 2019,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T5",
+      "engine_code": "B 5254 T14",
+      "engine_cc": 2497,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2014,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T4",
+      "engine_code": "B 5204 T8",
+      "engine_cc": 1984,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T4 GTDi",
+      "engine_code": "B 4164 T",
+      "engine_cc": 1596,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "D2",
+      "engine_code": null,
+      "engine_cc": 1560,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "D3",
+      "engine_code": "D 5204 T6",
+      "engine_cc": 1984,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "D4",
+      "engine_code": "D 5204 T4",
+      "engine_cc": 1984,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T5",
+      "engine_code": "B 5254 T12",
+      "engine_cc": 2497,
+      "power_kw": 187,
+      "power_hp": 254,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 Cross Country",
+      "chassis": "526",
+      "modification": "T5",
+      "engine_code": "B 5204 T9",
+      "engine_cc": 1984,
+      "power_kw": 157,
+      "power_hp": 214,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "CAP",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "CCG",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "CEU",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "C-MAX",
+      "chassis": "CG",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "ECOSPORT",
+      "chassis": "CBW",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "ECOSPORT",
+      "chassis": "CR1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "ECOSPORT",
+      "chassis": "CR6",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "ECOSPORT INDIA",
+      "chassis": "BW",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "ESCAPE",
+      "chassis": "M2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "ESCAPE",
+      "chassis": "TM2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS (USA)",
+      "chassis": "AU",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS",
+      "chassis": "AU",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS CABRIOLET",
+      "chassis": "CA5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS",
+      "chassis": "CB4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS",
+      "chassis": "CB4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS",
+      "chassis": "CB8",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS DE EUROPA",
+      "chassis": "CB8",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS",
+      "chassis": "CDH",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS",
+      "chassis": "CEW",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "CAP",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "CAP",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "CB3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS C-MAX",
+      "chassis": "CB7",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS",
+      "chassis": "DH",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS EUROPA (NUEVO)",
+      "chassis": "CB4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS EUROPA",
+      "chassis": "CAP",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "FOCUS USA",
+      "chassis": "AU",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "KUGA",
+      "chassis": "CBS",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "KUGA",
+      "chassis": "CBV",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "TRANSIT/TOURNEO CONNECT",
+      "chassis": "CHC",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CL7",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CL9",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CN1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD TOURER",
+      "chassis": "CM1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD TOURER",
+      "chassis": "CM2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD TOURER",
+      "chassis": "CN2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3",
+      "chassis": "BK",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3",
+      "chassis": "BK",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3",
+      "chassis": "BL",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "3",
+      "chassis": "BL",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "5",
+      "chassis": "CR",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "5",
+      "chassis": "CW",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "5",
+      "chassis": "CW",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "AXELA SEDAN & SPORT",
+      "chassis": "BK",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "AXELA SEDAN & SPORT",
+      "chassis": "BL",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "BIANTE",
+      "chassis": "CC",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "INSTRUCTION CAR",
+      "chassis": "BK",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "INSTRUCTION CAR",
+      "chassis": "BL",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "PREMACY",
+      "chassis": "CR",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "PREMACY",
+      "chassis": "CW",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C30 ELECTRIC",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "C70",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "S40",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V40 CROSS COUNTRY",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "VOLVO",
+      "model": "V50",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment_complete": false,
+  "photos": [
+    {
+      "file": "photos/FEBEST/0576MZ3F/1.jpg",
+      "sha256": "03dffae24b1492c5888ba90a55f835f25786c176ffa9013f6a90d923afc42709",
+      "bytes": 124339,
+      "image_url": "https://static.febest.de/images/big/v/v3boww4_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/0576MZ3F/2.jpg",
+      "sha256": "248f31498818c4a25a7d0f8367a7532c3b1795ccfe78759d867cf43c727ad907",
+      "bytes": 86106,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2F0576-mz3f%2F0576-mz3f.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/0576MZ3F/3.jpg",
+      "sha256": "a59e5c285a560d9ce4e8a8ce7f8172a021a7fa0a81d5e9998ede25cc3a3d3538",
+      "bytes": 6353,
+      "image_url": "https://picture.new.by/images/4674/9b45caafab26a32d0f4a74354f7420d60e2e1026.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "The dealer description (front brake caliper piston) matches the sources. FEBEST names it a front caliper piston with 57 mm diameter (D57).",
+    "gutap.am and trodo.com show the same OE list and the same fitment; both probably come from TecDoc data.",
+    "Assembly numbers: the FORD and VOLVO OE numbers are brake caliper assembly numbers, not piston numbers (trodo.com searches for 1223615 and 36000484 return only brake calipers, left or right). They are kept only because gutap.am and trodo.com list them as OE numbers of this piston; the piston itself has no side. HONDA 45001 SEA E01 / 45002 SEA E01: amayama.com gave no part name; they are probably caliper assemblies (right/left) too, not confirmed.",
+    "MAZDA BPYK-33-65X is the genuine front caliper piston (amayama.com), and the only OE number febest.de gives. BPYK-33-65XA is named piston, caliper-front on amayama.com.",
+    "gutap.am analogs are brake calipers and caliper repair kits (assemblies or kits), so they are not stored as analogs. The two analogs come only from a trodo.com search by BPYK3365X (both listed as front axle caliper pistons) and are unverified.",
+    "HONDA and VOLVO all-wheel-drive rows: trodo.com has a front-wheel-drive row with the same power and engine code, so the match was not unique; these rows keep the gutap.am years and have no months.",
+    "Fitment is incomplete: trodo.com lists 491 modifications in 41 model groups (also FOCUS I, FOCUS II/III all bodies, KUGA I/II, ECOSPORT, TRANSIT/TOURNEO CONNECT, MAZDA 3 BK, MAZDA 5 CR, VOLVO S40 I, V40). Stored: the 143 gutap.am modifications (each matched on trodo.com by model, power and engine code; years and months from trodo.com, power_kw from trodo.com) plus the febest.de model list (chassis and years only).",
+    "Year conflicts between gutap.am and trodo.com (trodo.com years kept): FORD KUGA II Van 1.5 EcoBoost 150 hp: gutap.am 2014-(no end), trodo.com 09/2014-12/2019; FORD KUGA II Van 2.0 TDCi 150 hp: gutap.am 2014-(no end), trodo.com 09/2014-12/2019; FORD TRANSIT COURIER 1.5 EcoBlue 100 hp: gutap.am 2018-(no end), trodo.com 04/2018-12/2023; FORD TOURNEO COURIER 1.5 EcoBlue 100 hp: gutap.am 2018-(no end), trodo.com 04/2018-12/2023."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0576MZ3F/febest/",
+      "at": "2026-11-21T09:15:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0576-MZ3F (Clear, typed 0576-MZ3F, Find: Total 1, code 0576-MZ3F)",
+      "at": "2026-11-21T09:17:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_caliper_piston_d57-0576_mz3f",
+      "at": "2026-11-21T09:18:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200576-MZ3F&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:18:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/piston-brake-caliper-febest-0576-mz3f",
+      "at": "2026-11-21T09:20:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BPYK3365X&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:22:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=1223615&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:22:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/bpyk3365x",
+      "at": "2026-11-21T09:22:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/bpyk3365xa",
+      "at": "2026-11-21T09:23:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/45001seae01",
+      "at": "2026-11-21T09:23:13Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=36000484&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:23:16Z",
+      "useful": true
+    }
+  ]
+}

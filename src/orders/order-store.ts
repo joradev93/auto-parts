@@ -1,19 +1,26 @@
 // Storage of orders, customer contacts, admin chats and dealer chat links.
-// An order row is created as a draft on the first "Order" tap; its status
-// names the step the customer is on, then sent / accepted / rejected.
+// An order is a header row in `orders` plus one `order_lines` row per part.
+// The header is created as a checkout draft on "Оформить"; its status names
+// the step the customer is on, then awaiting_payment / paid / confirmed /
+// cancelled. Each line goes pending -> sent -> accepted / rejected / cancelled.
+//
+// Every state change is a conditional UPDATE (`WHERE id = ? AND status IN …`)
+// that reports whether it changed the row, so the first press wins when two
+// chats press at the same moment.
 //
 // No function here opens a transaction (BEGIN would commit a caller's open
 // transaction). Callers that need one wrap the calls in `withTransaction`.
 import type { ResultSetHeader, RowDataPacket } from 'mysql2/promise';
 import type { Lang } from '../bot/texts.ts';
+import type { LineSearch } from '../cart/cart-store.ts';
 import { customerPriceAmd } from '../lib/pricing.ts';
-import type { MatchKind, Queryable } from '../search/search-by-code.ts';
-import { getChatVehicle } from '../vin/vin-store.ts';
+import type { Queryable } from '../search/search-by-code.ts';
 
-export type DraftStep = 'qty' | 'contact' | 'address' | 'confirm';
-export type OrderStatus = DraftStep | 'sent' | 'accepted' | 'rejected' | 'cancelled' | 'expired';
+export type DraftStep = 'contact' | 'address' | 'confirm';
+export type OrderStatus = DraftStep | 'awaiting_payment' | 'paid' | 'confirmed' | 'cancelled' | 'expired';
+export type LineStatus = 'pending' | 'sent' | 'accepted' | 'rejected' | 'cancelled';
 
-export const DRAFT_STEPS: readonly DraftStep[] = ['qty', 'contact', 'address', 'confirm'];
+export const DRAFT_STEPS: readonly DraftStep[] = ['contact', 'address', 'confirm'];
 export const DRAFT_IDLE_MINUTES = 30;
 export const REMINDER_AFTER_MINUTES = 30;
 
@@ -32,70 +39,88 @@ export interface OfferSnapshot {
   customerPriceAmd: number; // per unit
 }
 
-export interface Order extends Omit<OfferSnapshot, 'stockQty'> {
+/** One cart line as the checkout summary showed it. */
+export interface ShownLine {
+  cartItemId: number;
+  offerId: number;
+  qty: number;
+  customerPriceAmd: number; // per unit
+}
+
+export interface OrderHeader {
   id: number;
   chatId: number;
   lang: Lang;
   status: OrderStatus;
-  qty: number | null;
   phone: string | null;
   address: string | null;
   customerName: string | null;
   customerUsername: string | null;
-  sentAt: Date | null;
+  placedAt: Date | null;
+  paidAt: Date | null;
+  paidByChatId: number | null;
+  cancelledAt: Date | null;
+  /** What the checkout summary showed (null: no summary yet). */
+  summaryShown: ShownLine[] | null;
+}
+
+export interface OrderLine extends Omit<OfferSnapshot, 'stockQty'>, LineSearch {
+  id: number;
+  orderId: number;
+  /** 1, 2, 3… within the order, as shown. */
+  position: number;
+  qty: number;
+  status: LineStatus;
+  answeredAt: Date | null;
   answeredByChatId: number | null;
-  /** The search the "Order" card came from (null: old card, or another chat's search). */
-  searchLogId: number | null;
-  /** The code the customer searched, as written. */
-  searchedCode: string | null;
-  matchKind: MatchKind;
-  /** Part name shown to the customer for an analog (never the dealer description). */
-  customerTitle: string | null;
-  /** The chat's confirmed VIN car when the draft was made (chat_vehicles.id). */
-  chatVehicleId: number | null;
+  remindedAt: Date | null;
 }
 
-/**
- * What the customer searched, stored on the draft. searchLogId null = the
- * match is not confirmed by a search of this chat (old or stripped button).
- */
-export interface DraftSearch {
-  searchLogId: number | null;
-  /** Vehicle orders: the VIN car the search was for (null: another car). */
-  chatVehicleId?: number | null;
-  searchedCode: string | null;
-  matchKind: MatchKind;
-  customerTitle: string | null;
+export interface FullOrder extends OrderHeader {
+  /** Ordered by position. */
+  lines: OrderLine[];
 }
 
-export interface DraftPatch {
-  status?: OrderStatus;
-  qty?: number | null;
-  phone?: string | null;
-  address?: string | null;
-  dealerPriceAmd?: number;
-  markupPercent?: number;
-  customerPriceAmd?: number;
+export interface NewLine {
+  offer: OfferSnapshot;
+  qty: number;
+  search: LineSearch;
 }
 
-const PATCH_COLUMNS: Record<keyof DraftPatch, string> = {
-  status: 'status',
-  qty: 'qty',
-  phone: 'phone',
-  address: 'address',
-  dealerPriceAmd: 'dealer_price_amd',
-  markupPercent: 'markup_percent',
-  customerPriceAmd: 'customer_price_amd',
-};
-
-const DRAFT_STATUS_SQL = `('qty', 'contact', 'address', 'confirm')`;
+const DRAFT_STATUS_SQL = `('contact', 'address', 'confirm')`;
 const minutesBefore = (now: Date, minutes: number) => new Date(now.getTime() - minutes * 60_000);
+const chatIdOrNull = (v: unknown) => (v === null || v === undefined ? null : Number(v));
 
-function toOrder(r: RowDataPacket): Order {
+/** The first checkout step still missing: phone, then address, else the summary. */
+function nextStep(phone: string | null, address: string | null): DraftStep {
+  if (!phone) return 'contact';
+  if (!address) return 'address';
+  return 'confirm';
+}
+
+function toHeader(r: RowDataPacket): OrderHeader {
   return {
     id: r.id,
     chatId: Number(r.telegram_chat_id),
     lang: r.lang,
+    status: r.status,
+    phone: r.phone ?? null,
+    address: r.address ?? null,
+    customerName: r.customer_name ?? null,
+    customerUsername: r.customer_username ?? null,
+    placedAt: r.placed_at ?? null,
+    paidAt: r.paid_at ?? null,
+    paidByChatId: chatIdOrNull(r.paid_by_chat_id),
+    cancelledAt: r.cancelled_at ?? null,
+    summaryShown: (r.summary_shown as ShownLine[] | null) ?? null,
+  };
+}
+
+function toLine(r: RowDataPacket): OrderLine {
+  return {
+    id: r.id,
+    orderId: r.order_id,
+    position: r.position,
     status: r.status,
     offerId: r.offer_id,
     dealerId: r.dealer_id,
@@ -103,22 +128,20 @@ function toOrder(r: RowDataPacket): Order {
     brand: r.brand,
     codeRaw: r.code_raw,
     codeNorm: r.code_norm,
-    title: r.title,
+    title: r.title ?? null,
     qty: r.qty,
     dealerPriceAmd: r.dealer_price_amd,
     markupPercent: Number(r.markup_percent),
     customerPriceAmd: r.customer_price_amd,
-    phone: r.phone,
-    address: r.address,
-    customerName: r.customer_name,
-    customerUsername: r.customer_username,
-    sentAt: r.sent_at,
-    answeredByChatId: r.answered_by_chat_id === null ? null : Number(r.answered_by_chat_id),
     searchLogId: r.search_log_id ?? null,
     searchedCode: r.searched_code ?? null,
     matchKind: r.match_kind,
     customerTitle: r.customer_title ?? null,
     chatVehicleId: r.chat_vehicle_id ?? null,
+    carText: r.car_text ?? null,
+    answeredAt: r.answered_at ?? null,
+    answeredByChatId: chatIdOrNull(r.answered_by_chat_id),
+    remindedAt: r.reminded_at ?? null,
   };
 }
 
@@ -140,7 +163,7 @@ export async function getOfferForOrder(
   const r = rows[0];
   if (!r) return null;
   // mysql2 returns DECIMAL as a string; NULL means "use the default".
-  // Rounded to 2 decimals like orders.markup_percent (DECIMAL(5,2)); otherwise a
+  // Rounded to 2 decimals like order_lines.markup_percent (DECIMAL(5,2)); otherwise a
   // default such as 12.345 never equals the stored draft and Confirm loops.
   const raw = r.markup_percent === null ? defaultMarkupPercent : Number(r.markup_percent);
   const markup = Math.round(raw * 100) / 100;
@@ -175,9 +198,38 @@ export async function saveCustomer(db: Queryable, chatId: number, phone: string,
   );
 }
 
-export async function getOrder(db: Queryable, orderId: number): Promise<Order | null> {
+async function getHeader(db: Queryable, orderId: number): Promise<OrderHeader | null> {
   const [rows] = await db.query<RowDataPacket[]>('SELECT * FROM orders WHERE id = ?', [orderId]);
-  return rows[0] ? toOrder(rows[0]) : null;
+  return rows[0] ? toHeader(rows[0]) : null;
+}
+
+/** The order with its lines (by position), or null. */
+export async function getOrder(db: Queryable, orderId: number): Promise<FullOrder | null> {
+  const header = await getHeader(db, orderId);
+  if (!header) return null;
+  const [rows] = await db.query<RowDataPacket[]>('SELECT * FROM order_lines WHERE order_id = ? ORDER BY position', [orderId]);
+  return { ...header, lines: rows.map(toLine) };
+}
+
+export async function getLine(db: Queryable, lineId: number): Promise<OrderLine | null> {
+  const [rows] = await db.query<RowDataPacket[]>('SELECT * FROM order_lines WHERE id = ?', [lineId]);
+  return rows[0] ? toLine(rows[0]) : null;
+}
+
+/** The chat's placed orders (not drafts), newest first, with their lines. */
+export async function listPlacedOrders(db: Queryable, chatId: number, limit: number): Promise<FullOrder[]> {
+  const [heads] = await db.query<RowDataPacket[]>(
+    `SELECT * FROM orders WHERE telegram_chat_id = ? AND placed_at IS NOT NULL
+      ORDER BY placed_at DESC, id DESC LIMIT ?`,
+    [chatId, limit],
+  );
+  if (heads.length === 0) return [];
+  const [lineRows] = await db.query<RowDataPacket[]>(
+    'SELECT * FROM order_lines WHERE order_id IN (?) ORDER BY order_id, position',
+    [heads.map((h) => h.id)],
+  );
+  const lines = lineRows.map(toLine);
+  return heads.map((h) => ({ ...toHeader(h), lines: lines.filter((l) => l.orderId === h.id) }));
 }
 
 export async function cancelDrafts(db: Queryable, chatId: number, now: Date): Promise<void> {
@@ -188,58 +240,33 @@ export async function cancelDrafts(db: Queryable, chatId: number, now: Date): Pr
   );
 }
 
-/** Starts a new draft for the chat; any other draft of the chat is cancelled. */
-export async function createDraft(
+/**
+ * Starts a checkout draft for the chat; any other draft of the chat is
+ * cancelled. Phone and address come from the saved customer; the draft starts
+ * at the first step still missing.
+ */
+export async function createCheckoutDraft(
   db: Queryable,
   chatId: number,
   lang: Lang,
-  offer: OfferSnapshot,
   saved: { phone: string; address: string } | null,
   now: Date,
-  search: DraftSearch | null = null,
-): Promise<Order> {
+): Promise<OrderHeader> {
   await cancelDrafts(db, chatId, now);
-  // A vehicle order is linked to the VIN car only when its search was for that
-  // car; any other order to the chat's confirmed VIN car.
-  const car = await getChatVehicle(db, chatId, now);
-  const chatVehicleId = search?.matchKind === 'vehicle' ? (search.chatVehicleId ?? null) : car?.status === 'confirmed' ? car.id : null;
+  const phone = saved?.phone || null;
+  const address = saved?.address || null;
   const [res] = await db.query<ResultSetHeader>(
-    `INSERT INTO orders (telegram_chat_id, lang, status, offer_id, dealer_id, product_id, brand, code_raw,
-                         code_norm, title, qty, dealer_price_amd, markup_percent, customer_price_amd, phone,
-                         address, last_activity_at, created_at, search_log_id, searched_code, match_kind,
-                         customer_title, chat_vehicle_id)
-     VALUES (?, ?, 'qty', ?, ?, ?, ?, ?, ?, ?, NULL, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
-    [
-      chatId,
-      lang,
-      offer.offerId,
-      offer.dealerId,
-      offer.productId,
-      offer.brand,
-      offer.codeRaw,
-      offer.codeNorm,
-      offer.title,
-      offer.dealerPriceAmd,
-      offer.markupPercent,
-      offer.customerPriceAmd,
-      saved?.phone ?? null,
-      saved?.address ?? null,
-      now,
-      now,
-      search?.searchLogId ?? null,
-      search?.searchedCode?.slice(0, 64) ?? null,
-      search?.matchKind ?? 'exact',
-      search?.customerTitle?.slice(0, 512) ?? null,
-      chatVehicleId,
-    ],
+    `INSERT INTO orders (telegram_chat_id, lang, status, phone, address, last_activity_at, created_at)
+     VALUES (?, ?, ?, ?, ?, ?, ?)`,
+    [chatId, lang, nextStep(phone, address), phone, address, now, now],
   );
-  const order = await getOrder(db, res.insertId);
-  if (!order) throw new Error(`Draft ${res.insertId} vanished after insert`);
-  return order;
+  const header = await getHeader(db, res.insertId);
+  if (!header) throw new Error(`Draft ${res.insertId} vanished after insert`);
+  return header;
 }
 
 /** The chat's draft, or null. A draft idle for DRAFT_IDLE_MINUTES is expired here. */
-export async function getActiveDraft(db: Queryable, chatId: number, now: Date): Promise<Order | null> {
+export async function getActiveDraft(db: Queryable, chatId: number, now: Date): Promise<OrderHeader | null> {
   const [rows] = await db.query<RowDataPacket[]>(
     `SELECT * FROM orders WHERE telegram_chat_id = ? AND status IN ${DRAFT_STATUS_SQL} ORDER BY id DESC LIMIT 1`,
     [chatId],
@@ -247,89 +274,271 @@ export async function getActiveDraft(db: Queryable, chatId: number, now: Date): 
   const r = rows[0];
   if (!r) return null;
   if ((r.last_activity_at as Date).getTime() <= minutesBefore(now, DRAFT_IDLE_MINUTES).getTime()) {
-    await db.query(`UPDATE orders SET status = 'expired' WHERE id = ?`, [r.id]);
+    await db.query(`UPDATE orders SET status = 'expired' WHERE id = ? AND status IN ${DRAFT_STATUS_SQL}`, [r.id]);
     return null;
   }
-  return toOrder(r);
+  return toHeader(r);
 }
 
-/** Writes the given draft fields and marks the draft as active now. */
-export async function updateDraft(db: Queryable, orderId: number, patch: DraftPatch, now: Date): Promise<void> {
+/** Writes the given draft fields and marks the draft as active now. Only a draft is changed. */
+export async function updateDraft(
+  db: Queryable,
+  orderId: number,
+  patch: { status?: DraftStep; phone?: string | null; address?: string | null; summaryShown?: ShownLine[] | null },
+  now: Date,
+): Promise<void> {
   const sets = ['last_activity_at = ?'];
   const params: unknown[] = [now];
-  for (const [key, value] of Object.entries(patch) as [keyof DraftPatch, unknown][]) {
-    if (value === undefined) continue;
-    sets.push(`${PATCH_COLUMNS[key]} = ?`);
-    params.push(value);
+  if (patch.status !== undefined) {
+    sets.push('status = ?');
+    params.push(patch.status);
   }
-  await db.query(`UPDATE orders SET ${sets.join(', ')} WHERE id = ?`, [...params, orderId]);
+  if (patch.phone !== undefined) {
+    sets.push('phone = ?');
+    params.push(patch.phone);
+  }
+  if (patch.address !== undefined) {
+    sets.push('address = ?');
+    params.push(patch.address);
+  }
+  if (patch.summaryShown !== undefined) {
+    sets.push('summary_shown = ?');
+    params.push(patch.summaryShown === null ? null : JSON.stringify(patch.summaryShown));
+  }
+  await db.query(`UPDATE orders SET ${sets.join(', ')} WHERE id = ? AND status IN ${DRAFT_STATUS_SQL}`, [...params, orderId]);
 }
 
-/** Orders sent by the chat since the given time (sent, accepted or rejected). */
-export async function countSentSince(db: Queryable, chatId: number, since: Date): Promise<number> {
+/**
+ * Places the draft: only a draft at the 'confirm' step, so a second Confirm
+ * returns false and adds no lines. Lines get positions 1..n in the given
+ * order, status 'pending'. Run inside a transaction.
+ */
+export async function placeOrder(
+  db: Queryable,
+  orderId: number,
+  lines: NewLine[],
+  customer: { name: string | null; username: string | null },
+  now: Date,
+): Promise<boolean> {
+  if (lines.length === 0) throw new Error(`Order ${orderId}: cannot place an order without lines`);
+  const [res] = await db.query<ResultSetHeader>(
+    `UPDATE orders SET status = 'awaiting_payment', placed_at = ?, last_activity_at = ?,
+                       customer_name = ?, customer_username = ?
+      WHERE id = ? AND status = 'confirm'`,
+    [now, now, customer.name, customer.username, orderId],
+  );
+  if (res.affectedRows !== 1) return false;
+  const values = lines.map((l, i) => [
+    orderId,
+    i + 1,
+    'pending',
+    l.offer.offerId,
+    l.offer.dealerId,
+    l.offer.productId,
+    l.offer.brand,
+    l.offer.codeRaw,
+    l.offer.codeNorm,
+    l.offer.title,
+    l.qty,
+    l.offer.dealerPriceAmd,
+    l.offer.markupPercent,
+    l.offer.customerPriceAmd,
+    l.search.searchLogId,
+    l.search.searchedCode?.slice(0, 64) ?? null,
+    l.search.matchKind,
+    l.search.customerTitle?.slice(0, 512) ?? null,
+    l.search.chatVehicleId,
+    l.search.carText?.slice(0, 255) ?? null,
+  ]);
+  await db.query(
+    `INSERT INTO order_lines (order_id, position, status, offer_id, dealer_id, product_id, brand, code_raw, code_norm,
+                              title, qty, dealer_price_amd, markup_percent, customer_price_amd, search_log_id,
+                              searched_code, match_kind, customer_title, chat_vehicle_id, car_text)
+     VALUES ?`,
+    [values],
+  );
+  return true;
+}
+
+/** Orders the chat placed since the given time (any status after placing, cancelled too). */
+export async function countPlacedSince(db: Queryable, chatId: number, since: Date): Promise<number> {
   const [rows] = await db.query<RowDataPacket[]>(
-    `SELECT COUNT(*) AS n FROM orders
-      WHERE telegram_chat_id = ? AND status IN ('sent', 'accepted', 'rejected') AND sent_at >= ?`,
+    'SELECT COUNT(*) AS n FROM orders WHERE telegram_chat_id = ? AND placed_at >= ?',
     [chatId, since],
   );
   return Number(rows[0]!.n);
 }
 
-export async function markSent(
-  db: Queryable,
-  orderId: number,
-  customer: { name: string | null; username: string | null },
-  now: Date,
-): Promise<void> {
-  await db.query(
-    `UPDATE orders SET status = 'sent', sent_at = ?, last_activity_at = ?, customer_name = ?, customer_username = ?
-      WHERE id = ?`,
-    [now, now, customer.name, customer.username, orderId],
+/** Jora took the money: awaiting_payment -> paid, every pending line -> sent. First press wins. */
+export async function markPaid(db: Queryable, orderId: number, byChatId: number, now: Date): Promise<boolean> {
+  const [res] = await db.query<ResultSetHeader>(
+    `UPDATE orders SET status = 'paid', paid_at = ?, paid_by_chat_id = ?, last_activity_at = ?
+      WHERE id = ? AND status = 'awaiting_payment'`,
+    [now, byChatId, now, orderId],
   );
+  if (res.affectedRows !== 1) return false;
+  await db.query(`UPDATE order_lines SET status = 'sent' WHERE order_id = ? AND status = 'pending'`, [orderId]);
+  return true;
+}
+
+/** Cancels an order before payment, with its lines. False once it is paid (or not placed). */
+export async function cancelUnpaid(db: Queryable, orderId: number, byChatId: number, now: Date): Promise<boolean> {
+  const [res] = await db.query<ResultSetHeader>(
+    `UPDATE orders SET status = 'cancelled', cancelled_at = ?, cancelled_by_chat_id = ?, last_activity_at = ?
+      WHERE id = ? AND status = 'awaiting_payment'`,
+    [now, byChatId, now, orderId],
+  );
+  if (res.affectedRows !== 1) return false;
+  await db.query(
+    `UPDATE order_lines SET status = 'cancelled', cancelled_at = ? WHERE order_id = ? AND status <> 'cancelled'`,
+    [now, orderId],
+  );
+  return true;
 }
 
 /**
- * First answer wins: only an order in status 'sent' is answered. Then the
- * offer's stock follows the answer: accept takes the ordered quantity (never
- * below 0), reject means the dealer has none. Returns false if the order was
- * not waiting for an answer. Run inside a transaction.
+ * Locks the order row of a line (inside a transaction), so that answers to
+ * lines of the same order run one after another and the later one sees the
+ * earlier one when it settles the order. Only the order row is locked here:
+ * every path takes the order lock before any line lock (order -> lines ->
+ * offers), otherwise two answers to one order can deadlock.
  */
-export async function answerOrder(
+async function lockOrderOfLine(db: Queryable, lineId: number): Promise<void> {
+  const [rows] = await db.query<RowDataPacket[]>('SELECT order_id FROM order_lines WHERE id = ?', [lineId]);
+  if (!rows[0]) return;
+  await db.query('SELECT id FROM orders WHERE id = ? FOR UPDATE', [rows[0].order_id]);
+}
+
+/**
+ * Answers one line, only if its status is in `from` (dealer: ['sent'];
+ * admin may also accept a rejected line). Then the offer's stock follows the
+ * answer: accept takes the line quantity (never below 0), reject means the
+ * dealer has none. Returns false if the line was not in `from`. Run inside a
+ * transaction.
+ */
+export async function answerLine(
   db: Queryable,
-  orderId: number,
+  lineId: number,
   answer: 'accepted' | 'rejected',
+  from: LineStatus[],
   byChatId: number,
   now: Date,
 ): Promise<boolean> {
+  if (from.length === 0) return false;
+  await lockOrderOfLine(db, lineId);
   const [res] = await db.query<ResultSetHeader>(
-    `UPDATE orders SET status = ?, answered_at = ?, answered_by_chat_id = ? WHERE id = ? AND status = 'sent'`,
-    [answer, now, byChatId, orderId],
+    `UPDATE order_lines SET status = ?, answered_at = ?, answered_by_chat_id = ? WHERE id = ? AND status IN (?)`,
+    [answer, now, byChatId, lineId, from],
   );
   if (res.affectedRows !== 1) return false;
   if (answer === 'accepted') {
     await db.query(
-      `UPDATE offers f JOIN orders o ON o.offer_id = f.id
-          SET f.qty = GREATEST(CAST(f.qty AS SIGNED) - CAST(o.qty AS SIGNED), 0)
-        WHERE o.id = ?`,
-      [orderId],
+      `UPDATE offers f JOIN order_lines l ON l.offer_id = f.id
+          SET f.qty = GREATEST(CAST(f.qty AS SIGNED) - CAST(l.qty AS SIGNED), 0)
+        WHERE l.id = ?`,
+      [lineId],
     );
   } else {
-    await db.query('UPDATE offers f JOIN orders o ON o.offer_id = f.id SET f.qty = 0 WHERE o.id = ?', [orderId]);
+    await db.query('UPDATE offers f JOIN order_lines l ON l.offer_id = f.id SET f.qty = 0 WHERE l.id = ?', [lineId]);
   }
   return true;
 }
 
-/** Sent orders without a dealer answer for REMINDER_AFTER_MINUTES, not reminded yet. */
-export async function dueReminders(db: Queryable, now: Date): Promise<Order[]> {
-  const [rows] = await db.query<RowDataPacket[]>(
-    `SELECT * FROM orders WHERE status = 'sent' AND sent_at <= ? AND admin_reminded_at IS NULL ORDER BY id`,
-    [minutesBefore(now, REMINDER_AFTER_MINUTES)],
+/** Jora cancels a line the dealer rejected (he refunds by hand). Only from 'rejected'. */
+export async function cancelLine(db: Queryable, lineId: number, now: Date): Promise<boolean> {
+  await lockOrderOfLine(db, lineId);
+  const [res] = await db.query<ResultSetHeader>(
+    `UPDATE order_lines SET status = 'cancelled', cancelled_at = ? WHERE id = ? AND status = 'rejected'`,
+    [now, lineId],
   );
-  return rows.map(toOrder);
+  return res.affectedRows === 1;
 }
 
-export async function markReminded(db: Queryable, orderId: number, now: Date): Promise<void> {
-  await db.query('UPDATE orders SET admin_reminded_at = ? WHERE id = ?', [now, orderId]);
+/**
+ * Closes a paid order when its lines allow it: 'confirmed' when no line is
+ * pending, sent or rejected and at least one is accepted; 'cancelled' when
+ * every line is cancelled. Returns the new status, or null when nothing
+ * changed (not paid, lines still open, or already settled). Run in the same
+ * transaction as the line change.
+ */
+export async function settleOrder(db: Queryable, orderId: number, now: Date): Promise<'confirmed' | 'cancelled' | null> {
+  // Locking reads see the latest committed lines, not the transaction's snapshot.
+  const [heads] = await db.query<RowDataPacket[]>('SELECT status FROM orders WHERE id = ? FOR UPDATE', [orderId]);
+  if (heads[0]?.status !== 'paid') return null;
+  const [rows] = await db.query<RowDataPacket[]>('SELECT status FROM order_lines WHERE order_id = ? FOR UPDATE', [orderId]);
+  const statuses = rows.map((r) => r.status as LineStatus);
+  if (statuses.length === 0) return null;
+  let next: 'confirmed' | 'cancelled' | null = null;
+  if (statuses.every((s) => s === 'cancelled')) next = 'cancelled';
+  else if (statuses.every((s) => s === 'accepted' || s === 'cancelled')) next = 'confirmed';
+  if (!next) return null;
+  const [res] = await db.query<ResultSetHeader>(
+    `UPDATE orders SET status = ?, cancelled_at = IF(? = 'cancelled', ?, cancelled_at), last_activity_at = ?
+      WHERE id = ? AND status = 'paid'`,
+    [next, next, now, now, orderId],
+  );
+  return res.affectedRows === 1 ? next : null;
+}
+
+export async function addOrderMessage(
+  db: Queryable,
+  m: { orderId: number; chatId: number; messageId: number; role: 'dealer' | 'admin'; dealerId: number | null },
+): Promise<void> {
+  await db.query('INSERT INTO order_messages (order_id, chat_id, message_id, role, dealer_id) VALUES (?, ?, ?, ?, ?)', [
+    m.orderId,
+    m.chatId,
+    m.messageId,
+    m.role,
+    m.dealerId,
+  ]);
+}
+
+/** Every dealer and admin message of the order, in the order they were stored. */
+export async function listOrderMessages(
+  db: Queryable,
+  orderId: number,
+): Promise<{ chatId: number; messageId: number; role: 'dealer' | 'admin'; dealerId: number | null }[]> {
+  const [rows] = await db.query<RowDataPacket[]>(
+    'SELECT chat_id, message_id, role, dealer_id FROM order_messages WHERE order_id = ? ORDER BY id',
+    [orderId],
+  );
+  return rows.map((r) => ({
+    chatId: Number(r.chat_id),
+    messageId: Number(r.message_id),
+    role: r.role,
+    dealerId: r.dealer_id ?? null,
+  }));
+}
+
+export async function findOrderMessage(db: Queryable, chatId: number, messageId: number): Promise<{ orderId: number } | null> {
+  const [rows] = await db.query<RowDataPacket[]>('SELECT order_id FROM order_messages WHERE chat_id = ? AND message_id = ?', [
+    chatId,
+    messageId,
+  ]);
+  return rows[0] ? { orderId: rows[0].order_id as number } : null;
+}
+
+/**
+ * (order, dealer) pairs that need one reminder to Jora: the dealer still has
+ * a 'sent' line REMINDER_AFTER_MINUTES after payment and was not reminded.
+ */
+export async function dueDealerReminders(db: Queryable, now: Date): Promise<{ orderId: number; dealerId: number }[]> {
+  const [rows] = await db.query<RowDataPacket[]>(
+    `SELECT DISTINCT l.order_id, l.dealer_id
+       FROM order_lines l JOIN orders o ON o.id = l.order_id
+      WHERE o.status = 'paid' AND o.paid_at <= ? AND l.status = 'sent' AND l.reminded_at IS NULL
+      ORDER BY l.order_id, l.dealer_id`,
+    [minutesBefore(now, REMINDER_AFTER_MINUTES)],
+  );
+  return rows.map((r) => ({ orderId: r.order_id as number, dealerId: r.dealer_id as number }));
+}
+
+export async function markDealerReminded(db: Queryable, orderId: number, dealerId: number, now: Date): Promise<void> {
+  await db.query('UPDATE order_lines SET reminded_at = ? WHERE order_id = ? AND dealer_id = ? AND reminded_at IS NULL', [
+    now,
+    orderId,
+    dealerId,
+  ]);
 }
 
 export async function getDealer(
@@ -384,6 +593,24 @@ export async function getOfferCodeNorm(db: Queryable, offerId: number): Promise<
   return (rows[0]?.code_norm as string | undefined) ?? null;
 }
 
+/**
+ * Brand, article and title of an offer, even when it cannot be ordered (a cart
+ * line that is no longer available is still drawn).
+ */
+export async function getOfferPart(
+  db: Queryable,
+  offerId: number,
+): Promise<{ brand: string; codeRaw: string; title: string | null } | null> {
+  const [rows] = await db.query<RowDataPacket[]>(
+    `SELECT p.brand, p.code_raw, COALESCE(p.description, o.dealer_title) AS title
+       FROM offers o JOIN products p ON p.id = o.product_id
+      WHERE o.id = ?`,
+    [offerId],
+  );
+  const r = rows[0];
+  return r ? { brand: r.brand, codeRaw: r.code_raw, title: r.title ?? null } : null;
+}
+
 /** A stored code search (what an "Order" button points to). */
 export async function getSearchLog(
   db: Queryable,
@@ -413,15 +640,21 @@ export async function getLatestVin(db: Queryable, chatId: number, since: Date): 
   return (rows[0]?.vin as string | undefined) ?? null;
 }
 
-/** Sent orders whose confirmed VIN car has this pattern, with the car the customer named. */
+/**
+ * Lines with a VIN car of this pattern in real orders (paid or confirmed,
+ * line not cancelled), one row per line, with the car the customer named.
+ */
 export async function getPatternOrders(
   db: Queryable,
   pattern: string,
 ): Promise<{ orderId: number; chatId: number; phone: string | null; make: string | null; model: string | null; year: number | null; source: string }[]> {
   const [rows] = await db.query<RowDataPacket[]>(
     `SELECT o.id, o.telegram_chat_id, o.phone, v.make, v.model, v.year, v.source
-       FROM orders o JOIN chat_vehicles v ON v.id = o.chat_vehicle_id
-      WHERE v.pattern = ? AND o.status IN ('sent', 'accepted', 'rejected')`,
+       FROM orders o
+       JOIN order_lines l   ON l.order_id = o.id
+       JOIN chat_vehicles v ON v.id = l.chat_vehicle_id
+      WHERE v.pattern = ? AND o.status IN ('paid', 'confirmed') AND l.status <> 'cancelled'
+      ORDER BY l.id`,
     [pattern],
   );
   return rows.map((r) => ({

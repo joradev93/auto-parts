@@ -1,0 +1,3744 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0474DJ3LOWR",
+    "code_norm": "0474DJ3LOWR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка направляющая суппорта тормозного заднего"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T09:20:23Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_caliper_slide_pin-0474_dj3lowr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:16:07Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/0474DJ3LOWR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:14:33Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/guide-bolt-brake-caliper-febest-0474-dj3lowr",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:16:42Z",
+      "gave": [
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mb857234",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:17:27Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/4605a016",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:17:38Z",
+      "gave": [
+        "notes"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mitsubishi/4605a017",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:17:41Z",
+      "gave": [
+        "notes"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear brake caliper slide pin",
+      "source_ids": [
+        "s1",
+        "s4"
+      ]
+    },
+    "ru": {
+      "value": "Направляющий болт корпуса скобы",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի արգելակային սուպորտի ուղղորդող մատ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MB857234",
+      "code_norm": "MB857234",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4605A016",
+      "code_norm": "4605A016",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4605A017",
+      "code_norm": "4605A017",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "CHRYSLER",
+      "model": "AVENGER/ TALON/ SEBRING",
+      "chassis": null,
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2000,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "IMPORT",
+      "chassis": null,
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1982,
+      "month_from": null,
+      "year_to": 1996,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "LASER/ TALON",
+      "chassis": null,
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1989,
+      "month_from": null,
+      "year_to": 1994,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "TALON/ AVENGER/ SEBRING",
+      "chassis": null,
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": null,
+      "year_to": 1996,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "STRATUS / SEBRING",
+      "chassis": null,
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "CHARIOT",
+      "chassis": "N30,40#",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 3,
+      "year_to": 1997,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "CHARIOT/SPACE WAGON GRANDIS",
+      "chassis": "N33W/N43W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": null,
+      "year_to": 2000,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DIAMANTE",
+      "chassis": "F10,20#",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 2,
+      "year_to": 1994,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DIAMANTE",
+      "chassis": "F11A/F12A/F13A/F15A/F17A/F25A/F27A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": null,
+      "year_to": 1994,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D30#",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 1,
+      "year_to": 1999,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D32A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D32A",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 2,
+      "year_to": 1996,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D32A",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 8,
+      "year_to": 1999,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D32A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 1999,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D32A/D38A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": null,
+      "year_to": 1998,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D52,53A",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D53A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D53A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK0#",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK0#",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK2,4A",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK2A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK2A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK2A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK2A/DK4A",
+      "modification": "USA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK4A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE SPYDER",
+      "chassis": "D38,39A",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE SPYDER",
+      "chassis": "D38A",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 12,
+      "year_to": 1999,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE SPYDER",
+      "chassis": "D52,53A",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE SPYDER",
+      "chassis": "D52,53A",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2005,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE SPYDER",
+      "chassis": "D52A/D53A",
+      "modification": "USA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE SPYDER",
+      "chassis": "D53A",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 7,
+      "year_to": 2005,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE SPYDER",
+      "chassis": "DK2,4A",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE SPYDER",
+      "chassis": "DK2A",
+      "modification": "USA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "EXPO",
+      "chassis": "N34,44W",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "EXPO-LRV",
+      "chassis": "N1,N2#",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 1995,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "EXPO-LRV",
+      "chassis": "N21/N24",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": null,
+      "year_to": 1995,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ,DM#",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 7,
+      "year_to": 2010,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ0#",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ0#",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ1,3A",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ1,3A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ1A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ1A/DJ3A/DJ5A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ3A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ5A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "E50#",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "E52A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "E54A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "E55A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "E55A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 6,
+      "year_to": 1996,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "E55A/E75A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": null,
+      "year_to": 1996,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "E56A",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 1998,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "E56A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 12,
+      "year_to": 1996,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "E57A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA1-7A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA1A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA2,5A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA2A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA2A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA2A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA3,8A",
+      "modification": "NA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 2,
+      "year_to": 2003,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA3A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA3A/EA8A",
+      "modification": "USA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA4A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA5A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA5A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA6A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA7A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "EA8A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT HATCHBACK",
+      "chassis": "E54A",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 5,
+      "year_to": 1995,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT SALOON",
+      "chassis": "EA2-6A",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT STATION WAGON",
+      "chassis": "EA2,5W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT STATION WAGON",
+      "chassis": "EA2-6W",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT STATION WAGON",
+      "chassis": "EA2W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT STATION WAGON",
+      "chassis": "EA5W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT,GALANT HATCHBACK",
+      "chassis": "E50#",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT/ASPIRE",
+      "chassis": "EA,EC#",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 7,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT/ETERNA/EMERAUDE",
+      "chassis": "E50-80#",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 2,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LEGNUM",
+      "chassis": "EA,EC#",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H60,70#",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ/IO",
+      "chassis": "H61W-H77W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ/MONTERO IO",
+      "chassis": "H60,70#",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H60,70#",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H65W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H66W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H67W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H76W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H77W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N10,20#",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 1,
+      "year_to": 1997,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N11W/N13W/N21W/N21WG/N23W/N23WG/N28W/N28WG",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": null,
+      "year_to": 1997,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N60,70#",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N61W/N64W/N64WG/N71W/N73W/N73WG/N74W/N74WG",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SIGMA",
+      "chassis": "F10,20#",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 10,
+      "year_to": 1996,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N10,20#",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N11,18W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N11W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N11W/N18W/N21W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": null,
+      "year_to": 1998,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N18W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N63,64W",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N30,40#",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N30,40#",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N31W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N33W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N34W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N38W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N41W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N43W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N6_W, N7_W",
+      "modification": "2.4 GDI (N64W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1999,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 1,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N6_W, N7_W",
+      "modification": "2.4 GDI (N64W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1999,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VII",
+      "chassis": "E5_A, E7_A, E8_A",
+      "modification": "2.0 GLSI (E55A)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 101,
+      "power_hp": 137,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VII",
+      "chassis": "E5_A, E7_A, E8_A",
+      "modification": "2.0 V6-24 (E64A, E54A)",
+      "engine_code": "6A12",
+      "engine_cc": 1999,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VII",
+      "chassis": "E5_A, E7_A, E8_A",
+      "modification": "2.0",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VII",
+      "chassis": "E5_A, E7_A, E8_A",
+      "modification": "2.0 GLSI (E55A)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 101,
+      "power_hp": 137,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VII",
+      "chassis": "E5_A, E7_A, E8_A",
+      "modification": "2.0 V6-24 (E64A, E54A)",
+      "engine_code": "6A12",
+      "engine_cc": 1999,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_, EC_",
+      "modification": "2.0 (EA2W)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2000,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_, EC_",
+      "modification": "2.0 (EA2W)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2003,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_, EC_",
+      "modification": "2.4 GDI (EA3W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2003,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_, EC_",
+      "modification": "2.4 GDI (EA3W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2003,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_, EC_",
+      "modification": "2.5 V6 24V (EA5W)",
+      "engine_code": "6A13",
+      "engine_cc": 2498,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2000,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_, EC_",
+      "modification": "2.5 V6 24V (EA5W)",
+      "engine_code": "6A13",
+      "engine_cc": 2498,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2003,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_, EC_",
+      "modification": "2.5 V6 24V (EC5W)",
+      "engine_code": "6A13TT",
+      "engine_cc": 2498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_",
+      "modification": "1.8 GDi (EA1A)",
+      "engine_code": "4G93 (GDI)",
+      "engine_cc": 1834,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1997,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_",
+      "modification": "2.0 (EA2A)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2000,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_",
+      "modification": "2.0 (EA2A)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_",
+      "modification": "2.0 GDI (EA7A)",
+      "engine_code": "4G94 (GDI)",
+      "engine_cc": 1999,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1997,
+      "month_from": 1,
+      "year_to": 2004,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_",
+      "modification": "2.4 GDI (EA3A)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2000,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_",
+      "modification": "2.4 GDI (EA3A)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_",
+      "modification": "2.5 V6 24V (EA5A)",
+      "engine_code": "6A13",
+      "engine_cc": 2498,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2000,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_",
+      "modification": "2.5 V6 24V (EA5A)",
+      "engine_code": "6A13",
+      "engine_cc": 2498,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT VIII",
+      "chassis": "EA_",
+      "modification": "3.0 (EA8A)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 152,
+      "power_hp": 207,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1999,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT IX",
+      "chassis": "DJ_, ED_, EF_",
+      "modification": "2.4",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT IX",
+      "chassis": "DJ_, ED_, EF_",
+      "modification": "3.8 4WD",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 171,
+      "power_hp": 232,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT IX",
+      "chassis": "DJ_, ED_, EF_",
+      "modification": "3.8",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 171,
+      "power_hp": 232,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE II",
+      "chassis": "D3_A",
+      "modification": "2000 GS 16V (D32A)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1995,
+      "month_from": 12,
+      "year_to": 1999,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE II",
+      "chassis": "D3_A",
+      "modification": "2000 GT 16V",
+      "engine_code": "4G63-T (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 157,
+      "power_hp": 214,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1995,
+      "month_from": 12,
+      "year_to": 1999,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE II",
+      "chassis": "D3_A",
+      "modification": "2.0 Turbo 4WD (D33A)",
+      "engine_code": "4G63-T (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 157,
+      "power_hp": 214,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1995,
+      "month_from": 12,
+      "year_to": 1999,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE II",
+      "chassis": "D3_A",
+      "modification": "2.0 RS",
+      "engine_code": "420A",
+      "engine_cc": 1996,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 1999,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE III",
+      "chassis": "D5_A",
+      "modification": "3.0",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 149,
+      "power_hp": 203,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE III",
+      "chassis": "D5_A",
+      "modification": "3.0",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 157,
+      "power_hp": 213,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D5_A",
+      "modification": "3.0",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 149,
+      "power_hp": 203,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "D5_A",
+      "modification": "3.0",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 157,
+      "power_hp": 213,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE IV",
+      "chassis": "DK_A",
+      "modification": "2.4 GS",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "1.8 GDI (H66W, H76W)",
+      "engine_code": "4G93 (GDI)",
+      "engine_cc": 1834,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "1.8 (H76W, H66W)",
+      "engine_code": "4G93 (SOHC 16V)",
+      "engine_cc": 1834,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "2.0 GDI (H67W, H77W)",
+      "engine_code": "4G94 (GDI)",
+      "engine_cc": 1999,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.0 (N33W)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.0 4WD (N43W)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.4 i (N34W)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.4 (N34W)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.4 4WD (N44W)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.4",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1992,
+      "month_from": 4,
+      "year_to": 1995,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "STRATUS",
+      "chassis": "JX",
+      "modification": "2.0 LE",
+      "engine_code": "420X",
+      "engine_cc": 1996,
+      "power_kw": null,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2001,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "STRATUS",
+      "chassis": "JX",
+      "modification": "2.5 LX",
+      "engine_code": "625H",
+      "engine_cc": 2499,
+      "power_kw": null,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2001,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "SEBRING",
+      "chassis": "FJ",
+      "modification": "2.0",
+      "engine_code": "ECB",
+      "engine_cc": 1996,
+      "power_kw": null,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1995,
+      "month_from": null,
+      "year_to": 2000,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "SEBRING",
+      "chassis": "FJ",
+      "modification": "2.5 LE",
+      "engine_code": "EEB",
+      "engine_cc": 2497,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1995,
+      "month_from": 5,
+      "year_to": 1996,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "CIRRUS",
+      "chassis": null,
+      "modification": "2.0 LX",
+      "engine_code": "ECB",
+      "engine_cc": 1996,
+      "power_kw": null,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2000,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "CIRRUS",
+      "chassis": null,
+      "modification": "2.5 LX",
+      "engine_code": "EEB",
+      "engine_cc": 2497,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 2000,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "STRATUS",
+      "chassis": null,
+      "modification": "3.0",
+      "engine_code": "6G72",
+      "engine_cc": 2972,
+      "power_kw": null,
+      "power_hp": 203,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DODGE",
+      "model": "STRATUS II",
+      "chassis": null,
+      "modification": "3.0",
+      "engine_code": "6G72",
+      "engine_cc": 2972,
+      "power_kw": null,
+      "power_hp": 203,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2001,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DODGE",
+      "model": "STRATUS II",
+      "chassis": null,
+      "modification": "2.4 SE",
+      "engine_code": "EDZ",
+      "engine_cc": 2429,
+      "power_kw": null,
+      "power_hp": 143,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DODGE",
+      "model": "STRATUS II",
+      "chassis": null,
+      "modification": "2.4 STX",
+      "engine_code": "EDZ",
+      "engine_cc": 2429,
+      "power_kw": null,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DODGE",
+      "model": "STRATUS II",
+      "chassis": null,
+      "modification": "2.7 VVT",
+      "engine_code": "EER",
+      "engine_cc": 2736,
+      "power_kw": null,
+      "power_hp": 201,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DODGE",
+      "model": "STRATUS",
+      "chassis": null,
+      "modification": "2.4 16 V",
+      "engine_code": "EY7",
+      "engine_cc": 2429,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DODGE",
+      "model": "AVENGER",
+      "chassis": null,
+      "modification": "2.0",
+      "engine_code": "ECF",
+      "engine_cc": 1996,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "AVENGER",
+      "chassis": null,
+      "modification": "2.5",
+      "engine_code": "EEB",
+      "engine_cc": 2497,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0474DJ3LOWR/1.jpg",
+      "image_url": "https://static.febest.de/images/big/x/x1xah22_p0.jpg",
+      "source_id": "s1",
+      "sha256": "1fed46e78f7d1bebf5c0fdf597c63372d65cce188338f710adfe321d808227f3",
+      "bytes": 149472
+    },
+    {
+      "file": "photos/FEBEST/0474DJ3LOWR/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2F0474-dj3lowr%2F0474-dj3lowr.jpg",
+      "source_id": "s3",
+      "sha256": "8c5a014e900992a2e78963b3324bfaf2e1b809645bde09da41430c2e7fb0f33d",
+      "bytes": 66417
+    },
+    {
+      "file": "photos/FEBEST/0474DJ3LOWR/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/2b625344655c140839445d5e360894c4f678a6a3.jpg",
+      "source_id": "s2",
+      "sha256": "fa56dd33924520ce536877eea18b11490d11dbd699f67b49441a2b234e7b9fd8",
+      "bytes": 8060
+    }
+  ],
+  "notes": [
+    "Dealer description is wrong: the dealer calls it a caliper guide bushing (втулка), but febest.de (REAR CALIPER SLIDE PIN), amayama (MB857234 PIN,RR BRAKE), gutap.am (guide bolt) and trodo.com (Guide Bolt, brake caliper) all show a threaded caliper slide pin (guide bolt). The rear position in the dealer text matches.",
+    "Position conflict: febest.de and amayama.com (MB857234 = PIN,RR BRAKE) say rear; trodo.com says \"Lower Front Axle\". Kept rear axle from the brand and OEM catalog; TecDoc-style fitment rows (gutap/trodo) have position null. LOW in the code probably means the lower pin (upper pin is 0474-DJ3UPR on gutap.am), but no source states it in words.",
+    "MITSUBISHI 4605A016 and 4605A017 are assembly numbers: amayama.com names them CALIPER KIT,RR BRAKE,LH (s5) and RH (s6). They are kept only as OE references of the whole rear caliper that contains this pin; the pin itself has no side.",
+    "gutap.am and trodo.com fitment probably both come from TecDoc data. febest.de fitment rows are per chassis code and market (GE = general, NA = North America, EUR, JPN, USA), stored as model + chassis with the market in modification.",
+    "No same-part analogs found: trodo.com search by MB857234 shows only this FEBEST article; gutap.am analogs list repair kits, a piston, the upper pin and whole calipers (not stored).",
+    "trodo.com technical data: length 83 mm, EAN 4056111056258.",
+    "Years \"to\" are null where gutap.am shows the model still listed (2003 - 11.2026) and trodo.com shows 0/0."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0474DJ3LOWR/febest/ (gutap.js)",
+      "at": "2026-11-21T09:14:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0474-DJ3LOWR (Clear, typed code, shown code 0474-DJ3LOWR, Total 1)",
+      "at": "2026-11-21T09:15:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_caliper_slide_pin-0474_dj3lowr",
+      "at": "2026-11-21T09:16:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%200474-DJ3LOWR&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:16:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/guide-bolt-brake-caliper-febest-0474-dj3lowr (trodo.js)",
+      "at": "2026-11-21T09:16:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mb857234",
+      "at": "2026-11-21T09:17:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/4605a016",
+      "at": "2026-11-21T09:17:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/4605a017",
+      "at": "2026-11-21T09:17:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MB857234&product_list_limit=48&product_list_order=price (only FEBEST 0474-DJ3LOWR)",
+      "at": "2026-11-21T09:17:49Z",
+      "useful": false
+    }
+  ]
+}

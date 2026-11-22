@@ -1,0 +1,1390 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HSBES3F",
+    "code_norm": "HSBES3F",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка переднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:23:16Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/HSBES3F/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:20:16Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-hsb-es3f",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:20:50Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_d15_9-hsb_es3f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:21:49Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/51306s5a801",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:22:00Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=51306S5A801&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:22:09Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունացուցիչի վտուլկա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s2",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51306-S5A-801",
+      "code_norm": "51306S5A801",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "42046",
+      "code_norm": "42046",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "34059 01",
+      "code_norm": "3405901",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "85 94 2046",
+      "code_norm": "85942046",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J74065YMT",
+      "code_norm": "J74065YMT",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADH28069",
+      "code_norm": "ADH28069",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "SS-0244",
+      "code_norm": "SS0244",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "Civic VI Aerodeck",
+      "chassis": "MB, MC",
+      "modification": "1.4 16V (MB8)",
+      "engine_code": "D14Z3; D14A7",
+      "engine_cc": 1396,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1998,
+      "month_from": 4,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Aerodeck",
+      "chassis": "MB, MC",
+      "modification": "1.4 16V (MB8)",
+      "engine_code": "D14A8; D14Z4",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1998,
+      "month_from": 4,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Aerodeck",
+      "chassis": "MB, MC",
+      "modification": "1.5 16V (MB9)",
+      "engine_code": "D15Z8",
+      "engine_cc": 1493,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1998,
+      "month_from": 4,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Aerodeck",
+      "chassis": "MB, MC",
+      "modification": "1.6 16V (MC1)",
+      "engine_code": "D16B2; D16W3",
+      "engine_cc": 1590,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1998,
+      "month_from": 4,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Aerodeck",
+      "chassis": "MB, MC",
+      "modification": "1.6 16V (MC1)",
+      "engine_code": "D16W4",
+      "engine_cc": 1590,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1998,
+      "month_from": 4,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Aerodeck",
+      "chassis": "MB, MC",
+      "modification": "1.8 16V (MC2)",
+      "engine_code": "B18C4",
+      "engine_cc": 1797,
+      "power_kw": 124,
+      "power_hp": 169,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1998,
+      "month_from": 4,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Aerodeck",
+      "chassis": "MB, MC",
+      "modification": "2.0 i D (MC3)",
+      "engine_code": "20T2N",
+      "engine_cc": 1994,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 1998,
+      "month_from": 4,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Saloon",
+      "chassis": "ES, ET",
+      "modification": "1.7",
+      "engine_code": "D17Z2; D17A6",
+      "engine_cc": 1668,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Saloon",
+      "chassis": "ES, ET",
+      "modification": "1.3 IMA (ED9, ES9)",
+      "engine_code": "LDA1",
+      "engine_cc": 1339,
+      "power_kw": 61,
+      "power_hp": 83,
+      "fuel": "hybrid (petrol/electric)",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Saloon",
+      "chassis": "ES, ET",
+      "modification": "1.4 (ES4)",
+      "engine_code": "D14Z5",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Saloon",
+      "chassis": "ES, ET",
+      "modification": "1.6 (ES5)",
+      "engine_code": "D16W7",
+      "engine_cc": 1590,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VIII Saloon",
+      "chassis": "FD, FA",
+      "modification": "1.8 (FD1, FD7, FA1)",
+      "engine_code": "R18A1; R18A2",
+      "engine_cc": 1799,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Saloon",
+      "chassis": "ES, ET",
+      "modification": "1.5 (ES8)",
+      "engine_code": "D15Y3",
+      "engine_cc": 1493,
+      "power_kw": 82,
+      "power_hp": 112,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VIII Saloon",
+      "chassis": "FD, FA",
+      "modification": "1.6 (FD6)",
+      "engine_code": "R16A1",
+      "engine_cc": 1595,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VIII Saloon",
+      "chassis": "FD, FA",
+      "modification": "1.6",
+      "engine_code": "R16A1",
+      "engine_cc": 1595,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Fastback",
+      "chassis": "MA, MB",
+      "modification": "1.4 i (MA8, MB2)",
+      "engine_code": "D14A8; D14A6; D14Z4; D14A2",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "fastback",
+      "year_from": 1995,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Fastback",
+      "chassis": "MA, MB",
+      "modification": "1.4 i (MA8, MB2)",
+      "engine_code": "D14A5; D14Z3; D14A7",
+      "engine_cc": 1396,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol",
+      "body": "fastback",
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Fastback",
+      "chassis": "MA, MB",
+      "modification": "1.5 16V (MB3)",
+      "engine_code": "D15Z8",
+      "engine_cc": 1493,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "fastback",
+      "year_from": 1997,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Fastback",
+      "chassis": "MA, MB",
+      "modification": "1.6 16V (MB4)",
+      "engine_code": "D16B2; D16W3",
+      "engine_cc": 1590,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "fastback",
+      "year_from": 1997,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Fastback",
+      "chassis": "MA, MB",
+      "modification": "1.6 (MB4)",
+      "engine_code": "D16W4",
+      "engine_cc": 1590,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "fastback",
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Fastback",
+      "chassis": "MA, MB",
+      "modification": "1.8 16V (MB6)",
+      "engine_code": "B18C4",
+      "engine_cc": 1797,
+      "power_kw": 124,
+      "power_hp": 169,
+      "fuel": "petrol",
+      "body": "fastback",
+      "year_from": 1997,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Fastback",
+      "chassis": "MA, MB",
+      "modification": "2.0 i TD (MB7)",
+      "engine_code": "20T2R",
+      "engine_cc": 1994,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "diesel",
+      "body": "fastback",
+      "year_from": 1997,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Hatchback",
+      "chassis": "EJ, EK",
+      "modification": "1.4 i (EJ9)",
+      "engine_code": "D14A3; D14Z1",
+      "engine_cc": 1396,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Hatchback",
+      "chassis": "EJ, EK",
+      "modification": "1.4 i S (EJ9)",
+      "engine_code": "D14A4; D14Z4; D14Z2",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Hatchback",
+      "chassis": "EJ, EK",
+      "modification": "1.5 i (EK3)",
+      "engine_code": "D15Z6",
+      "engine_cc": 1493,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Hatchback",
+      "chassis": "EJ, EK",
+      "modification": "1.6 i (EK1)",
+      "engine_code": "D16Y5",
+      "engine_cc": 1590,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Hatchback",
+      "chassis": "EJ, EK",
+      "modification": "1.6 VTi (EK4)",
+      "engine_code": "B16A2",
+      "engine_cc": 1595,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Hatchback",
+      "chassis": "EJ, EK",
+      "modification": "1.6 (MB4)",
+      "engine_code": "D16W4",
+      "engine_cc": 1590,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Hatchback",
+      "chassis": "EJ, EK",
+      "modification": "1.6 (MB1)",
+      "engine_code": "D16Y2",
+      "engine_cc": 1590,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Hatchback",
+      "chassis": "EJ, EK",
+      "modification": "1.4 LPG",
+      "engine_code": "D14Z4",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol/LPG",
+      "body": "hatchback",
+      "year_from": 1997,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Saloon",
+      "chassis": "EJ, EK, SO",
+      "modification": "1.4 i (EJ9)",
+      "engine_code": "D14A4; D14Z4; D14Z2",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Saloon",
+      "chassis": "EJ, EK, SO",
+      "modification": "1.5 i (EK3)",
+      "engine_code": "D15Z6; D15Z7; D15Z4",
+      "engine_cc": 1493,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Saloon",
+      "chassis": "EJ, EK, SO",
+      "modification": "1.6 VTi (EK4, SO4)",
+      "engine_code": "B16A2",
+      "engine_cc": 1595,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VI Saloon",
+      "chassis": "EJ, EK, SO",
+      "modification": "1.6 i Vtec (EK1, SO4)",
+      "engine_code": "D16Y5; D16Y8; D16Y6",
+      "engine_cc": 1590,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Hatchback",
+      "chassis": "EU, EP, EV",
+      "modification": "1.4 iS (EP1, EU5, EU7)",
+      "engine_code": "D14Z6; D14Z5",
+      "engine_cc": 1396,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Hatchback",
+      "chassis": "EU, EP, EV",
+      "modification": "1.4 i (EP1, EU7)",
+      "engine_code": "D14Z6",
+      "engine_cc": 1396,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Hatchback",
+      "chassis": "EU, EP, EV",
+      "modification": "1.6 i (EP2, EU8, EU6)",
+      "engine_code": "D16V1; D16W7",
+      "engine_cc": 1590,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Hatchback",
+      "chassis": "EU, EP, EV",
+      "modification": "2.0 Type-R (EP3)",
+      "engine_code": "K20A2",
+      "engine_cc": 1998,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Hatchback",
+      "chassis": "EU, EP, EV",
+      "modification": "2.0 i Sport (EV1)",
+      "engine_code": "K20A3",
+      "engine_cc": 1998,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Hatchback",
+      "chassis": "EU, EP, EV",
+      "modification": "1.7 CTDi (EP4, EU9)",
+      "engine_code": "4EE-2",
+      "engine_cc": 1686,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Coupe",
+      "chassis": "EM2",
+      "modification": "1.6 i (EM1)",
+      "engine_code": "D16V1",
+      "engine_cc": 1590,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Coupe",
+      "chassis": "EM2",
+      "modification": "1.7 i (EM2)",
+      "engine_code": "D17A8",
+      "engine_cc": 1668,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VII Coupe",
+      "chassis": "EM2",
+      "modification": "1.7 i VTEC (EM2)",
+      "engine_code": "D17A9; D17A5",
+      "engine_cc": 1668,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VIII Hatchback",
+      "chassis": "FN, FK",
+      "modification": "1.4 (FK1)",
+      "engine_code": "L13A7",
+      "engine_cc": 1339,
+      "power_kw": 61,
+      "power_hp": 83,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VIII Hatchback",
+      "chassis": "FN, FK",
+      "modification": "1.8 (FN1, FK2)",
+      "engine_code": "R18A2",
+      "engine_cc": 1799,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic VIII Hatchback",
+      "chassis": "FN, FK",
+      "modification": "2.2 CTDi (FK3)",
+      "engine_code": "N22A2",
+      "engine_cc": 2204,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "EF1",
+      "year_from": 2004,
+      "year_to": 2005,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "EN2",
+      "year_from": 2001,
+      "year_to": 2005,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "ES1",
+      "year_from": 2001,
+      "year_to": 2005,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "ES4",
+      "year_from": 2001,
+      "year_to": 2005,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "ES5",
+      "year_from": 2001,
+      "year_to": 2005,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "ES6",
+      "year_from": 2001,
+      "year_to": 2005,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "ES7",
+      "year_from": 2001,
+      "year_to": 2006,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "ES8",
+      "year_from": 2001,
+      "year_to": 2005,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "ET1",
+      "year_from": 2003,
+      "year_to": 2005,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "S5A",
+      "year_from": 2001,
+      "year_to": 2002,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Ferio",
+      "chassis": "ES1",
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Ferio",
+      "chassis": "ES2",
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Ferio",
+      "chassis": "ES3",
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Ferio",
+      "chassis": "ET2",
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HSBES3F/1.jpg",
+      "image_url": "https://static.febest.de/images/big/o/o6n91oa_p0.jpg",
+      "source_id": "s3",
+      "sha256": "84646ab6b47e7c3aa2663abcfc28589425a8bbb735a2612b03fe65ce15a749c1",
+      "bytes": 244080
+    },
+    {
+      "file": "photos/FEBEST/HSBES3F/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/2aef890f47d2220907cf92cc38ef0849674dcd82.jpg",
+      "source_id": "s1",
+      "sha256": "632dd485517a5bceb2e909ff445af3cbf476467e18b89e6a3c1b2bcf558c322e",
+      "bytes": 28638
+    },
+    {
+      "file": "photos/FEBEST/HSBES3F/3.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhsb-es3f%2Fhsb-es3f.jpg",
+      "source_id": "s2",
+      "sha256": "1d1841bba5190e2375f3a76facd9200d5e7ee05d617aae36459c10e8e0b0b5e2",
+      "bytes": 180848
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code HSB-ES3F. febest.de names it FRONT STABILIZER BAR BUSH D15.9 (bar diameter 15.9 mm). Dealer description (front stabilizer bush) matches.",
+    "Fitment conflict: febest.de lists only Honda Civic VII (ES/ET/EN/EF chassis, Civic Ferio, 2001-2006). gutap.am and trodo.com also list Civic VI (1995-2001) and Civic VIII (2005-2012). The Civic VI/VIII rows are kept as separate rows; verify the car before selling.",
+    "febest.de rows are per chassis code; markets (EU, GN, SEA, US, JP) were merged into one row per chassis with the widest years. Civic Ferio rows have no years on febest.de.",
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "Analogs: only front-axle stabilizer bushings shown by trodo.com search for OE 51306S5A801 are stored. The gutap.am analog list also shows HERTH+BUSS J4264006, NIPPARTS N4274019, ORIGINAL IMPERIUM 70501, STELLOX 79-00970-SX, MILES DB16415, JIKIU BL28026, GSP 535743, MASUMA MP-1274, DELPHI TD4150W, DYS 75-24259, TALOSA 65-05861, but without axle and mixed with wrong part types (engine mount, link repair kits, bracket), so they were not stored.",
+    "trodo.com shows Civic VIII Hatchback 1.4 (FK1) as Petrol 1.3, 1339 ccm."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HSBES3F/febest/",
+      "at": "2026-11-21T10:20:16Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search \"HSB-ES3F\" (1 result) then product page https://www.trodo.com/stabiliser-mounting-febest-hsb-es3f",
+      "at": "2026-11-21T10:20:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HSB-ES3F (form cleared and code typed again; result HSB-ES3F)",
+      "at": "2026-11-21T10:21:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_d15_9-hsb_es3f",
+      "at": "2026-11-21T10:21:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51306s5a801",
+      "at": "2026-11-21T10:22:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51306S5A801&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:22:09Z",
+      "useful": true
+    }
+  ]
+}

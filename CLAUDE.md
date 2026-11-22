@@ -18,22 +18,31 @@ Owner: Jora (senior fullstack dev; stack: Node.js, React/Next.js, PHP/Laravel, M
    no serial), then NHTSA vPIC (never for Chinese `L`/`H` VINs; only the VIN is sent).
    The customer confirms the car with buttons; the AI gets a one-line car note.
    European/Chinese models usually come from the customer: such a car enters the
-   shared cache only after Jora presses "✅ Машина верная" on the order or two
+   shared cache only after Jora presses "✅ Մեքենան ճիշտ է" on the order or two
    different customers (chat and phone) named the same car. Max 10 VINs per chat per day.
 3. Search runs against OUR database only. Claude must NEVER invent prices or stock.
    By code (dealer article or a cross-ref), or by car (make, model, year + part type,
    from the enrichment fitment data). Cards found by car carry no code and are followed
    by an alert asking for the VIN or the part code; 10 cards at a time, more on request.
 4. Bot shows several options (different brands/dealers) with prices, photo, and
-   inline "Order" buttons.
-5. User picks the quantity and shares phone (Telegram request_contact button) and
-   address; phone and address are remembered for repeat orders.
-6. Bot sends the order to the dealer's Telegram chat: part, quantity and the
-   dealer's own price only — no phone, no address, no customer price. The dealer
-   answers "accept" or "out of stock" with a button; the bot tells the customer.
-   Jora (admin chat) gets every order with all details and can answer for the
-   dealer. Dealer must NOT chat with the customer directly.
-   Payment and delivery: NOT DONE YET — Jora contacts the customer by hand.
+   inline "🛒 В корзину" buttons. The cart (`/cart`) holds parts from any dealers.
+   Under the input field a reply keyboard shows "🛒 Корзина (N)" (N = lines in the cart)
+   and "📦 Мои заказы"; every add or removal sends a short line with the new count.
+5. At checkout the customer shares phone (Telegram request_contact button) and
+   address (both remembered for repeat orders). One checkout makes ONE order
+   (`orders` is the header, `order_lines` the parts). `/orders` shows the history
+   with "🔁 Повторить" (puts the lines back in the cart).
+6. The customer pays (NOT BUILT: for now Jora gets the order in the admin chat
+   with all details and presses "💰 Վճարված է" in its place). Then each dealer gets
+   ONE message with only its own lines: part, quantity and the dealer's own price —
+   no phone, no address, no customer price. The dealer accepts or rejects each
+   line with a button. On a reject only Jora is told; he settles it by hand
+   (cancels the line, refunds by hand). The customer is not told about a reject.
+   Dealer must NOT chat with the customer directly.
+   All staff texts (admin and dealer messages, their buttons and notes) are in
+   Armenian only; customer texts follow the customer's language.
+   `/support` and the AI give the office phone `SUPPORT_PHONE` (.env).
+   Delivery: NOT DONE YET — Jora contacts the customer by hand.
 
 ## Language rules (important)
 Users write in Armenian (Armenian script), Armenian transliterated in Latin letters,
@@ -92,12 +101,14 @@ Sync into our DB on a schedule (e.g. hourly); never query dealer systems per use
    (orders are a plain bot flow, not an AI tool). Part types come from a keyword dictionary
    (src/enrichment/part-types.ts); `npm run enrich:load` lists names without a type.
    VIN decoding lives in src/vin/ (no AI); `npm run vin:decode -- <VIN>` shows each step.
-3. DB: MySQL — dealers, products (normalized code, brand, description), prices/stock, orders,
+3. DB: MySQL — dealers, products (normalized code, brand, description), prices/stock,
+   cart (cart_items), orders (header) + order_lines + order_messages (Telegram message ids),
    enrichment (product_info, product_cross_refs, product_fitment, product_photos),
    VIN (vin_patterns, chat_vehicles), synonyms.
 4. Import: script that loads dealer Excel into MySQL (later: cron sync).
-5. Orders: save order + notify Jora and the dealer's Telegram chat (connected once with
-   `npm run link -- admin` / `npm run link -- dealer <CODE>`). Payment and delivery: not done yet.
+5. Orders: cart checkout saves one order and notifies Jora; after "💰 Վճարված է" each
+   dealer's Telegram chat gets its lines (connected once with `npm run link -- admin` /
+   `npm run link -- dealer <CODE>`). Real payment and delivery: not done yet.
 No admin panel / website for MVP. Telegram Mini App maybe later.
 
 ## Monetization (not final)
@@ -111,13 +122,30 @@ from dealers. Delivery extras later.
 3. Claude API layer for free-text, multilingual queries.
 4. Order flow + dealer notification.
 5. Enrichment (cross-refs, fitment, photos), then more dealers.
+6. OPTIONAL (nice to have): a Telegram Mini App for the cart — a web page inside
+   Telegram with part cards and − / + next to each part. Needs a public HTTPS URL
+   (tunnel for dev, a server for production), a small cart API in the bot process
+   that checks Telegram `initData`, and the same data-protection rules as the chat.
+   The chat cart stays as the fallback; checkout may stay in the chat. Design first
+   (brainstorming), then plan.
 - TODO: understand customer photos (old part, label, VIN plate) — the AI must
   tell what part it is and read any code or VIN on it. Step 3 only replies
   "please write the code or VIN as text" to non-text messages.
-- TODO: manual Telegram test of step 4 orders. Set `ADMIN_LINK_SECRET` in .env,
-  restart the bot, connect the admin (`npm run link -- admin`) and the dealer
-  from a second account (`npm run link -- dealer AUTOGO`), then place one order
-  the dealer accepts and one it rejects. The test changes stock; restore it with
+- TODO: manual Telegram test of the cart and orders. Set `ADMIN_LINK_SECRET` and
+  `SUPPORT_PHONE` in .env, restart the bot, connect the admin (`npm run link -- admin`)
+  and each dealer from another account (`npm run link -- dealer <CODE>`). Then check:
+  1. The menu shows Корзина / Мои заказы / Связаться с нами.
+     After /start the keyboard under the input field shows "🛒 Корзина" and "📦 Мои заказы".
+  2. Add 2 parts from 2 dealers (one analog found by code, one found by car): the
+     cart shows the cars and the total.
+  3. Checkout: the admin gets the order with "💰 Վճարված է".
+  4. Press it: each dealer chat gets only its own lines.
+  5. One dealer accepts a line, the other rejects: the customer gets nothing for the
+     reject. The admin cancels the line; the customer sees "отменено" in `/orders`.
+  6. "🔁 Повторить" in `/orders` refills the cart.
+  7. `/support` shows the phone. Asking the AI for the phone is a normal AI turn
+     (paid, small).
+  The test changes stock; restore it with
   `npm run import:dealer -- --dealer AUTOGO --file AUTOGO.xlsx`.
 
 ## Open questions

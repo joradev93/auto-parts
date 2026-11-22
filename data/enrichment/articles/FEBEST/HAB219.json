@@ -1,0 +1,498 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HAB219",
+    "code_norm": "HAB219",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней цапфы"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:14:21Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_knuckle_bushing-hab_219",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:11:14Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HAB219/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:10:46Z",
+      "gave": [
+        "name.ru",
+        "brand.country",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/bush-control-arm-mounting-febest-hab-219",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:12:44Z",
+      "gave": [
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52215SJL010&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:13:38Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/honda/52215sjl010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:12:56Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/honda/52210sjl010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:13:05Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://partsouq.com/en/search/all?q=52215SJL010",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:13:14Z",
+      "gave": [
+        "made_in",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear knuckle bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի բռունցքի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower",
+    "source_ids": [
+      "s1",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s7"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-SJL-010",
+      "code_norm": "52215SJL010",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-SJL-010",
+      "code_norm": "52210SJL010",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-SJK-010",
+      "code_norm": "52210SJK010",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-SJK-010",
+      "code_norm": "52215SJK010",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "536217",
+      "code_norm": "536217",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-02293-SX",
+      "code_norm": "7702293SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-7568",
+      "code_norm": "GM7568",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZENTPARTS",
+      "code": "Z43404",
+      "code_norm": "Z43404",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR1",
+      "modification": "2.4 i-VTEC",
+      "engine_code": "K24A1",
+      "engine_cc": 2354,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2004,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIGE",
+      "chassis": "RR1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIGE",
+      "chassis": "RR2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIGE",
+      "chassis": "RR5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIGE",
+      "chassis": "RR6",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HAB219/1.jpg",
+      "sha256": "e033bb7fe71f1d78d87d8ab1e8602091187b03fc922b52e691d71834386d1e92",
+      "bytes": 253619,
+      "image_url": "https://static.febest.de/images/big/p/p1c9ww1_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HAB219/2.jpg",
+      "sha256": "06214c683e8fb7fcb7187d3ca21b95678448c178a005c69a5f3ed57ed94ee61c",
+      "bytes": 23388,
+      "image_url": "https://picture.new.by/images/4674/9e9f14bc6d833daa5c5f0850ab06a916f49cfe5a.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/HAB219/3.jpg",
+      "sha256": "7406fe980612554c17a03c99960117fd0519cd178829a4765e0bc870305b6135",
+      "bytes": 40487,
+      "image_url": "https://picture.new.by/images/4674/80202e96b5ed8c8ef52f97a0613503300adefe0f.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "All four HONDA OE numbers are knuckle assembly numbers, not numbers of the bushing alone: febest.de marks 52215-SJL-010 with \"#\" (assembled unit OE number) and amayama.com names 52215-SJL-010 \"KNUCKLE SUB-ASSY\". 52210 and 52215 are probably the right and left rear knuckles; the sources list both, so the bushing likely fits both sides, but no source states the side.",
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "Name conflict: febest.de calls it a rear knuckle bushing (matches the dealer description); gutap.am calls it \"Сайлентблок рычага\" and trodo.com \"Bush, control arm mounting\". Same rubber bushing, different part-type wording.",
+    "partsouq.com lists FEBEST HAB219 as a substitute for 52215SJL010 but names it \"PISTON WITH PIN\", which is clearly wrong; only its \"Made in China\" was used, single source.",
+    "Fitment: febest.de lists Honda Elysion RR1-RR4 and Elysion Prestige RR1, RR2, RR5, RR6 (JDM) without engines or years; trodo.com adds only Elysion RR1 2.4 i-VTEC K24A1 from 05/2004. gutap.am shows no applicability.",
+    "Analogs GSP 536217, STELLOX 77-02293-SX, ZEKKERT GM-7568, ZENTPARTS Z43404 come only from gutap.am; trodo.com searches for 536217, 77-02293-SX and GM-7568 found no matching product.",
+    "brand.country Germany: gutap.am shows the maker FEBEST GmbH at Lautzenhausen (Hahn), phone +49."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HAB219/febest/",
+      "at": "2026-11-21T10:10:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HAB-219 (form checked: shows HAB-219)",
+      "at": "2026-11-21T10:11:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_knuckle_bushing-hab_219",
+      "at": "2026-11-21T10:11:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HAB-219&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:11:25Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-control-arm-mounting-febest-hab-219",
+      "at": "2026-11-21T10:12:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52215sjl010",
+      "at": "2026-11-21T10:12:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52210sjl010",
+      "at": "2026-11-21T10:13:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=52215SJL010",
+      "at": "2026-11-21T10:13:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52215SJL010&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:13:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52210SJL010&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:13:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=536217&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:13:56Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=77-02293-SX&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:13:59Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=GM-7568&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:14:03Z",
+      "useful": false
+    }
+  ]
+}

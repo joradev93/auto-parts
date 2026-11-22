@@ -1,0 +1,1207 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0423-K96R",
+    "code_norm": "0423K96R",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Тяга стабилизатора задняя"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T09:13:50Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_link_sway_bar_link-0423_k96r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:12:26Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/0423K96R/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:09:10Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/rod-strut-stabiliser-febest-0423-k96r",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:10:36Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR586053&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:12:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR344624&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:12:30Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr586053",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:12:27Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr344624",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:11:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer link / sway bar link",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Стойка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստաբիլիզատորի ձող",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR586053",
+      "code_norm": "MR586053",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR344624",
+      "code_norm": "MR344624",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CL0402",
+      "code_norm": "CL0402",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CLM 38",
+      "code_norm": "CLM38",
+      "source_ids": [
+        "s3",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K700602",
+      "code_norm": "K700602",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "MI-LS-8427",
+      "code_norm": "MILS8427",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "513355",
+      "code_norm": "513355",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADC48554",
+      "code_norm": "ADC48554",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "34630",
+      "code_norm": "34630",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "80 93 4630",
+      "code_norm": "80934630",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDS 845511",
+      "code_norm": "VKDS845511",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TRISCAN",
+      "code": "8500 42623",
+      "code_norm": "850042623",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4895022",
+      "code_norm": "N4895022",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "106-05-543",
+      "code_norm": "10605543",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS8700",
+      "code_norm": "SS8700",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAWE",
+      "code": "8500 42623",
+      "code_norm": "850042623",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "71265",
+      "code_norm": "71265",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FDL7113",
+      "code_norm": "FDL7113",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "M405I25",
+      "code_norm": "M405I25",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BDL7113",
+      "code_norm": "BDL7113",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0423-K96R",
+      "code_norm": "0423K96R",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "261146",
+      "code_norm": "261146",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VEMA",
+      "code": "250301",
+      "code_norm": "250301",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "LS6132",
+      "code_norm": "LS6132",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "80 93 0817",
+      "code_norm": "80930817",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "30817",
+      "code_norm": "30817",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "SI-543",
+      "code_norm": "SI543",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC2387",
+      "code_norm": "TC2387",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADC48518",
+      "code_norm": "ADC48518",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SLS-5548",
+      "code_norm": "SLS5548",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZLT-MS-035",
+      "code_norm": "ZLTMS035",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "06977",
+      "code_norm": "06977",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "65Z5009-OYO",
+      "code_norm": "65Z5009OYO",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J65037YMT",
+      "code_norm": "J65037YMT",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J65035YMT",
+      "code_norm": "J65035YMT",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "MI-513",
+      "code_norm": "MI513",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "56-00344-SX",
+      "code_norm": "5600344SX",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "RS-0218",
+      "code_norm": "RS0218",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JTS961",
+      "code_norm": "JTS961",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT I",
+      "chassis": "K7_, K9_",
+      "body": "SUV",
+      "position": "rear axle",
+      "engine_cc": 2972,
+      "modification": "3.0 V6 (K96W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2000,
+      "month_to": 10,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT I",
+      "chassis": "K7_, K9_",
+      "body": "SUV",
+      "position": "rear axle",
+      "engine_cc": 2477,
+      "modification": "2.5 TD (K94W)",
+      "engine_code": "4D56-T",
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT I",
+      "chassis": "K7_, K9_",
+      "body": "SUV",
+      "position": "rear axle",
+      "engine_cc": 2477,
+      "modification": "2.5 TD (K94W, K74T)",
+      "engine_code": "4D56-T",
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT I",
+      "chassis": "K7_, K9_",
+      "body": "SUV",
+      "position": "rear axle",
+      "engine_cc": 2477,
+      "modification": "2.5 TD (K94W)",
+      "engine_code": "4D56-T",
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT I",
+      "chassis": "K7_, K9_",
+      "body": "SUV",
+      "position": "rear axle",
+      "engine_cc": 2972,
+      "modification": "3.0 V6 (K96W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "year_from": 2000,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT I",
+      "chassis": "K7_, K9_",
+      "body": "SUV",
+      "position": "rear axle",
+      "engine_cc": 2972,
+      "modification": "3.0 V6 4WD (K96W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "power_kw": 123,
+      "power_hp": 167,
+      "fuel": "petrol",
+      "year_from": 2003,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT I",
+      "chassis": "K7_, K9_",
+      "body": "SUV",
+      "position": "rear axle",
+      "engine_cc": 2972,
+      "modification": "3.0 4WD",
+      "engine_code": "6G72 (SOHC 24V)",
+      "power_kw": 129,
+      "power_hp": 175,
+      "fuel": "petrol",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2001,
+      "month_to": 12,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "CHALLENGER",
+      "chassis": "K90#",
+      "modification": "market JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K80,90#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K80,90#",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K86W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K89W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K96W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K97WG",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K80,90#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K86W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K86W/K9#W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K94W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K96W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K97W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K99W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "K80,90#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "K86W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "K96W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "K97W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT CHALLENGER",
+      "chassis": "K8#W/K9#W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT",
+      "chassis": "K90#",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0423K96R/1.jpg",
+      "sha256": "f01c0a4eb259987d7da02eb8b02d2ed95e2749d95757c4f536c275d45870e1cb",
+      "bytes": 241848,
+      "image_url": "https://static.febest.de/images/big/r/rai5h51_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/0423K96R/2.jpg",
+      "sha256": "94abfcd8b362925b4d62bf7bd2c38d729bc7ff5a705eaf63c9b593262a88686e",
+      "bytes": 110358,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2F0423-k96r%2F0423-k96r.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/0423K96R/3.jpg",
+      "sha256": "3c33c460ca2fc00f38cb7e679888f37d8820d4e7b250ee58b922eb8ebb28033a",
+      "bytes": 22710,
+      "image_url": "https://picture.new.by/images/4674/92032ddabfbf3277fa77d13625d07f30e1a99594.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "The dealer description (rear stabilizer link) matches the sources: febest.de and trodo.com give the rear axle.",
+    "amayama.com names both OE numbers MR586053 and MR344624 \"LINK KIT, RR SUSP STABILIZER BAR SIDE\" and lists CTR CLM38 and FEBEST 0423K96R as aftermarket alternatives; febest.de lists only MR586053.",
+    "Analogs from trodo.com (s4, s5) are products found by searching the OE numbers on trodo.com, all shown there for the rear axle; YAMATO J65034YMT (shown for the front axle) was left out. They are not a direct cross-reference of FEBEST 0423-K96R.",
+    "febest.de fitment rows store the market (JPN, GE, NA, EUR) in \"modification\"; febest.de gives frames and dates only, no engines.",
+    "Fitment \"3.0 4WD\" 175 PS 1996-2001 comes only from trodo.com; gutap.am does not list it.",
+    "gutap.am shows the end date of ongoing modifications as the current month (11.2026); trodo.com shows 0/0. Stored as open end (year_to null). Start months come from trodo.com; gutap.am gives only years.",
+    "Brand country not stated on the pages read; left null."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0423K96R/febest/",
+      "at": "2026-11-21T09:09:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=0423-K96R (shown article code checked: 0423-K96R)",
+      "at": "2026-11-21T09:13:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_link_sway_bar_link-0423_k96r",
+      "at": "2026-11-21T09:12:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=0423-K96R&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:10:17Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/rod-strut-stabiliser-febest-0423-k96r",
+      "at": "2026-11-21T09:10:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR586053&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:12:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR344624&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:12:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr586053",
+      "at": "2026-11-21T09:12:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr344624",
+      "at": "2026-11-21T09:11:42Z",
+      "useful": true
+    }
+  ]
+}

@@ -1,0 +1,3930 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0421-KB4R",
+    "code_norm": "0421KB4R",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Наконечник рулевой правый"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T08:26:19Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/steering_tie_rod_end_right-0421_kb4r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T08:22:30Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/0421KB4R/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T08:20:34Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/tie-rod-end-febest-0421-kb4r",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T08:21:12Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4422A010&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T08:22:56Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR508136&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T08:23:09Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4422A097&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T08:23:12Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR961981&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T08:23:15Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/mitsubishi/4422a010",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T08:23:26Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Steering tie rod end, right",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Рулевой наконечник",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ղեկային ձողի ծայրակալ, աջ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle right",
+    "source_ids": [
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4422A010",
+      "code_norm": "4422A010",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4422A097",
+      "code_norm": "4422A097",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR508136",
+      "code_norm": "MR508136",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR961981",
+      "code_norm": "MR961981",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SE-7841R",
+      "code_norm": "SE7841R",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "ME-7841R",
+      "code_norm": "ME7841R",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "72133",
+      "code_norm": "72133",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4835034",
+      "code_norm": "N4835034",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "TI-523R",
+      "code_norm": "TI523R",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "G1-1343",
+      "code_norm": "G11343",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DJ PARTS",
+      "code": "DE1041",
+      "code_norm": "DE1041",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "41315",
+      "code_norm": "41315",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "42-01329",
+      "code_norm": "4201329",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDY 815505",
+      "code_norm": "VKDY815505",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CE0423R",
+      "code_norm": "CE0423R",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CEM 51R",
+      "code_norm": "CEM51R",
+      "source_ids": [
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "32-16 020 0036",
+      "code_norm": "32160200036",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADC48762",
+      "code_norm": "ADC48762",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "840 1199 10",
+      "code_norm": "840119910",
+      "source_ids": [
+        "s4",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "JTE7567",
+      "code_norm": "JTE7567",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "RTS",
+      "code": "91-09770-1",
+      "code_norm": "91097701",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "230853",
+      "code_norm": "230853",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KYB",
+      "code": "KTR1142",
+      "code_norm": "KTR1142",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "STE-5531",
+      "code_norm": "STE5531",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BOSCH",
+      "code": "0 986 140 538",
+      "code_norm": "0986140538",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "111523R",
+      "code_norm": "111523R",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TA2387",
+      "code_norm": "TA2387",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "111-05-523R",
+      "code_norm": "11105523R",
+      "source_ids": [
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "SKZ-MS-023",
+      "code_norm": "SKZMS023",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MONROE",
+      "code": "L42105",
+      "code_norm": "L42105",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "MI-ES-4886",
+      "code_norm": "MIES4886",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CORTECO",
+      "code": "49401672",
+      "code_norm": "49401672",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "555",
+      "code": "SE-B141R",
+      "code_norm": "SEB141R",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "MI-521",
+      "code_norm": "MI521",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C4105R",
+      "code_norm": "C4105R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "ES800448",
+      "code_norm": "ES800448",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S070323",
+      "code_norm": "S070323",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NK",
+      "code": "5033026",
+      "code_norm": "5033026",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4835002",
+      "code_norm": "J4835002",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRISCAN",
+      "code": "8500 42105",
+      "code_norm": "850042105",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAWE",
+      "code": "8500 42105",
+      "code_norm": "850042105",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS5881",
+      "code_norm": "SS5881",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FTR5116",
+      "code_norm": "FTR5116",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BTR5116",
+      "code_norm": "BTR5116",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "SN-2192",
+      "code_norm": "SN2192",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FRAP",
+      "code": "F5299",
+      "code_norm": "F5299",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "MTG055899",
+      "code_norm": "MTG055899",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "9010296",
+      "code_norm": "9010296",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.5 (V65W, V75W)",
+      "engine_code": "6G74 (DOHC 24V)",
+      "engine_cc": 3497,
+      "power_kw": 149,
+      "power_hp": 203,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.2 DI-D (V68W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "2.5 TDi (V64W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KJ_, KK_, KL_",
+      "modification": "2.4 DI-D 4WD (KL1T)",
+      "engine_code": "4N15",
+      "engine_cc": 2442,
+      "power_kw": 133,
+      "power_hp": 181,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KJ_, KK_, KL_",
+      "modification": "2.5 DI-D 4WD",
+      "engine_code": "4D56 (16V)",
+      "engine_cc": 2477,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT II",
+      "chassis": "KH_, KG_",
+      "modification": "3.2 DI-D 4WD",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT II",
+      "chassis": "KH_, KG_",
+      "modification": "2.5 DI-D (KH4W)",
+      "engine_code": "4D56-HP",
+      "engine_cc": 2477,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT II",
+      "chassis": "KH_, KG_",
+      "modification": "2.5 DI-D 4WD (KH4W)",
+      "engine_code": "4D56-HP",
+      "engine_cc": 2477,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT II",
+      "chassis": "KH_, KG_",
+      "modification": "3.2 DI-D 4WD",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT II",
+      "chassis": "KH_, KG_",
+      "modification": "3.0 4WD",
+      "engine_code": "6B31",
+      "engine_cc": 2998,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT II",
+      "chassis": "KH_, KG_",
+      "modification": "3.5 V6 24V",
+      "engine_code": "6G74 (SOHC 24V)",
+      "engine_cc": 3497,
+      "power_kw": 153,
+      "power_hp": 208,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT II",
+      "chassis": "KH_, KG_",
+      "modification": "3.5",
+      "engine_code": "6G74 (SOHC 24V)",
+      "engine_cc": 3497,
+      "power_kw": 137,
+      "power_hp": 186,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT III",
+      "chassis": "KS_",
+      "modification": "2.4 DI-D 4x4 (KS1W)",
+      "engine_code": "4N15",
+      "engine_cc": 2442,
+      "power_kw": 133,
+      "power_hp": 181,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT III",
+      "chassis": "KS_",
+      "modification": "3.0 Mivec 4x4",
+      "engine_code": "6B31",
+      "engine_cc": 2998,
+      "power_kw": 154,
+      "power_hp": 209,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT III",
+      "chassis": "KS_",
+      "modification": "3.0 Mivec 4x4 (KS5W)",
+      "engine_code": "6B31",
+      "engine_cc": 2998,
+      "power_kw": 161,
+      "power_hp": 219,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2017,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 DI-D (KA4T)",
+      "engine_code": "4D56-HP",
+      "engine_cc": 2477,
+      "power_kw": 123,
+      "power_hp": 167,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 DI-D 4WD (KB4T)",
+      "engine_code": "4D56-HP",
+      "engine_cc": 2477,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 DI-D 4WD (KB4T)",
+      "engine_code": "4D56-HP",
+      "engine_cc": 2477,
+      "power_kw": 123,
+      "power_hp": 167,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 DI-D (KA4T)",
+      "engine_code": "4D56-HP",
+      "engine_cc": 2477,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 DI-D (KA4T)",
+      "engine_code": "4D56-HP; 4D56 (16V)",
+      "engine_cc": 2477,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 DI-D 4WD (KB4T)",
+      "engine_code": "4D56-HP",
+      "engine_cc": 2477,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 DI-D 16V 4WD",
+      "engine_code": "4D56 (16V)",
+      "engine_cc": 2477,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 DI-D (KA4T)",
+      "engine_code": "4D56 (16V)",
+      "engine_cc": 2477,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 TD (KA4T)",
+      "engine_code": "4D56-TD",
+      "engine_cc": 2477,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 D",
+      "engine_code": null,
+      "engine_cc": 2477,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 D 4WD",
+      "engine_code": null,
+      "engine_cc": 2477,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.4 (KA5T)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 5,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.4 4WD (KB5T)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KA_T, KB_T",
+      "modification": "3.5 4WD (KB9T)",
+      "engine_code": "6G74 (SOHC 24V)",
+      "engine_cc": 3497,
+      "power_kw": 137,
+      "power_hp": 186,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON Platform/Chassis",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 DI-D 4WD (KB4T)",
+      "engine_code": "4D56-HP",
+      "engine_cc": 2477,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON Platform/Chassis",
+      "chassis": "KA_T, KB_T",
+      "modification": "2.5 DI-D (KA4T)",
+      "engine_code": "4D56 (16V)",
+      "engine_cc": 2477,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KJ_, KK_, KL_",
+      "modification": "2.4 DI-D (KK1T)",
+      "engine_code": "4N15",
+      "engine_cc": 2442,
+      "power_kw": 133,
+      "power_hp": 181,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KJ_, KK_, KL_",
+      "modification": "2.4 4WD",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KJ_, KK_, KL_",
+      "modification": "2.4",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 / TRITON",
+      "chassis": "KJ_, KK_, KL_",
+      "modification": "2.4",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.5 V6 GDI (V65W, V75W)",
+      "engine_code": "6G74 (GDI)",
+      "engine_cc": 3497,
+      "power_kw": 149,
+      "power_hp": 203,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.0 (V73W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO CLASSIC",
+      "chassis": "V2_W, V6_W, V7_W",
+      "modification": "3.8 All-wheel Drive (V77W)",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO CLASSIC",
+      "chassis": "V2_W, V6_W, V7_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle right",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KA,B#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 3,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KA,KB#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2015,
+      "month_to": 3,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KA4T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KA5T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KB0#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KB4T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KB4T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KB4T 4WD",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KK,KL#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 3,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KK,KL#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KK,KL#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KK4T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KK4T/KL3T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "KL3T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 SPORTERO",
+      "chassis": "KA9T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 SPORTERO",
+      "chassis": "KB9T 4WD",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200 TRITON",
+      "chassis": "KJ3T/KK3T/K11T/KL3T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,L200 SPORTERO",
+      "chassis": "KA,B0#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": 2015,
+      "month_to": 3,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,L200 SPORTERO",
+      "chassis": "KA4T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,L200 SPORTERO",
+      "chassis": "KA5T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,L200 SPORTERO",
+      "chassis": "KA9T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,L200 SPORTERO",
+      "chassis": "KB4T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,L200 SPORTERO",
+      "chassis": "KB5T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,L200 SPORTERO",
+      "chassis": "KB7T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,L200 SPORTERO",
+      "chassis": "KB8T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,L200 SPORTERO",
+      "chassis": "KB9T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KJ3T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KJ4T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KJ-KL#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KJ-L#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": 2019,
+      "month_to": 5,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KK1T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KK2T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KK3T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KK4T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KL1T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KL2T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KL3T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200,TRITON,STRADA",
+      "chassis": "KL4T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "KG6W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2015,
+      "month_to": 9,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "KH0#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2015,
+      "month_to": 9,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "KH6W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2015,
+      "month_to": 9,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "KH9W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2015,
+      "month_to": 9,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "KR0#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "KR0#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 1,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "KR5W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "KS5W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO",
+      "chassis": "V75,77W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO",
+      "chassis": "V77W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "KG#/KH#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA/PAJ SPORT",
+      "chassis": "KG,KH#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 9,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA/PAJ SPORT",
+      "chassis": "KG4W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA/PAJ SPORT",
+      "chassis": "KG6W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA/PAJ SPORT",
+      "chassis": "KH4W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA/PAJ SPORT",
+      "chassis": "KH8W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA/PAJ SPORT",
+      "chassis": "KH9W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KH0#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2011,
+      "month_to": 6,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KH0#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 11,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KH6W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KH8W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KR/KS#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KR1W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KR3W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KS0#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KS0W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KS0W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KS1W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "KS3W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V60,70#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 7,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V60,70#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V63W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V65W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V67W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V73,77W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V73W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V73W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V75W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V76W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V77W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V77W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V78W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT CHALLENGER",
+      "chassis": "KH#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT",
+      "chassis": "KH0#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 8,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT",
+      "chassis": "KR1W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT",
+      "chassis": "KR3W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT",
+      "chassis": "KR5W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT",
+      "chassis": "KRO/KS0",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT",
+      "chassis": "KS1W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT",
+      "chassis": "KS3W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT",
+      "chassis": "KS5W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V60,70#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V70#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "LONG",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V73W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "LONG",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V74W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "LONG",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V75W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "LONG",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V76W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "LONG",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V77W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "LONG",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V78W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "LONG",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V60#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SHORT",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V63W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SHORT",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V64W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SHORT",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V65W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SHORT",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V66W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SHORT",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V67W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SHORT",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V68W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SHORT",
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "TRITON",
+      "chassis": "KB9T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2010,
+      "month_to": 4,
+      "position": "right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0421KB4R/1.jpg",
+      "image_url": "https://static.febest.de/images/big/p/p4ssem5_p0.jpg",
+      "source_id": "s1",
+      "sha256": "187bab427df262213c61eaeb32176526e64903d1daf5f7825b9b5d705671b1a3",
+      "bytes": 213464
+    },
+    {
+      "file": "photos/FEBEST/0421KB4R/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2F0421-kb4r%2F0421-kb4r.jpg",
+      "source_id": "s3",
+      "sha256": "6d399dc5a3524adb786f1f484a13204e8a6d2f2ee3d5f3cc1da4eebbdbf820ba",
+      "bytes": 85418
+    },
+    {
+      "file": "photos/FEBEST/0421KB4R/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/0f53d4f58e47fcf0b797f9f833775ec4b73e6fb7.jpg",
+      "source_id": "s2",
+      "sha256": "9a3b05a9ea7ee8cbce8a1b287926167f60c47d7f579cb7da3d6789cd425b2299",
+      "bytes": 8177
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "Dealer description (right steering tie rod end) matches the sources: febest.de \"STEERING TIE ROD END RIGHT\", trodo \"Front Axle Right\", amayama names OE 4422A010 \"END ASSY,TIE ROD,RH\".",
+    "amayama.com lists 4422A097 as the original replacement of 4422A010.",
+    "All analogs found by trodo OE searches (4422A010, MR508136, 4422A097, MR961981) are shown there as right side. Analogs only from gutap.am (GSP, NK, HERTH+BUSS JAKOPARTS, TRISCAN, KAWE, FAI, FIRST LINE, BORG & BECK, ZEKKERT, FRAP, MANDO, KAMOKA, MASUMA) have no side shown; they are listed by gutap as analogs of this right part.",
+    "Not stored: 555 SE7891L (amayama aftermarket alternative for 4422A010; the L suffix suggests the left side) and ALTE AUTOMOTIVE 83353AL (trodo MR508136 search; fitting position text was cut off when read).",
+    "febest.de fitment rows are stored per chassis as listed; the region tags ([GE], [EUR], [JPN], [NA], [MEXICO/MMTH]) were dropped and LONG/SHORT versions are put in body. febest.de only says \"right\" for the position.",
+    "gutap.am shows the end year \"11.2026\" (current month) for models still in production; stored as open end (null)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0421KB4R/febest/",
+      "at": "2026-11-21T08:20:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=0421-KB4R&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T08:21:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tie-rod-end-febest-0421-kb4r",
+      "at": "2026-11-21T08:21:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0421-KB4R (Clear, typed 0421-KB4R, result 0421-KB4R STEERING TIE ROD END RIGHT)",
+      "at": "2026-11-21T08:22:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/steering_tie_rod_end_right-0421_kb4r",
+      "at": "2026-11-21T08:22:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4422A010&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T08:22:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR508136&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T08:23:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4422A097&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T08:23:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR961981&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T08:23:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/4422a010",
+      "at": "2026-11-21T08:23:26Z",
+      "useful": true
+    }
+  ]
+}

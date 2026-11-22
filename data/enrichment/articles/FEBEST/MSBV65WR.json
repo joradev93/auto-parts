@@ -1,0 +1,1049 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MSBV65WR",
+    "code_norm": "MSBV65WR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора d27"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:41:15Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d27-msb_v65wr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:38:54Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MSBV65WR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:38:24Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-msb-v65wr",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:39:21Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR594282&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:39:32Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr594282",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:39:48Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D27",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի կայունացուցիչի վտուլկա D27",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s5"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR594282",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "code_norm": "MR594282",
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADC48022",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "code_norm": "ADC48022",
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "41118",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "code_norm": "41118",
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ559",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "code_norm": "GOJ559",
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-559",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "code_norm": "GOM559",
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0407-V65WR",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "code_norm": "0407V65WR",
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "80 94 1118",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "code_norm": "80941118",
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "512845",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "code_norm": "512845",
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SAKURA",
+      "code": "4234332",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "code_norm": "4234332",
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MP-1256",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "MP1256",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "MI-SB-10891",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "MISB10891",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-559",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "RU559",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-5540",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "SBS5540",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4295004",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "N4295004",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J75056YMT",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "J75056YMT",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00219-SX",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "7900219SX",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-1163",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "GM1163",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "QUINTON HAZELL",
+      "code": "EMB7470",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "EMB7470",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4275012",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "J4275012",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL23073",
+      "source_ids": [
+        "s2"
+      ],
+      "code_norm": "BL23073",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "SS-0444",
+      "source_ids": [
+        "s4"
+      ],
+      "code_norm": "SS0444",
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV179TZ",
+      "source_ids": [
+        "s4"
+      ],
+      "code_norm": "ZV179TZ",
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "fuel": "petrol",
+      "engine_code": "6G74 (DOHC 24V)",
+      "engine_cc": 3497,
+      "power_kw": 149,
+      "power_hp": 203,
+      "body": "SUV",
+      "month_from": 4,
+      "month_to": 1,
+      "position": "rear axle",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.5 (V65W, V75W)",
+      "year_from": 2000,
+      "year_to": 2007,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "diesel",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "body": "SUV",
+      "month_from": 4,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.2 DI-D (V68W)",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "diesel",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 121,
+      "power_hp": 165,
+      "body": "SUV",
+      "month_from": 4,
+      "month_to": 10,
+      "position": "rear axle",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "diesel",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "body": "SUV",
+      "month_from": 4,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "2.5 TDi (V64W)",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "diesel",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "body": "SUV",
+      "month_from": 9,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "year_from": 2001,
+      "year_to": 2006,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "petrol",
+      "engine_code": "6G74 (GDI)",
+      "engine_cc": 3497,
+      "power_kw": 149,
+      "power_hp": 203,
+      "body": "Canvas Top",
+      "month_from": 4,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.5 V6 GDI (V65W, V75W)",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "diesel",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "body": "Canvas Top",
+      "month_from": 4,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "diesel",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "body": "Canvas Top",
+      "month_from": 9,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "year_from": 2001,
+      "year_to": 2006,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "diesel",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 121,
+      "power_hp": 165,
+      "body": "Canvas Top",
+      "month_from": 4,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "diesel",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "body": "Canvas Top",
+      "month_from": 10,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "year_from": 2001,
+      "year_to": 2006,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "petrol",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 125,
+      "power_hp": 170,
+      "body": "Canvas Top",
+      "month_from": 10,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.0 (V73W)",
+      "year_from": 2001,
+      "year_to": 2006,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": "rear axle",
+      "model": "PAJERO III/MONTERO",
+      "chassis": "V65W/V75W",
+      "modification": null,
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 6,
+      "month_to": 7,
+      "position": "rear axle",
+      "model": "PAJERO",
+      "chassis": "V60,70#",
+      "modification": "market JPN",
+      "year_from": 1999,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO",
+      "chassis": "V60,70#",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO",
+      "chassis": "V63W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO",
+      "chassis": "V65W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO",
+      "chassis": "V67W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO",
+      "chassis": "V73W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO",
+      "chassis": "V75W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO",
+      "chassis": "V76W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO",
+      "chassis": "V77W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO",
+      "chassis": "V78W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V60,70#",
+      "modification": "market EUR",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": "short",
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO/MONTERO SHORT",
+      "chassis": "V60#",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": "short",
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO/MONTERO SHORT",
+      "chassis": "V63W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": "short",
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO/MONTERO SHORT",
+      "chassis": "V64W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": "short",
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO/MONTERO SHORT",
+      "chassis": "V65W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": "short",
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO/MONTERO SHORT",
+      "chassis": "V66W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": "short",
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO/MONTERO SHORT",
+      "chassis": "V67W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": "short",
+      "month_from": 2,
+      "month_to": 12,
+      "position": "rear axle",
+      "model": "PAJERO/MONTERO SHORT",
+      "chassis": "V68W",
+      "modification": "market GE",
+      "year_from": 2000,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MSBV65WR/1.jpg",
+      "sha256": "a13b7886d2d0d35056d0c759bbe727e1f8d42eb7acd0b4a5bbb339520a6c63d4",
+      "bytes": 154349,
+      "image_url": "https://static.febest.de/images/big/m/m6qb1m9_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MSBV65WR/2.jpg",
+      "sha256": "b12a06895873acef2752a4f95b28167c5d04e3581e64fe639ea8548c53b9ee6f",
+      "bytes": 98391,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmsb-v65wr%2Fmsb-v65wr.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MSBV65WR/3.jpg",
+      "sha256": "fde0addc4e618ebee72dd496447246a84666e9d98b76aa8340b822259c037db2",
+      "bytes": 19871,
+      "image_url": "https://picture.new.by/images/4674/70fe0637f8e2f621698da70d5f41b50c64099098.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as MSB-V65WR. The dealer description (rear stabilizer bush, d27) matches the FEBEST catalog name \"REAR STABILIZER BAR BUSH D27\" (27 mm inner diameter per the D27 in the name).",
+    "gutap.am and trodo.com fitment and analogs probably both come from TecDoc data.",
+    "Year conflict: gutap.am/trodo.com show PAJERO III 3.5 (V65W, V75W) until 01/2007 (gutap: 2007); febest.de shows the frames until 2006.12.",
+    "PAJERO III Canvas Top rows come from trodo.com only. febest.de lists the matching frames (e.g. V73W, V75W) by frame code only, so those rows are not cross-checked.",
+    "febest.de fitment rows are frame codes with market (JPN, GE, EUR); \"#\" in \"V60,70#\" is kept as written on febest.de. Models \"PAJERO/MONTERO<SHORT>\" are stored as \"PAJERO/MONTERO SHORT\".",
+    "Left out: gutap.am lists NPS M400I14 among the analogs but names it a control arm bush (Сайлентблок рычага), so it is not stored.",
+    "trodo.com lists GSP 512845 as Rear Axle Left/Right and GOOM SS-0444, SAKURA 4234332 as Rear Axle both sides; all are rear axle parts like this article."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MSBV65WR/febest/",
+      "at": "2026-11-21T10:38:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MSB-V65WR (form showed MSB-V65WR, Total 1)",
+      "at": "2026-11-21T10:38:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d27-msb_v65wr",
+      "at": "2026-11-21T10:38:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MSB-V65WR&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:39:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-msb-v65wr",
+      "at": "2026-11-21T10:39:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR594282&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:39:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr594282",
+      "at": "2026-11-21T10:39:48Z",
+      "useful": true
+    }
+  ]
+}

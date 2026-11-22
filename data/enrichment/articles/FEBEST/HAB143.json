@@ -1,0 +1,1060 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HAB143",
+    "code_norm": "HAB143",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:03:24Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/HAB143/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:59:51Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/bushing_rear_transverse_arm-hab_143",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:00:44Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-143",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:01:23Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52390SX0003&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:01:49Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/honda/52390sx0013",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:02:30Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear transverse arm",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի վերին լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, upper arm, inner",
+    "source_ids": [
+      "s3",
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52390-SX0-013",
+      "code_norm": "52390SX0013",
+      "source_ids": [
+        "s2",
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52390-SX0-003",
+      "code_norm": "52390SX0003",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52400-SX0-003",
+      "code_norm": "52400SX0003",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52400-SX0-013",
+      "code_norm": "52400SX0013",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52390-S7S-003",
+      "code_norm": "52390S7S003",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52400-S7S-003",
+      "code_norm": "52400S7S003",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52390-SED-003",
+      "code_norm": "52390SED003",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52400-SED-003",
+      "code_norm": "52400SED003",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVHO-21",
+      "code_norm": "CVHO21",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0252",
+      "code_norm": "GV0252",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0301-143",
+      "code_norm": "0301143",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "514926",
+      "code_norm": "514926",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J54026AYMT",
+      "code_norm": "J54026AYMT",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-01816-SX",
+      "code_norm": "7701816SX",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9278",
+      "code_norm": "C9278",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-0673",
+      "code_norm": "23070673",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5508",
+      "code_norm": "GM5508",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE1876",
+      "code_norm": "PSE1876",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH28082",
+      "code_norm": "BH28082",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-HD-030A",
+      "code_norm": "ZTTHD030A",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "51553",
+      "code_norm": "51553",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-5214",
+      "code_norm": "725214",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-514926",
+      "code_norm": "GSP514926",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF1776",
+      "code_norm": "TEF1776",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII Tourer",
+      "chassis": "CM1",
+      "modification": "2.0 (CM1)",
+      "engine_code": "K20A6",
+      "engine_cc": 1998,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII Tourer",
+      "chassis": "CM2",
+      "modification": "2.4 (CM2)",
+      "engine_code": "K24A3",
+      "engine_cc": 2354,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA4",
+      "modification": "2.3 4x4 (RA4)",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA3, RA6",
+      "modification": "2.3 (RA3, RA6)",
+      "engine_code": "F23A7",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA6",
+      "modification": "2.3 (RA6)",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA1",
+      "modification": "2.2 (RA1)",
+      "engine_code": "F22B6",
+      "engine_cc": 2156,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 12,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA1",
+      "modification": "2.2 16V (RA1)",
+      "engine_code": "F22B8",
+      "engine_cc": 2156,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 2,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA3, RA5",
+      "modification": "2.3 16V (RA3, RA5)",
+      "engine_code": "F23A7",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 6,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA4, RA6",
+      "modification": "2.3 16V 4x4 (RA4, RA6)",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": null,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA2",
+      "modification": "2.2 4x4 (RA2)",
+      "engine_code": "F22B9",
+      "engine_cc": 2156,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 1997,
+      "month_to": 9,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "STEPWGN",
+      "chassis": "RF1",
+      "modification": "2.0 (RF1)",
+      "engine_code": "B20B",
+      "engine_cc": 1972,
+      "power_kw": null,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2000,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD TOURER",
+      "chassis": "CN2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD WAGON",
+      "chassis": "CM3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACTY CRAWLER",
+      "chassis": "HA4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACTY STREET",
+      "chassis": "HH3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA7",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA8",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA9",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "S-MX",
+      "chassis": "RH1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "S-MX",
+      "chassis": "RH2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEPWGN",
+      "chassis": "RF2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEPWGN",
+      "chassis": "RF3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEPWGN",
+      "chassis": "RF4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEPWGN",
+      "chassis": "RF5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEPWGN",
+      "chassis": "RF6",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEPWGN",
+      "chassis": "RF7",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEPWGN",
+      "chassis": "RF8",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper arm, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HAB143/1.jpg",
+      "image_url": "https://static.febest.de/images/big/c/c5461sc_p0.jpg",
+      "source_id": "s2",
+      "sha256": "dba63d3252c9b0172dcc0de1ff0d4e4c014a7e8ae10b4069c5bd2965f4d2bba3",
+      "bytes": 206186
+    },
+    {
+      "file": "photos/FEBEST/HAB143/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhab-143%2Fhab-143.jpg",
+      "source_id": "s3",
+      "sha256": "1d1688e8ce55005aa72688dba83d857d01fb2288ff94523c7a0b2257a9171178",
+      "bytes": 122120
+    }
+  ],
+  "notes": [
+    "Dealer description \"Сайлентблок\" matches: all sources show a control arm bushing (inner bushing of the rear upper arm).",
+    "Position: febest.de says rear transverse arm; trodo.com says rear axle upper, inner. No side: trodo shows no left/right, and the same bushing is listed for both the right (52390-...) and left (52400-...) arms.",
+    "All HONDA OE numbers are ASSEMBLY numbers of the whole rear upper arm (amayama: 52390-SX0-013 = ARM COMP., R. RR. UPPER; febest.de marks 52390-SX0-013 with # = assembled unit). 52390-... is the right arm, 52400-... the left arm. They are not the bushing itself; the bushing has no own Honda number in these sources.",
+    "amayama.com lists 52390-SED-003 as the replacement for 52390-SX0-013 and shows CTR CVHO21 and FEBEST HAB143 as aftermarket alternatives of that arm.",
+    "gutap.am analogs are a shop list and unverified; its list also contains ball joints and a boot kit (JIKIU JB28185, FEBEST 0320-ODR, ASVA 0320-RA, LYNXAUTO C1361LR, NTY ZST-HD-000, MAXGEAR 72-4846, JIKIU CB28004), which were left out. ASVA 0301-143 comes only from a trodo.com search by OE 52390SX0003 (rear axle, both sides).",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "febest.de fitment is a chassis list without modifications; sub-trims (ALMAS, F.D/T.H, WGN ALMA, Accord Wagon/Tourer) were merged by chassis code. febest.de also lists ACTY CRAWLER HA4 and ACTY STREET HH3 (kei vans), which looks doubtful next to the other cars.",
+    "Year conflict: Stepwgn RF1 gutap 1996-2000, febest.de 1996-1999; Shuttle RA1 gutap 1994-1998, febest.de 1995-1997.",
+    "A trodo.com search for GV0252 showed a \"Just a moment...\" bot check; it was not passed, so CTR GV0252 was not checked further."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HAB143/febest/",
+      "at": "2026-11-21T09:59:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HAB-143 (form cleared and code typed, result HAB-143)",
+      "at": "2026-11-21T10:00:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_transverse_arm-hab_143",
+      "at": "2026-11-21T10:00:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HAB-143&product_list_limit=48&product_list_order=price (read just before the product page; its own time was not recorded)",
+      "at": "2026-11-21T10:01:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-143",
+      "at": "2026-11-21T10:01:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52390SX0013&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:01:47Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52390SX0003&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:01:49Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search 514926, PSE1876, 72-5214 (no matching bushing shown), GV0252 (bot check, stopped)",
+      "at": "2026-11-21T10:02:22Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52390sx0013",
+      "at": "2026-11-21T10:02:30Z",
+      "useful": true
+    }
+  ]
+}

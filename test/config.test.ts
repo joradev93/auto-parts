@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { parseMarkupPercent, parseSearchLimits } from '../src/config.ts';
+import { parseMarkupPercent, parseSearchLimits, parseSupportPhone } from '../src/config.ts';
 
 test('parseMarkupPercent defaults to 15', () => {
   assert.equal(parseMarkupPercent(undefined), 15);
@@ -29,4 +29,18 @@ test('parseSearchLimits rejects non-positive or non-integer values', () => {
     assert.throws(() => parseSearchLimits({ SEARCH_LIMIT_PER_HOUR: bad }), /SEARCH_LIMIT_PER_HOUR/);
     assert.throws(() => parseSearchLimits({ SEARCH_LIMIT_PER_DAY: bad }), /SEARCH_LIMIT_PER_DAY/);
   }
+});
+
+test('parseSupportPhone: unset or blank means no support phone', () => {
+  assert.equal(parseSupportPhone({}), null);
+  assert.equal(parseSupportPhone({ SUPPORT_PHONE: '  ' }), null);
+});
+
+test('parseSupportPhone: trims and keeps the value as written', () => {
+  assert.equal(parseSupportPhone({ SUPPORT_PHONE: ' +374 10 123456 ' }), '+374 10 123456');
+});
+
+test('parseSupportPhone rejects text and too long values', () => {
+  assert.throws(() => parseSupportPhone({ SUPPORT_PHONE: 'call me' }), /Invalid SUPPORT_PHONE/);
+  assert.throws(() => parseSupportPhone({ SUPPORT_PHONE: '1'.repeat(31) }), /Invalid SUPPORT_PHONE/);
 });

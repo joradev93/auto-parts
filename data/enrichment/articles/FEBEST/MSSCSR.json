@@ -1,0 +1,6586 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MSS-CSR",
+    "code_norm": "MSSCSR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Опора заднего амортизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:48:31Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/MSSCSR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:42:04Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/mounting-shock-absorbers-febest-mss-csr",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:42:40Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/rear_shock_absorber_mounting-mss_csr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:43:30Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR491946&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:44:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4140A505&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:44:40Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear shock absorber mounting",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Опора амортизатора",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ամորտիզատորի հենարան",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s3",
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR491946",
+      "code_norm": "MR491946",
+      "source_ids": [
+        "s3",
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4140A505",
+      "code_norm": "4140A505",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "514501",
+      "code_norm": "514501",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "12-17068-SX",
+      "code_norm": "1217068SX",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MONROE",
+      "code": "MK442",
+      "code_norm": "MK442",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "23301",
+      "code_norm": "23301",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00442346",
+      "code_norm": "00442346",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-4703",
+      "code_norm": "724703",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJA",
+      "code": "A37-9611",
+      "code_norm": "A379611",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAGNUM TECHNOLOGY",
+      "code": "A75005MT",
+      "code_norm": "A75005MT",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "AD-MS-009",
+      "code_norm": "ADMS009",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRISCAN",
+      "code": "8500 27903",
+      "code_norm": "850027903",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "MA-1023LR",
+      "code_norm": "MA1023LR",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADBP800211",
+      "code_norm": "ADBP800211",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "71855",
+      "code_norm": "71855",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BIRTH",
+      "code": "53696",
+      "code_norm": "53696",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "MS23013",
+      "code_norm": "MS23013",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MILES",
+      "code": "DB31251",
+      "code_norm": "DB31251",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "G.U.D.",
+      "code": "GSM001097",
+      "code_norm": "GSM001097",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "760470",
+      "code_norm": "760470",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "73-03575",
+      "code_norm": "7303575",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T423301",
+      "code_norm": "T423301",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "63-15821",
+      "code_norm": "6315821",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "26834",
+      "code_norm": "26834",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P760470",
+      "code_norm": "P760470",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA_W_",
+      "modification": "1.8 DI-D (GA6W)",
+      "engine_code": "4N13",
+      "engine_cc": 1798,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA_W_",
+      "modification": "1.8 DI-D 4WD (GA6W)",
+      "engine_code": "4N13",
+      "engine_cc": 1798,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA_W_",
+      "modification": "1.8 DI-D (GA6W)",
+      "engine_code": "4N13",
+      "engine_cc": 1798,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA_W_",
+      "modification": "1.8 DI-D 4WD (GA6W)",
+      "engine_code": "4N13",
+      "engine_cc": 1798,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA_W_",
+      "modification": "1.6 MIVEC (GA1W)",
+      "engine_code": "4A92",
+      "engine_cc": 1590,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA_W_",
+      "modification": "1.6 MIVEC (GA1W)",
+      "engine_code": "4A92",
+      "engine_cc": 1590,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA_W_",
+      "modification": "1.8 (GA3W)",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA_W_",
+      "modification": "2.0 MIVEC (GA2W)",
+      "engine_code": "4B11; 4J11",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK_, GL_",
+      "modification": "1.5 T-Mivec 4WD",
+      "engine_code": "4B40",
+      "engine_cc": 1499,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2017,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK_, GL_",
+      "modification": "1.5 T-Mivec",
+      "engine_code": "4B40",
+      "engine_cc": 1499,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2017,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK_, GL_",
+      "modification": "1.5 4WD (GK1W)",
+      "engine_code": "4B40",
+      "engine_cc": 1499,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2017,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK_, GL_",
+      "modification": "1.5 T-Mivec 4WD (GK1W)",
+      "engine_code": "4B40",
+      "engine_cc": 1499,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2017,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK_, GL_",
+      "modification": "2.0",
+      "engine_code": "4B11",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2018,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK_, GL_",
+      "modification": "1.5 (GK1W)",
+      "engine_code": "4B40",
+      "engine_cc": 1499,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2017,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK_, GL_",
+      "modification": "Plug-in Hybrid 4WD (GL3W)",
+      "engine_code": "4B12",
+      "engine_cc": 2360,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol/electric",
+      "body": "SUV",
+      "year_from": 2021,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "1.3",
+      "engine_code": "4G13 (16V)",
+      "engine_cc": 1299,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "1.6 (CS3A)",
+      "engine_code": "4G18",
+      "engine_cc": 1584,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 (CS9A)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 i",
+      "engine_code": "4B11",
+      "engine_cc": 1998,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 GDi (CS6A)",
+      "engine_code": "4G94 (GDI)",
+      "engine_cc": 1999,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 (CS6A)",
+      "engine_code": "4G94",
+      "engine_cc": 1999,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "EVO IX",
+      "engine_code": "4G63 Turbo",
+      "engine_cc": 1997,
+      "power_kw": 269,
+      "power_hp": 366,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 7,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII Estate",
+      "chassis": "CS_W, CT_W",
+      "modification": "1.6",
+      "engine_code": "4G18",
+      "engine_cc": 1584,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII Estate",
+      "chassis": "CS_W, CT_W",
+      "modification": "2.0 (CS9W)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.5",
+      "engine_code": "4A91",
+      "engine_cc": 1499,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.6 MIVEC",
+      "engine_code": "4A92",
+      "engine_cc": 1590,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.8 (CY3A, CY6A)",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.8 (CY3A, CY6A)",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "2.0",
+      "engine_code": "4B11",
+      "engine_cc": 1998,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "2.0 i Ralliart 4WD (CY4A)",
+      "engine_code": "4B11-T/C",
+      "engine_cc": 1998,
+      "power_kw": 177,
+      "power_hp": 241,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.8 DI-D",
+      "engine_code": "4N13",
+      "engine_cc": 1798,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.8 DI-D (CY9A)",
+      "engine_code": "4N13",
+      "engine_cc": 1798,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "2.0 DI-D (CY8A)",
+      "engine_code": "BKD; BWC",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.8 Flexfuel (CY3A, CY6A)",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol/ethanol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.8 Bifuel (CY3A, CY6A)",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.5 Bifuel",
+      "engine_code": "4A91",
+      "engine_cc": 1499,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.8 Flexfuel (CY3A)",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "petrol/ethanol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "2.0 i (CY4A)",
+      "engine_code": "4B11",
+      "engine_cc": 1998,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "2.0 (CY4A)",
+      "engine_code": "4B11",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "2.0 EVO X",
+      "engine_code": null,
+      "engine_cc": 1998,
+      "power_kw": 257,
+      "power_hp": 349,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "2.0 EVO X",
+      "engine_code": null,
+      "engine_cc": 1998,
+      "power_kw": 296,
+      "power_hp": 402,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII",
+      "chassis": "CY_A, CZ_A",
+      "modification": "1.8 Mivec",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "1.5",
+      "engine_code": "4A91",
+      "engine_cc": 1499,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "1.6 MIVEC",
+      "engine_code": "4A92",
+      "engine_cc": 1590,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "1.8 MIVEC (CX3A, CX6A)",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "1.8 (CX3A)",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "2.0 Ralliart 4WD (CX4A)",
+      "engine_code": "4B11-T/C",
+      "engine_cc": 1998,
+      "power_kw": 177,
+      "power_hp": 241,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "1.8 DI-D",
+      "engine_code": "4N13",
+      "engine_cc": 1798,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "1.8 DI-D (CX9A)",
+      "engine_code": "4N13",
+      "engine_cc": 1798,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "2.0 DI-D (CX8A)",
+      "engine_code": "BKD; BWC",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "1.8 Flex (CX3A, CX6A)",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol/ethanol",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "1.5 Bifuel",
+      "engine_code": "4A91",
+      "engine_cc": 1499,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol/LPG",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VIII Sportback",
+      "chassis": "CX_A",
+      "modification": "1.8 Bifuel (CX3A, CX6A)",
+      "engine_code": "4B10",
+      "engine_cc": 1798,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "petrol/LPG",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER CARGO Estate Van",
+      "chassis": "CS_W",
+      "modification": "1.6 (CS3W)",
+      "engine_code": "4G18",
+      "engine_cc": 1584,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER CARGO Estate Van",
+      "chassis": "CS_W",
+      "modification": "2.0 (CS9W)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.0 4WD (CU2W)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.0 Turbo 4WD (CU2W)",
+      "engine_code": "4G63 Turbo; 4G63-T (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 148,
+      "power_hp": 201,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.0 Turbo-R 4WD (CU2W)",
+      "engine_code": "4G63 Turbo",
+      "engine_cc": 1997,
+      "power_kw": 177,
+      "power_hp": 241,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.0 (CU2W)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.4 4WD (CU5W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.4 4WD (CU4W)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.4 4WD (CU5W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 119,
+      "power_hp": 162,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.4 HDD Mivec (CU5W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II",
+      "chassis": "CW_W",
+      "modification": "2.0 (CW4W)",
+      "engine_code": "4B11",
+      "engine_cc": 1998,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II",
+      "chassis": "CW_W",
+      "modification": "2.0 4WD",
+      "engine_code": "4B11",
+      "engine_cc": 1998,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II",
+      "chassis": "CW_W",
+      "modification": "2.4 4WD (CW5W)",
+      "engine_code": "4B12",
+      "engine_cc": 2360,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II",
+      "chassis": "CW_W",
+      "modification": "2.4 (CW5W)",
+      "engine_code": "4B12",
+      "engine_cc": 2360,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II",
+      "chassis": "CW_W",
+      "modification": "3.0 4WD (CW6W)",
+      "engine_code": "6B31",
+      "engine_cc": 2998,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II",
+      "chassis": "CW_W",
+      "modification": "3.0 AWD",
+      "engine_code": "6B31",
+      "engine_cc": 2998,
+      "power_kw": 164,
+      "power_hp": 223,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II",
+      "chassis": "CW_W",
+      "modification": "2.0 DI-D (CW8W)",
+      "engine_code": "BSY",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II",
+      "chassis": "CW_W",
+      "modification": "2.2 DI-D 4WD",
+      "engine_code": "4HK; 4HN",
+      "engine_cc": 2179,
+      "power_kw": 115,
+      "power_hp": 156,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II",
+      "chassis": "CW_W",
+      "modification": "2.4 Flex 4WD",
+      "engine_code": "4B12",
+      "engine_cc": 2360,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol/ethanol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II",
+      "chassis": "CW_W",
+      "modification": "3.0 4WD (CW6W)",
+      "engine_code": "6B31",
+      "engine_cc": 2998,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 (GF2W)",
+      "engine_code": "4B11",
+      "engine_cc": 1998,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 4WD (GF7W, GF2W)",
+      "engine_code": "4B11",
+      "engine_cc": 1998,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 (GF7W)",
+      "engine_code": "4J11",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 8,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 4WD (GF7W)",
+      "engine_code": "4J11",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 8,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.4 4WD (GF8W)",
+      "engine_code": "4J12",
+      "engine_cc": 2360,
+      "power_kw": 124,
+      "power_hp": 169,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 Hybrid 4WD (GG2W)",
+      "engine_code": "Y61; 4B11; S61",
+      "engine_cc": 1998,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol/electric",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 1,
+      "year_to": 2021,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 (GF7W)",
+      "engine_code": "4J11",
+      "engine_cc": 1998,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 4,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.4 4WD",
+      "engine_code": "4B12",
+      "engine_cc": 2360,
+      "power_kw": 123,
+      "power_hp": 167,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "3.0 4WD",
+      "engine_code": "6B31",
+      "engine_cc": 2998,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 3,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.4 Hybrid 4WD (GG3W)",
+      "engine_code": "4B12",
+      "engine_cc": 2360,
+      "power_kw": 153,
+      "power_hp": 208,
+      "fuel": "petrol/electric",
+      "body": null,
+      "year_from": 2018,
+      "month_from": 9,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 Bifuel",
+      "engine_code": "4J11",
+      "engine_cc": 1998,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol/LPG",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.4 Hybrid 4WD",
+      "engine_code": "4B12",
+      "engine_cc": 2360,
+      "power_kw": 165,
+      "power_hp": 224,
+      "fuel": "petrol/electric",
+      "body": null,
+      "year_from": 2019,
+      "month_from": 9,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "Plug-in Hybrid (GG2W)",
+      "engine_code": "Y61; 4B11; S61",
+      "engine_cc": 1998,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol/electric",
+      "body": "SUV",
+      "year_from": 2017,
+      "month_from": 9,
+      "year_to": 2021,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "3.0 GT 4WD",
+      "engine_code": "6B31",
+      "engine_cc": 2998,
+      "power_kw": 167,
+      "power_hp": 227,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 8,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "3.0 4WD",
+      "engine_code": "6B31",
+      "engine_cc": 2998,
+      "power_kw": 165,
+      "power_hp": 224,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 Bifuel 4WD",
+      "engine_code": "4J11",
+      "engine_cc": 1998,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol/LPG",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2022,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER II Van",
+      "chassis": "CW_W",
+      "modification": "Di-D 4WD (CW8W)",
+      "engine_code": "BSY",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2010,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III Van",
+      "chassis": "GF_W, GG_W",
+      "modification": "Hybrid 4WD (GG3W)",
+      "engine_code": "4B12",
+      "engine_cc": 2360,
+      "power_kw": 153,
+      "power_hp": 208,
+      "fuel": "petrol/electric",
+      "body": null,
+      "year_from": 2018,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 Hybrid 4WD (GG2W)",
+      "engine_code": "4B11,S61,Y61",
+      "engine_cc": 1998,
+      "power_kw": null,
+      "power_hp": 121,
+      "fuel": "petrol/electric",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 Hybrid 4WD (GG2W)",
+      "engine_code": "4B11,S61,Y61",
+      "engine_cc": 1998,
+      "power_kw": null,
+      "power_hp": 118,
+      "fuel": "petrol/electric",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER III",
+      "chassis": "GG_W, GF_W, ZJ, ZL, ZK",
+      "modification": "2.0 Hybrid 4WD (GG2W)",
+      "engine_code": "4B11,S61,Y61",
+      "engine_cc": 1998,
+      "power_kw": null,
+      "power_hp": 189,
+      "fuel": "petrol/electric",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "AIRTREK",
+      "chassis": "CU#",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "AIRTREK/OUTLANDER",
+      "chassis": "CU2-5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "AIRTREK/OUTLANDER",
+      "chassis": "CU2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "AIRTREK/OUTLANDER",
+      "chassis": "CU4W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "AIRTREK/OUTLANDER",
+      "chassis": "CU5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA1W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA1W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA1W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA3W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA4W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA6W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ASX",
+      "chassis": "GA8W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "COLT",
+      "chassis": "Z21A/Z22A/Z23A/Z24A/Z25A/Z26A/Z27A/Z28A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "COLT/COLT PLUS",
+      "chassis": "Z20#",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA D:5",
+      "chassis": "CV0#",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA D:5",
+      "chassis": "CV1W",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA D:5/SPACE WAGON",
+      "chassis": "CV0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA D:5/SPACE WAGON",
+      "chassis": "CV2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA D:5/SPACE WAGON",
+      "chassis": "CV4W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA D:5/SPACE WAGON",
+      "chassis": "CV5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA D5",
+      "chassis": "CV5W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DION",
+      "chassis": "CR#",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DION",
+      "chassis": "CR#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DION",
+      "chassis": "CR5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DION",
+      "chassis": "CR5W/CR6W/CR9W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DION",
+      "chassis": "CR6W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DION",
+      "chassis": "CR9W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS <PHEV>",
+      "chassis": "GL0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2021,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS <PHEV>",
+      "chassis": "GL0W",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2020,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK0W",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK0W",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GK0W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": 9,
+      "year_to": 2019,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE CROSS",
+      "chassis": "GL0W",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2020,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT FORTIS SPORTBACK",
+      "chassis": "CX0#",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT FORTIS/LANCER EVOLUTION",
+      "chassis": "CY,CZ#",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2016,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT FORTIS/LANCER EVOLUTION",
+      "chassis": "CY4A/CZ4A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER CEDIA",
+      "chassis": "CS",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS,CT#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS,CT#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS,CT#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS,CT#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS,CT#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS1A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS2A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS3A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS3A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS3W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS5A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS6A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS6A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS6W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS7A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS7A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS7W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS9A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CT9A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CT9A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CT9A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CX0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY,CZ#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2017,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY,CZ#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2017,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY,CZ#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY,CZ#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY,CZ#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY,CZ#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY,CZ#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY1A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY2A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY3A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY5A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY5A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY5A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY6A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY8A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CY9A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CZ4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CZ4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CZ4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CZ4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CZ4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER SPORTBACK",
+      "chassis": "CX0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER SPORTBACK",
+      "chassis": "CX0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER SPORTBACK",
+      "chassis": "CX0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2017,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER SPORTBACK",
+      "chassis": "CX0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER SPORTBACK",
+      "chassis": "CX0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER SPORTBACK",
+      "chassis": "CX3A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER SPORTBACK",
+      "chassis": "CX4A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER SPORTBACK",
+      "chassis": "CX5A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER SPORTBACK",
+      "chassis": "CX6A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER,LANCER CEDIA",
+      "chassis": "CS,CT#",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER/LANCER CLASSIC",
+      "chassis": "CS,CT#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": 2011,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MIRAGE",
+      "chassis": "A03A",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU2,5W",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU4,5W",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU4,5W",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU4,5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU4W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW4W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW4W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW4W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW5W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW6W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW6W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW6W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW6W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW6W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CW8W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 4,
+      "year_to": 2020,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2019,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": 7,
+      "year_to": 2021,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF0W",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 8,
+      "year_to": 2021,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF3W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF4W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF4W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF6W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF6W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF7W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF7W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF8W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "GF8W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER PHEV",
+      "chassis": "GG0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": 2022,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER PHEV",
+      "chassis": "GG0#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 8,
+      "year_to": 2021,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER PHEV",
+      "chassis": "GG0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 2,
+      "year_to": 2016,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER PHEV",
+      "chassis": "GG0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 11,
+      "year_to": 2022,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER PHEV",
+      "chassis": "GG0W",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 12,
+      "year_to": 2021,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER PHEV",
+      "chassis": "GG0W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": 1,
+      "year_to": 2022,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER PHEV",
+      "chassis": "GG2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER PHEV",
+      "chassis": "GG2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER SPORT",
+      "chassis": "GA0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER SPORT",
+      "chassis": "GA0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER SPORT",
+      "chassis": "GA0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER SPORT",
+      "chassis": "GA2W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER-PHEV",
+      "chassis": "GG2W",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": 8,
+      "year_to": 2022,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "GA0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "GA0#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "GA0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "GA0#",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "GA2W",
+      "modification": "CANADA/MMNA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "GA2W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 2,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "GA3W",
+      "modification": "JPP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MSSCSR/1.jpg",
+      "sha256": "6907e9727f4dc49f8b18a347ce061ac9fbd86efcf14413c2625a9136fac70f4d",
+      "bytes": 150884,
+      "image_url": "https://static.febest.de/images/big/u/u2qhgc3_p0.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MSSCSR/2.jpg",
+      "sha256": "8a4e9276f32812c80dc6c0906e8ebe1905c5d84773158d70eaf7fd3727a377ec",
+      "bytes": 18766,
+      "image_url": "https://picture.new.by/images/4674/8b97549433732360570496cfb92898f9df0402e3.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MSSCSR/3.jpg",
+      "sha256": "bcc23d8f473d6d2776bfa64514dcf84823d3acbe2e3fb5b48f83b84258138356",
+      "bytes": 104096,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmss-csr%2Fmss-csr.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "gutap.am (shop) and trodo.com (aggregator) probably both take their fitment, OE numbers and analogs from TecDoc data.",
+    "febest.de lists only OE MITSUBISHI MR491946; OE 4140A505 comes from gutap.am and trodo.com.",
+    "febest.de fitment rows are frame-level catalog entries; the bracket code in modification ([GE], [EUR], [NA], [JPN]) is the market code exactly as febest.de shows it. febest.de lists more models than TecDoc (Airtrek, Colt, Delica D:5, Dion, Galant Fortis, Grandis, Mirage, RVR, Outlander Sport).",
+    "Repair kits found under the same OE number were not stored as analogs (a kit is a different product): BLUE PRINT ADBP800215, FEBI BILSTEIN 174684, ORIGINAL IMPERIUM 71855/2, DENCKERMANN D600357, SNR KB973.02.",
+    "trodo.com lists GSP 514501 for front and rear axle (left and right), MAXGEAR 72-4703 for rear axle both sides, ACKOJA A37-9611 and NTY AD-MS-009 for rear axle left/right; all other stored analogs are listed for rear axle.",
+    "gutap.am gives no fitting position; position rear axle comes from febest.de (name REAR SHOCK ABSORBER MOUNTING) and trodo.com (Fitting Position: Rear Axle). Body type in fitment comes from gutap.am only.",
+    "gutap.am does not list LANCER VII sedan, LANCER VIII sedan, LANCER CARGO and the OUTLANDER Van rows that trodo.com lists; three OUTLANDER III 2.0 Hybrid 4WD (GG2W) rows (118/121/189 hp) appear only on gutap.am.",
+    "trodo.com EAN: 4056111041384.",
+    "Year conflict for MITSUBISHI OUTLANDER II (CW_W) 3.0 AWD (223 hp): gutap.am gives 2006-2010, trodo.com gives 11/2006-12/2013; trodo dates kept in the row."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MSSCSR/febest/ (gutap.js)",
+      "at": "2026-11-21T10:42:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MSS-CSR&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:42:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/mounting-shock-absorbers-febest-mss-csr (trodo.js)",
+      "at": "2026-11-21T10:42:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=MSS-CSR (form showed MSS-CSR, 1 result) -> https://febest.de/en/details/rear_shock_absorber_mounting-mss_csr",
+      "at": "2026-11-21T10:43:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4140A505&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:44:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR491946&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:44:42Z",
+      "useful": true
+    }
+  ]
+}

@@ -93,32 +93,48 @@ browser. Expand collapsed lists ("Применяемость", "Compatible vehic
 before reading: most fitment is hidden behind them.
 
 **Start with these two for every article** (TecDoc-style data, full fitment
-per modification, OE numbers, analogs):
+per modification, OE numbers, analogs). Read both with the ready extractor
+scripts in this folder, not with screenshots, screen clicks or
+`get_page_text`:
 
 1. `https://gutap.am/detail/<CODE_NORM>/<brand-lowercase>/` — Armenian shop
-   catalog (e.g. `/detail/1072502/lemf%C3%B6rder/`). Tabs: «Оригинальные
-   номера», «Применяемость» (click «+ MAKE» and each model row), «Аналоги».
-2. `https://www.trodo.com/` — search the brand + code; product URLs look like
-   `/rod-assembly-lemforder-10725-02`. Expand every group under "Tie rod
-   assemblies for these vehicles" (or the matching category) and read "OE
-   Numbers". Reject non-essential cookies.
+   catalog (e.g. `/detail/1072502/lemf%C3%B6rder/`). Run `gutap.js`: it opens
+   «Оригинальные номера» and «Применяемость», expands every make and model,
+   and returns OE numbers, fitment, analogs and the product photo URLs.
+2. `https://www.trodo.com/` — search the brand + code
+   (`/catalogsearch/result?q=<code>&product_list_limit=48&product_list_order=price`),
+   then open the product from the results. Run `trodo.js` on the product page
+   (technical info with fitting position, fitment of every vehicle group, OE
+   numbers, photo URLs) and on search pages (one line per product: name and
+   fitting position). Search trodo by each OE number to find analogs: the
+   result list already shows each product's fitting position, so you do not
+   need to open every analog to check its side. Reject non-essential cookies.
+
+How to run an extractor: `Read` the script once, then pass its whole text as
+the `text` of `javascript_tool` (in a `browser_batch` right after
+`navigate`). The tool shows only ~1000 characters of a result; the script
+keeps the full result in `window.__e` and prints its length. Read the rest in
+the SAME `browser_batch` call or the next one with several
+`javascript_tool` calls: `window.__e.slice(950, 1900)`,
+`window.__e.slice(1900, 2850)`, and so on. The tool stops a call after 45 s,
+so on big pages (many models) a script returns `models.complete: false`:
+run the same script again on the same page (no reload) and it loads the
+rest. Read `window.__e` only after `complete` is true. If the tool blocks a
+result as "Cookie/query string data", read the same slice in two smaller
+halves. If a script returns nothing
+useful (the page layout changed), fall back to `get_page_text` once and say
+so in the final report.
 
 gutap.am is `shop`, trodo.com is `aggregator`, so a fact both show is
 verified. Note in `notes` that both probably come from TecDoc data.
 
 Browser tips: the gutap.am brand slug is not always the brand name (SAKURA is
 `/detail/a17830/sakura-automotive/`); if the URL shows an empty page, use the
-gutap search box. gutap.am tab links may ignore clicks by element ref — click
-by screen position. gutap photos are hosted on picture.new.by (robots has no
-rules); the page does not expose image URLs to `get_page_text`, so a single
-`curl` of the gutap `/detail/` page (robots allows it) is fine to find them.
-amayama.com: `get_page_text` returns only "enable Javascript" — use
-`read_page` or screenshots.
-trodo.com: vehicle groups open more reliably by screen-position clicks; open a
-model row with a separate click after its group has opened. Search results in
-"Best Match" order repeat items across pages — filter by category, sort by
-price and add `product_list_limit=48`. If `get_page_text` returns only the
-footer, use `read_page`. Do not guess product URLs; open them from search.
+gutap search box. gutap photos are hosted on picture.new.by (robots has no
+rules). amayama.com: `get_page_text` returns only "enable Javascript" — use
+`read_page`. trodo.com: "Best Match" search order repeats items across pages,
+so always sort by price with `product_list_limit=48`. Do not guess product
+URLs; open them from search.
 febest.de: search results appear ~2 s after load (JavaScript). Parallel
 researchers share one Chrome session, and the febest.de search form keeps the
 code another researcher typed: the `/catalog?code=` URL can show "Total 0" or
@@ -133,6 +149,30 @@ they are OEM catalogs (`oem_catalog`) with per-frame fitment.
 Parallel researchers share one Chrome tab group. If your tab disappears or a
 tool says the tab/group does not exist, call `tabs_context_mcp` again and open
 a new tab; do not worry about tabs you cannot close.
+
+## Token budget
+
+Every tool call makes the model read your whole context again, so the number
+of calls and the size of what stays in context decide the cost. On 2026-11-21
+an average article took ~93 calls with up to ~184k tokens of context, which
+used Jora's 5-hour limit after 50-60 articles.
+
+- Aim for about 40 tool calls per article.
+- Put several browser actions into one `browser_batch` (navigate + extractor
+  + the `window.__e` slices; or several trodo searches one after another).
+- No screenshots, unless a page can only be read or clicked by position.
+  Then use `scale: 0.5`. Each screenshot stays in context until the end.
+- Prefer the extractor scripts and `find` to `get_page_text`/`read_page` of a
+  whole page. Never read the same page twice.
+- Do not read other articles' JSON files; the example below shows the format.
+- Write the JSON once with one small Node script (scratch dir outside the
+  repo) and run `enrich:check` in the same Bash call. Fix and rerun only when
+  it fails.
+- Time stamps: the extractor scripts return `at` (the real UTC time the page
+  was read); use it as `fetched_at`. For pages read without an extractor, add
+  a `javascript_tool` call `new Date().toISOString()` to the same
+  `browser_batch` that reads the page. Do not reload a page or make a Bash
+  call only to read the time.
 
 ## Status
 
@@ -172,77 +212,19 @@ Leave the flags out when the list is complete.
 
 ## Sites
 
-Check the terms of use and `robots.txt` of every new site before using it.
-Report each check (site, result, date) in your final report; only the main
-session adds rows here, so parallel researchers never edit this file.
+Use these without further checks: gutap.am (`shop`), trodo.com
+(`aggregator`), febest.de (`brand_catalog`), amayama.com and partsouq.com
+(`oem_catalog`), and the brand's own catalog when `sites.md` lists it.
+Before you use any other site, read `sites.md` (same folder): it lists the
+blocked sites, the allowed ones with their `kind`, and the dealer-shop rule.
+Check the terms of use and `robots.txt` of every site that is not in it, and
+report each check (site, result, date) in your final report; only the main
+session edits `sites.md`. Never click through a bot check or CAPTCHA. Never
+change the User-Agent or use any other trick to get past a block.
 
-Blocked (terms forbid bots/scrapers):
-
-| site | checked | why |
-|---|---|---|
-| 7zap.com | 2026-11-18 | terms forbid bots, scrapers, crawlers |
-| tachka.ru | 2026-11-17 | user agreement forbids automated data collection |
-| web2.carparts-cat.com | 2026-11-17 | robots.txt `Disallow: /` (MEYLE's catalog) |
-| realoem.com | 2026-11-17 | robots.txt `Disallow: /` for ClaudeBot |
-
-Gave 403 / bot protection to WebFetch or curl on 2026-11-17 — try them in the
-browser before giving up: autoparts.toyota.com, amayama.com, partsouq.com,
-toyotapartsnow.com, leebmann24.com, spareto.com, turnermotorsport.com,
-fcpeuro.com, ecstuning.com, parts.olathetoyota.com (bot check page),
-parts.infinitiusa.com, finditparts.com, group1autoparts.com, febest.ru.
-Also blocked: autopartsmarket.ae (terms forbid scraping), aftermarket.zf.com (ZF/LEMFÖRDER terms 4.1 forbid
-bots), partsavatar.ca (terms forbid robots), autoopt.ru (captcha; asks to use
-its official MCP instead of scraping). robots.txt disallows ClaudeBot /
-anthropic-ai / Claude-Web on: sakurafilter.com, filterfinder.co.uk, roffix.com,
-twlnz.co.nz, avtoparts.biz, spareza.com, euroauto.ru.
-Gave 403 / errors to WebFetch or curl (2026-11-17), try in the browser: autodoc.co.uk, avto.pro, plenty.parts, chipdip.by,
-technolux.dp.ua, sparox.ru, port3.ru, autocode.ru, emex.pro,
-alpha-carparts.com.
-
-Never change the User-Agent or use any other trick to get past a block.
-
-Allowed:
-
-| site | kind | checked | notes |
-|---|---|---|---|
-| avtoall.ru | oem_catalog (its `/catalog/` GAZ/UAZ factory catalogs) / shop (product pages) | 2026-11-17 | robots allows product and `/catalog/` pages; no bot ban; footer forbids copying materials (Jora: download photos anyway); same company as autoopt.ru |
-| patron.ru | brand_catalog | 2026-11-17 | PATRON's own catalog (Shate-M, Belarus); robots allows all; curl 403, works in Chrome; full OE numbers and fitment per engine |
-| amayama.com | oem_catalog | 2026-11-17 | works in Chrome; robots allows `/en/part/`; no bot ban; copyright clause on content (Jora: download photos anyway); EPC diagram pages show a CAPTCHA — leave them |
-| partsouq.com | oem_catalog | 2026-11-17 | works in Chrome; robots blocks only `/cdn-cgi/`; terms (`/en/terms-2.html`) have no bot ban; compatibility tables per car |
-| gutap.am | shop | 2026-11-17 | robots allows `/detail/`; Armenian catalog with TecDoc-style applicability, OE numbers, analogs; START HERE |
-| trodo.com | aggregator | 2026-11-17 | "TecDoc Inside"; full fitment per modification with kW/PS/months, OE numbers; Cloudflare blocks curl/WebFetch, works in Chrome; START HERE |
-| winparts.co.uk | aggregator | 2026-11-17 | robots allows product pages; terms have no bot ban; TecDoc-style cross-refs and fitment |
-| exist.ru | aggregator | 2026-11-17 | robots allows `/Price/`; no terms page found; good for Russian names |
-| meyle.com | brand_catalog | 2026-11-17 | robots OK, no bot ban; terms forbid storing catalog images (Jora: download photos anyway) |
-| toyotapartsdeal.com | oem_catalog | 2026-11-17 | robots allows `/oem/`; no bot ban; curl gets 403, readable in the browser; US genuine-parts dealer with EPC-style fitment |
-| mylparts.com | oem_catalog | 2026-11-17 | robots allows Claude-User (crawl-delay 10); no bot ban; Lexus genuine-parts dealer |
-| masuma.com | brand_catalog | 2026-11-17 | robots disallows only search/filter pages |
-| nissanpartsdeal.com | oem_catalog | 2026-11-17 | robots allows `/parts/`; WebFetch works (curl 403); same operator as toyotapartsdeal.com |
-| autopartsprime.com | oem_catalog | 2026-11-17 | sales policy has no bot ban; same platform as nissanpartsdeal (not independent) |
-| hyundaipartsdeal.com | oem_catalog | 2026-11-17 | robots open for `/genuine/`; no bot ban; WebFetch works |
-| kiapartsnow.com | oem_catalog | 2026-11-17 | same operator and rules as hyundaipartsdeal.com (not independent) |
-| febest.de | brand_catalog | 2026-11-17 | robots empty; no bot ban; search `/catalog?code=TAB-177`; photos on static.febest.de (robots-blocked; Jora: download anyway) |
-| catalog.gmb.jp | brand_catalog | 2026-11-17 | GMB catalog (JavaScript, use the browser); gmb.jp terms forbid copying photos (Jora: download anyway) |
-| gmb.jp | brand_catalog | 2026-11-17 | robots OK; terms have no bot ban |
-| emex.ru | aggregator | 2026-11-17 | robots allows `/products/`; buyer offer has no bot ban |
-| apex.ru | shop | 2026-11-17 | robots allows `/autoparts`; offer has no bot ban |
-| metaco.parts | brand_catalog | 2026-11-17 | METACO catalog; no robots.txt, no terms found |
-| agroteh26.ru | shop | 2026-11-17 | robots allows product pages; no bot ban |
-| inter-agro.com.ua | shop | 2026-11-17 | robots open; offer has no bot ban; same platform as mtz.in.ua |
-| mtz.in.ua | shop | 2026-11-17 | robots allows product pages |
-| performanceparts.com.au | shop | 2026-11-17 | robots blocks only cart/admin; terms have no bot ban |
-| cj-motor.com | shop | 2026-11-17 | robots OK; no terms page found |
-
-Genuine-parts dealer shops (*partsdeal.com, *partsnow.com, autopartsprime.com,
-mylparts.com…) count as `oem_catalog` (Jora, 2026-11-18: "yes on this phase") —
-they show the car maker's EPC data. They
-often run on one platform and show the same data: treat sites of one
-operator as ONE source.
-
-Never click through a bot check or CAPTCHA. If a page shows one, leave it.
-
-Time stamps: every `at` and `fetched_at` must be a real `date -u` reading
-taken when you did it. Never estimate times.
+Time stamps: every `at` and `fetched_at` must be a real reading taken when
+you did it (`date -u`, or the `at` an extractor script returns). Never
+estimate times.
 
 ## Example
 

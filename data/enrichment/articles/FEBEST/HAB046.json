@@ -1,0 +1,785 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HAB046",
+    "code_norm": "HAB046",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней цапфы"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:03:25Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_knuckle_bushing-hab_046",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:02:35Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HAB046/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:00:48Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/bush-control-arm-mounting-febest-hab-046",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:01:38Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/52368s3n003",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:02:46Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52368S3N003&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:02:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear knuckle bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի բռունցքի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52368-S3N-003",
+      "code_norm": "52368S3N003",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-4135",
+      "code_norm": "RU4135",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED10734",
+      "code_norm": "TED10734",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J54022AYMT",
+      "code_norm": "J54022AYMT",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0301-046",
+      "code_norm": "0301046",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-4135",
+      "code_norm": "GOM4135",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516089",
+      "code_norm": "516089",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ4135",
+      "code_norm": "GOJ4135",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-01061-SX",
+      "code_norm": "7701061SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9446",
+      "code_norm": "C9446",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10204",
+      "code_norm": "PSE10204",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH28054",
+      "code_norm": "BH28054",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-HD-022A",
+      "code_norm": "ZTTHD022A",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516089",
+      "code_norm": "GSP516089",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "Accord Tourer",
+      "chassis": "CM1",
+      "modification": "2.0 (CM1)",
+      "engine_code": "K20A6",
+      "engine_cc": 1998,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Tourer",
+      "chassis": "CM2",
+      "modification": "2.4 (CM2)",
+      "engine_code": "K24A3",
+      "engine_cc": 2354,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Tourer",
+      "chassis": "CN2",
+      "modification": "CN2 (EU market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Wagon",
+      "chassis": "CM1",
+      "modification": "CM1 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Wagon",
+      "chassis": "CM2",
+      "modification": "CM2 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Wagon",
+      "chassis": "CM3",
+      "modification": "CM3 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Wagon Alma",
+      "chassis": "CM2",
+      "modification": "CM2 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Wagon Alma",
+      "chassis": "CM3",
+      "modification": "CM3 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Acty Crawler",
+      "chassis": "HA4",
+      "modification": "HA4 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Acty Street",
+      "chassis": "HH3",
+      "modification": "HH3 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey Almas",
+      "chassis": "RA6",
+      "modification": "RA6 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey Almas",
+      "chassis": "RA7",
+      "modification": "RA7 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RA6",
+      "modification": "RA6 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RA6",
+      "modification": "RA6 (GN market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RA6",
+      "modification": "RA6 (SEA market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RA7",
+      "modification": "RA7 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RA8",
+      "modification": "RA8 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RA8",
+      "modification": "RA8 (GN market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RA8",
+      "modification": "RA8 (SEA market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RA9",
+      "modification": "RA9 (JP market)",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RL1, RA6, RA_",
+      "modification": "2.3 (RA6)",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Shuttle",
+      "chassis": "RA",
+      "modification": "2.3 16V 4x4 (RA4, RA6)",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": null,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HAB046/1.jpg",
+      "sha256": "82a57bba102396f1ddde443fa9645ed3b99958f734a21d774ded752b68ce54e6",
+      "bytes": 84977,
+      "image_url": "https://static.febest.de/images/big/u/u1hc8g2_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HAB046/2.jpg",
+      "sha256": "1774f455c45dfa513c791b381ef8c123cf0763adc87d34beec34e414300edb02",
+      "bytes": 100220,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhab-046%2Fhab-046.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "Part names differ by source: febest.de \"Rear knuckle bushing\", Honda/amayama.com \"Bush B, Rr. Lower Arm\" (52368-S3N-003), trodo.com \"Bush, control arm mounting\", gutap.am \"Сайлентблок рычага\". The dealer description (rear knuckle bush) matches febest.de.",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "trodo.com lists engine codes \"K20Z2; K20A6\" for Accord Tourer 2.0 (CM1); gutap.am lists K20A6 only.",
+    "Conflict: trodo.com lists Odyssey (RL1, RA6, RA_) 2.3 (RA6) F23A 07/2002-09/2003; gutap.am lists the same F23A 2.3 4x4 as Shuttle (RA) (RA4, RA6) 1997-2002; febest.de lists Odyssey RA6 2000-2003 (GN/SEA markets). Kept as separate rows.",
+    "febest.de also lists Acty Crawler HA4 and Acty Street HH3 (JP market), which no other source shows; amayama.com lists only Accord Tourer, Accord Wagon and Odyssey for 52368-S3N-003.",
+    "Analogs JAPANPARTS RU-4135, TEDGUM TED10734, YAMATO J54022AYMT and ASVA 0301-046 were found on trodo.com by searching the OE number 52368S3N003; the other analogs come from gutap.am only.",
+    "febest.de brand country and country of manufacture were not shown on the pages read."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HAB046/febest/",
+      "at": "2026-11-21T10:00:48Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search q=HAB-046 (1 result), then https://www.trodo.com/bush-control-arm-mounting-febest-hab-046",
+      "at": "2026-11-21T10:01:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HAB-046 (form cleared, code typed, result HAB-046 confirmed)",
+      "at": "2026-11-21T10:02:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_knuckle_bushing-hab_046",
+      "at": "2026-11-21T10:02:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52368s3n003",
+      "at": "2026-11-21T10:02:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52368S3N003&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:02:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://picture.new.by/images/4674/9d417b136d2e4ce4ab8417ff8ed01bf9f2207b3f.jpg (gutap photo, 3.8 KB thumbnail, rejected)",
+      "at": "2026-11-21T10:03:25Z",
+      "useful": false
+    }
+  ]
+}

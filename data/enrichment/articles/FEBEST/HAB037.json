@@ -1,0 +1,2483 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HAB037",
+    "code_norm": "HAB037",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "САЙЛЕНТБЛОК"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:04:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_arm_bushing-hab_037",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "fetched_at": "2026-11-21T10:00:17Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ],
+      "brand": "FEBEST"
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HAB037/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:59:37Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-037",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:01:05Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52355SX0020&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:02:07Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52360SX0020&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:02:21Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52350S9VA00&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:02:32Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/honda/52355sx0020",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:01:22Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/honda/52360sx0020",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:01:24Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.amayama.com/en/part/honda/52350s9va00",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:01:25Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear arm bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower, outer",
+    "source_ids": [
+      "s3",
+      "s1"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-SYK-000",
+      "code_norm": "52360SYK000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-STK-A01",
+      "code_norm": "52360STKA01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52355-STK-A01",
+      "code_norm": "52355STKA01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52355-SYK-000",
+      "code_norm": "52355SYK000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52355-SX0-010",
+      "code_norm": "52355SX0010",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52355-S7S-J00",
+      "code_norm": "52355S7SJ00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-SX0-020",
+      "code_norm": "52360SX0020",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-SED-E01",
+      "code_norm": "52360SEDE01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-S9V-A00",
+      "code_norm": "52360S9VA00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52355-SX0-A02",
+      "code_norm": "52355SX0A02",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52355-SX0-000",
+      "code_norm": "52355SX0000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52350-S9V-A00",
+      "code_norm": "52350S9VA00",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-SJK-010",
+      "code_norm": "52360SJK010",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-SX0-010",
+      "code_norm": "52360SX0010",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-S7S-J00",
+      "code_norm": "52360S7SJ00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52355-SX0-A01",
+      "code_norm": "52355SX0A01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52355-SJK-010",
+      "code_norm": "52355SJK010",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52350-S0X-A00",
+      "code_norm": "52350S0XA00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-SX0-A02",
+      "code_norm": "52360SX0A02",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-SX0-000",
+      "code_norm": "52360SX0000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-S0X-A00",
+      "code_norm": "52360S0XA00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52355-SX0-020",
+      "code_norm": "52355SX0020",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52355-SED-E01",
+      "code_norm": "52355SEDE01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52360-SX0-A01",
+      "code_norm": "52360SX0A01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516088",
+      "code_norm": "516088",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-HD-030B",
+      "code_norm": "ZTTHD030B",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0301-037",
+      "code_norm": "0301037",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-5202",
+      "code_norm": "725202",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J54026BYMT",
+      "code_norm": "J54026BYMT",
+      "source_ids": [
+        "s2",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-4134",
+      "code_norm": "RU4134",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00213-SX",
+      "code_norm": "7700213SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH28052",
+      "code_norm": "BH28052",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9277",
+      "code_norm": "C9277",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-01973-SX",
+      "code_norm": "7701973SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE1873",
+      "code_norm": "PSE1873",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5474",
+      "code_norm": "GM5474",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516088",
+      "code_norm": "GSP516088",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF1665",
+      "code_norm": "TEF1665",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "37-10593",
+      "code_norm": "3710593",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "57-17522",
+      "code_norm": "5717522",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "HO-BS197",
+      "code_norm": "HOBS197",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV1177",
+      "code_norm": "GV1177",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AMITY",
+      "code": "AP 22-BS-0005",
+      "code_norm": "AP22BS0005",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MTR",
+      "code": "13311258",
+      "code_norm": "13311258",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR1",
+      "modification": "2.4 i-VTEC (RR1)",
+      "engine_code": "K24A1",
+      "engine_cc": 2354,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2004,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA6",
+      "modification": "2.3 (RA6)",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RL1, RA6, RA_",
+      "modification": "3.5",
+      "engine_code": "J35A4",
+      "engine_cc": 3471,
+      "power_kw": 171,
+      "power_hp": 233,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2004,
+      "month_to": 8,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA4",
+      "modification": "2.3 4x4 (RA4)",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s3",
+        "s2",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA3, RA6",
+      "modification": "2.3 (RA3, RA6)",
+      "engine_code": "F23A7",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA1",
+      "modification": "2.2 (RA1)",
+      "engine_code": "F22B6",
+      "engine_cc": 2156,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA1",
+      "modification": "2.2 16V (RA1)",
+      "engine_code": "F22B8",
+      "engine_cc": 2156,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 2,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s3",
+        "s2",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA3, RA5",
+      "modification": "2.3 16V (RA3, RA5)",
+      "engine_code": "F23A7",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 6,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA2",
+      "modification": "2.2 4x4 (RA2)",
+      "engine_code": "F22B9",
+      "engine_cc": 2156,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 1997,
+      "month_to": 9,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA4, RA6",
+      "modification": "2.3 16V 4x4 (RA4, RA6)",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": null,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "STEPWGN",
+      "chassis": "RF1",
+      "modification": "2.0 (RF1)",
+      "engine_code": "B20B",
+      "engine_cc": 1972,
+      "power_kw": null,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2000,
+      "month_to": null,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD TOURER",
+      "chassis": "CM1",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD TOURER",
+      "chassis": "CM2",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD TOURER",
+      "chassis": "CN2",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIG",
+      "chassis": "RR1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIG",
+      "chassis": "RR2",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIG",
+      "chassis": "RR5",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION PRESTIG",
+      "chassis": "RR6",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR2",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR3",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELYSION",
+      "chassis": "RR4",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "LAGREAT",
+      "chassis": "RL1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "MR-V",
+      "chassis": "YF1",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY ALMAS",
+      "chassis": "RA6",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY ALMAS",
+      "chassis": "RA7",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY F.D/T.H",
+      "chassis": "RA1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY F.D/T.H",
+      "chassis": "RA2",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY F.D/T.H",
+      "chassis": "RA3",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY F.D/T.H",
+      "chassis": "RA4",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY II (LHD)",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA1",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": null,
+      "year_to": 1997,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA1",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": null,
+      "year_to": 1997,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA1",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": null,
+      "year_to": 1997,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA1",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": null,
+      "year_to": 1998,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA2",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA3",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA3",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA3",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA3",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA4",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA5",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA6",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA6",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA6",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA7",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA8",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA8",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA8",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA9",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RL1",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RL1",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RL1",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY/SHUTTLE I (LHD)",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": "YF1",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": "YF1",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": "YF1",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": "YF1",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA1",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": null,
+      "year_to": 1997,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA3",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "S-MX",
+      "chassis": "RH1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "S-MX",
+      "chassis": "RH2",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN ALMAS",
+      "chassis": "RF1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN ALMAS",
+      "chassis": "RF2",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN ALMAS",
+      "chassis": "RF3",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN ALMAS",
+      "chassis": "RF4",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN F.D.",
+      "chassis": "RF1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN F.D.",
+      "chassis": "RF2",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF1",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF1",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF2",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF3",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF3",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF3",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF4",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF5",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF6",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF7",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF7",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF7",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "STEP WGN",
+      "chassis": "RF8",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HAB037/1.jpg",
+      "image_url": "https://static.febest.de/images/big/i/i68813b_p0.jpg",
+      "source_id": "s1",
+      "sha256": "8173f1a13ddcf11847a60b9cf8a7b3a6febe7cedec1ba87f5cb1166047f06830",
+      "bytes": 55918
+    },
+    {
+      "file": "photos/FEBEST/HAB037/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhab-037%2Fhab-037.jpg",
+      "source_id": "s3",
+      "sha256": "73877d9d48f8e22c11646caac1c706e2c0779f8f3add050b08bd04692c48602c",
+      "bytes": 101679
+    },
+    {
+      "file": "photos/FEBEST/HAB037/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/4a4cadc44447825ddfc5043d411474b0172c558b.jpg",
+      "source_id": "s2",
+      "sha256": "eb10b8818a0a29e37eee25c226a4960ec6a82a231c71949a65b39dff2791ff42",
+      "bytes": 3973
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as HAB-037. Dealer description (silent block) matches the sources: a rear lower arm bushing, trodo says outer position.",
+    "All HONDA OE numbers are assembly numbers, not the bushing itself: amayama names 52355-SX0-020 and 52350-S9V-A00 \"Arm Comp. B, R. Rr. Lower\" and 52360-SX0-020 \"Arm Comp. B, L. Rr. Lower\". febest.de marks 52355-SX0-020 with # (assembled unit OE number). The bushing has no side; right and left arm numbers are both kept.",
+    "gutap.am and trodo.com list the same 24 HONDA OE numbers and probably both come from TecDoc data.",
+    "Analogs from trodo come from trodo searches by the OE numbers 52355SX0020, 52360SX0020 and 52350S9VA00 (products listing the same OE number); fitting positions shown there are rear axle lower / outer or both sides.",
+    "Left out: TEDGUM TED12342 (gutap lists it as an analog, but trodo shows its fitting position as \"Lower, inner, Rear\", while HAB-037 is outer). MOOG RK643130 and RK643131 (trodo lists them among OE numbers; probably control arm assemblies, not checked) are not stored as analogs.",
+    "febest.de fitment rows have no engine data; the market (EU, JP, US, GN, SEA) is stored in modification. Rows without years on febest.de have null years.",
+    "Year conflicts: gutap shows STEPWGN RF1 1996-2000, febest.de 1996-1999 (GN/SEA). trodo shows SHUTTLE RA1 10/1994-02/1998, febest.de 1995-1997 (EU).",
+    "The OE list includes STK and SYK arm numbers (other Honda/Acura models), but no source read lists those cars in fitment, so they are not in fitment.",
+    "febest.de search for HAB-037 also showed CHAB-037 (REAR ROD BUSHING, OE 84557849): a different FEBEST article, not related."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HAB037/febest/ (gutap.js extractor)",
+      "at": "2026-11-21T09:59:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HAB-037 (shown article code checked: HAB-037)",
+      "at": "2026-11-21T10:00:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_arm_bushing-hab_037",
+      "at": "2026-11-21T10:00:17Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search HAB-037, then https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-037 (trodo.js extractor)",
+      "at": "2026-11-21T10:01:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52355sx0020",
+      "at": "2026-11-21T10:01:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52360sx0020",
+      "at": "2026-11-21T10:01:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52350s9va00",
+      "at": "2026-11-21T10:01:25Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search \"52355 SX0 020\" (no matching results)",
+      "at": "2026-11-21T10:01:41Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search \"52360 SX0 020\" (unrelated results only)",
+      "at": "2026-11-21T10:01:42Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search 52355SX0020",
+      "at": "2026-11-21T10:02:07Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search 52360SX0020",
+      "at": "2026-11-21T10:02:21Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search 52350S9VA00",
+      "at": "2026-11-21T10:02:32Z",
+      "useful": true
+    }
+  ]
+}

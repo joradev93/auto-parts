@@ -1,0 +1,1076 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "0587B2500",
+    "code_norm": "0587B2500",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Ролик натяжной"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T09:23:39Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/tension_pulley-0587_b2500",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:21:43Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/0587B2500/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:20:20Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/tensioner-pulley-v-ribbed-belt-febest-0587-b2500",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:20:58Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mazda/wl8115940",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:22:03Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=WL8115940&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:22:03Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Tension pulley, V-ribbed belt",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Натяжной ролик ремня генератора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Գեներատորի գոտու ձգող գլանիկ",
+      "translated_from": "en"
+    }
+  },
+  "position": null,
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "WL81-15-940",
+      "code_norm": "WL8115940",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "1362730",
+      "code_norm": "1362730",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "FORD",
+      "code": "3M35 6C348 AA",
+      "code_norm": "3M356C348AA",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "DTP-4534",
+      "code_norm": "DTP4534",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "AUTOKIT",
+      "code": "03.81991",
+      "code_norm": "0381991",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "REPKIT",
+      "code": "RKT3707",
+      "code_norm": "RKT3707",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "M110A12",
+      "code_norm": "M110A12",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SALERI SIL",
+      "code": "T5693",
+      "code_norm": "T5693",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RUVILLE",
+      "code": "542693",
+      "code_norm": "542693",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "SR-1966",
+      "code_norm": "SR1966",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "EP187",
+      "code_norm": "EP187",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOVIS",
+      "code": "AST3707",
+      "code_norm": "AST3707",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "MZBP-013",
+      "code_norm": "MZBP013",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FRANKBERG",
+      "code": "5481FB0051696",
+      "code_norm": "5481FB0051696",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MAZDA",
+      "model": "B-SERIE",
+      "chassis": "UN",
+      "modification": "2.5 D 4WD",
+      "engine_code": "MD25NA",
+      "engine_cc": 2499,
+      "power_kw": 57,
+      "power_hp": 78,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B-SERIE",
+      "chassis": "UN",
+      "modification": "2.5 TD 4WD",
+      "engine_code": "MD25TI",
+      "engine_cc": 2499,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B-SERIE",
+      "chassis": "UN",
+      "modification": "2.5 D",
+      "engine_code": "MD25NA",
+      "engine_cc": 2499,
+      "power_kw": 57,
+      "power_hp": 78,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B-SERIE",
+      "chassis": "UN",
+      "modification": "2.5 D",
+      "engine_code": "WLE7",
+      "engine_cc": 2499,
+      "power_kw": 62,
+      "power_hp": 84,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B-SERIE",
+      "chassis": "UN",
+      "modification": "2.5 D 4WD",
+      "engine_code": "WLE7",
+      "engine_cc": 2499,
+      "power_kw": 62,
+      "power_hp": 84,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2006,
+      "month_to": 11,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "BT-50",
+      "chassis": "CD, UN",
+      "modification": "2.5 MRZ-CD 4x4 (UNY0W3)",
+      "engine_code": "WLAA",
+      "engine_cc": 2499,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "BT-50",
+      "chassis": "CD, UN",
+      "modification": "2.5 MRZ-CD (UNY0W3)",
+      "engine_code": "WLAA",
+      "engine_cc": 2499,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "BT-50 Platform/Chassis",
+      "chassis": "CD, UN",
+      "modification": "2.5 CDVi (UNY0W3)",
+      "engine_code": "WLAT",
+      "engine_cc": 2500,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ER, EQ, R_",
+      "modification": "2.5 TD 4x4",
+      "engine_code": "WL-T",
+      "engine_cc": 2500,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ER, EQ, R_",
+      "modification": "2.5 TD",
+      "engine_code": "WL-T",
+      "engine_cc": 2500,
+      "power_kw": 62,
+      "power_hp": 84,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ER, EQ, R_",
+      "modification": "2.5 TD 4x4",
+      "engine_code": "WL-T",
+      "engine_cc": 2500,
+      "power_kw": 62,
+      "power_hp": 84,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ER, EQ, R_",
+      "modification": "2.2",
+      "engine_code": "F2D6",
+      "engine_cc": 2184,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 3,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ER, EQ, R_",
+      "modification": "2.5 TDdi",
+      "engine_code": "WL",
+      "engine_cc": 2499,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 4,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ER, EQ, R_",
+      "modification": "2.5 TDdi 4x4",
+      "engine_code": "WL",
+      "engine_cc": 2499,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 4,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ET",
+      "modification": "2.5 TDCi 4x4",
+      "engine_code": "WLAA",
+      "engine_cc": 2499,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ET",
+      "modification": "2.5 TDdi",
+      "engine_code": "WLAA",
+      "engine_cc": 2499,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ET",
+      "modification": "3.0 TDCi 4x4",
+      "engine_code": "WEC",
+      "engine_cc": 2953,
+      "power_kw": 115,
+      "power_hp": 156,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ET",
+      "modification": "3.0 TDCi",
+      "engine_code": "MD30DITC",
+      "engine_cc": 2953,
+      "power_kw": 115,
+      "power_hp": 156,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ET",
+      "modification": "2.2",
+      "engine_code": "JK22",
+      "engine_cc": 2184,
+      "power_kw": 68,
+      "power_hp": 92,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 1,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "EVEREST",
+      "chassis": "EP",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "EVEREST",
+      "chassis": "EU",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "EVEREST/ENDEAVOUR",
+      "chassis": "EV",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "EQ",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ES",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "FORD",
+      "model": "RANGER",
+      "chassis": "ET",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2200",
+      "chassis": "UN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2200",
+      "chassis": "UN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2500",
+      "chassis": "UN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2500",
+      "chassis": "UN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2600",
+      "chassis": "UN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2600",
+      "chassis": "UN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2900",
+      "chassis": "UN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "B2900",
+      "chassis": "UN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "BT-50",
+      "chassis": "UN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "BT-50",
+      "chassis": "UN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/0587B2500/1.jpg",
+      "sha256": "4253b47c82d5fe6bb213cbc05f54091355beaf0e1f64e9a528cd537ed50734a0",
+      "bytes": 208830,
+      "image_url": "https://static.febest.de/images/big/j/j4svj46_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/0587B2500/2.jpg",
+      "sha256": "3bf31c1febbbd77cf50e4c89cd91054accfe6af4794e65e47752569139416c48",
+      "bytes": 137677,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2F0587-b2500%2F0587-b2500.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/0587B2500/3.jpg",
+      "sha256": "d75c0fe6060b79016f5973d722d51da52598f4086c48e5bf713c88dae0b28e1d",
+      "bytes": 8590,
+      "image_url": "https://picture.new.by/images/4674/1a3a04179a4a2fb11da76b29b42e3bf71b5653a9.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "The dealer description (tension roller) matches the sources.",
+    "Mazda WL81-15-940 is named \"PULLEY,IDLE\" (idler pulley) on amayama.com, while FEBEST, trodo.com and gutap.am call this article a tension/tensioner pulley. amayama.com lists FEBEST 0587B2500 as an alternative for WL8115940.",
+    "trodo.com shows 78 kW/109 PS and 62 kW/84 PS 2.5 TD rows with engine codes \"MD25TI; WL84; WLF2; WL-T; R581\" (B-SERIE 2.5 TD 4WD); only the first code is stored. gutap.am gives 2500 cc for some rows where trodo.com gives 2499 cc; trodo values stored.",
+    "Ford RANGER ET 3.0 TDCi 4x4: gutap.am gives engine WEC, trodo.com gives \"WEC; MD30DITC\".",
+    "FEBEST catalog fitment is model level only, with two markets: [EU] and [GEN] (general). The model rows with different years (e.g. B2500 UN 1999-2006 vs 1999-2007, BT-50 UN 2006-2012 vs 2006-2011) are the [EU] and [GEN] rows. FEBEST also lists Ford EVEREST and Mazda B2200/B2600/B2900, which gutap.am and trodo.com do not show.",
+    "Analogs other than KAVO PARTS DTP-4534 come only from gutap.am; gutap.am names several of them \"idler pulley\" (ролик обводной) rather than tensioner pulley."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/0587B2500/febest/",
+      "at": "2026-11-21T09:20:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=0587-B2500&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:20:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/tensioner-pulley-v-ribbed-belt-febest-0587-b2500",
+      "at": "2026-11-21T09:20:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=0587-B2500 (form checked: shows 0587-B2500)",
+      "at": "2026-11-21T09:21:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/tension_pulley-0587_b2500",
+      "at": "2026-11-21T09:21:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/wl8115940",
+      "at": "2026-11-21T09:22:03Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=WL8115940&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:22:03Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=1362730&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:22:25Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=3M356C348AA&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:22:28Z",
+      "useful": false
+    }
+  ]
+}

@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MSBNA4R",
+    "code_norm": "MSBNA4R",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:36:47Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d28_6-msb_na4r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:35:32Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MSBNA4R/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:34:32Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-msb-na4r",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:35:00Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4156A001&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:35:41Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/4156a001",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:35:52Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D28.6",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստաբիլիզատորի վտուլկա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4156A001",
+      "code_norm": "4156A001",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-5136",
+      "code_norm": "RU5136",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ5136",
+      "code_norm": "GOJ5136",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV180TZ",
+      "code_norm": "ZV180TZ",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL23060",
+      "code_norm": "BL23060",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-5136",
+      "code_norm": "GOM5136",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZGS-MS-056",
+      "code_norm": "ZGSMS056",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "MEM-85136",
+      "code_norm": "MEM85136",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "536966",
+      "code_norm": "536966",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.4 MIVEC (NA4W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.4 MIVEC (NA4W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.0 DI-D (NA8W)",
+      "engine_code": "BSY",
+      "engine_cc": 1968,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.0 DI-D (NA8W)",
+      "engine_code": "BWC",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W",
+      "modification": "Japan market [JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W",
+      "modification": "General market [GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W/NA8W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NAD#",
+      "modification": "Europe market [EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MSBNA4R/1.jpg",
+      "sha256": "e8029a9cfe1e73f2d959f8b5eb313bcb19ffe612d79c59ecd5752e1a977c7796",
+      "bytes": 127062,
+      "image_url": "https://static.febest.de/images/big/y/yqq6ra1_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MSBNA4R/2.jpg",
+      "sha256": "ab6f1502f05c52325aa7ec35148b15f0d2d86d065d5e5809d78e02c898d24026",
+      "bytes": 117861,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmsb-na4r%2Fmsb-na4r.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MSBNA4R/3.jpg",
+      "sha256": "1029f999a6c0585b2112b66a5ec394f3fac8c2978f32abf2b74f3df0c2e4e50c",
+      "bytes": 6099,
+      "image_url": "https://picture.new.by/images/4674/aff4e2aa1fd6504098786b5d715d4070ed94de72.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com fitment and OE data probably both come from TecDoc.",
+    "Fitment rows from gutap.am/trodo.com (TecDoc, chassis NA_W) and from febest.de (by chassis and market, no engine data) are kept as separate rows; febest.de shows production from 2003, TecDoc from 2004/2005.",
+    "gutap.am gives only years; months and kW come from trodo.com. Body van is from gutap.am (вэн); trodo.com shows no body type.",
+    "febest.de name gives the bush inner diameter 28.6 mm. amayama.com (Mitsubishi 4156A001, BUSHING,RR SUSP STABILIZER, Grandis) lists FEBEST MSBNA4R as an aftermarket alternative.",
+    "Analogs JIKIU BL23060, ASHIKA GOM-5136, NTY ZGS-MS-056, MDR MEM-85136, GSP 536966 come only from gutap.am; the trodo.com search by 4156A001 showed JAPANPARTS RU-5136 and JAPKO GOJ5136 (rear axle both sides) and ZZVF ZV180TZ (rear)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MSBNA4R/febest/ (gutap.js)",
+      "at": "2026-11-21T10:34:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MSB-NA4R&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:34:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-msb-na4r (trodo.js)",
+      "at": "2026-11-21T10:35:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=MSB-NA4R (form showed code MSB-NA4R, Total 1)",
+      "at": "2026-11-21T10:35:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d28_6-msb_na4r",
+      "at": "2026-11-21T10:35:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4156A001&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:35:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/4156a001",
+      "at": "2026-11-21T10:35:52Z",
+      "useful": true
+    }
+  ]
+}

@@ -1,0 +1,661 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HAB100",
+    "code_norm": "HAB100",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней цапфы"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:09:35Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_knuckle_bushing-hab_100",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:05:55Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HAB100/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:05:12Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/bush-control-arm-mounting-febest-hab-100",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:06:28Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/52210seae03",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:06:47Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/mounting-control-trailing-arm-maxgear-72-6567",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:08:00Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/bush-control-arm-mounting-gsp-516432",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:08:02Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/bearing-wheel-bearing-housing-tedgum-ted63717",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:07:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear knuckle bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի բռունցքի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower",
+    "source_ids": [
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-SEA-E03",
+      "code_norm": "52210SEAE03",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-SEA-E02",
+      "code_norm": "52210SEAE02",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-SEA-E04",
+      "code_norm": "52210SEAE04",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-SEA-E02",
+      "code_norm": "52215SEAE02",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-SEA-E03",
+      "code_norm": "52215SEAE03",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-SEA-E04",
+      "code_norm": "52215SEAE04",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-6567",
+      "code_norm": "726567",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516432",
+      "code_norm": "516432",
+      "source_ids": [
+        "s2",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED63717",
+      "code_norm": "TED63717",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9424",
+      "code_norm": "C9424",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-01123-SX",
+      "code_norm": "7701123SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0301-100",
+      "code_norm": "0301100",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10205",
+      "code_norm": "PSE10205",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J54022HYMT",
+      "code_norm": "J54022HYMT",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5492",
+      "code_norm": "GM5492",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH28067",
+      "code_norm": "BH28067",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-HD-023I",
+      "code_norm": "ZTTHD023I",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516432",
+      "code_norm": "GSP516432",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF2153",
+      "code_norm": "TEF2153",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "B87 254",
+      "code_norm": "B87254",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII",
+      "chassis": "CL7",
+      "modification": "2.0 (CL7)",
+      "engine_code": "K20A6",
+      "engine_cc": 1998,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII",
+      "chassis": "CL8",
+      "modification": "2.0 AWD (CL8)",
+      "engine_code": "K20A6",
+      "engine_cc": 1998,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII",
+      "chassis": "CL9",
+      "modification": "2.4 (CL9)",
+      "engine_code": "K24A, K24A3",
+      "engine_cc": 2354,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII",
+      "chassis": null,
+      "modification": "2.4",
+      "engine_code": "K24A",
+      "engine_cc": 2354,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 9,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII",
+      "chassis": "CN1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ACURA",
+      "model": "TSX",
+      "chassis": "CL9",
+      "modification": "2.4 Vtec",
+      "engine_code": "K24A2",
+      "engine_cc": 2354,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "GEELY",
+      "model": "ATLAS",
+      "chassis": "FX11",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2023,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "GEELY",
+      "model": "MONJARO",
+      "chassis": "KX11",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2021,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "GEELY",
+      "model": "TUGELLA",
+      "chassis": "FY11",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KNEWSTAR",
+      "model": "001",
+      "chassis": "FY11",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2024,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HAB100/1.jpg",
+      "image_url": "https://static.febest.de/images/big/o/o6v916c_p0.jpg",
+      "source_id": "s1",
+      "sha256": "d5d73b010a95c9fc58d6afdb5775ba5931cf17e7d68736c3130f98b49ec16bff",
+      "bytes": 215539
+    },
+    {
+      "file": "photos/FEBEST/HAB100/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhab-100%2Fhab-100.jpg",
+      "source_id": "s3",
+      "sha256": "a43c7a6b479135982b51e391e55b07bd23144294b943f4e623e5c3e5207c2325",
+      "bytes": 170528
+    }
+  ],
+  "notes": [
+    "All Honda OE numbers (52210-SEA-E02/E03/E04, 52215-SEA-E02/E03/E04) are assembly numbers: rear knuckle assemblies (amayama: 52210-SEA-E03 = KNUCKLE COMP., R. RR.; 52215 is the left-hand counterpart). febest.de marks 52210-SEA-E03 with \"#\" = assembled unit OE number. The bushing is not sold separately by Honda in these sources.",
+    "The bushing has no side: it fits the left and the right rear knuckle, so OE numbers of both knuckles are kept (TEDGUM TED63717 on trodo: \"Rear Axle, both sides\").",
+    "Name: febest.de calls it REAR KNUCKLE BUSHING; gutap.am \"Сайлентблок рычага\"; trodo \"Bush, control arm mounting\", fitting position Rear Axle Lower. The dealer description \"Сайлентблок задней цапфы\" matches.",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "Fitment rows CL7/CL8/CL9 merge febest.de market entries (Accord EU 2003-2008, Accord 4D / Accord 4D Almas JP, CL9 GN and SEA) with gutap/trodo modification data; years and months are from trodo (02/2003-05/2008), febest gives 2003-2008, gutap 2003-2008. trodo also lists engine K20Z2 for the 2.0 (CL7).",
+    "Acura TSX: febest.de lists TSX CL9 2004-2007 and 2008 [US]; trodo lists 10/2003-12/2008 (TSX CL_). Year conflict kept as trodo range.",
+    "trodo lists an extra Accord row \"2.4 K24A 180 PS 01/2008-09/2012\" under Accord VII; years look like the next Accord generation, only trodo shows it, kept unverified.",
+    "Doubt: febest.de also lists GEELY ATLAS FX11 2023-, GEELY MONJARO KX11 2021-, GEELY TUGELLA FY11 2019- and KNEWSTAR 001 FY11 2024-. No other source confirms these Geely fits; they are kept because the brand catalog shows them.",
+    "Analogs except MAXGEAR 72-6567, GSP 516432 and TEDGUM TED63717 come only from the gutap.am analog list (unverified). YAMATO J54022HYMT is named there \"Втулка, шкворень поворотного кулака\"."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HAB100/febest/",
+      "at": "2026-11-21T10:05:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HAB-100 (form shows HAB-100, 1 result)",
+      "at": "2026-11-21T10:05:47Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_knuckle_bushing-hab_100",
+      "at": "2026-11-21T10:05:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20HAB-100&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:06:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-control-arm-mounting-febest-hab-100",
+      "at": "2026-11-21T10:06:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52210seae03",
+      "at": "2026-11-21T10:06:47Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52210SEAE03&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:07:01Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52215SEAE03&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:07:03Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52210-SEA-E03&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:07:15Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAXGEAR%2072-6567&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:07:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=GSP%20516432&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:07:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=TEDGUM%20TED63717&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:07:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bearing-wheel-bearing-housing-tedgum-ted63717",
+      "at": "2026-11-21T10:07:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/mounting-control-trailing-arm-maxgear-72-6567",
+      "at": "2026-11-21T10:08:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-control-arm-mounting-gsp-516432",
+      "at": "2026-11-21T10:08:02Z",
+      "useful": true
+    }
+  ]
+}

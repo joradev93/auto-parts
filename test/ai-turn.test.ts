@@ -7,10 +7,11 @@ import type { PoolConnection, ResultSetHeader } from 'mysql2/promise';
 import { pool } from '../src/db.ts';
 import type { AiConfig } from '../src/ai/config.ts';
 import { appendMessages, getActiveConversation } from '../src/ai/conversation-store.ts';
-import { SYSTEM_PROMPT } from '../src/ai/system-prompt.ts';
+import { systemPrompt } from '../src/ai/system-prompt.ts';
 import { TOOLS } from '../src/ai/tools.ts';
 import { buildRequest, promptVersion, runAiTurn, type AiTurnDeps, type MessagesApi } from '../src/ai/turn.ts';
 
+const SYSTEM_PROMPT = systemPrompt(null);
 const CHAT = -999003;
 const NOW = new Date('2026-11-17T12:00:00Z');
 const CONFIG: AiConfig = {
@@ -20,6 +21,7 @@ const CONFIG: AiConfig = {
   idleMinutes: 30,
   dailyTurnsPerChat: 50,
   maxMessagesPerConversation: 40,
+  supportPhone: null,
 };
 
 type Params = Anthropic.Messages.MessageCreateParamsNonStreaming;
@@ -344,4 +346,24 @@ test('a conversation from an older prompt is not replayed', async () => {
   const api = new FakeApi([message('end_turn', [text('Ուղարկեք կոդը')])]);
   await runAiTurn(deps(api), CHAT, 'kalodka');
   assert.deepEqual(api.calls[0]?.messages, [{ role: 'user', content: 'kalodka' }]);
+});
+
+test('systemPrompt(null) describes the cart and has no support section', () => {
+  const p = systemPrompt(null);
+  assert.ok(p.includes('"Add to cart"'));
+  assert.ok(p.includes('/cart'));
+  assert.ok(!p.includes('"Order" button'));
+  assert.ok(!p.includes('# Support'));
+});
+
+test('systemPrompt(phone) adds the support section with the phone', () => {
+  const p = systemPrompt('+374 10 123456');
+  assert.ok(p.includes('# Support'));
+  assert.ok(p.includes('+374 10 123456'));
+});
+
+test('buildRequest uses the support phone and promptVersion changes with it', () => {
+  const withPhone = { ...CONFIG, supportPhone: '+374 10 123456' };
+  assert.deepEqual(buildRequest(withPhone, []).system, [{ type: 'text', text: systemPrompt('+374 10 123456') }]);
+  assert.notEqual(promptVersion(CONFIG), promptVersion(withPhone));
 });

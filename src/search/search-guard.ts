@@ -44,8 +44,8 @@ export function createSearchGuard(deps: SearchGuardDeps): SearchGuard {
       if (res.affectedRows === 1) {
         const person = [who?.name, who?.username ? `@${who.username}` : null].filter(Boolean).join(' ');
         await notifyAdmins(
-          `🚫 Лимит поиска: чат ${chatId}${person ? ` (${person})` : ''} — ${hour} за час, ${day} за сутки ` +
-            `(лимит ${limits.perHour}/${limits.perDay}).`,
+          `🚫 Որոնման սահմանաչափ․ չատ ${chatId}${person ? ` (${person})` : ''} — ${hour} ժամում, ${day} օրում ` +
+            `(սահմանաչափ՝ ${limits.perHour}/${limits.perDay})։`,
         ).catch((err) => console.error('Failed to notify admins about the search limit:', err));
       }
       return false;

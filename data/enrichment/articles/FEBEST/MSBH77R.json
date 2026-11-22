@@ -1,0 +1,573 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MSBH77R",
+    "code_norm": "MSBH77R",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "ВТУЛКА СТАБИЛИЗАТОРА"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:29:50Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d13_8-msb_h77r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:27:24Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MSBH77R/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:26:36Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-msb-h77r",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:27:56Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR223535&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:28:12Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr223535",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:28:16Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D13.8",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստաբիլիզատորի վտուլկա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR223535",
+      "code_norm": "MR223535",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J75044YMT",
+      "code_norm": "J75044YMT",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "517562",
+      "code_norm": "517562",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00755-SX",
+      "code_norm": "7900755SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0407-H77R",
+      "code_norm": "0407H77R",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-1329",
+      "code_norm": "GM1329",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE2511",
+      "code_norm": "PSE2511",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "75-28492",
+      "code_norm": "7528492",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "65-14119",
+      "code_norm": "6514119",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-517562",
+      "code_norm": "GSP517562",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "517562",
+      "code_norm": "517562",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "MI-BS073",
+      "code_norm": "MIBS073",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "1.8 GDI (H66W, H76W)",
+      "engine_code": "4G93 (GDI)",
+      "engine_cc": 1834,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "2.0 GDI (H67W, H77W)",
+      "engine_code": "4G94 (GDI)",
+      "engine_cc": 1999,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "1.8 (H76W, H66W)",
+      "engine_code": "4G93 (SOHC 16V)",
+      "engine_cc": 1834,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H60, H70",
+      "modification": "Japan market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ/IO",
+      "chassis": "H61W-H77W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ/MONTERO IO",
+      "chassis": "H60, H70",
+      "modification": "Europe market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H60, H70",
+      "modification": "General export market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H65W",
+      "modification": "General export market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H66W",
+      "modification": "General export market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H67W",
+      "modification": "General export market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H76W",
+      "modification": "General export market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H77W",
+      "modification": "General export market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MSBH77R/1.jpg",
+      "sha256": "6574e7e5ac883c77820a71cf7880e87e1bf547217839d77f82b2c8029b5f3cd5",
+      "bytes": 97917,
+      "image_url": "https://static.febest.de/images/big/k/k38sro5_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MSBH77R/2.jpg",
+      "sha256": "44871e75b3b7bdfae49fb4eeffaa35c342d61236a2b4541a0218e7e44727cbb4",
+      "bytes": 129706,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmsb-h77r%2Fmsb-h77r.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MSBH77R/3.jpg",
+      "sha256": "24de4e1c85b24cdf6dd78647be057f6f2904fd554be541362d1629242bbe3a8f",
+      "bytes": 6356,
+      "image_url": "https://picture.new.by/images/4674/89270f9f94984edea9e83cf7c3d8da859cacb518.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "Dealer description (stabilizer bush) matches the sources; febest.de and amayama.com (MR223535 = BUSHING,RR SUSP STABILIZER) say it is the REAR stabilizer bush.",
+    "Inner diameter: febest.de names it D13.8, trodo.com gives 14 mm.",
+    "febest.de rows use Mitsubishi EPC chassis/market groups (JPN, EUR, GE) and start in 1998; the TecDoc rows (gutap.am, trodo.com) list Pajero Pinin I from 1999. Both kept.",
+    "Left out: gutap.am analog KAUTEK VW-BS088ST (VW-coded article in a Mitsubishi bush list, looks doubtful; trodo.com search found nothing for it).",
+    "GSP 517562, MDR GSP-517562 and GSP-BR 517562 are probably the same GSP part listed under three brand names on gutap.am."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MSBH77R/febest/",
+      "at": "2026-11-21T10:26:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog search form (cleared, typed MSB-H77R; one result) -> https://febest.de/en/details/rear_stabilizer_bar_bush_d13_8-msb_h77r",
+      "at": "2026-11-21T10:27:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MSB-H77R&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:27:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-msb-h77r",
+      "at": "2026-11-21T10:27:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR223535&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:28:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr223535",
+      "at": "2026-11-21T10:28:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=517562&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:28:37Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=PSE2511&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:28:41Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=VW-BS088ST&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:28:45Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=79-00755-SX&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:28:48Z",
+      "useful": false
+    }
+  ]
+}

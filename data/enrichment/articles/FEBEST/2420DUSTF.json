@@ -1,0 +1,1474 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "2420-DUSTF",
+    "code_norm": "2420DUSTF",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Опора шаровая"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T09:43:27Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/ball_joint_front_lower_arm-2420_dustf",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:40:32Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/2420DUSTF/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:39:20Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/ball-joint-febest-2420-dustf",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:39:52Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/renault/401602308R",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:40:49Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/renault/545011697R",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:41:02Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/renault/545006542R",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:41:59Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Ball joint, front lower arm",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Шаровая опора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ստորին լծակի գնդային հենարան",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "545011697R",
+      "code_norm": "545011697R",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "545006542R",
+      "code_norm": "545006542R",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "545016746R",
+      "code_norm": "545016746R",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "545000138R",
+      "code_norm": "545000138R",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "545012815R",
+      "code_norm": "545012815R",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "545001225R",
+      "code_norm": "545001225R",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "401602308R",
+      "code_norm": "401602308R",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-00Q2A",
+      "code_norm": "5450100Q2A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-00Q2C",
+      "code_norm": "5450000Q2C",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-00Q1J",
+      "code_norm": "5450000Q1J",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-00Q2A",
+      "code_norm": "5450000Q2A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-00Q1G",
+      "code_norm": "5450100Q1G",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-00Q1L",
+      "code_norm": "5450100Q1L",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "40808",
+      "code_norm": "40808",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RE-BJ-10478",
+      "code_norm": "REBJ10478",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CB0624",
+      "code_norm": "CB0624",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TC2407",
+      "code_norm": "TC2407",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "16-16 010 0015",
+      "code_norm": "16160100015",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "43251 01",
+      "code_norm": "4325101",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "49182",
+      "code_norm": "49182",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "220538",
+      "code_norm": "220538",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAI AUTOPARTS",
+      "code": "SS7686",
+      "code_norm": "SS7686",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JP GROUP",
+      "code": "5140300100",
+      "code_norm": "5140300100",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAWE",
+      "code": "8500 25565",
+      "code_norm": "850025565",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "G.U.D.",
+      "code": "GSP401182",
+      "code_norm": "GSP401182",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4U",
+      "code": "DC-B-10109",
+      "code_norm": "DCB10109",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "S080329",
+      "code_norm": "S080329",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AISIN",
+      "code": "JBJRE-009",
+      "code_norm": "JBJRE009",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VAICO",
+      "code": "V21-0049",
+      "code_norm": "V210049",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HOLA",
+      "code": "BJ10-026",
+      "code_norm": "BJ10026",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "MSA025226",
+      "code_norm": "MSA025226",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MILES",
+      "code": "DB35100",
+      "code_norm": "DB35100",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOBILAND",
+      "code": "130101430",
+      "code_norm": "130101430",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "Terrano",
+      "chassis": "D10",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Terrano",
+      "chassis": "D10",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "2.0 4x4",
+      "engine_code": "F4R 400; F4R 402; F4R 410",
+      "engine_cc": 1998,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 2,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "2.0",
+      "engine_code": "F4R 403; F4R 405",
+      "engine_cc": 1998,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 2,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 16V (HSAT)",
+      "engine_code": "K4M 616",
+      "engine_cc": 1598,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 796",
+      "engine_cc": 1461,
+      "power_kw": 63,
+      "power_hp": 85,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "2.0 4x4",
+      "engine_code": "F4R 402; F4R 403",
+      "engine_cc": 1998,
+      "power_kw": 105,
+      "power_hp": 142,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.5 dCi 4x4",
+      "engine_code": "K9K 884",
+      "engine_cc": 1461,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 16V",
+      "engine_code": "H4M 438",
+      "engine_cc": 1598,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 16V 4x4",
+      "engine_code": "H4M 430",
+      "engine_cc": 1598,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 16V 4x4",
+      "engine_code": "K4M 490; K4M 606; K4M 646; K4M 690",
+      "engine_cc": 1598,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "2.0 4x4 (HSAB, HSA3, HSAJ, HSMS)",
+      "engine_code": "F4R 400; F4R 402; F4R 410",
+      "engine_cc": 1998,
+      "power_kw": null,
+      "power_hp": 137,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.6 16V Hi-Flex",
+      "engine_code": "K4M 696",
+      "engine_cc": 1598,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol/ethanol",
+      "body": "SUV van",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.6 16V 4x4",
+      "engine_code": "K4M 606",
+      "engine_cc": 1598,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "SUV van",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 892",
+      "engine_cc": 1461,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.5 dCi 4x4",
+      "engine_code": "K9K 884; K9K 894",
+      "engine_cc": 1461,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 666; K9K 856",
+      "engine_cc": 1461,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2013,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.5 dCi 4x4",
+      "engine_code": "K9K 658; K9K 858",
+      "engine_cc": 1461,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2013,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.2 TCe 125 4x4 (HSAU)",
+      "engine_code": null,
+      "engine_cc": 1197,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "SUV van",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.6 SCe 115",
+      "engine_code": "H4M 738",
+      "engine_cc": 1598,
+      "power_kw": 84,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "body": "SUV van",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.6 SCe 115 4x4",
+      "engine_code": "H4M 738; H4M 730",
+      "engine_cc": 1598,
+      "power_kw": 84,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "body": "SUV van",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.6 16V",
+      "engine_code": "K4M 694; K4M 690; K4M 696; K4M 842; K4M 606",
+      "engine_cc": 1598,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "SUV van",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": null,
+      "modification": "1.6 SCe 115 LPG",
+      "engine_code": "H4M 738",
+      "engine_cc": 1598,
+      "power_kw": 84,
+      "power_hp": 115,
+      "fuel": "petrol/lpg",
+      "body": "SUV van",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.5 dCi (HSAJ)",
+      "engine_code": "K9K 626; K9K 612; K9K 892",
+      "engine_cc": 1461,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.5 dCi 4x4",
+      "engine_code": "K9K 884; K9K 894",
+      "engine_cc": 1461,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.5 dCi 4x4 (HSMC, HSMD)",
+      "engine_code": "K9K 898; K9K 858",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 796; K9K 830",
+      "engine_cc": 1461,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.5 dCi (HSMC)",
+      "engine_code": "K9K 896; K9K 898",
+      "engine_cc": 1461,
+      "power_kw": 79,
+      "power_hp": 107,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 666; K9K 858; K9K 658; K9K 856; K9K 667",
+      "engine_cc": 1461,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 8,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.5 dCi 4x4",
+      "engine_code": "K9K 898; K9K 858; K9K 658",
+      "engine_cc": 1461,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 8,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.5 dCi (HSMD, HSM3)",
+      "engine_code": "K9K 898; K9K 858; K9K 856",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 8,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 16V LPG",
+      "engine_code": "K4M 616; K4M 642",
+      "engine_cc": 1598,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol/lpg",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.2 TCe 125",
+      "engine_code": "H5F 404; H5F 408",
+      "engine_cc": 1197,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.2 TCe 125 4x4",
+      "engine_code": "H5F 410",
+      "engine_cc": 1197,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 16V",
+      "engine_code": "K4M 896; K4M 694; K4M 690; K4M 696; K4M 842",
+      "engine_cc": 1598,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 16V 4x4",
+      "engine_code": "K4M 606; K4M 646",
+      "engine_cc": 1598,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 SCe 115",
+      "engine_code": "H4M 438; H4M 738",
+      "engine_cc": 1598,
+      "power_kw": 84,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 SCe 115 4x4",
+      "engine_code": "H4M 738; H4M 430; H4M 730",
+      "engine_cc": 1598,
+      "power_kw": 84,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 16V Hi-Flex",
+      "engine_code": "K4M 696",
+      "engine_cc": 1598,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol/ethanol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DACIA",
+      "model": "Duster",
+      "chassis": "HS_",
+      "modification": "1.6 SCe 115 LPG",
+      "engine_code": "H4M 740",
+      "engine_cc": 1598,
+      "power_kw": 84,
+      "power_hp": 115,
+      "fuel": "petrol/ethanol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/2420DUSTF/1.jpg",
+      "sha256": "05e4b4cafe55c3bc694ae9d8cc1b416bff7242c54ce59cd6a6c16b0e94b646f3",
+      "bytes": 199044,
+      "image_url": "https://static.febest.de/images/big/y/y5c410d_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/2420DUSTF/2.jpg",
+      "sha256": "0668bb2399db6c53a3fdbc232b0ce91641fd741c3057b6b32afe41603219e103",
+      "bytes": 138316,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2F2420-dustf%2F2420-dustf.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/2420DUSTF/3.jpg",
+      "sha256": "1c6088a0f1f11a8d6f0a2ff1896cf16f7f1aa4044bc0f5ed9f025b5913d6b345",
+      "bytes": 8415,
+      "image_url": "https://picture.new.by/images/4674/84cc282465878fe866b862e2aca5eafd3a65b3f6.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "The dealer description (ball joint) matches the sources: front lower ball joint for Renault/Dacia Duster (HS) and Nissan Terrano D10.",
+    "Assembly numbers: febest.de lists only 545011697R and marks it \"#\" = assembled unit OE number. amayama.com names 545011697R and 545006542R \"Arm, Suspension\", and a trodo.com search for 545011697R returns only left lower track control arms. So these are lower control arm assembly numbers, not the ball joint alone. The other RENAULT 54500/54501 and NISSAN 54500/54501 numbers are in the same arm number group and are probably arm assemblies too (not checked one by one).",
+    "The ball joint itself has no side (febest.de and trodo.com give front lower, no left/right); the arm numbers above include arms of both sides, which is why both are kept.",
+    "RENAULT 401602308R: amayama.com lists FEBEST 2420DUSTF as its aftermarket alternative; it is probably the ball joint own number (no name shown on amayama).",
+    "DELPHI TC2407 is shown as a ball joint in a trodo.com search. Left out on purpose: MEYLE 16-16 610 0009 (gutap: control arm repair kit, trodo: suspension kit, not a plain ball joint) and FRANKBERG 5481FB0076785 (gutap lists it as a cruise control mounting kit, clearly wrong).",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "Year conflict: gutap.am shows most Duster modifications as still in production (to 11.2026); trodo.com ends RENAULT DUSTER (HS_) and DACIA DUSTER (HS_) rows at 01/2018 and most DACIA DUSTER SUV Van rows open-ended. Stored years/months are from trodo.com.",
+    "Engine code conflict for DACIA Duster SUV van 1.2 TCe 125 4x4 (HSAU): gutap.am says H5F 404, trodo.com says H5F 410; engine_code left null. gutap.am also lists K9K 884 for the van 1.5 dCi 90 hp front-wheel-drive row (trodo.com: K9K 892 only).",
+    "gutap.am has no separate DACIA DUSTER (HS_) SUV group; those rows come from trodo.com only.",
+    "febest.de model-level fitment: NISSAN TERRANO D10 2014- and 2014.03- [EL]; RENAULT DUSTER 2009.11-2018.08 [EU] and 2011- (market codes as shown on febest.de)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/2420DUSTF/febest/",
+      "at": "2026-11-21T09:39:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=2420-DUSTF&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:39:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/ball-joint-febest-2420-dustf",
+      "at": "2026-11-21T09:39:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog search form: code 2420-DUSTF (form cleared, result code checked)",
+      "at": "2026-11-21T09:40:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/ball_joint_front_lower_arm-2420_dustf",
+      "at": "2026-11-21T09:40:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/renault/401602308R",
+      "at": "2026-11-21T09:40:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/renault/545011697R",
+      "at": "2026-11-21T09:41:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/5450100Q1G (not found)",
+      "at": "2026-11-21T09:41:05Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/renault/545006542R",
+      "at": "2026-11-21T09:41:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=401602308R (0 results)",
+      "at": "2026-11-21T09:41:59Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=TC2407 (DELPHI TC2407 = ball joint)",
+      "at": "2026-11-21T09:42:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=CB0624",
+      "at": "2026-11-21T09:42:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=545011697R (left lower control arms only)",
+      "at": "2026-11-21T09:43:27Z",
+      "useful": true
+    }
+  ]
+}

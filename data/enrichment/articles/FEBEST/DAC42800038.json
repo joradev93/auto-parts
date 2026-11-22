@@ -1,0 +1,2820 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "DAC42800038",
+    "code_norm": "DAC42800038",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Подшипник ступичный задний 42x80x38"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T09:59:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_wheel_bearing_42x80x38-dac42800038",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:56:04Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/DAC42800038/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:56:27Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/wheel-bearing-febest-dac42800038",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:57:05Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=DAC42800038&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:57:44Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=8972167972&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:57:46Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/nissan/432100w000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:57:58Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear wheel bearing 42x80x38",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Ступичный подшипник",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի անվի առանցքակալ (ստուպիցայի պոդշիպնիկ) 42x80x38",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4",
+      "s6"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "43210-0W000",
+      "code_norm": "432100W000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "43210-VE000",
+      "code_norm": "43210VE000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "43210-VW100",
+      "code_norm": "43210VW100",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "ISUZU",
+      "code": "8-97216-797-2",
+      "code_norm": "8972167972",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "ISUZU",
+      "code": "8-97216-797-0",
+      "code_norm": "8972167970",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "ISUZU",
+      "code": "5-86106-010-0",
+      "code_norm": "5861060100",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "ISUZU",
+      "code": "5-86106-123-0",
+      "code_norm": "5861061230",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "1K04-26-175",
+      "code_norm": "1K0426175",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KOYO",
+      "code": "4T-CR1-08A24CS17",
+      "code_norm": "4TCR108A24CS17",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "932726",
+      "code_norm": "932726",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADN18331",
+      "code_norm": "ADN18331",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "33-0888",
+      "code_norm": "330888",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "KLT-IS-008",
+      "code_norm": "KLTIS008",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "713 6138 80",
+      "code_norm": "713613880",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "200323",
+      "code_norm": "200323",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAWE",
+      "code": "8530 10252",
+      "code_norm": "853010252",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FBK746",
+      "code_norm": "FBK746",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "N471N40",
+      "code_norm": "N471N40",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BWK746",
+      "code_norm": "BWK746",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KRAFT AUTOMOTIVE",
+      "code": "4104065",
+      "code_norm": "4104065",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CIFAM",
+      "code": "619-7816",
+      "code_norm": "6197816",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GENERAL RICAMBI",
+      "code": "WB0247",
+      "code_norm": "WB0247",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "40-FD-9822",
+      "code_norm": "40FD9822",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "80-FD-0178",
+      "code_norm": "80FD0178",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "903 563",
+      "code_norm": "903563",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "IAP QUALITY PARTS",
+      "code": "409-13043K",
+      "code_norm": "40913043K",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "EBI",
+      "code": "EBK2080",
+      "code_norm": "EBK2080",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VARTEX GERMANY",
+      "code": "43-162726",
+      "code_norm": "43162726",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEHA AUTOMOTIVE",
+      "code": "MHW0635",
+      "code_norm": "MHW0635",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "962881",
+      "code_norm": "962881",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "KLT-NS-041",
+      "code_norm": "KLTNS041",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "33-1166",
+      "code_norm": "331166",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADZ98312",
+      "code_norm": "ADZ98312",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADN18343",
+      "code_norm": "ADN18343",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "32887",
+      "code_norm": "32887",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADZ98320",
+      "code_norm": "ADZ98320",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "KK-21041",
+      "code_norm": "KK21041",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADZ98319",
+      "code_norm": "ADZ98319",
+      "source_ids": [
+        "s4",
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADN18354",
+      "code_norm": "ADN18354",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "W414068",
+      "code_norm": "W414068",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "44-29021",
+      "code_norm": "4429021",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "429021",
+      "code_norm": "429021",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKBA 7471",
+      "code_norm": "VKBA7471",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DR!VE+",
+      "code": "DP2010.10.0865",
+      "code_norm": "DP2010100865",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "26558",
+      "code_norm": "26558",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "QX4",
+      "chassis": "JR50",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX4",
+      "chassis": "JR50",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "COMO",
+      "chassis": "JVWE25",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR SHORT(THAI)",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR(INDIA)",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/S GM MIDDLE EAST",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/S(CHEVROLET)THAI",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS CHEV HOLDEN",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS LHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS MIDDLE EAST",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS MIDDLE EAST",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS MIDDLE EAST",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS MIDDLE EAST",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS RHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS THAI-RUNG",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS(AUSTRALIA)",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS(EUROPE)-LHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS(EUROPE)-RHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS(MALAYSIA)",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS(MALAYSIA)",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS(THAILAND)",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS-LHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS-LHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS-LHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS-RHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS-RHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS-RHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "TFR/TFS-RHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "UCR RHD (INDIA)",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "UCR/UCS(THAILAND)",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ISUZU",
+      "model": "UCR/UCS-LHD",
+      "chassis": null,
+      "modification": "market WW",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "BT-50",
+      "chassis": "TF",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2020,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ELGRAND",
+      "chassis": "E50",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FRONTIER",
+      "chassis": "D22B",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 5,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FRONTIER",
+      "chassis": "D22U",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FRONTIER",
+      "chassis": "D22U",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "KING CAB",
+      "chassis": "D22",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "KING CAB",
+      "chassis": "LCD22",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MISTRAL",
+      "chassis": "R20",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 2,
+      "year_to": 1997,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NP300 SAF MADE",
+      "chassis": "D22SS",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NP300 SAF MAKE",
+      "chassis": "D22SS",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": 2018,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NP300 SAF MAKE",
+      "chassis": "D22SSS",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV350 CARAVAN",
+      "chassis": "E26",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV350 URVAN",
+      "chassis": "E26",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV350 URVAN",
+      "chassis": "E26",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER JPN",
+      "chassis": "R50",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R50",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R50",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R50",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX4",
+      "chassis": "JR50",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C23",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C23M",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 7,
+      "year_to": 2001,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C23M",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 7,
+      "year_to": 2001,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO",
+      "chassis": "R50",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO",
+      "chassis": "R50",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO REGULUS",
+      "chassis": "JR50",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO2",
+      "chassis": "R20",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO2",
+      "chassis": "R20",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO2",
+      "chassis": "R20",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO2",
+      "chassis": "R20",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 11,
+      "year_to": 1998,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO2",
+      "chassis": "R20",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "URVAN",
+      "chassis": "E25",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "URVAN",
+      "chassis": "E25",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "URVAN",
+      "chassis": "E25",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "XTERRA",
+      "chassis": "WD22",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "XTERRA",
+      "chassis": "WD22",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX4",
+      "chassis": null,
+      "modification": "3.3",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA",
+      "chassis": "D22",
+      "modification": "2.5 D 4x4",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA",
+      "chassis": "D22",
+      "modification": "3.3 4x4",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA",
+      "chassis": "D22",
+      "modification": "2.5 TDiC 4x4",
+      "engine_code": "TD25TI",
+      "engine_cc": 2494,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2001,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NP300 PICKUP",
+      "chassis": "D22",
+      "modification": "2.5 dCi 4x4",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2008,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1998,
+      "month_from": 3,
+      "year_to": 2000,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PICK UP",
+      "chassis": "D22",
+      "modification": "2.5 TD 4WD",
+      "engine_code": "TD25TI",
+      "engine_cc": 2494,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2001,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PICK UP",
+      "chassis": "D22",
+      "modification": "2.5 Di",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PICK UP",
+      "chassis": "D22",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PICK UP",
+      "chassis": "D22",
+      "modification": "3.3 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CARAVAN Bus",
+      "chassis": "E25",
+      "modification": "2.0",
+      "engine_code": "KA20DE",
+      "engine_cc": 1998,
+      "power_kw": null,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "CARAVAN Bus",
+      "chassis": "E25",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 117,
+      "power_hp": 159,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV350 / CARAVAN Bus",
+      "chassis": "E26",
+      "modification": "2.5 (KS2E26, KS4E26, CS4E26, DS4E26)",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 2012,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV350 Van",
+      "chassis": "E26",
+      "modification": "2.5 (CS4E26)",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2012,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C23",
+      "modification": "2.3 D",
+      "engine_code": "LD23",
+      "engine_cc": 2283,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 1995,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C23",
+      "modification": "1.6",
+      "engine_code": "GA16DE",
+      "engine_cc": 1597,
+      "power_kw": 71,
+      "power_hp": 97,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 2001,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C23",
+      "modification": "1.6",
+      "engine_code": "GA16DE",
+      "engine_cc": 1597,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 2000,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA VAN",
+      "chassis": "C23",
+      "modification": "2.3",
+      "engine_code": "LD23",
+      "engine_cc": 2283,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA VAN",
+      "chassis": "C23",
+      "modification": "1.6",
+      "engine_code": "GA16DE",
+      "engine_cc": 1597,
+      "power_kw": 71,
+      "power_hp": 97,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 2001,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "VANETTE CARGO Bus",
+      "chassis": "HC 23",
+      "modification": "2.3 D",
+      "engine_code": "LD23",
+      "engine_cc": 2283,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "bus",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 2001,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "VANETTE CARGO Bus",
+      "chassis": "HC 23",
+      "modification": "1.6 i",
+      "engine_code": "GA16DE",
+      "engine_cc": 1597,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "VANETTE CARGO Bus",
+      "chassis": "HC 23",
+      "modification": "1.6",
+      "engine_code": "GA16DE",
+      "engine_cc": 1597,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 2001,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "VANETTE CARGO Van",
+      "chassis": "HC 23",
+      "modification": "1.6 i",
+      "engine_code": "GA16DE",
+      "engine_cc": 1597,
+      "power_kw": 71,
+      "power_hp": 97,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 2001,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "VANETTE CARGO Van",
+      "chassis": "HC 23",
+      "modification": "1.6",
+      "engine_code": "GA16DE",
+      "engine_cc": 1597,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 2001,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "VANETTE CARGO Van",
+      "chassis": "HC 23",
+      "modification": "2.3 D",
+      "engine_code": "LD23",
+      "engine_cc": 2283,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "2.7 TD 4WD",
+      "engine_code": "TD27T",
+      "engine_cc": 2664,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 2002,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "2.4 i 12V 4WD",
+      "engine_code": "KA24E",
+      "engine_cc": 2389,
+      "power_kw": 91,
+      "power_hp": 124,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 1997,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "2.4 4WD",
+      "engine_code": "KA24E",
+      "engine_cc": 2389,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "2.4 4WD",
+      "engine_code": "KA24E",
+      "engine_cc": 2389,
+      "power_kw": 87,
+      "power_hp": 118,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "2.7 TDi 4WD",
+      "engine_code": "TD27TI",
+      "engine_cc": 2664,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "3.0 Di 4WD",
+      "engine_code": "ZD30",
+      "engine_cc": 2953,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II Van",
+      "chassis": "R20",
+      "modification": "2.7 TDi 4WD",
+      "engine_code": "TD27TI",
+      "engine_cc": 2664,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II Van",
+      "chassis": "R20",
+      "modification": "3.0 Di 4WD",
+      "engine_code": "ZD30Ti; ZD30",
+      "engine_cc": 2953,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO REGULUS",
+      "chassis": "R50",
+      "modification": "3.5 4WD",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 186,
+      "power_hp": 253,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/DAC42800038/1.jpg",
+      "image_url": "https://static.febest.de/images/big/h/h1r9es1_p0.jpg",
+      "source_id": "s1",
+      "sha256": "60412a63a0d0e4c20a1aa42a1ce4ba6890ecdb3b8f009dd06111051562997d67",
+      "bytes": 190261
+    },
+    {
+      "file": "photos/FEBEST/DAC42800038/3.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fdac42800038%2Fdac42800038.jpg",
+      "source_id": "s3",
+      "sha256": "5c387786614da77be49ba3ac72ac66f707fd1e714297c4a695dc2c2a9b08e160",
+      "bytes": 128377
+    }
+  ],
+  "notes": [
+    "Bare rear axle bearing 42x80x38, one per side (trodo: \"Rear Axle both sides\"); amayama names OE 43210-0W000 \"Bearing, rear axle inner\" and lists FEBEST DAC42800038 as its aftermarket alternative.",
+    "gutap.am and trodo.com fitment and OE lists probably both come from TecDoc data.",
+    "FEBEST fitment rows (s1) come from the FEBEST catalog per OE 43210-0W000 and carry no engine data; the market code in brackets is stored in modification (e.g. \"market CA\"). FEBEST also lists Isuzu TFR/TFS (D-Max), UCR/UCS, Isuzu Como and Mazda BT-50 TF, which the TecDoc-style sources do not list.",
+    "Most analogs are wheel bearing KITS (may include seals or other parts), not a bare bearing. Analogs cited only by trodo search pages (s4, s5) are products whose data matched the searched code, all rear axle; they are unverified.",
+    "KOYO 4T-CR1-08A24CS17 is listed by trodo among OE numbers (probably the OE supplier bearing number); stored as an unverified analog.",
+    "gutap.am open-ended years show the current month (11.2026); stored as year_to null.",
+    "The gutap.am main photo for this article shows a belt tensioner, not this bearing; it was not used."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/en/catalog?code=DAC42800038 (form code checked: DAC42800038, Total 1)",
+      "at": "2026-11-21T09:55:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_wheel_bearing_42x80x38-dac42800038",
+      "at": "2026-11-21T09:56:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/DAC42800038/febest/",
+      "at": "2026-11-21T09:56:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=DAC42800038&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:56:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/wheel-bearing-febest-dac42800038",
+      "at": "2026-11-21T09:57:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=432100W000&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-21T09:57:43Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=8972167972&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:57:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/432100w000",
+      "at": "2026-11-21T09:57:58Z",
+      "useful": true
+    }
+  ]
+}

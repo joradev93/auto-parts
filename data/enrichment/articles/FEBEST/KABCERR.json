@@ -1,0 +1,1843 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "KABCERR",
+    "code_norm": "KABCERR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней поперечной тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:33:03Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_transverse_rod_bushing-kab_cerr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:30:27Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/KABCERR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:29:49Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-kab-cerr",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:31:01Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/kia/552152f000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:31:30Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/kia/552102f000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:31:14Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/kia/552202f000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:31:16Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=552272F000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:32:10Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear transverse rod bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լայնական ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HYUNDAI/KIA",
+      "code": "55215-2F000",
+      "code_norm": "552152F000",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI/KIA",
+      "code": "55227-2F000",
+      "code_norm": "552272F000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI/KIA",
+      "code": "55210-2F000",
+      "code_norm": "552102F000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI/KIA",
+      "code": "55220-2F000",
+      "code_norm": "552202F000",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "1201-CERR",
+      "code_norm": "1201CERR",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYNAMATRIX",
+      "code": "DS13-0327",
+      "code_norm": "DS130327",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "SB 1033",
+      "code_norm": "SB1033",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "HY-BS078",
+      "code_norm": "HYBS078",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "BC-SB 1033",
+      "code_norm": "BCSB1033",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.6",
+      "engine_code": "G4ED",
+      "engine_cc": 1599,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "2.0",
+      "engine_code": "G4GC",
+      "engine_cc": 1975,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.5 CRDi",
+      "engine_code": "D4FA",
+      "engine_cc": 1493,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "2.0 CRDi",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 83,
+      "power_hp": 112,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.5 CRDi",
+      "engine_code": "D4FA",
+      "engine_cc": 1493,
+      "power_kw": 54,
+      "power_hp": 73,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.6",
+      "engine_code": "B4ZE",
+      "engine_cc": 1594,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.6",
+      "engine_code": "G4GR",
+      "engine_cc": 1599,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.5 CRDi",
+      "engine_code": "D4FA",
+      "engine_cc": 1493,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "2.0",
+      "engine_code": "G4GC",
+      "engine_cc": 1975,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.6",
+      "engine_code": "G4ED",
+      "engine_cc": 1599,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 7,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.6",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "2.0",
+      "engine_code": "G4GC",
+      "engine_cc": 1975,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.5 CRDi",
+      "engine_code": "D4FA",
+      "engine_cc": 1493,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.6 CRDi",
+      "engine_code": "D4FB",
+      "engine_cc": 1582,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "2.0 CRDi",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 83,
+      "power_hp": 112,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.5 CRDi",
+      "engine_code": "D4FA",
+      "engine_cc": 1493,
+      "power_kw": 54,
+      "power_hp": 73,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "LD",
+      "modification": "1.5 CRDi",
+      "engine_code": "D4FA",
+      "engine_cc": 1493,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "SHUMA",
+      "chassis": "FB",
+      "modification": "1.6",
+      "engine_code": "GA6D",
+      "engine_cc": 1594,
+      "power_kw": 75,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 5,
+      "year_to": 2004,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "SHUMA",
+      "chassis": "FB",
+      "modification": "1.8",
+      "engine_code": "T8",
+      "engine_cc": 1793,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2004,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "TD",
+      "modification": "2.0",
+      "engine_code": "G4KD",
+      "engine_cc": 1998,
+      "power_kw": null,
+      "power_hp": 156,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "TD",
+      "modification": "1.6 CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": null,
+      "power_hp": 124,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": "TD",
+      "modification": "2.0 CVVT",
+      "engine_code": "G4KD",
+      "engine_cc": 1998,
+      "power_kw": null,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO KOUP",
+      "chassis": "TD",
+      "modification": "2.0 CVVT",
+      "engine_code": "G4KD",
+      "engine_cc": 1998,
+      "power_kw": null,
+      "power_hp": 156,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO KOUP",
+      "chassis": "TD",
+      "modification": "1.6 CVVT",
+      "engine_code": "G4FC",
+      "engine_cc": 1591,
+      "power_kw": null,
+      "power_hp": 124,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "03 [DOM]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "04 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "04 [AUS]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "04 [CIS]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "04 [EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "04 [GEN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "04 [MES]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "05 [CHINA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "06 [AUS]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "06 [EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "06 [GEN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "06 [MES]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "06 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "06: -SEP.2006 [DOM]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "06: SEP.2006- [K1]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "07 [CHINA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "16 [CHINA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "16 [GENERAL]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "18 [RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "18 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": null,
+      "year_to": 2020,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO",
+      "chassis": null,
+      "modification": "18 [BRAZIL]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": null,
+      "year_to": 2021,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO I",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO SX",
+      "chassis": null,
+      "modification": "06 [K1]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO SX",
+      "chassis": null,
+      "modification": "06 [GEN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO/FORTE",
+      "chassis": null,
+      "modification": "16 (RUSSIA) [RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO/FORTE",
+      "chassis": null,
+      "modification": "16 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO/FORTE/CERATO KOUP/FORTE KOUP",
+      "chassis": null,
+      "modification": "08 (IRAN) [GENERAL]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "CERATO/FORTE/CERATO KOUP/FORTE KOUP",
+      "chassis": null,
+      "modification": "08 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "FORTE",
+      "chassis": null,
+      "modification": "16 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "FORTE",
+      "chassis": null,
+      "modification": "16 [EUROPE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "FORTE",
+      "chassis": null,
+      "modification": "18 [MEXICO]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2018,
+      "month_from": null,
+      "year_to": 2020,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "HORKI 300E",
+      "chassis": null,
+      "modification": "16 [CHINA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "K3",
+      "chassis": null,
+      "modification": "16 (VIETNAM) [GENERAL]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SHUMA",
+      "chassis": null,
+      "modification": "12 [CHINA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA",
+      "chassis": null,
+      "modification": "04 (4DOOR) [USA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA",
+      "chassis": null,
+      "modification": "04 (4DOOR>PUERTO RICO) [PUT]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA",
+      "chassis": null,
+      "modification": "04 (4DOOR>PUERTO RICO) [USA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA",
+      "chassis": null,
+      "modification": "04 (5DOOR) [USA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA",
+      "chassis": null,
+      "modification": "04 (5DOOR>PUERTO RICO) [PUT]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA",
+      "chassis": null,
+      "modification": "04 (5DOOR>PUERTO RICO) [USA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA",
+      "chassis": null,
+      "modification": "04 [CAN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA",
+      "chassis": null,
+      "modification": "06 [CAN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA",
+      "chassis": null,
+      "modification": "06 [USA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA SX/SPECTRA5 SX",
+      "chassis": null,
+      "modification": "06 [USA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "SPECTRA5 SX",
+      "chassis": null,
+      "modification": "06 [CAN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/KABCERR/1.jpg",
+      "sha256": "f755ba698c63e3979ed8043744789aac5604ccffff104f779466aeaa4b08ca7d",
+      "bytes": 200509,
+      "image_url": "https://static.febest.de/images/big/a/a2cjgv3_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/KABCERR/3.jpg",
+      "sha256": "1197deae7bdf0be50eb45aae8164fd2a342e5c67246f6a7ce717522ec327161a",
+      "bytes": 15120,
+      "image_url": "https://picture.new.by/images/4674/f76fd1779f3d0256167a0f7d85e00017de4a15fd.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "OE numbers 55210-2F000 and 55220-2F000 are assembly numbers: amayama.com names both \"ARM ASSY-RR SUSPENSION\" (febest.de marks 55210-2F000 as an assembled unit OE number). The bushing itself is 55215-2F000 (amayama: BUSH-RR SUSP FR ARM, lists FEBEST KABCERR as alternative) and 55227-2F000 (amayama catalog name includes BUSHING-RR SUSP ARM; its page title says 1PORT (100W)).",
+    "Sources do not give a side. The FEBEST diagram (gutap.am photo) shows KAB-CERR at the ends of the rear transverse rods on both sides; trodo.com shows the analog ASVA 1201-CERR as \"Rear Axle, both sides\". Both arm numbers are kept for that reason.",
+    "gutap.am and trodo.com label the OE numbers HYUNDAI; amayama.com lists them as KIA; brand stored as HYUNDAI/KIA.",
+    "Fitment conflict: trodo.com lists only KIA CERATO I (LD) and SHUMA II (FB); gutap.am also lists CERATO II (TD) and CERATO KOUP II (TD) 2009-2013; febest.de lists many later EPC catalog groups (CERATO 07/16/18, FORTE, K3, HORKI 300E). These later fitments are unconfirmed by a second source.",
+    "gutap.am analog list is mostly whole suspension arms (HERTH+BUSS JAKOPARTS, MOOG, TALOSA, ASVA 1225-XD2, FEBEST 1225-LANR1/2 and others); they are not stored as analogs. Only bushings are stored.",
+    "Brand country not shown by the sources read."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/KABCERR/febest/",
+      "at": "2026-11-21T10:29:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=KAB-CERR (form checked: shows KAB-CERR)",
+      "at": "2026-11-21T10:30:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_transverse_rod_bushing-kab_cerr",
+      "at": "2026-11-21T10:30:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=KAB-CERR&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:30:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-kab-cerr",
+      "at": "2026-11-21T10:31:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/kia/552102f000",
+      "at": "2026-11-21T10:31:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/kia/552202f000",
+      "at": "2026-11-21T10:31:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/kia/552152f000",
+      "at": "2026-11-21T10:31:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/kia/552272f000",
+      "at": "2026-11-21T10:31:29Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search: 55215-2F000",
+      "at": "2026-11-21T10:31:43Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search: 55227-2F000",
+      "at": "2026-11-21T10:31:46Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search: 552152F000",
+      "at": "2026-11-21T10:31:59Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search: SB 1033",
+      "at": "2026-11-21T10:32:02Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search: 552272F000",
+      "at": "2026-11-21T10:32:10Z",
+      "useful": true
+    }
+  ]
+}

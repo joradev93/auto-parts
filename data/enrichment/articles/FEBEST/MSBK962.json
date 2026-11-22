@@ -1,0 +1,2136 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MSBK962",
+    "code_norm": "MSBK962",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "ПОДУШКА ПОДРАМНИКА"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:33:47Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/subframe_cushion-msb_k962",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:31:05Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MSBK962/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:29:47Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/mounting-axle-beam-febest-msb-k962",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:30:17Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mb513386",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:31:34Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MB513386&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:31:45Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Subframe cushion",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок балки",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ենթաշրջանակի բարձիկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "lower",
+    "source_ids": [
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MB513386T",
+      "code_norm": "MB513386T",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MB513386",
+      "code_norm": "MB513386",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J55031BYMT",
+      "code_norm": "J55031BYMT",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "YF23011",
+      "code_norm": "YF23011",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-6583",
+      "code_norm": "726583",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AMITY",
+      "code": "AP 36-BS-0006",
+      "code_norm": "AP36BS0006",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K7_T, K6_T, K5_T)",
+      "modification": "2.0 (K62T)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K7_T, K6_T, K5_T)",
+      "modification": "2.4 4WD (K75T)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K7_T, K6_T, K5_T)",
+      "modification": "2.5 D (K64T)",
+      "engine_code": "4D56 (8V)",
+      "engine_cc": 2477,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K7_T, K6_T, K5_T)",
+      "modification": "2.5 TD 4WD (K74T)",
+      "engine_code": "4D56-TD",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K7_T, K6_T, K5_T)",
+      "modification": "2.5 TD 4WD (K74T)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K7_T, K6_T, K5_T)",
+      "modification": "2.5 TD 4WD (K74T)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K7_T, K6_T, K5_T)",
+      "modification": "2.5 TD (K64T)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 11,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K7_T, K6_T, K5_T)",
+      "modification": "2.8 TD 4WD (K77T)",
+      "engine_code": "4M40-T",
+      "engine_cc": 2835,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K7_T, K6_T, K5_T)",
+      "modification": "2.5 TDiC",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "2.5 TD 4WD (K34T)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 64,
+      "power_hp": 87,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1992,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "2.5 D (K14T)",
+      "engine_code": "4D56 (8V)",
+      "engine_cc": 2476,
+      "power_kw": 51,
+      "power_hp": 70,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1986,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "2.5 D 4WD (K24T)",
+      "engine_code": "4D56 (8V)",
+      "engine_cc": 2476,
+      "power_kw": 51,
+      "power_hp": 70,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1987,
+      "month_from": 12,
+      "year_to": 1993,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "2.0 (K12T, K32T)",
+      "engine_code": "4G63 (SOHC 8V)",
+      "engine_cc": 1997,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1986,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "2.0 4WD (K32T, K22T)",
+      "engine_code": "4G63 (SOHC 8V)",
+      "engine_cc": 1997,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1986,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "2.0 (K32T, K12T)",
+      "engine_code": "4G63 (SOHC 8V)",
+      "engine_cc": 1997,
+      "power_kw": 69,
+      "power_hp": 94,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1987,
+      "month_from": 1,
+      "year_to": 1990,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "2.0 4WD",
+      "engine_code": "4G63 (SOHC 8V)",
+      "engine_cc": 1997,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1987,
+      "month_from": 2,
+      "year_to": 1994,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "2.6 4WD (K33T)",
+      "engine_code": "G54B",
+      "engine_cc": 2555,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1989,
+      "month_from": 11,
+      "year_to": 1995,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "2.0",
+      "engine_code": "4G63 (SOHC 8V)",
+      "engine_cc": 1997,
+      "power_kw": 67,
+      "power_hp": 91,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1986,
+      "month_from": 10,
+      "year_to": 1994,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "2.4",
+      "engine_code": "4G64 (8V)",
+      "engine_cc": 2351,
+      "power_kw": 91,
+      "power_hp": 124,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1989,
+      "month_from": 9,
+      "year_to": 1996,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "L200 (K3_T, K2_T, K1_T, K0_T)",
+      "modification": "1.6 (K11T)",
+      "engine_code": "4G32",
+      "engine_cc": 1597,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1987,
+      "month_from": 4,
+      "year_to": 1996,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "PAJERO SPORT I (K7_, K9_)",
+      "modification": "3.0 V6 (K96W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2000,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "PAJERO SPORT I (K7_, K9_)",
+      "modification": "2.5 TD (K94W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "PAJERO SPORT I (K7_, K9_)",
+      "modification": "2.5 TD (K94W, K74T)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "PAJERO SPORT I (K7_, K9_)",
+      "modification": "2.5 TD (K94W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "PAJERO SPORT I (K7_, K9_)",
+      "modification": "3.0 V6 (K96W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "PAJERO SPORT I (K7_, K9_)",
+      "modification": "3.0 V6 4WD (K96W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 123,
+      "power_hp": 167,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "PAJERO SPORT I (K7_, K9_)",
+      "modification": "2.8 TDi (K77T)",
+      "engine_code": "4M40-T",
+      "engine_cc": 2835,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2003,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "PAJERO SPORT I (K7_, K9_)",
+      "modification": "3.0 4WD",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 129,
+      "power_hp": 175,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2001,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "IMPORT",
+      "chassis": null,
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1982,
+      "month_from": null,
+      "year_to": 1996,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "CHALLENGER",
+      "chassis": "K90#",
+      "modification": "market JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K01T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K02T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K03T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K04T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K0-K3#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K0-K3#",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 5,
+      "year_to": 1996,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K0-K3#",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 11,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K11,12T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 7,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K11T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K11T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 7,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K12T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K12T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 7,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K13T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K14T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K15T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K22T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K24T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K32T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K34T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K34T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K35T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K57T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K6#/K7#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K60,70#",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K60,70#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K62T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K62T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K64T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K65T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K66T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K67T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K72T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K74T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K75T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K76T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L200",
+      "chassis": "K77T",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K80,90#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K80,90#",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K86W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K89W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K96W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO SPORT",
+      "chassis": "K97WG",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K80,90#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K86W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K86W/K9#W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K94W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K96W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K97W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "NATIVA",
+      "chassis": "K99W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "K80,90#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "K86W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "K96W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "K96W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO SPORT",
+      "chassis": "K97W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT CHALLENGER",
+      "chassis": "K8#W/K9#W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO SPORT",
+      "chassis": "K90#",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 2,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "STRADA",
+      "chassis": "K34T",
+      "modification": "market JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 3,
+      "year_to": 1997,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "STRADA",
+      "chassis": "K74T",
+      "modification": "market JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 12,
+      "year_to": 1999,
+      "month_to": 4,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "TRUCK",
+      "chassis": "K0-K3#",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 5,
+      "year_to": 1996,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MSBK962/1.jpg",
+      "sha256": "e7ad3ede77a295273d26c46f91852c566631602c4050f703034a631f5723b7f4",
+      "bytes": 154628,
+      "image_url": "https://static.febest.de/images/big/h/hhd35m6_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MSBK962/2.jpg",
+      "sha256": "20cf76b51caeee2fc3352af5384f017ac421bbe3d81b5c0d5cf0ae7800b2941e",
+      "bytes": 19786,
+      "image_url": "https://picture.new.by/images/4674/be92e10953f373d183ebeee5168d84acd8be8fbb.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/MSBK962/3.jpg",
+      "sha256": "353af0f26e037765eb6ce4eaff51c5fa09cffa8a4c4d4119efcf8f7335bb96ea",
+      "bytes": 23425,
+      "image_url": "https://picture.new.by/images/4674/25d64b5ca97d6708287def3acec1688e6a27ffbf.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the article as MSB-K962. febest.de names it \"Subframe cushion\" (matches the dealer description). gutap.am and trodo.com use the TecDoc category \"Mounting, axle beam\"; amayama.com names OEM MB513386 \"Cushion, body mounting\". All describe the same frame rubber mount.",
+    "gutap.am and trodo.com probably both take their data from TecDoc.",
+    "febest.de lists OEM MB513386T; gutap.am and trodo.com list MB513386T and MB513386; amayama.com shows FEBEST MSBK962 as an aftermarket alternative for MB513386.",
+    "Fitment is stored twice: TecDoc rows per modification (gutap.am / trodo.com) and FEBEST catalog rows per Mitsubishi frame code with market (GE, EUR, NA, JPN). Rows only trodo.com shows (L200 K0-K3 generation, L200 2.8 TD K77T and 2.5 TDiC, Pajero Sport 2.8 TDi and 3.0 4WD 175 hp) are unverified by TecDoc sources, but febest.de lists the same frame codes (e.g. K34T, K77T, K0-K3#).",
+    "gutap.am shows end year 11.2026 for Pajero Sport I rows, trodo.com shows 0/0: production end not given, year_to left null.",
+    "febest.de lists \"CHRYSLER IMPORT 1982-1996 [NA]\" as a compatible model; stored as given.",
+    "YAMATO J55031BYMT: trodo.com finds it by MB513386 with fitting position \"Front, Left, Right\"; FEBEST MSB-K962 is \"Lower\" on trodo.com.",
+    "gutap.am analog list also has STELLOX 77-01931-SX (named a transfer case mount) and GSP 537402 (named a shock absorber bump stop); not stored because the part type differs. JIKIU YF23011, MAXGEAR 72-6583 and AMITY AP 36-BS-0006 are only on gutap.am (unverified).",
+    "Brand country not stored: febest.de/en/about names the company \"Febest Autoteile GmbH\" but does not state a country."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MSBK962/febest/",
+      "at": "2026-11-21T10:29:47Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MSB-K962&product_list_limit=48&product_list_order=price (one result), then https://www.trodo.com/mounting-axle-beam-febest-msb-k962",
+      "at": "2026-11-21T10:30:17Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog search form: Clear, typed MSB-K962 (result row MSB-K962 SUBFRAME CUSHION MB513386T)",
+      "at": "2026-11-21T10:30:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/subframe_cushion-msb_k962",
+      "at": "2026-11-21T10:31:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mb513386",
+      "at": "2026-11-21T10:31:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MB513386&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:31:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=72-6583&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:32:00Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=YF23011&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:32:03Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/about",
+      "at": "2026-11-21T10:32:17Z",
+      "useful": false
+    }
+  ]
+}

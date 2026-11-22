@@ -107,7 +107,7 @@ test('sends by the cached file_id', async () => {
   assert.equal(calls[0]?.method, 'sendPhoto');
   assert.equal(calls[0]?.body, 'F1');
   assert.equal(calls[0]?.other?.caption, formatCard(r, 'hy'));
-  assert.match(JSON.stringify(calls[0]?.other?.reply_markup), /"order:7:hy:55"/);
+  assert.match(JSON.stringify(calls[0]?.other?.reply_markup), /"ca:7:hy:55"/);
 });
 
 test('uploads the file without its path and stores the largest file_id', async () => {
@@ -119,7 +119,7 @@ test('uploads the file without its path and stores the largest file_id', async (
   // The folder names carry the dealer article; Telegram must not get them.
   assert.ok(!String(upload.filename).includes('ZZT003'), String(upload.filename));
   assert.equal(await fileIdInDb(), 'big');
-  assert.match(JSON.stringify(calls[0]?.other?.reply_markup), /"order:7:ru"/);
+  assert.match(JSON.stringify(calls[0]?.other?.reply_markup), /"ca:7:ru"/);
 });
 
 test('missing photo file falls back to a text card', async () => {
@@ -135,7 +135,7 @@ test('Telegram error on sendPhoto falls back to a text card', async () => {
   const { api, calls } = fakeApi({ failPhoto: true });
   await sendOfferCard(fallbackDeps(api), 100, analog({ telegramFileId: 'F1' }), 'ru', 55);
   assert.deepEqual(calls.map((c) => c.method), ['sendPhoto', 'sendMessage']);
-  assert.match(JSON.stringify(calls[1]?.other?.reply_markup), /"order:7:ru:55"/);
+  assert.match(JSON.stringify(calls[1]?.other?.reply_markup), /"ca:7:ru:55"/);
 });
 
 test('no photo sends a text card', async () => {
@@ -189,7 +189,7 @@ test('cache miss renders, uploads card.png and stores the largest file_id', asyn
   const view = cardView(r, 'ru');
   assert.equal(calls[0]?.other?.caption, cardCaption(r, view));
   assert.equal((calls[0]?.other as { parse_mode?: string }).parse_mode, 'HTML');
-  assert.match(JSON.stringify(calls[0]?.other?.reply_markup), /"order:9:ru:55"/);
+  assert.match(JSON.stringify(calls[0]?.other?.reply_markup), /"ca:9:ru:55"/);
   assert.equal(await cachedId(BOT, cardHash(view)), 'big');
 });
 

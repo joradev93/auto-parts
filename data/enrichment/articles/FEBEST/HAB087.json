@@ -1,0 +1,474 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HAB087",
+    "code_norm": "HAB087",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней поперечной тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:07:05Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_transverse_rod_bushing-hab_087",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:05:40Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HAB087/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:04:56Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-087",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:06:10Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/52350s1ae00",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:06:30Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear transverse rod bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լայնական ձգանի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52350-S1A-E00",
+      "code_norm": "52350S1AE00",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CG7",
+      "modification": "1.6 i (CG7)",
+      "engine_code": "D16B6",
+      "engine_cc": 1590,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CG7",
+      "modification": "1.6 LS (CG7)",
+      "engine_code": "D16B7",
+      "engine_cc": 1590,
+      "power_kw": 79,
+      "power_hp": 107,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CG8",
+      "modification": "1.8 i (CG8)",
+      "engine_code": "F18B2",
+      "engine_cc": 1850,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CG9",
+      "modification": "2.0 i (CG9)",
+      "engine_code": "F20B6",
+      "engine_cc": 1997,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 1,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CH1",
+      "modification": "2.2 Type-R (CH1)",
+      "engine_code": "H22A7",
+      "engine_cc": 2156,
+      "power_kw": 156,
+      "power_hp": 212,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CL3",
+      "modification": "2.3 (CL3, S86)",
+      "engine_code": "F23Z5, F23W5, F23X5, F23A1",
+      "engine_cc": 2254,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CH2",
+      "modification": "2.0 Turbo DI (CH2)",
+      "engine_code": "20T2N",
+      "engine_cc": 1994,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": null,
+      "modification": "2.3",
+      "engine_code": "F23Z5, F23A1",
+      "engine_cc": 2254,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1997,
+      "month_from": 3,
+      "year_to": 2003,
+      "month_to": 3,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CH5",
+      "modification": "1.6 (CH5)",
+      "engine_code": "D16B6",
+      "engine_cc": 1590,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CH6",
+      "modification": "1.8 i (CH6)",
+      "engine_code": "F18B2, F18B4",
+      "engine_cc": 1850,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CH7",
+      "modification": "2.0 (CH7)",
+      "engine_code": "F20B6",
+      "engine_cc": 1997,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CL4",
+      "modification": "2.3 (CL4)",
+      "engine_code": "F23Z5",
+      "engine_cc": 2254,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VI",
+      "chassis": "CH8",
+      "modification": "2.0 TDi (CH8)",
+      "engine_code": "20T2N",
+      "engine_cc": 1994,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 10,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HAB087/1.jpg",
+      "image_url": "https://static.febest.de/images/big/o/o16cwe2_p0.jpg",
+      "source_id": "s1",
+      "sha256": "027644a1061709b7ef11c96ec13216da5bcfb924ed8f15e19ac27ff5517b5d09",
+      "bytes": 172134
+    },
+    {
+      "file": "photos/FEBEST/HAB087/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhab-087%2Fhab-087.jpg",
+      "source_id": "s3",
+      "sha256": "a301c7b29144674386d044aa7e0989ba657b1eb6d047965b4222316e4ddb02d9",
+      "bytes": 116873
+    },
+    {
+      "file": "photos/FEBEST/HAB087/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/0427cd80e451d10f15f54f17cce73ba6b5f5f3a0.jpg",
+      "source_id": "s2",
+      "sha256": "11977e98bf1771ea6436e8ca1b7c53733cbecd3bf6c6ce34514b070efda1af1f",
+      "bytes": 20770
+    }
+  ],
+  "notes": [
+    "HONDA 52350-S1A-E00 is an assembly number: febest.de marks it \"#\" (assembled unit OE number) and amayama.com names it \"ARM COMP., RR. LOWER\" (rear lower arm). The bushing itself has no own Honda number in the sources.",
+    "No analogs stored: gutap.am lists \"analogs\" found through the arm assembly number (FEBEST HAB-085/095/096, ASVA 0301-085/087, LYNXauto C9417/C9418, NTY, PATRON and others); these are bushings of different positions on the same arm, so none is confirmed as the same part.",
+    "Fitment: febest.de gives only chassis codes and years for Honda Accord [EU] (CG7, CG8, CG9, CH1, CH2, CH5, CH6, CH7, CH8 1999-2002 or 1999-2000, CL3, CL4 2001-2002); modification details come from trodo.com and gutap.am, probably both from TecDoc data.",
+    "Year conflicts: febest.de gives CH2 1999-2000, trodo.com 02/1999-12/2002; febest.de gives CL4 2001-2002, trodo.com 11/2000-12/2002 and gutap.am 2000-2002; trodo.com gives CG7/CG8/CG9 from 10/1998 while febest.de says 1999.",
+    "trodo.com also lists Accord VI 2.3 F23Z5/F23A1 112 kW 03/1997-03/2003 without a chassis code; only one source, not matched to a febest.de chassis.",
+    "The dealer description (rear transverse rod bushing) matches the febest.de name."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HAB087/febest/",
+      "at": "2026-11-21T10:04:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HAB-087 (form cleared, code typed, result HAB-087 confirmed)",
+      "at": "2026-11-21T10:05:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_transverse_rod_bushing-hab_087",
+      "at": "2026-11-21T10:05:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20HAB-087 (no results)",
+      "at": "2026-11-21T10:05:56Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HAB-087&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:05:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-087",
+      "at": "2026-11-21T10:06:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52350s1ae00",
+      "at": "2026-11-21T10:06:30Z",
+      "useful": true
+    }
+  ]
+}

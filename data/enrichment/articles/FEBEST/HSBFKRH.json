@@ -1,0 +1,823 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HSBFKRH",
+    "code_norm": "HSBFKRH",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка переднего стабилизатора правая d22"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:28:37Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_right_d22-hsb_fkrh",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:24:44Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HSBFKRH/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:23:48Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-hsb-fkrh",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:26:24Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/51306smge11",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:26:36Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/honda/06510smg305",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:26:48Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://partsouq.com/en/search/all?q=06510SMG305",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:26:59Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=51306SMGE11&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:28:07Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/catalogsearch/result?q=51306SMGE02&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:27:24Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush right D22",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունացուցիչի (ստաբիլիզատորի) աջ վտուլկա D22",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, right",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51306-SMG-E11",
+      "code_norm": "51306SMGE11",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51306-SMG-E02",
+      "code_norm": "51306SMGE02",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "06510-SMG-305",
+      "code_norm": "06510SMG305",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "31-14 615 0000",
+      "code_norm": "31146150000",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADBP800060",
+      "code_norm": "ADBP800060",
+      "source_ids": [
+        "s2",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "171511",
+      "code_norm": "171511",
+      "source_ids": [
+        "s2",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "HO-SB-13588",
+      "code_norm": "HOSB13588",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "847802",
+      "code_norm": "847802",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-432",
+      "code_norm": "RU432",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "8800382",
+      "code_norm": "8800382",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4234038",
+      "code_norm": "N4234038",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-432",
+      "code_norm": "GOM432",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "530537",
+      "code_norm": "530537",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ432",
+      "code_norm": "GOJ432",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C8297",
+      "code_norm": "C8297",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "UNIGOM",
+      "code": "392915",
+      "code_norm": "392915",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4264026",
+      "code_norm": "J4264026",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "47230",
+      "code_norm": "47230",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "70552",
+      "code_norm": "70552",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE2874",
+      "code_norm": "PSE2874",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SPIDAN CHASSIS PARTS",
+      "code": "411384",
+      "code_norm": "411384",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-1768",
+      "code_norm": "GM1768",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "F1-0057",
+      "code_norm": "F10057",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS1289",
+      "code_norm": "DSS1289",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-3874",
+      "code_norm": "723874",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "463 058",
+      "code_norm": "463058",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J74044YMT",
+      "code_norm": "J74044YMT",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0307-FKRH",
+      "code_norm": "0307FKRH",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZGS-HD-060",
+      "code_norm": "ZGSHD060",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-4119",
+      "code_norm": "GOM4119",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-4119",
+      "code_norm": "RU4119",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00110-SX",
+      "code_norm": "7900110SX",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "SS-0240",
+      "code_norm": "SS0240",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D300714",
+      "code_norm": "D300714",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "33 10 5975",
+      "code_norm": "33105975",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "70Z4041-OYO",
+      "code_norm": "70Z4041OYO",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "270832",
+      "code_norm": "270832",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GATES",
+      "code": "AWS1592",
+      "code_norm": "AWS1592",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-2042",
+      "code_norm": "SBS2042",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED22328",
+      "code_norm": "TED22328",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "CIVIC VIII Hatchback",
+      "chassis": "FN, FK",
+      "modification": "1.8 (FN1, FK2)",
+      "engine_code": "R18A2",
+      "engine_cc": 1799,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, right",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CIVIC",
+      "chassis": "FK1",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CIVIC",
+      "chassis": "FK2",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CIVIC",
+      "chassis": "FK3",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CIVIC",
+      "chassis": "FN1",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CIVIC",
+      "chassis": "FN2",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CIVIC",
+      "chassis": "FN3",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CIVIC",
+      "chassis": "FN4",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, right",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HSBFKRH/1.jpg",
+      "sha256": "71b994418b0ad4d9d6535cedbb112e093b25807509df7b5a7d0ac82493c7d32a",
+      "bytes": 84189,
+      "image_url": "https://static.febest.de/images/big/s/s6l810c_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HSBFKRH/2.jpg",
+      "sha256": "4892797807a58b5b6cc99fe5f9bf1da3767711ab0f4c4813b803f745d8d05969",
+      "bytes": 16901,
+      "image_url": "https://picture.new.by/images/4674/53df4171b9600f99bd2d02c1e46da8a94a075afd.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/HSBFKRH/3.jpg",
+      "sha256": "b156b593eafeae9a725a9f105cdcd5c4edb5e61fce43c1de3409d71f9cdd8540",
+      "bytes": 103343,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhsb-fkrh%2Fhsb-fkrh.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "Dealer description matches the sources: FEBEST names it FRONT STABILIZER BAR BUSH RIGHT D22; trodo gives Front Axle Right.",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "FEBEST lists only 51306-SMG-E11 as OE; amayama names 51306-SMG-E11 \"BUSH, R. FR. STABILIZER HOLDER\" and lists FEBEST HSBFKRH as its alternative.",
+    "51306-SMG-E02 comes from gutap and trodo only; amayama shows no name and partsouq shows it substituted by 06510-SMG-305. Its side was not confirmed.",
+    "06510-SMG-305 (partsouq: BUSH,STABI HOLDER) is probably a set/assembly number covering both sides: amayama and partsouq list both FEBEST HSB-FKLH (left) and HSB-FKRH (right) as its alternatives, and amayama weight is 0.19 kg vs 0.08 kg for 51306-SMG-E11. Kept only as an assembly/set OE number.",
+    "Analogs from trodo (s7, s8) are products trodo lists under the same Honda OE numbers, with fitting position Right, both sides, Left+Right or Front Axle; NTY ZGS-HD-059 (Front Axle Left) was left out. FEBEST HSB-FKF-KIT (a kit, both sides) was left out as a kit, not an analog.",
+    "Bush inner diameter of the analogs (D22) was not checked one by one.",
+    "Fitment year conflict: gutap/trodo give 09/2005-12/2011 for CIVIC VIII 1.8 (FN1, FK2); FEBEST gives FK 2006-2011 and FN 2007-2011 (EU market). amayama lists engines L13A7 and R18A2 for 51306-SMG-E11 (not stored).",
+    "partsouq shows \"Made in Germany\" for FEBEST HSBFKRH; not stored as made_in because no second source confirms it."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HSBFKRH/febest/",
+      "at": "2026-11-21T10:23:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HSB-FKRH (Clear, typed HSB-FKRH, Find; shown code HSB-FKRH, Total 1)",
+      "at": "2026-11-21T10:24:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_right_d22-hsb_fkrh",
+      "at": "2026-11-21T10:24:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HSB-FKRH&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:25:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-hsb-fkrh",
+      "at": "2026-11-21T10:26:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51306smge11",
+      "at": "2026-11-21T10:26:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51306smge02",
+      "at": "2026-11-21T10:26:44Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/06510smg305",
+      "at": "2026-11-21T10:26:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=06510SMG305",
+      "at": "2026-11-21T10:26:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=51306SMGE02",
+      "at": "2026-11-21T10:27:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51306SMGE02&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:27:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51306SMGE11&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:28:07Z",
+      "useful": true
+    }
+  ]
+}

@@ -1,3 +1,5 @@
+import { parseSupportPhone } from '../config.ts';
+
 export interface AiConfig {
   model: string;
   thinking: boolean;
@@ -5,6 +7,8 @@ export interface AiConfig {
   idleMinutes: number;
   dailyTurnsPerChat: number;
   maxMessagesPerConversation: number;
+  /** Office phone for the prompt's support section; null = none. */
+  supportPhone: string | null;
 }
 
 // A conversation longer than this starts fresh on the next turn (cost guard).
@@ -43,5 +47,6 @@ export function parseAiConfig(env: Record<string, string | undefined>): AiConfig
     idleMinutes: positiveInt(env, 'AI_IDLE_MINUTES', 30),
     dailyTurnsPerChat: positiveInt(env, 'AI_DAILY_TURNS_PER_CHAT', 50),
     maxMessagesPerConversation: MAX_MESSAGES_PER_CONVERSATION,
+    supportPhone: parseSupportPhone(env),
   };
 }

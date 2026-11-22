@@ -1,0 +1,688 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "CHAB006Z",
+    "code_norm": "CHAB006Z",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней цапфы"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T09:57:48Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_knuckle_bushing-chab_006z",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:55:46Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/CHAB006Z/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:55:03Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/bush-control-arm-mounting-febest-chab-006z",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:56:09Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://partsouq.com/en/search/all?q=96639741",
+      "site": "partsouq.com",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:56:37Z",
+      "gave": [
+        "made_in"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear knuckle bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի բռունցքի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s4"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "SUZUKI",
+      "code": "46110-86Z00",
+      "code_norm": "4611086Z00",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUZUKI",
+      "code": "46150-86Z00",
+      "code_norm": "4615086Z00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "GENERAL MOTORS",
+      "code": "96639741",
+      "code_norm": "96639741",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "GENERAL MOTORS",
+      "code": "96440024",
+      "code_norm": "96440024",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "GENERAL MOTORS",
+      "code": "96440025",
+      "code_norm": "96440025",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "GENERAL MOTORS",
+      "code": "96639740",
+      "code_norm": "96639740",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516286",
+      "code_norm": "516286",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10318",
+      "code_norm": "PSE10318",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED59011",
+      "code_norm": "TED59011",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00482-SX",
+      "code_norm": "7700482SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "FSB00068",
+      "code_norm": "FSB00068",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "CHAB-006RUB",
+      "code_norm": "CHAB006RUB",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE11057",
+      "code_norm": "PSE11057",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J50090AYMT",
+      "code_norm": "J50090AYMT",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5432",
+      "code_norm": "GM5432",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-0920",
+      "code_norm": "23070920",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-0921",
+      "code_norm": "23070921",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5332",
+      "code_norm": "GM5332",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SATO TECH",
+      "code": "PS11524",
+      "code_norm": "PS11524",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516286",
+      "code_norm": "GSP516286",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "CH-BS100",
+      "code_norm": "CHBS100",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-02194-SX",
+      "code_norm": "7702194SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-02226-SX",
+      "code_norm": "7702226SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-1360",
+      "code_norm": "23071360",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "CHEVROLET",
+      "model": "EPICA",
+      "chassis": "KL1_",
+      "fuel": "petrol",
+      "body": "sedan",
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true,
+      "modification": "2.0",
+      "engine_code": "LBM, LF3(121CUL6)",
+      "engine_cc": 1993,
+      "power_kw": 105,
+      "power_hp": 144,
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 12
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "EPICA",
+      "chassis": "KL1_",
+      "fuel": "petrol",
+      "body": "sedan",
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true,
+      "modification": "2.5",
+      "engine_code": "LBK, LF4(152CUL6)",
+      "engine_cc": 2492,
+      "power_kw": 115,
+      "power_hp": 156,
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 12
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "EPICA",
+      "chassis": "KL1_",
+      "fuel": "petrol",
+      "body": "sedan",
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true,
+      "modification": "2.0",
+      "engine_code": "L88",
+      "engine_cc": 1998,
+      "power_kw": 98,
+      "power_hp": 133,
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 12
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "EPICA",
+      "chassis": "KL1_",
+      "fuel": "petrol",
+      "body": "sedan",
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true,
+      "modification": "2.0",
+      "engine_code": "L88",
+      "engine_cc": 1998,
+      "power_kw": 94,
+      "power_hp": 128,
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 12
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "EPICA",
+      "chassis": "KL1_",
+      "fuel": "diesel",
+      "body": "sedan",
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true,
+      "modification": "2.0 D",
+      "engine_code": "LLW",
+      "engine_cc": 1991,
+      "power_kw": 110,
+      "power_hp": 150,
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 12
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "EPICA",
+      "chassis": "V200",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "EPICA",
+      "chassis": "V250",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "EPICA",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "EPICA",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "EVANDA",
+      "chassis": "V200",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "VERONA",
+      "chassis": "RP625",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/CHAB006Z/1.jpg",
+      "sha256": "a2f4db9ac092d261e2a00ff81c2b63a2a9a6ecf64115df5a38fdc08bbfb19460",
+      "bytes": 206072,
+      "image_url": "https://static.febest.de/images/big/s/s5y316c_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/CHAB006Z/2.jpg",
+      "sha256": "4acf088d88f0b4c829a512ac3add63cf6345f4798230b63580273f8c73b869c5",
+      "bytes": 115890,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fchab-006z%2Fchab-006z.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/CHAB006Z/3.jpg",
+      "sha256": "aa5e13953bb72e2d68d186ee2151fdd403ae3c361c448b24fb7a9a3441613377",
+      "bytes": 7735,
+      "image_url": "https://picture.new.by/images/4674/174181ce55b69a3a2082d0b1bd7339353d90d643.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Dealer description (rear knuckle silent block) matches febest.de \"REAR KNUCKLE BUSHING\".",
+    "febest.de marks SUZUKI 46110-86Z00 with \"#\" = assembled unit OE number: it is an assembly number (probably the rear knuckle), not the bushing alone. SUZUKI 46150-86Z00 (gutap.am, trodo.com) is probably also an assembly number; not confirmed in an OEM catalog (amayama.com: not found).",
+    "The GENERAL MOTORS numbers 96639741 / 96440024 / 96440025 / 96639740 come from gutap.am and trodo.com, which probably both use TecDoc data. trodo.com search shows the same GM numbers also on FEBEST CHAB-002 (rear axle upper) and CHAB-007 (centre, rear axle lower), so they may be assembly or shared numbers; not checked in a GM catalog.",
+    "Analogs come from gutap.am only (unverified). Left out: FEBEST CHAB-007 (trodo.com: centre, rear axle lower = different position) and KRAFTVOLL 01030255 (a wheel knuckle = assembly). TEDGUM TED59011 and YAMATO J50090AYMT are named \"panhard rod\" by gutap.am/trodo.com; FEBEST CHAB-006RUB is probably the rubber part only.",
+    "febest.de fitment lists several market versions of Chevrolet Epica 2004-2006 (CAN, EU, MEX, GMIO, GMNA) and 2007-2010 (NA, GMIO, GMNA); merged into one row per year range. gutap.am gives years only (2005-2011); trodo.com gives months.",
+    "trodo.com English name: \"Bush, control arm mounting\"; fitting position Rear Axle; EAN 4056111040264.",
+    "made_in China comes from a partsouq.com substitutions listing only."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/CHAB006Z/febest/",
+      "at": "2026-11-21T09:55:03Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=CHAB-006Z (form checked: shows CHAB-006Z)",
+      "at": "2026-11-21T09:55:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_knuckle_bushing-chab_006z",
+      "at": "2026-11-21T09:55:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=CHAB-006Z&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:55:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-control-arm-mounting-febest-chab-006z",
+      "at": "2026-11-21T09:56:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=4611086Z00",
+      "at": "2026-11-21T09:56:26Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=4615086Z00",
+      "at": "2026-11-21T09:56:29Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=96639741",
+      "at": "2026-11-21T09:56:37Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"46110-86Z00\" OR \"4611086Z00\" Suzuki Verona",
+      "at": "2026-11-21T09:56:45Z",
+      "useful": false
+    },
+    {
+      "what": "web search: \"96639741\" OR \"96440024\" Epica knuckle bushing",
+      "at": "2026-11-21T09:56:50Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/suzuki/4611086z00 (Not found)",
+      "at": "2026-11-21T09:56:59Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=96440024&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:57:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=96639741&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:57:14Z",
+      "useful": true
+    }
+  ]
+}

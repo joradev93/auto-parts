@@ -1,0 +1,778 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "BMAB035",
+    "code_norm": "BMAB035",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего амортизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T09:55:03Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/BMAB035/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:51:56Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/bushing_rear_shock_absorber-bmab_035",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:52:56Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/catalog?code=BMAB-035",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:52:20Z",
+      "gave": [
+        "name.en",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/bush-shock-absorber-febest-bmab-035",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:53:30Z",
+      "gave": [
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear shock absorber",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Втулка амортизатора",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ամորտիզատորի վտուլկա (սայլենտբլոկ)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s2",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33521096278",
+      "code_norm": "33521096278",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33526780489",
+      "code_norm": "33526780489",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33503453525",
+      "code_norm": "33503453525",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33526781921",
+      "code_norm": "33526781921",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33506751543",
+      "code_norm": "33506751543",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33526781922",
+      "code_norm": "33526781922",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33506751544",
+      "code_norm": "33506751544",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33526750361",
+      "code_norm": "33526750361",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33526755839",
+      "code_norm": "33526755839",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33526764875",
+      "code_norm": "33526764875",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33526767702",
+      "code_norm": "33526767702",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "xDrive 30 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "xDrive 40 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "xDrive 35 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "xDrive 50 i",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "3.0 si",
+      "engine_code": "N52 B30 A, N52 B30 AF, N52 B30 BF",
+      "engine_cc": 2996,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "4.8 i xDrive",
+      "engine_code": "N62 B48 B",
+      "engine_cc": 4799,
+      "power_kw": 261,
+      "power_hp": 355,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "3.0 d",
+      "engine_code": "M57 D30 (306D3)",
+      "engine_cc": 2993,
+      "power_kw": 173,
+      "power_hp": 235,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "3.0 sd",
+      "engine_code": "M57 D30 (306D5)",
+      "engine_cc": 2993,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "xDrive 35 d",
+      "engine_code": "M57 D30 (306D5)",
+      "engine_cc": 2993,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "xDrive 35 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "3.0d",
+      "engine_code": "M57 D30 (306D3)",
+      "engine_cc": 2993,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "xDrive 30 d",
+      "engine_code": "M57 D30 (306D3), N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E70",
+      "modification": "xDrive 40 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "3.0 i",
+      "engine_code": "M54 B30 (306S3)",
+      "engine_cc": 2979,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "4.4 i",
+      "engine_code": "M62 B44 (448S2)",
+      "engine_cc": 4398,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "4.4 i",
+      "engine_code": "N62 B44 A",
+      "engine_cc": 4398,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "4.6 is",
+      "engine_code": "M62 B46 (468S1)",
+      "engine_cc": 4619,
+      "power_kw": 255,
+      "power_hp": 347,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "3.0 d",
+      "engine_code": "M57 D30 (306D1)",
+      "engine_cc": 2925,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "3.0 d",
+      "engine_code": "M57 D30 (306D2)",
+      "engine_cc": 2993,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X5",
+      "chassis": "E53",
+      "modification": "3.0 d",
+      "engine_code": "M57 D30 (306D2)",
+      "engine_cc": 2993,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X3",
+      "chassis": "E83",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "X3",
+      "chassis": "E83",
+      "modification": "LCI",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/BMAB035/1.jpg",
+      "sha256": "f87a5b650c0a3b2630f83abc723f22537e92dabaccf94970353da994d6812a5c",
+      "bytes": 185003,
+      "image_url": "https://static.febest.de/images/big/z/z47yfp6_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/BMAB035/2.jpg",
+      "sha256": "220b59305b0f952b8480e6f7409f53a80b235b80f39f29927db76f3cfe4be86c",
+      "bytes": 126431,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fbmab-035%2Fbmab-035.jpg",
+      "source_id": "s4"
+    }
+  ],
+  "notes": [
+    "All 11 BMW OE numbers are assembly numbers: they belong to the rear shock absorber that contains this bushing, not to the bushing alone. febest.de marks 33506751543 with \"#\" (assembled unit OE number); a partsouq.com search for it opened a Bilstein page named \"SHOCK ABSORBER-RR-X5 E53\". A search for an OE number finds the shock absorber, so treat these refs with care.",
+    "gutap.am lists complete shock absorbers (KAMOKA, MEYLE, KYB, BILSTEIN, MONROE...) as analogs; they are assemblies, not bushing analogs, so they are not stored. A trodo.com search for 33506751543 showed only shock absorbers.",
+    "gutap.am and trodo.com probably both use TecDoc data. gutap.am lists only BMW X5 E70; trodo.com lists X5 E53 and E70; febest.de lists X3 E83, X5 E53 and X5 E70 (by market, no modifications). X3 E83 rows come from febest.de only.",
+    "Years: febest.de gives X5 E53 1998-2006 [USA] and 1999-2006 [ECE], X5 E70 2006-2013; modification rows keep the trodo.com years and months.",
+    "Position (rear) comes from the febest.de name; trodo.com shows no fitting position. The dealer description (rear shock absorber silent block) matches."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/BMAB035/febest/",
+      "at": "2026-11-21T09:51:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=BMAB-035 (shown article code BMAB-035, Total 1)",
+      "at": "2026-11-21T09:52:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_shock_absorber-bmab_035",
+      "at": "2026-11-21T09:52:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BMAB-035&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:53:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-shock-absorber-febest-bmab-035",
+      "at": "2026-11-21T09:53:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=33506751543&product_list_limit=48&product_list_order=price (24 results, all shock absorbers)",
+      "at": "2026-11-21T09:53:48Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=33506751543 (Bilstein rear shock absorber X5 E53 page)",
+      "at": "2026-11-21T09:53:51Z",
+      "useful": false
+    }
+  ]
+}

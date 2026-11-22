@@ -1,0 +1,3706 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HYABSANC4",
+    "code_norm": "HYABSANC4",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней цапфы"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:28:40Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_knuckle_bushing-hyab_sanc4",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:23:58Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/bush-control-arm-mounting-febest-hyab-sanc4",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:22:35Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/HYABSANC4/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:21:53Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/hyundai/551182b000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:24:45Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/hyundai/551002b000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:24:43Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/hyundai/527103k050",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:24:59Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=551182B000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:25:03Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear knuckle bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի բռունցքի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, in front of axle",
+    "source_ids": [
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "55118-2B000",
+      "code_norm": "551182B000",
+      "source_ids": [
+        "s3",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "55100-2B000",
+      "code_norm": "551002B000",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "55100-3J100",
+      "code_norm": "551003J100",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "55101-3J100",
+      "code_norm": "551013J100",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "52710-3K050",
+      "code_norm": "527103K050",
+      "source_ids": [
+        "s3",
+        "s2",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "52720-3K050",
+      "code_norm": "527203K050",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "52710-2B000",
+      "code_norm": "527102B000",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "52720-2B000",
+      "code_norm": "527202B000",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVKH 170",
+      "code_norm": "CVKH170",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0305",
+      "code_norm": "GV0305",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-HY-544D",
+      "code_norm": "ZTTHY544D",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516173",
+      "code_norm": "516173",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "42878 01",
+      "code_norm": "4287801",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADBP800104",
+      "code_norm": "ADBP800104",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "172816",
+      "code_norm": "172816",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SCR-3139",
+      "code_norm": "SCR3139",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "50Z0549-OYO",
+      "code_norm": "50Z0549OYO",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-5215",
+      "code_norm": "725215",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00289563",
+      "code_norm": "00289563",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9720",
+      "code_norm": "C9720",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MALÒ",
+      "code": "52125",
+      "code_norm": "52125",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "70698",
+      "code_norm": "70698",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "HYAB-SANC5Z",
+      "code_norm": "HYABSANC5Z",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "57973",
+      "code_norm": "57973",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH11043",
+      "code_norm": "BH11043",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH29012",
+      "code_norm": "BH29012",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS1654",
+      "code_norm": "DSS1654",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "759429",
+      "code_norm": "759429",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T457973",
+      "code_norm": "T457973",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "26963",
+      "code_norm": "26963",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P759429",
+      "code_norm": "P759429",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "IBERIS",
+      "code": "IB116104",
+      "code_norm": "IB116104",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": "TG",
+      "modification": "2.4",
+      "engine_code": "G4KC",
+      "engine_cc": 2359,
+      "power_kw": 121,
+      "power_hp": 164,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": "TG",
+      "modification": "2.7",
+      "engine_code": "G6BA, G6EA",
+      "engine_cc": 2656,
+      "power_kw": 141,
+      "power_hp": 192,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 10,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": "TG",
+      "modification": "3.3",
+      "engine_code": "G6DB",
+      "engine_cc": 3342,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": "TG",
+      "modification": "3.3",
+      "engine_code": "G6DB",
+      "engine_cc": 3342,
+      "power_kw": 173,
+      "power_hp": 235,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": "TG",
+      "modification": "2.2 CRDi",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": "TG",
+      "modification": "2.2 CRDi",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2010,
+      "month_to": 10,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": "TG",
+      "modification": "2.4",
+      "engine_code": "G4CS",
+      "engine_cc": 2351,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": "TG",
+      "modification": "2.4",
+      "engine_code": "G4KC",
+      "engine_cc": 2359,
+      "power_kw": 119,
+      "power_hp": 162,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2011,
+      "month_to": 2,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": "TG",
+      "modification": "3.3",
+      "engine_code": "G6DB",
+      "engine_cc": 3342,
+      "power_kw": 198,
+      "power_hp": 269,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": "3.0 V6 CRDi 4WD",
+      "engine_code": "D6EA",
+      "engine_cc": 2959,
+      "power_kw": 184,
+      "power_hp": 250,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": "3.0 V6 CRDi 4WD",
+      "engine_code": "D6EA",
+      "engine_cc": 2959,
+      "power_kw": 176,
+      "power_hp": 239,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": "3.8 V6",
+      "engine_code": "G6DA",
+      "engine_cc": 3778,
+      "power_kw": 194,
+      "power_hp": 264,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": "3.8 V6 4WD",
+      "engine_code": "G6DA",
+      "engine_cc": 3778,
+      "power_kw": 194,
+      "power_hp": 264,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": "3.8 V6 4WD",
+      "engine_code": "G6DA",
+      "engine_cc": 3778,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": "3.0 V6 CRDi 4WD",
+      "engine_code": "D6EB, D6EA",
+      "engine_cc": 2959,
+      "power_kw": 188,
+      "power_hp": 256,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": "3.0 V6 CRDi",
+      "engine_code": "D6EA",
+      "engine_cc": 2959,
+      "power_kw": 176,
+      "power_hp": 239,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": "3.0 V6 CRDi",
+      "engine_code": null,
+      "engine_cc": 2959,
+      "power_kw": 187,
+      "power_hp": 254,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": "3.8 V6 4WD",
+      "engine_code": "G6DA",
+      "engine_cc": 3778,
+      "power_kw": 199,
+      "power_hp": 271,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": "3.0 V6 CRDi 4WD",
+      "engine_code": "D6EA",
+      "engine_cc": 2959,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.0",
+      "engine_code": "G4JP",
+      "engine_cc": 1997,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.4 16V",
+      "engine_code": "G4JS",
+      "engine_cc": 2351,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.4 16V 4x4",
+      "engine_code": "G4JS",
+      "engine_cc": 2351,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.4 16V",
+      "engine_code": "G4JS",
+      "engine_cc": 2351,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.4 16V 4x4",
+      "engine_code": "G4JS",
+      "engine_cc": 2351,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.7 V6 4x4",
+      "engine_code": "G6BA",
+      "engine_cc": 2656,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.0 CRDi 4x4",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.0 CRDi",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.0 CRDi 4x4",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.0 CRDi All-wheel Drive",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": 2006,
+      "month_to": 2,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.4",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.4 4x4",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.7 4x4",
+      "engine_code": "G6EA",
+      "engine_cc": 2656,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.7",
+      "engine_code": "G6EA",
+      "engine_cc": 2656,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.7 V6 GLS",
+      "engine_code": "G6EA",
+      "engine_cc": 2656,
+      "power_kw": 139,
+      "power_hp": 189,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.7 V6 GLS 4x4",
+      "engine_code": "G6EA",
+      "engine_cc": 2656,
+      "power_kw": 139,
+      "power_hp": 189,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.7 4x4",
+      "engine_code": "G6EA",
+      "engine_cc": 2656,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.0 CRDi",
+      "engine_code": "D4HA",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.0 CRDi 4x4",
+      "engine_code": "D4HA",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.0 CRDi 4x4",
+      "engine_code": "D4HA",
+      "engine_cc": 1995,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.2 CRDi",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.2 CRDi 4x4",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.2 CRDi GLS",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.2 CRDi GLS 4x4",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.2 CRDi",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.2 CRDi 4x4",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.2 CRDi",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.2 CRDi 4x4",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.2 CRDi 4x4",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "2.2 CRDi",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "3.5 4x4",
+      "engine_code": "G6DC",
+      "engine_cc": 3470,
+      "power_kw": 204,
+      "power_hp": 277,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "3.5 4x4",
+      "engine_code": "G6DC",
+      "engine_cc": 3470,
+      "power_kw": 203,
+      "power_hp": 276,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "3.5 4x4",
+      "engine_code": "G6DC",
+      "engine_cc": 3470,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "3.5 4x4",
+      "engine_code": "G6DC",
+      "engine_cc": 3470,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "DM",
+      "modification": "2.4 CCVT",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 129,
+      "power_hp": 175,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "DM",
+      "modification": "2.4 CCVT AWD",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 129,
+      "power_hp": 175,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "DM",
+      "modification": "2.0 CRDi",
+      "engine_code": "D4HA",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 8,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "DM",
+      "modification": "2.0 CRDi 4WD",
+      "engine_code": "D4HA",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 8,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "DM",
+      "modification": "2.2 CRDi",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "DM",
+      "modification": "2.2 CRDi 4WD",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "DM",
+      "modification": "2.0 CRDi 4WD",
+      "engine_code": "D4HA",
+      "engine_cc": 1995,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 8,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.4 4x4",
+      "engine_code": "G4JS",
+      "engine_cc": 2351,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "petrol",
+      "body": "SUV van",
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "CRDi 4x4",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "CRDi 4x4",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "CRDi",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "CRDi 4x4",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "CRDi 4x4",
+      "engine_code": "D4EB",
+      "engine_cc": 2188,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "CRDi",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 5,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "CM",
+      "modification": "CRDi 4x4",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 5,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "Y-2",
+      "modification": "3.0 i V6",
+      "engine_code": "G6AT",
+      "engine_cc": 2972,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1991,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 10,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "EF",
+      "modification": "2.0 16V",
+      "engine_code": "G4JP",
+      "engine_cc": 1997,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "EF",
+      "modification": "2.7 V6",
+      "engine_code": "G6BA",
+      "engine_cc": 2656,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "EF",
+      "modification": "2.0 16V",
+      "engine_code": "G4BP",
+      "engine_cc": 1997,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 11,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "YF",
+      "modification": "2.0",
+      "engine_code": "G4KD",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "YF",
+      "modification": "2.4",
+      "engine_code": "G4KC",
+      "engine_cc": 2359,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "YF",
+      "modification": "2.0 Hybrid",
+      "engine_code": "G4NA, G4NE",
+      "engine_cc": 1999,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "hybrid",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "YF",
+      "modification": "2.0 i",
+      "engine_code": "G4KD",
+      "engine_cc": 1998,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "YF",
+      "modification": "2.4",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "2.0 VVTi GLS",
+      "engine_code": "G4KA",
+      "engine_cc": 1998,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "2.0 VVTi GLS",
+      "engine_code": "G4KD",
+      "engine_cc": 1998,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "2.0 GLSI",
+      "engine_code": "G4KD",
+      "engine_cc": 1998,
+      "power_kw": 119,
+      "power_hp": 162,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "2.4",
+      "engine_code": "G4KC",
+      "engine_cc": 2359,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "2.4",
+      "engine_code": "G4KC",
+      "engine_cc": 2359,
+      "power_kw": 119,
+      "power_hp": 162,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "3.3",
+      "engine_code": "G6DB",
+      "engine_cc": 3342,
+      "power_kw": 171,
+      "power_hp": 233,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "3.3",
+      "engine_code": "G6DB",
+      "engine_cc": 3342,
+      "power_kw": 184,
+      "power_hp": 250,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "3.3",
+      "engine_code": "G6DB",
+      "engine_cc": 3342,
+      "power_kw": 173,
+      "power_hp": 235,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "2.0 CRDi",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "2.0 CRDi",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "2.0 CRDi",
+      "engine_code": "D4EA",
+      "engine_cc": 1991,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": "3.3",
+      "engine_code": "G6DB",
+      "engine_cc": 3342,
+      "power_kw": 186,
+      "power_hp": 253,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "XG",
+      "chassis": "XG",
+      "modification": "250",
+      "engine_code": "G6BV",
+      "engine_cc": 2493,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "XG",
+      "chassis": "XG",
+      "modification": "30",
+      "engine_code": "G6CT",
+      "engine_cc": 2972,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "XG",
+      "chassis": "XG",
+      "modification": "350",
+      "engine_code": "G6CU",
+      "engine_cc": 3497,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "XG",
+      "chassis": null,
+      "modification": "250",
+      "engine_code": "G6BV",
+      "engine_cc": 2493,
+      "power_kw": 123,
+      "power_hp": 167,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "JC",
+      "modification": "2.5 CRDi",
+      "engine_code": "D4CB",
+      "engine_cc": 2497,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "JC",
+      "modification": "2.5 CRDi 4WD",
+      "engine_code": "D4CB",
+      "engine_cc": 2497,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 3,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "JC",
+      "modification": "2.5 CRDi",
+      "engine_code": "D4CB",
+      "engine_cc": 2497,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "JC",
+      "modification": "2.4",
+      "engine_code": "G4JS",
+      "engine_cc": 2351,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "JC",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "G6DB",
+      "engine_cc": 3342,
+      "power_kw": 182,
+      "power_hp": 248,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "JC",
+      "modification": "3.5 V6 4WD",
+      "engine_code": "G6CU",
+      "engine_cc": 3497,
+      "power_kw": 143,
+      "power_hp": 194,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "JC",
+      "modification": "3.3 4WD",
+      "engine_code": "G6DB",
+      "engine_cc": 3342,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "JC",
+      "modification": "2.5 CRDi",
+      "engine_code": "D4CB",
+      "engine_cc": 2497,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.0 CRDi",
+      "engine_code": "D4HA",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.0 CRDi 4WD",
+      "engine_code": "D4HA",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.2 CRDi",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.2 CRDi 4WD",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.4 CVVT",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.4 CVVT 4WD",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.4 CVVT",
+      "engine_code": "G4KJ",
+      "engine_cc": 2359,
+      "power_kw": 141,
+      "power_hp": 192,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.4 CVVT 4WD",
+      "engine_code": "G4KJ",
+      "engine_cc": 2359,
+      "power_kw": 141,
+      "power_hp": 192,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.4 GDI",
+      "engine_code": "G4KJ",
+      "engine_cc": 2359,
+      "power_kw": 141,
+      "power_hp": 192,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.4 GDI 4WD",
+      "engine_code": "G4KJ",
+      "engine_cc": 2359,
+      "power_kw": 141,
+      "power_hp": 192,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "3.5",
+      "engine_code": "G6DC",
+      "engine_cc": 3470,
+      "power_kw": 204,
+      "power_hp": 278,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "3.5 4WD",
+      "engine_code": "G6DC",
+      "engine_cc": 3470,
+      "power_kw": 204,
+      "power_hp": 278,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.2 CRDi 4WD",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.2 CRDi",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "3.5 4WD",
+      "engine_code": "G6DC",
+      "engine_cc": 3470,
+      "power_kw": 203,
+      "power_hp": 276,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.4 LPG",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "2.4 LPG 4WD",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "petrol/LPG",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "CVVT",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": "SUV van",
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "CVVT 4WD",
+      "engine_code": "G4KE",
+      "engine_cc": 2359,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": "SUV van",
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "CRDi",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": "XM",
+      "modification": "CRDi 4WD",
+      "engine_code": "D4HB",
+      "engine_cc": 2199,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "diesel",
+      "body": "SUV van",
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, in front of axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "YF",
+      "modification": "2.4",
+      "engine_code": "G4KC",
+      "engine_cc": 2359,
+      "power_kw": null,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "YF",
+      "modification": "2.4",
+      "engine_code": "G4KC",
+      "engine_cc": 2359,
+      "power_kw": null,
+      "power_hp": 178,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": "SM",
+      "modification": "2.7",
+      "engine_code": "G6BA",
+      "engine_cc": 2656,
+      "power_kw": null,
+      "power_hp": 175,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "H-1 Travel",
+      "chassis": "TQ",
+      "modification": "2.4 i",
+      "engine_code": "G4KC, G4KG",
+      "engine_cc": 2359,
+      "power_kw": null,
+      "power_hp": 175,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "H-1 Travel",
+      "chassis": "TQ",
+      "modification": "2.4 i",
+      "engine_code": "G4KC",
+      "engine_cc": 2359,
+      "power_kw": null,
+      "power_hp": 171,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Azera",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Grandeur",
+      "chassis": "TG",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "ix55",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Santa Fe",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "CM10",
+      "chassis": "CM",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": "NF",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Sonata",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HYUNDAI",
+      "model": "Veracruz",
+      "chassis": "EN",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "Sorento",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": null,
+      "year_to": 2020,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HYABSANC4/1.jpg",
+      "image_url": "https://static.febest.de/images/big/n/n2lkz04_p0.jpg",
+      "source_id": "s1",
+      "sha256": "c6f4d8250c85a1664feb5a96427c32a6cc6cfff01c321625013b877c614bc487",
+      "bytes": 103843
+    },
+    {
+      "file": "photos/FEBEST/HYABSANC4/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhyab-sanc4%2Fhyab-sanc4.jpg",
+      "source_id": "s2",
+      "sha256": "f9610905c924a258eeacfa5ae38d232f6548da39f1f6ec780996716eb2e9995f",
+      "bytes": 118565
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com fitment and OE lists probably both come from TecDoc data.",
+    "Names differ: febest.de calls it a rear knuckle bushing, trodo.com a control arm mounting bush, gutap.am a control arm silent block; amayama.com names OE 55118-2B000 (which lists FEBEST HYAB-SANC4 as an alternative) BUSH-TRAILING ARM. The dealer description (rear knuckle silent block) matches febest.de.",
+    "Assembly numbers: febest.de marks 55100-2B000 with \"#\" (assembled unit OE number); amayama.com names it ARM ASSY-TRAILING / ARM COMPLETE-TRAILING, LH. 55100-3J100 is ARM COMPLETE-TRAILING, LH on amayama.com (that page does not list this article). 52710-3K050 is CARRIER ASSY-REAR AXLE, LH on amayama.com (lists FEBEST HYAB-SANC4 as alternative). 55101-3J100, 52720-3K050, 52710-2B000 and 52720-2B000 were not opened; by numbering they are probably the matching trailing arm / rear axle carrier assemblies. These are assembly numbers, not the bushing itself; only 55118-2B000 is the bushing.",
+    "The bushing has no side: gutap.am and trodo.com list both LH (5271x/55100) and RH (5272x/55101) assembly numbers, so both are kept.",
+    "gutap.am analog list also shows steering knuckle assemblies (NTY ZZT-HY-508, MDR MSK-8Y07, GH GH-293473V, BOGAP Y3341140, MERTZ M-K1057); they are not stored as analogs. Analogs from the trodo.com search by OE 551182B000 are unverified except where gutap.am or amayama.com also show them.",
+    "febest.de fitment is a list of catalog model groups per market (e.g. \"SANTA FE 06\", \"SONATA NF 08\", \"SORENTO 15\"); stored as model rows with the combined years of each group, without engines. febest.de also lists Hyundai Azera, Veracruz (EN) and Kia Sorento up to 2020, which gutap.am and trodo.com do not show.",
+    "Hyundai H-1 Travel (TQ) is shown only by gutap.am (years 2008 to 11.2026, i.e. still current; year_to left null); trodo.com and febest.de do not list it, so it is doubtful.",
+    "trodo.com alone lists Hyundai Sonata IV (EF), XG and more Santa Fe / Sorento variants; gutap.am alone lists Santa Fe I 2.7 175 hp FWD 2004-2006. gutap.am gives years only, no months; for gutap-only rows the fuel is set from the modification name (CRDi = diesel).",
+    "Engine conflict: Hyundai Sonata VI (YF) 2.4 178 hp is G4KE on trodo.com (11/2010-12/2015) but G4KC on gutap.am (2010-2015); both kept as separate rows."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HYABSANC4/febest/ (gutap.js)",
+      "at": "2026-11-21T10:21:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HYAB-SANC4&product_list_limit=48&product_list_order=price (read right before the product page)",
+      "at": "2026-11-21T10:22:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-control-arm-mounting-febest-hyab-sanc4 (trodo.js)",
+      "at": "2026-11-21T10:22:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HYAB-SANC4 (form showed HYAB-SANC4, result HYAB-SANC4)",
+      "at": "2026-11-21T10:23:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_knuckle_bushing-hyab_sanc4",
+      "at": "2026-11-21T10:23:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/hyundai/551002b000",
+      "at": "2026-11-21T10:24:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/hyundai/551182b000",
+      "at": "2026-11-21T10:24:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/hyundai/527103k050",
+      "at": "2026-11-21T10:24:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/hyundai/551003j100",
+      "at": "2026-11-21T10:25:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=551182B000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:25:03Z",
+      "useful": true
+    }
+  ]
+}

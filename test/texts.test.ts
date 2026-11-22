@@ -52,3 +52,40 @@ test('textLang: the language of a short customer text', async () => {
   assert.equal(textLang(''), null);
   assert.equal(textLang('  4 '), null);
 });
+
+test('cart, menu and order texts exist in all three languages; Armenian uses Armenian letters', async () => {
+  const { TEXTS } = await import('../src/bot/texts.ts');
+  const { ORDER_TEXTS } = await import('../src/orders/messages.ts');
+  const t = TEXTS as Record<string, Record<string, string>>;
+  const o = ORDER_TEXTS as Record<string, Record<string, string>>;
+  const textKeys = [
+    'cartButton', 'inCartButton', 'addedToCart', 'removedFromCart', 'ordersButton', 'noMoreStock', 'cartFull', 'cartTitle', 'cartEmpty', 'cartTotal',
+    'notAvailable', 'pieces', 'checkoutButton', 'menuCart', 'menuOrders', 'menuSupport', 'supportReply',
+  ];
+  const orderKeys = [
+    'orderPlaced', 'orderPaid', 'orderConfirmed', 'orderCancelled', 'priceOrStockChanged', 'supportLine',
+    'historyTitle', 'historyEmpty', 'orderTitle', 'stateAwaitingPayment', 'stateAtDealers', 'stateConfirmed', 'stateCancelled',
+    'lineWaiting', 'lineAtDealer', 'lineAccepted', 'lineChecking', 'lineCancelled', 'partsOne', 'partsFew', 'partsMany',
+    'repeatButton', 'cancelOrderButton', 'repeatResult', 'repeatAdded', 'dailyLimit',
+  ];
+  for (const [table, keys] of [[t, textKeys], [o, orderKeys]] as const) {
+    for (const key of keys) {
+      for (const lang of ['hy', 'ru', 'en']) assert.ok(table[key]?.[lang]?.trim(), `${key}.${lang} is empty`);
+      assert.match(table[key]?.hy ?? '', /[Ա-֏]/, `${key}.hy`);
+    }
+  }
+  // Placeholders survive in every language.
+  for (const [key, ph] of [['cartTotal', '{total}'], ['supportReply', '{phone}']] as const) {
+    for (const lang of ['hy', 'ru', 'en']) assert.ok(t[key]?.[lang]?.includes(ph), `${key}.${lang}`);
+  }
+  for (const [key, phs] of [
+    ['orderPlaced', ['{n}', '{total}']], ['orderPaid', ['{n}']], ['orderConfirmed', ['{n}', '{parts}']], ['orderCancelled', ['{n}']],
+    ['supportLine', ['{phone}']], ['orderTitle', ['{n}']], ['repeatResult', ['{added}', '{gone}']], ['repeatAdded', ['{added}']],
+    ['partsOne', ['{n}']], ['partsFew', ['{n}']], ['partsMany', ['{n}']],
+  ] as const) {
+    for (const lang of ['hy', 'ru', 'en']) for (const ph of phs) assert.ok(o[key]?.[lang]?.includes(ph), `${key}.${lang} ${ph}`);
+  }
+  assert.equal(o.supportLine?.ru, 'Вопросы, изменения или отмена оплаченного заказа — звоните: {phone}');
+  assert.equal(o.repeatResult?.ru, '{added} добавлено, {gone} уже нет в наличии.');
+  assert.equal(o.repeatAdded?.ru, '{added} добавлено.');
+});

@@ -1,0 +1,777 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HSBHRVR",
+    "code_norm": "HSBHRVR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:32:50Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d21-hsb_hrvr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:30:39Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/imprint",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:31:56Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/HSBHRVR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:28:49Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-hsb-hrvr",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:29:45Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52315S2H003&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:30:50Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/honda/52315s2h003",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:31:36Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D21",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստաբիլիզատորի վտուլկա D21",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s4",
+      "s6"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52315-S2H-003",
+      "code_norm": "52315S2H003",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADH28044",
+      "code_norm": "ADH28044",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "42029",
+      "code_norm": "42029",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "85 94 2029",
+      "code_norm": "85942029",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J74033YMT",
+      "code_norm": "J74033YMT",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0307-HRVR",
+      "code_norm": "0307HRVR",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D300554",
+      "code_norm": "D300554",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4274011",
+      "code_norm": "J4274011",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-2062",
+      "code_norm": "SBS2062",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4294010",
+      "code_norm": "N4294010",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "B8239",
+      "code_norm": "B8239",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "MEM-84123",
+      "code_norm": "MEM84123",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00969-SX",
+      "code_norm": "7900969SX",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MP-1047",
+      "code_norm": "MP1047",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL28053",
+      "code_norm": "BL28053",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZGS-HD-033",
+      "code_norm": "ZGSHD033",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2038409",
+      "code_norm": "WG2038409",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2255110",
+      "code_norm": "WG2255110",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH",
+      "engine_cc": 1590,
+      "fuel": "petrol",
+      "body": "SUV",
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true,
+      "modification": "1.6 16V 4WD (GH2, GH4)",
+      "engine_code": "D16W1",
+      "power_kw": 77,
+      "power_hp": 105,
+      "year_from": 1999,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH",
+      "engine_cc": 1590,
+      "fuel": "petrol",
+      "body": "SUV",
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true,
+      "modification": "1.6 16V 4WD (GH2, GH4)",
+      "engine_code": "D16W5",
+      "power_kw": 91,
+      "power_hp": 124,
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2005,
+      "month_to": 9
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH",
+      "engine_cc": 1590,
+      "fuel": "petrol",
+      "body": "SUV",
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true,
+      "modification": "1.6 16V (GH1, GH3)",
+      "engine_code": "D16W1",
+      "power_kw": 77,
+      "power_hp": 105,
+      "year_from": 1999,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH1",
+      "modification": "3D [JP]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH2",
+      "modification": "3D [JP]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH1",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH1",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH1",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH2",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH2",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH2",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH3",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH3",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH3",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH4",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH4",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "HR-V",
+      "chassis": "GH4",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HSBHRVR/1.jpg",
+      "sha256": "d6f3119ec3d0239cbd397791f85be928479207d4947a8d06df0ace58b55a1b68",
+      "bytes": 153435,
+      "image_url": "https://static.febest.de/images/big/n/n1kdvl2_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HSBHRVR/2.jpg",
+      "sha256": "9fd324568aad956595f607ece8b55a166f7ab2ae5aa655c7e2663c5d39691f97",
+      "bytes": 110319,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhsb-hrvr%2Fhsb-hrvr.jpg",
+      "source_id": "s4"
+    },
+    {
+      "file": "photos/FEBEST/HSBHRVR/3.jpg",
+      "sha256": "b7b99645d098bb79000ece1d93263a1df137ae3177fe2a4538cbd3b579bf2b35",
+      "bytes": 5964,
+      "image_url": "https://picture.new.by/images/4674/01f278459e1ebc81c1009effe464242e0c0aa9b5.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "Inner diameter 21 mm (trodo.com technical info; febest.de name \"D21\"). Do not confuse with FEBEST HSB-HRVR13 (D13, OE 52315-S2H-013), a different rear bush for the same car.",
+    "amayama.com names OE 52315-S2H-003 \"BUSH, RR. STABILIZER\" for Honda HR-V (engines D16A, D16W1, D16W2) and lists FEBEST HSBHRVR as its aftermarket alternative.",
+    "gutap.am shows the D16W1 rows as \"1999 - 11.2026\" and trodo.com as \"03/1999-0/0\": treated as open end (year_to null).",
+    "Left out as analogs: JAPANPARTS RU-4123, ASHIKA GOM-4123 and Oyodo 70Z4063-OYO, because trodo.com shows them with fitting position \"Front Axle\" in the search by OE 52315S2H003; JAPKO GOJ4123 (gutap.am only) left out too, it is the same code family as RU-4123/GOM-4123.",
+    "Analogs with only gutap.am as source are unverified. trodo.com searches for J4274011, N4294010 and WG2038409 returned the rear-axle analogs (DENCKERMANN, BLUE PRINT, FEBI, SWAG), but not those products themselves.",
+    "febest.de fitment rows are per frame and market as listed on the brand page; EAN 4056111030555 (trodo.com)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HSBHRVR/febest/",
+      "at": "2026-11-21T10:28:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HSB-HRVR&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:29:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-hsb-hrvr",
+      "at": "2026-11-21T10:29:45Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search form: Clear, typed HSB-HRVR (results HSB-HRVR and HSB-HRVR13)",
+      "at": "2026-11-21T10:30:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d21-hsb_hrvr",
+      "at": "2026-11-21T10:30:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52315S2H003&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:30:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=J4274011&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:31:19Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=SBS-2062&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:31:21Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=N4294010&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:31:24Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=WG2038409&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:31:26Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52315s2h003",
+      "at": "2026-11-21T10:31:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/about",
+      "at": "2026-11-21T10:31:49Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/imprint",
+      "at": "2026-11-21T10:31:56Z",
+      "useful": true
+    }
+  ]
+}

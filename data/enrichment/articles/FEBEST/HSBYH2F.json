@@ -1,0 +1,481 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HSBYH2F",
+    "code_norm": "HSBYH2F",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка переднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:22:58Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_d30-hsb_yh2f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:20:20Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HSBYH2F/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:20:35Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-hsb-yh2f",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:21:11Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/51306scv000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:21:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush D30",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունարարի վտուլկա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51306-SCV-000",
+      "code_norm": "51306SCV000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K201497",
+      "code_norm": "K201497",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL28039",
+      "code_norm": "BL28039",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "B8142",
+      "code_norm": "B8142",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE20838",
+      "code_norm": "PSE20838",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "535497",
+      "code_norm": "535497",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "75-27604",
+      "code_norm": "7527604",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "65-13131",
+      "code_norm": "6513131",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-535497",
+      "code_norm": "GSP535497",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "HO-BS124",
+      "code_norm": "HOBS124",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "HO-BS124ST",
+      "code_norm": "HOBS124ST",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "HO-BS124",
+      "code_norm": "HOBS124",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "HO-BS124ST",
+      "code_norm": "HOBS124ST",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "BC-HO-BS124",
+      "code_norm": "BCHOBS124",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "BC-HO-BS124ST",
+      "code_norm": "BCHOBS124ST",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "ELEMENT",
+      "chassis": "YH1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELEMENT",
+      "chassis": "YH1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELEMENT",
+      "chassis": "YH1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELEMENT",
+      "chassis": "YH2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELEMENT",
+      "chassis": "YH",
+      "modification": "2.4 4WD",
+      "engine_code": "K24A8",
+      "engine_cc": 2354,
+      "power_kw": 124,
+      "power_hp": 169,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ELEMENT",
+      "chassis": "YH",
+      "modification": "2.4",
+      "engine_code": "K24A4",
+      "engine_cc": 2354,
+      "power_kw": 119,
+      "power_hp": 162,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ELEMENT",
+      "chassis": "YH",
+      "modification": "2.4 4x4",
+      "engine_code": "K24A4",
+      "engine_cc": 2354,
+      "power_kw": 119,
+      "power_hp": 162,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HSBYH2F/1.jpg",
+      "sha256": "de7c307824e0317964291383c22719fd8b2ce0cdfb3316eea99b9947c5407cd7",
+      "bytes": 77258,
+      "image_url": "https://static.febest.de/images/big/u/u41tev5_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HSBYH2F/2.jpg",
+      "sha256": "85a32d6dd4a2d38e56ea136165914ecdd6b9037a3915c7771b1b583a4c45e0d5",
+      "bytes": 93166,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhsb-yh2f%2Fhsb-yh2f.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/HSBYH2F/3.jpg",
+      "sha256": "8437f6de1a2301044ec3478e4c98834f1ae9055e5eea82301b2138dac5925c32",
+      "bytes": 6752,
+      "image_url": "https://picture.new.by/images/4674/aecf006e17362dac4edbef9fc40866a1bf3e4ab2.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "FEBEST code is written HSB-YH2F; the febest.de search form showed this exact code (HSB-YH2F, one result).",
+    "Part type matches the dealer description: front stabilizer bar bush, inner diameter 30 mm (D30 in the FEBEST name).",
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "Amayama names Honda 51306-SCV-000 \"Bush, rubber\" for Honda Element; FEBEST and trodo give the front axle position.",
+    "Year conflict: febest.de lists Element YH1 from 2003 (US), trodo lists K24A4 rows from 07/2002, gutap/trodo list the K24A8 4WD row 09/2006-12/2011.",
+    "MOOG K201497 appears only in the trodo OE-number list (it is an aftermarket analog, not an OE number); gutap analogs come from one shop source only. All analogs are unverified.",
+    "FEBEST brand country was not shown on the pages read, so brand.country is null."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=HSB-YH2F",
+      "at": "2026-11-21T10:20:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_d30-hsb_yh2f",
+      "at": "2026-11-21T10:20:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/HSBYH2F/febest/",
+      "at": "2026-11-21T10:20:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HSB-YH2F&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:20:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-hsb-yh2f",
+      "at": "2026-11-21T10:21:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51306scv000",
+      "at": "2026-11-21T10:21:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51306SCV000&product_list_limit=48&product_list_order=price (only FEBEST HSB-YH2F, Front Axle)",
+      "at": "2026-11-21T10:23:07Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=K201497&product_list_limit=48&product_list_order=price (only FEBEST HSB-YH2F)",
+      "at": "2026-11-21T10:22:08Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=535497&product_list_limit=48&product_list_order=price (unrelated DEPO lamp)",
+      "at": "2026-11-21T10:22:10Z",
+      "useful": false
+    }
+  ]
+}

@@ -1,0 +1,514 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HAB167",
+    "code_norm": "HAB167",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней цапфы"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:12:08Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/HAB167/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:08:40Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/bush-control-arm-mounting-febest-hab-167",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:09:10Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/rear_knuckle_bushing-hab_167",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:10:07Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/52210szaa02",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:10:55Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear knuckle bushing",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի բռունցքի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower",
+    "source_ids": [
+      "s3",
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-SZA-A02",
+      "code_norm": "52210SZAA02",
+      "source_ids": [
+        "s3",
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-SZA-A02",
+      "code_norm": "52215SZAA02",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-STX-A01",
+      "code_norm": "52210STXA01",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-STX-A01",
+      "code_norm": "52215STXA01",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-STX-A02",
+      "code_norm": "52210STXA02",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-STX-A02",
+      "code_norm": "52215STXA02",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0301-YF4R5",
+      "code_norm": "0301YF4R5",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "532975",
+      "code_norm": "532975",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH28118",
+      "code_norm": "BH28118",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": null,
+      "modification": "3.5 4WD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": 186,
+      "power_hp": 253,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": null,
+      "modification": "3.5 4WD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": null,
+      "modification": "3.5 4WD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": 189,
+      "power_hp": 257,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": null,
+      "modification": "3.5 FWD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": null,
+      "power_hp": 253,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "ACURA",
+      "model": "MDX",
+      "chassis": "YD2",
+      "modification": "3.7 AWD",
+      "engine_code": "J37A2",
+      "engine_cc": 3664,
+      "power_kw": 224,
+      "power_hp": 305,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ACURA",
+      "model": "MDX",
+      "chassis": "YD2",
+      "modification": "3.7 AWD",
+      "engine_code": "J37A2",
+      "engine_cc": 3664,
+      "power_kw": 220,
+      "power_hp": 299,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ACURA",
+      "model": "MDX",
+      "chassis": "YD2",
+      "modification": "3.7 AWD",
+      "engine_code": "J37A1",
+      "engine_cc": 3664,
+      "power_kw": null,
+      "power_hp": 309,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "ACURA",
+      "model": "MDX",
+      "chassis": "YD2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": "YF3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "PILOT",
+      "chassis": "YF4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HAB167/1.jpg",
+      "sha256": "bf9bc4d4ac114d20918c2515627849f925a7fed9d49c80252d8b92a147da712a",
+      "bytes": 224619,
+      "image_url": "https://static.febest.de/images/big/k/k6d81wa_p0.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/HAB167/2.jpg",
+      "sha256": "abcd59393171f23b8674b8bbc3fab6ab60ba4681025cc15ec3856926fa7fe4bd",
+      "bytes": 27300,
+      "image_url": "https://picture.new.by/images/4674/bd40540e87938c37f0ce33d2a858a4b40d01451d.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HAB167/3.jpg",
+      "sha256": "f30540f58c2c72aa77ae18d299a7f12beda6849d9fd745522e6d4fcef25886c8",
+      "bytes": 187602,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960/Vendor/febest/hab-167/hab-167.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "All six HONDA OE numbers are whole rear knuckle assembly numbers, not the bushing alone: febest.de marks 52210-SZA-A02 as \"assembled unit OE number\" (#), and amayama.com names 52210-SZA-A02 \"KNUCKLE COMP., R. RR.\" for Honda Pilot. 52210 numbers are the right rear knuckle and 52215 the left (amayama naming for 52210); the same bushing is listed for both knuckles, so the bushing itself has no side and both sides are kept.",
+    "Position: febest.de says rear knuckle bushing; trodo.com gives \"Rear Axle Lower, Centre\". The dealer description (rear knuckle bushing) matches; gutap.am calls it a control arm bushing.",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "Analogs ASVA 0301-YF4R5, GSP 532975 and JIKIU BH28118 are shown only by gutap.am; trodo.com searches did not find them.",
+    "Fitment rows from febest.de are model-level (chassis and years) with markets: ACURA MDX YD2 2007- [US]; HONDA PILOT YF3 2009-2011 [US]; HONDA PILOT YF4 2009-2011 [EU] and 2009-2015 [GN, SEA]. gutap.am and trodo.com do not give the Pilot chassis code.",
+    "Open-ended years (gutap.am \"11.2026\", trodo.com \"0/0\") are stored as year_to null. Pilot 3.5 FWD and MDX J37A1 309 hp rows are shown only by gutap.am.",
+    "Brand country not stated on febest.de About/Imprint pages (company is Febest Autoteile GmbH); left null."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HAB167/febest/",
+      "at": "2026-11-21T10:08:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20HAB-167&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:08:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-control-arm-mounting-febest-hab-167",
+      "at": "2026-11-21T10:09:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HAB-167 (form cleared, code typed, result HAB-167 confirmed)",
+      "at": "2026-11-21T10:09:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_knuckle_bushing-hab_167",
+      "at": "2026-11-21T10:10:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52210SZAA02&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:10:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52215SZAA02&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:10:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=GSP%20532975&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:10:41Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BH28118&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:10:43Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=0301-YF4R5&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:10:45Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52210szaa02",
+      "at": "2026-11-21T10:10:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/about",
+      "at": "2026-11-21T10:11:23Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/imprint",
+      "at": "2026-11-21T10:11:30Z",
+      "useful": false
+    }
+  ]
+}

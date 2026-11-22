@@ -1,0 +1,4247 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "BMAB-014",
+    "code_norm": "BMAB014",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего нижнего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T09:54:17Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/bushing_rear_lower_control_arm-bmab_014",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:48:58Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/BMAB014/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:48:20Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-bmab-014",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:49:28Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=33326784351&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:50:22Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://partsouq.com/en/search/all?q=33326784351",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:50:01Z",
+      "gave": [
+        "made_in",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear lower control arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստորին լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle lower, inner",
+    "source_ids": [
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s5"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33 32 6 784 351",
+      "code_norm": "33326784351",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33 32 6 784 352",
+      "code_norm": "33326784352",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33 32 6 794 877",
+      "code_norm": "33326794877",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33 32 6 794 878",
+      "code_norm": "33326794878",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33 32 6 780 069",
+      "code_norm": "33326780069",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33 32 6 780 070",
+      "code_norm": "33326780070",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33 32 6 865 897",
+      "code_norm": "33326865897",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33 32 6 865 898",
+      "code_norm": "33326865898",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33 32 4 062 629",
+      "code_norm": "33324062629",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "BMW",
+      "code": "33 32 4 062 630",
+      "code_norm": "33324062630",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "520 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 4,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "520 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "530 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "530 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "535 d xDrive",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 220,
+      "power_hp": 299,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "530 d xDrive",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "535 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 220,
+      "power_hp": 299,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "530 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "530 d xDrive",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "535 d xDrive",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "535 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "528 i",
+      "engine_code": "N20 B20 A",
+      "engine_cc": 1997,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "535 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "535 i xDrive",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "550 i",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "550 i xDrive",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "550 i",
+      "engine_code": "N63 B44 B, N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "550 i xDrive",
+      "engine_code": "N63 B44 B",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "520 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "525 d xDrive",
+      "engine_code": "N47 D20 D",
+      "engine_cc": 1995,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "525 d",
+      "engine_code": "N47 D20 D",
+      "engine_cc": 1995,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "525 d",
+      "engine_code": "N47 D20 D",
+      "engine_cc": 1995,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "525 d xDrive",
+      "engine_code": "N47 D20 D",
+      "engine_cc": 1995,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d xDrive",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "518 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "518 d",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d xDrive",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d",
+      "engine_code": "B47 D20 A, N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "518 d",
+      "engine_code": "B47 D20 A, N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d xDrive",
+      "engine_code": "B47 D20 A, N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "M 550 d xDrive",
+      "engine_code": "N57 D30 C",
+      "engine_cc": 2993,
+      "power_kw": 280,
+      "power_hp": 381,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "530 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "530 d xDrive",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 3,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "535 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "535 d xDrive",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "525 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "530 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "535 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 220,
+      "power_hp": 299,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "530 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "530 d xDrive",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 3,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 i",
+      "engine_code": "N20 B16 A",
+      "engine_cc": 1592,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 i",
+      "engine_code": "N20 B20 B, N20 B20 A",
+      "engine_cc": 1997,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 i",
+      "engine_code": "N20 B20 B, N20 B20 A",
+      "engine_cc": 1997,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "528 i",
+      "engine_code": "N20 B20 A",
+      "engine_cc": 1997,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "528 i xDrive",
+      "engine_code": "N20 B20 A",
+      "engine_cc": 1997,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "523 i",
+      "engine_code": "N52 B25 A, N52 B25 AF, N52 B25 B, N52 B25 BF",
+      "engine_cc": 2497,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "535 i xDrive",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 3,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "530 i",
+      "engine_code": "N53 B30 A",
+      "engine_cc": 2996,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 5,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "523 i",
+      "engine_code": "N53 B30 A",
+      "engine_cc": 2996,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "528 i",
+      "engine_code": "N53 B30 A",
+      "engine_cc": 2996,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "535 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "535 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 240,
+      "power_hp": 326,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "535 i xDrive",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 240,
+      "power_hp": 326,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "550 i",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "550 i xDrive",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "550 i",
+      "engine_code": "N63 B44 B",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "550 i xDrive",
+      "engine_code": "N63 B44 B",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "ActiveHybrid",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 250,
+      "power_hp": 340,
+      "fuel": "hybrid",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d xDrive",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d xDrive",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d xDrive",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "518 d",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 151,
+      "power_hp": 205,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "520 d xDrive",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 151,
+      "power_hp": 205,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "530 i",
+      "engine_code": "N52 B30 BF, N52 B30 A, N52 B30 AF",
+      "engine_cc": 2996,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "523 i",
+      "engine_code": "N53 B30 A",
+      "engine_cc": 2996,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "525 d",
+      "engine_code": "N47 D20 D",
+      "engine_cc": 1995,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "525 d xDrive",
+      "engine_code": "N47 D20 D",
+      "engine_cc": 1995,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d xDrive",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "518 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "518 d",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d xDrive",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d",
+      "engine_code": "B47 D20 A, N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "518 d",
+      "engine_code": "B47 D20 A, N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d xDrive",
+      "engine_code": "B47 D20 A, N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "525 d",
+      "engine_code": "N47 D20 D",
+      "engine_cc": 1995,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "525 d xDrive",
+      "engine_code": "N47 D20 D",
+      "engine_cc": 1995,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "M 550 d xDrive",
+      "engine_code": "N57 D30 C",
+      "engine_cc": 2993,
+      "power_kw": 280,
+      "power_hp": 381,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "530 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "530 d xDrive",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 3,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "535 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "535 d xDrive",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "525 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "530 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "535 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 220,
+      "power_hp": 299,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "530 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "530 d xDrive",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 3,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 i",
+      "engine_code": "N20 B20 B, N20 B20 A",
+      "engine_cc": 1997,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "528 i",
+      "engine_code": "N20 B20 A",
+      "engine_cc": 1997,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "528 i xDrive",
+      "engine_code": "N20 B20 A",
+      "engine_cc": 1997,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 i",
+      "engine_code": "N20 B20 B, N20 B20 A",
+      "engine_cc": 1997,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "523 i",
+      "engine_code": "N52 B25 A, N52 B25 AF, N52 B25 B",
+      "engine_cc": 2497,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "530 i",
+      "engine_code": "N53 B30 A",
+      "engine_cc": 2996,
+      "power_kw": 200,
+      "power_hp": 272,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "535 i xDrive",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "523 i",
+      "engine_code": "N53 B30 A",
+      "engine_cc": 2996,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "528 i",
+      "engine_code": "N53 B30 A",
+      "engine_cc": 2996,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "535 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "535 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 240,
+      "power_hp": 326,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "535 i xDrive",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 240,
+      "power_hp": 326,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "550 i",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "550 i",
+      "engine_code": "N63 B44 B",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d xDrive",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d xDrive",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d xDrive",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d",
+      "engine_code": "N47 D20 C",
+      "engine_cc": 1995,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "518 d",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 151,
+      "power_hp": 205,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "520 d xDrive",
+      "engine_code": "B47 D20 A",
+      "engine_cc": 1995,
+      "power_kw": 151,
+      "power_hp": 205,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "530 i",
+      "engine_code": "N52 B30 A, N52 B30 AF",
+      "engine_cc": 2996,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 5,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Convertible",
+      "chassis": "F12",
+      "modification": "640 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Convertible",
+      "chassis": "F12",
+      "modification": "640 i xDrive",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Convertible",
+      "chassis": "F12",
+      "modification": "650 i",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Convertible",
+      "chassis": "F12",
+      "modification": "650 i xDrive",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 407,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Convertible",
+      "chassis": "F12",
+      "modification": "650 i xDrive",
+      "engine_code": "N63 B44 B, N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Convertible",
+      "chassis": "F12",
+      "modification": "650 i",
+      "engine_code": "N63 B44 B, N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Convertible",
+      "chassis": "F12",
+      "modification": "640 d xDrive",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Convertible",
+      "chassis": "F12",
+      "modification": "640 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Coupe",
+      "chassis": "F13",
+      "modification": "640 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Coupe",
+      "chassis": "F13",
+      "modification": "640 i xDrive",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2017,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Coupe",
+      "chassis": "F13",
+      "modification": "650 i",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Coupe",
+      "chassis": "F13",
+      "modification": "650 i xDrive",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Coupe",
+      "chassis": "F13",
+      "modification": "650 i",
+      "engine_code": "N63 B44 B",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Coupe",
+      "chassis": "F13",
+      "modification": "650 i xDrive",
+      "engine_code": "N63 B44 B",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Coupe",
+      "chassis": "F13",
+      "modification": "640 d xDrive",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2017,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Coupe",
+      "chassis": "F13",
+      "modification": "640 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2017,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "6 Gran Coupe",
+      "chassis": "F06",
+      "modification": "640 i",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Gran Coupe",
+      "chassis": "F06",
+      "modification": "640 i xDrive",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Gran Coupe",
+      "chassis": "F06",
+      "modification": "650 i",
+      "engine_code": "N63 B44 B",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Gran Coupe",
+      "chassis": "F06",
+      "modification": "650 i xDrive",
+      "engine_code": "N63 B44 B",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Gran Coupe",
+      "chassis": "F06",
+      "modification": "640 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": "coupe",
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Gran Coupe",
+      "chassis": "F06",
+      "modification": "640 d xDrive",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "ActiveHybrid 7",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 260,
+      "power_hp": 354,
+      "fuel": "hybrid",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "ActiveHybrid 7",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 342,
+      "power_hp": 465,
+      "fuel": "hybrid",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "740 d xDrive",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "730 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "740 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 225,
+      "power_hp": 306,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "730 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "730 d",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "730 d xDrive",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "740 d",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "740 d xDrive",
+      "engine_code": "N57 D30 B",
+      "engine_cc": 2993,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "750 d xDrive",
+      "engine_code": "N57 D30 C",
+      "engine_cc": 2993,
+      "power_kw": 280,
+      "power_hp": 381,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "730 i, Li",
+      "engine_code": "N52 B30 BF, N52 B30 A, N52 B30 AF",
+      "engine_cc": 2996,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "740 i, Li",
+      "engine_code": "N54 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 240,
+      "power_hp": 326,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "740 i, Li",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "740 i, Li xDrive",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "750 i, Li",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "750 i, Li xDrive",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": 300,
+      "power_hp": 408,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "750 i, Li",
+      "engine_code": "N63 B44 B",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "750 i, Li xDrive",
+      "engine_code": "N63 B44 B",
+      "engine_cc": 4395,
+      "power_kw": 330,
+      "power_hp": 449,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "760 i, Li",
+      "engine_code": "N74 B60 A",
+      "engine_cc": 5972,
+      "power_kw": 400,
+      "power_hp": 544,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "730 d xDrive",
+      "engine_code": "N57 D30 A",
+      "engine_cc": 2993,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 5,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "ActiveHybrid 7",
+      "engine_code": "N63 B44 A",
+      "engine_cc": 4395,
+      "power_kw": null,
+      "power_hp": 449,
+      "fuel": "hybrid",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01/F02/F03/F04",
+      "modification": "ActiveHybrid 7",
+      "engine_code": "N55 B30 A",
+      "engine_cc": 2979,
+      "power_kw": null,
+      "power_hp": 320,
+      "fuel": "hybrid",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Gran Turismo",
+      "chassis": "F07",
+      "modification": "LCI",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F10",
+      "modification": "LCI",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5 Touring",
+      "chassis": "F11",
+      "modification": "LCI",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F18",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "5",
+      "chassis": "F18",
+      "modification": "LCI",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Gran Coupe",
+      "chassis": "F06",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Gran Coupe",
+      "chassis": "F06",
+      "modification": "LCI",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Convertible",
+      "chassis": "F12",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Convertible",
+      "chassis": "F12",
+      "modification": "LCI",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Coupe",
+      "chassis": "F13",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "6 Coupe",
+      "chassis": "F13",
+      "modification": "LCI",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F01",
+      "modification": "LCI",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F02",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F02",
+      "modification": "LCI",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "BMW",
+      "model": "7",
+      "chassis": "F04",
+      "modification": "Hybrid",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ROLLS-ROYCE",
+      "model": "Dawn",
+      "chassis": "RR6",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": null,
+      "year_to": 2023,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ROLLS-ROYCE",
+      "model": "Ghost",
+      "chassis": "RR4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ROLLS-ROYCE",
+      "model": "Wraith",
+      "chassis": "RR5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2023,
+      "month_to": null,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/BMAB014/1.jpg",
+      "image_url": "https://static.febest.de/images/big/h/h3mqu75_p0.jpg",
+      "source_id": "s1",
+      "sha256": "a61067ba07dfb211c13fe3b257630e5ad96a93e8037b3a800a38c43fdfad5338",
+      "bytes": 194047
+    },
+    {
+      "file": "photos/FEBEST/BMAB014/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fbmab-014%2Fbmab-014.jpg",
+      "source_id": "s3",
+      "sha256": "ba57709f61e9eaaaa2f058f6b42ba87e12b44a0bb2bb457554ae47aff26ce08c",
+      "bytes": 123208
+    },
+    {
+      "file": "photos/FEBEST/BMAB014/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/537aefa8a71bc5f6898288572350b530ed211a06.jpg",
+      "source_id": "s2",
+      "sha256": "973771a9d662b6c750f928fc8ab8ae286f744946f239a3a0f16dbda3b5017743",
+      "bytes": 26112
+    }
+  ],
+  "notes": [
+    "All BMW OE numbers are assembly numbers: febest.de marks 33326784351 with \"#\" (assembled unit OE number), i.e. the rear lower control arm (wishbone) that carries this bush. The other nine numbers (from gutap.am and trodo.com) are most likely the left and right versions of the same arm assembly; no source showed a separate BMW number for the bush alone.",
+    "The bush has no side: trodo.com gives \"Rear Axle Lower, inner\" without left/right, so arm numbers of both sides are kept.",
+    "The same arm has three different FEBEST bushes: BMAB-013 (rear axle lower), BMAB-014 (lower, inner) and BMAB-015Z (lower, outer) per the trodo.com OE search. Analogs were NOT stored: the gutap.am analog list and the trodo.com OE search mix bushes for all positions of this arm (e.g. LEMFÖRDER 34930 01 front / 34931 01 rear, MEYLE 314 710 0032/HD rear inner / 0033/HD front inner, FEBI 173164 / 173170, SWAG 33 10 1652 / 33 10 1655, SIDEM 821742 / 821743), and no source showed which one matches BMAB-014.",
+    "gutap.am and trodo.com fitment probably both come from TecDoc data. gutap.am lists only BMW 7 (F01-F04), 5 Touring (F11) and 6 Gran Coupe (F06); trodo.com also lists 5 Gran Turismo (F07), 5 (F10), 6 Convertible (F12) and 6 Coupe (F13).",
+    "febest.de rows are chassis level (no engine); years are the widest range over its market rows (ECE, USA, CHN...). Rolls-Royce Dawn, Ghost and Wraith appear only on febest.de.",
+    "Dealer description matches the sources (rear lower control arm bush)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/BMAB014/febest/",
+      "at": "2026-11-21T09:48:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=BMAB-014 (form showed BMAB-014, result BMAB-014)",
+      "at": "2026-11-21T09:48:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_lower_control_arm-bmab_014",
+      "at": "2026-11-21T09:48:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BMAB-014&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:49:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-bmab-014",
+      "at": "2026-11-21T09:49:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=33326784351",
+      "at": "2026-11-21T09:50:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=33326784351&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:50:22Z",
+      "useful": true
+    },
+    {
+      "what": "web search: \"BMW 33326784351 33326784352 wishbone left right F10\" (only shop/eBay hints, not used)",
+      "at": "2026-11-21T09:51:31Z",
+      "useful": false
+    }
+  ]
+}

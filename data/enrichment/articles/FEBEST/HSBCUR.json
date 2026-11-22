@@ -1,0 +1,1818 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HSBCUR",
+    "code_norm": "HSBCUR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:22:58Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d14-hsb_cur",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:19:40Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/imprint",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:21:34Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/HSBCUR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:18:47Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-hsb-cur",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:20:10Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52306TA1A01&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:20:38Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/honda/52306ta1a02",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:21:22Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D14",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի կայունացուցիչի վտուլկա D14",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52306-TA1-A02",
+      "code_norm": "52306TA1A02",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52306-TA1-A01",
+      "code_norm": "52306TA1A01",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52306-TE0-A01",
+      "code_norm": "52306TE0A01",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "517303",
+      "code_norm": "517303",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4274002",
+      "code_norm": "J4274002",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "41999",
+      "code_norm": "41999",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "85 94 1999",
+      "code_norm": "85941999",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-2023",
+      "code_norm": "SBS2023",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4294006",
+      "code_norm": "N4294006",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADH280102",
+      "code_norm": "ADH280102",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00800-SX",
+      "code_norm": "7900800SX",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D300669",
+      "code_norm": "D300669",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-4117",
+      "code_norm": "GOM4117",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S5029",
+      "code_norm": "MS5029",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0307-CUR",
+      "code_norm": "0307CUR",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV121TZ",
+      "code_norm": "ZV121TZ",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD5626W",
+      "code_norm": "TD5626W",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K201273",
+      "code_norm": "K201273",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K201274",
+      "code_norm": "K201274",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "BS20286",
+      "code_norm": "BS20286",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-1196",
+      "code_norm": "GM1196",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CSRM3105",
+      "code_norm": "CSRM3105",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "07036",
+      "code_norm": "07036",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "75-04796",
+      "code_norm": "7504796",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "65-16984",
+      "code_norm": "6516984",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU1",
+      "modification": "4D [JP]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU2",
+      "modification": "4D [JP]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CP1",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CP1",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CP1",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CP2",
+      "modification": "[US]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CP2",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CP2",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CP2",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CP3",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CP3",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CP3",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CR1",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CR1",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CR2",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CR2",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CR3",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CR3",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2018,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CR4",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CR4",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CS1",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CS1",
+      "modification": "[US]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CS2",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU1",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU1",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU1",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU2",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU2",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU2",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU3",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU3",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CU3",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": null,
+      "modification": "LX",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "TF1",
+      "modification": "[US]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CROSSTOUR",
+      "chassis": "TF1",
+      "modification": "[GN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CROSSTOUR",
+      "chassis": "TF1",
+      "modification": "[SEA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CROSSTOUR",
+      "chassis": "TF2",
+      "modification": "[EU]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "INSPIRE",
+      "chassis": "CP3",
+      "modification": "[JP]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VIII",
+      "chassis": "CU",
+      "modification": "2.0 i (CU1)",
+      "engine_code": "R20A3",
+      "engine_cc": 1997,
+      "power_kw": 115,
+      "power_hp": 156,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VIII",
+      "chassis": "CU",
+      "modification": "2.4 i (CU2)",
+      "engine_code": "K24Z3",
+      "engine_cc": 2356,
+      "power_kw": 148,
+      "power_hp": 201,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VIII",
+      "chassis": "CU",
+      "modification": "2.2 i-DTEC (CU3)",
+      "engine_code": "N22B1",
+      "engine_cc": 2199,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VIII",
+      "chassis": "CU",
+      "modification": "2.2 i-DTEC (CU3)",
+      "engine_code": "N22B2",
+      "engine_cc": 2199,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": "CR",
+      "modification": "3.5",
+      "engine_code": "J35Y1",
+      "engine_cc": 3471,
+      "power_kw": 207,
+      "power_hp": 282,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": "CR",
+      "modification": "2.4 (CR2)",
+      "engine_code": "K24W2, K24W3",
+      "engine_cc": 2356,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ACURA",
+      "model": "TSX",
+      "chassis": "CU_",
+      "modification": "2.4",
+      "engine_code": "K24Z3",
+      "engine_cc": 2354,
+      "power_kw": 150,
+      "power_hp": 204,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ACURA",
+      "model": "RDX",
+      "chassis": null,
+      "modification": "3.5 AWD",
+      "engine_code": "J35Z2",
+      "engine_cc": 3471,
+      "power_kw": 204,
+      "power_hp": 277,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VIII",
+      "chassis": "CP",
+      "modification": "2.0 i-VTEC (CP1)",
+      "engine_code": "R20A3",
+      "engine_cc": 1997,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VIII",
+      "chassis": "CP",
+      "modification": "2.4 (CP2)",
+      "engine_code": "K24Z2",
+      "engine_cc": 2354,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VIII",
+      "chassis": "CP",
+      "modification": "3.5 V6 (CP3)",
+      "engine_code": "J35Z2",
+      "engine_cc": 3471,
+      "power_kw": 202,
+      "power_hp": 275,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": null,
+      "modification": "2.4",
+      "engine_code": "K24Z3",
+      "engine_cc": 2356,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": null,
+      "modification": "2.4",
+      "engine_code": "K24W2",
+      "engine_cc": 2356,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": null,
+      "modification": "2.4",
+      "engine_code": "K24W2",
+      "engine_cc": 2356,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": null,
+      "modification": "3.5",
+      "engine_code": "J35Y1",
+      "engine_cc": 3471,
+      "power_kw": 207,
+      "power_hp": 282,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": null,
+      "modification": "3.5",
+      "engine_code": "J35Y3",
+      "engine_cc": 3471,
+      "power_kw": 203,
+      "power_hp": 276,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": "CR",
+      "modification": "2.4",
+      "engine_code": "K24W1",
+      "engine_cc": 2354,
+      "power_kw": 141,
+      "power_hp": 192,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": "CR",
+      "modification": "2.4",
+      "engine_code": "K24Z3",
+      "engine_cc": 2356,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": "CR",
+      "modification": "2.4",
+      "engine_code": "K24W1",
+      "engine_cc": 2356,
+      "power_kw": 139,
+      "power_hp": 189,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2017,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": "CR",
+      "modification": "2.4",
+      "engine_code": "K24W2",
+      "engine_cc": 2356,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD IX",
+      "chassis": "CR",
+      "modification": "3.5",
+      "engine_code": null,
+      "engine_cc": 3471,
+      "power_kw": 201,
+      "power_hp": 273,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2014,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "TF",
+      "modification": "3.5 i AWD (TF2)",
+      "engine_code": "J35Z2",
+      "engine_cc": 3471,
+      "power_kw": 199,
+      "power_hp": 271,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VIII",
+      "chassis": "CS_",
+      "modification": "2.4",
+      "engine_code": "K24Z3",
+      "engine_cc": 2356,
+      "power_kw": 142,
+      "power_hp": 193,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VIII",
+      "chassis": "CS_",
+      "modification": "3.5",
+      "engine_code": "J35Z2",
+      "engine_cc": 3471,
+      "power_kw": 202,
+      "power_hp": 275,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "CROSSTOUR I",
+      "chassis": null,
+      "modification": "3.5 4WD",
+      "engine_code": "J35Y1",
+      "engine_cc": 3471,
+      "power_kw": 207,
+      "power_hp": 282,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HSBCUR/1.jpg",
+      "sha256": "37159bd75efbd2f18eac6e30f2e9dff61333ebc7fa9288e3b02f0c56dd8b4163",
+      "bytes": 172760,
+      "image_url": "https://static.febest.de/images/big/q/q25kk34_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HSBCUR/2.jpg",
+      "sha256": "ba79d34600c9b4be02b1b38fb9f7d9a45380061176b99c977c8015ecd106b941",
+      "bytes": 128614,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhsb-cur%2Fhsb-cur.jpg",
+      "source_id": "s4"
+    },
+    {
+      "file": "photos/FEBEST/HSBCUR/3.jpg",
+      "sha256": "0b14cbe59f3715409caf02dfed24d84dbc2e77ba820c5408be76ee7cca5c4035",
+      "bytes": 6602,
+      "image_url": "https://picture.new.by/images/4674/de46f13ae1d6747fd305b05543022fcfd0f379d1.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as HSB-CUR. febest.de and trodo.com both give inner diameter 14 mm. Do not mix up with HSB-CUR13 (D13, OE 52306-TA0-A02) and HSB-CURD17 (D17, OE 52306-TL2-A02), which febest.de lists next to it.",
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "febest.de lists only HONDA (Accord CP/CR/CS/CU/TF, Crosstour, Inspire) by frame code and market; ACURA TSX and RDX come only from gutap.am and trodo.com.",
+    "febest.de gives only OE 52306-TA1-A02; 52306-TA1-A01 and 52306-TE0-A01 come from gutap.am and trodo.com. amayama.com names 52306-TA1-A02 \"Bush, Rr. Stabilizer Holder\" and lists FEBEST HSBCUR as an alternative.",
+    "DELPHI TD5626W and MOOG K201273 / K201274 are listed by trodo.com in the cross-reference block of this product only; two MOOG codes may mean different sizes, so check before use.",
+    "KAVO PARTS SBS-2023 is shown on trodo.com with fitting position \"inner\" (no axle); it was found by the rear OE number 52306-TA1-A01.",
+    "gutap.am analog list also shows non-bush items (link repair kits FIRST LINE FSK7613K / BORG & BECK BSK7613K, PROFIT bracket 2305-0594, BGA arm bush BU2542, DYS 75-13252 and TALOSA 65-21489 bearing kits); they were not stored.",
+    "The dealer description (rear stabilizer bush) matches the sources."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HSBCUR/febest/",
+      "at": "2026-11-21T10:18:47Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search form: Clear, typed HSB-CUR (shows HSB-CUR13, HSB-CUR, HSB-CURD17)",
+      "at": "2026-11-21T10:19:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d14-hsb_cur",
+      "at": "2026-11-21T10:19:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HSB-CUR&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:20:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-hsb-cur",
+      "at": "2026-11-21T10:20:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52306TA1A02&product_list_limit=48&product_list_order=price (no results read)",
+      "at": "2026-11-21T10:20:29Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52306TA1A01&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:20:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=K201274&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:20:58Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=K201273&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:21:00Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=TD5626W&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:21:03Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52306ta1a02",
+      "at": "2026-11-21T10:21:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/imprint",
+      "at": "2026-11-21T10:21:34Z",
+      "useful": true
+    }
+  ]
+}

@@ -1,0 +1,1104 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "KABPICR",
+    "code_norm": "KABPICR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней балки"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:56:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/KABPICR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:52:08Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/rear_crossmember_bushing-kab_picr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:52:51Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/mounting-axle-beam-febest-kab-picr",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:54:36Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=5516007000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:54:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/kia/5516007000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:55:22Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear crossmember bushing",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок балки",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի բալկայի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s2",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "KIA",
+      "code": "55160-07000",
+      "code_norm": "5516007000",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HYUNDAI",
+      "code": "55160-07000",
+      "code_norm": "5516007000",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVKH-53",
+      "code_norm": "CVKH53",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0046",
+      "code_norm": "GV0046",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "F8-8478",
+      "code_norm": "F88478",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00345142",
+      "code_norm": "00345142",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "KAB-RIOR",
+      "code_norm": "KABRIOR",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-K93",
+      "code_norm": "RUK93",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "CAS-0710",
+      "code_norm": "CAS0710",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "50Z0324-OYO",
+      "code_norm": "50Z0324OYO",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-K93",
+      "code_norm": "GOMK93",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00491-SX",
+      "code_norm": "7700491SX",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MALÒ",
+      "code": "52292",
+      "code_norm": "52292",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "72260",
+      "code_norm": "72260",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-0702",
+      "code_norm": "23070702",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10909",
+      "code_norm": "PSE10909",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SCR-4099",
+      "code_norm": "SCR4099",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MILES",
+      "code": "DA13121",
+      "code_norm": "DA13121",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-6792",
+      "code_norm": "GM6792",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-6842",
+      "code_norm": "GM6842",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH13022",
+      "code_norm": "BH13022",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4U",
+      "code": "HY-P-01106",
+      "code_norm": "HYP01106",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "72-24448",
+      "code_norm": "7224448",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "62-09343",
+      "code_norm": "6209343",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "HY-BS011",
+      "code_norm": "HYBS011",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF2429",
+      "code_norm": "TEF2429",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": "SA",
+      "body": "hatchback",
+      "position": "rear axle",
+      "modification": "1.0",
+      "engine_code": "G4HE",
+      "engine_cc": 999,
+      "power_kw": 45,
+      "power_hp": 61,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 4,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": "SA",
+      "body": "hatchback",
+      "position": "rear axle",
+      "modification": "1.0",
+      "engine_code": "G4HE",
+      "engine_cc": 999,
+      "power_kw": 46,
+      "power_hp": 63,
+      "fuel": "petrol",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 4,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": "SA",
+      "body": "hatchback",
+      "position": "rear axle",
+      "modification": "1.1",
+      "engine_code": "G4HG",
+      "engine_cc": 1086,
+      "power_kw": 48,
+      "power_hp": 65,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 9,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": "SA",
+      "body": "hatchback",
+      "position": "rear axle",
+      "modification": "1.1 CRDi",
+      "engine_code": "D3FA",
+      "engine_cc": 1120,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2011,
+      "month_to": 4,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": "SA",
+      "body": "hatchback",
+      "position": "rear axle",
+      "modification": "1.0",
+      "engine_code": "G4HC",
+      "engine_cc": 999,
+      "power_kw": 53,
+      "power_hp": 72,
+      "fuel": "petrol",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 4,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": "SA",
+      "body": "hatchback",
+      "position": "rear axle",
+      "modification": "1.0 LPG",
+      "engine_code": "G4HE",
+      "engine_cc": 999,
+      "power_kw": 45,
+      "power_hp": 61,
+      "fuel": "petrol/LPG",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 4,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": "SA",
+      "body": "hatchback",
+      "position": "rear axle",
+      "modification": "1.1 LPG",
+      "engine_code": "G4HG",
+      "engine_cc": 1086,
+      "power_kw": 48,
+      "power_hp": 65,
+      "fuel": "petrol/LPG",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 4,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "KIA",
+      "model": "MORNING",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "MORNING 04: -SEP.2006 [DOM]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": 9,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "MORNING",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "MORNING 04: SEP.2006- [K1]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "MORNING",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "MORNING 08 [K1]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "MORNING",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "MORNING 08 [CKD]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "MORNING/PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "MORNING/PICANTO 11 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "MORNING/PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "MORNING/PICANTO 15 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2015,
+      "month_from": null,
+      "year_to": 2017,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "MORNING/PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "MORNING/PICANTO 17 [GENERAL]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2017,
+      "month_from": null,
+      "year_to": 2021,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 04 2004- [GEN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 04 [AUSTRALIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 04 [CIS]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 04 [EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 04 [GEN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 04 [MES]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 04 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 04 2006- [EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 04 2006- [MES]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 08 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 08 2008- [CIS]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 08 2008- [EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 08 2008- [GEN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 08 2008- [MES]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 17 [EUROPE + RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2017,
+      "month_from": null,
+      "year_to": 2020,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 17 [RUSSIA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2017,
+      "month_from": null,
+      "year_to": 2020,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "KIA",
+      "model": "PICANTO",
+      "chassis": null,
+      "body": null,
+      "position": "rear axle",
+      "modification": "PICANTO 2004-2011",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/KABPICR/1.jpg",
+      "sha256": "9b2e6fce5ca31d46217ae461134a7ca150f4aba54e966dec0487033fda3a7363",
+      "bytes": 108212,
+      "image_url": "https://static.febest.de/images/big/m/m2g4ruf_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/KABPICR/2.jpg",
+      "sha256": "90564683ee75880e3ed19c76197851189d8406165490c6aca598bb681e111cde",
+      "bytes": 127381,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fkab-picr%2Fkab-picr.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/KABPICR/3.jpg",
+      "sha256": "b0394a412efb5f1b6530ea061adbec23ef3f4619d61b90a4e7af1856502d2549",
+      "bytes": 20965,
+      "image_url": "https://picture.new.by/images/4674/1357c3753c0297b9861d4a3050fc04947574fbc8.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "Dealer description (rear beam bushing) matches the sources: febest.de \"REAR CROSSMEMBER BUSHING\", trodo \"Mounting, axle beam\" (Rear Axle), gutap \"Сайлентблок балки\".",
+    "OE 55160-07000 is one Hyundai/Kia number: febest.de lists it without a brand (Kia models) and amayama shows it as genuine KIA \"BUSH-TRAIL ARM\"; gutap.am and trodo.com label it HYUNDAI. Kept as two rows (KIA and HYUNDAI).",
+    "gutap.am and trodo.com fitment probably both come from TecDoc data; they list only Kia Picanto I (SA) 2004-2011. febest.de (Kia EPC catalog names, no engines) also lists MORNING/PICANTO 11, 15 and 17 catalogs (Picanto II and III, 2011-2021). Year ranges differ; each version kept as its own row. febest.de rows are stored with chassis null.",
+    "Analogs: CTR, OPTIMAL, TEDGUM and FEBEST KAB-RIOR rows are shown by gutap.am and by the trodo.com search for OE 5516007000; analogs from only one site are unverified.",
+    "Left out: gutap.am analog ETS 08.MB.021 (a radiator support kit, not a bushing) and trodo.com KLOKKERHOLM 3265007 (whole axle beam assembly, not an analog).",
+    "FEBEST KAB-RIOR (by its code a Kia Rio part) shares OE 55160-07000 per trodo.com search and gutap.am analogs; not checked further."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/KABPICR/febest/",
+      "at": "2026-11-21T10:52:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.febest.de/catalog?code=KAB-PICR (form showed KAB-PICR, result KAB-PICR, Total 1)",
+      "at": "2026-11-21T10:52:25Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_crossmember_bushing-kab_picr",
+      "at": "2026-11-21T10:52:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=KAB-PICR&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:53:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/mounting-axle-beam-febest-kab-picr",
+      "at": "2026-11-21T10:54:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=5516007000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:54:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/kia/5516007000",
+      "at": "2026-11-21T10:55:22Z",
+      "useful": true
+    }
+  ]
+}

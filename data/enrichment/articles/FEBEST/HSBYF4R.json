@@ -1,0 +1,721 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HSBYF4R",
+    "code_norm": "HSBYF4R",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:19:20Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d25_4-hsb_yf4r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:17:40Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HSBYF4R/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:16:48Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-hsb-yf4r",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:17:59Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52306SZAA01&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:18:16Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D25.4",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստաբիլիզատորի վտուլկա D25.4",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52306-SZA-A01",
+      "code_norm": "52306SZAA01",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52306-SZB-A01",
+      "code_norm": "52306SZBA01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV144TZ",
+      "code_norm": "ZV144TZ",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K201420",
+      "code_norm": "K201420",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J74062YMT",
+      "code_norm": "J74062YMT",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "B8141",
+      "code_norm": "B8141",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "274036",
+      "code_norm": "274036",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-2088",
+      "code_norm": "SBS2088",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MP-1136",
+      "code_norm": "MP1136",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00127-SX",
+      "code_norm": "7900127SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL28066",
+      "code_norm": "BL28066",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE20837",
+      "code_norm": "PSE20837",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD4810W",
+      "code_norm": "TD4810W",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "75-27606",
+      "code_norm": "7527606",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "65-13133",
+      "code_norm": "6513133",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZENTPARTS",
+      "code": "Z02879",
+      "code_norm": "Z02879",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "HO-BS123",
+      "code_norm": "HOBS123",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "HO-BS123ST",
+      "code_norm": "HOBS123ST",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF1024",
+      "code_norm": "TEF1024",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOODREM",
+      "code": "RR0008",
+      "code_norm": "RR0008",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "550108",
+      "code_norm": "550108",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV1052",
+      "code_norm": "GV1052",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEKNOROT",
+      "code": "HO-BS123",
+      "code_norm": "HOBS123",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "chassis": "YD3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2021,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "ACURA",
+      "model": "MDX",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": "YF7",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PASSPORT",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": "YF8",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2019,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PASSPORT",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": "YF3",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": "YF4",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": "YF4",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": "YF4",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": "YF6",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": 2021,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": "YK2/3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "RIDGELINE",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": null,
+      "modification": "3.5 4WD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": 186,
+      "power_hp": 253,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": null,
+      "modification": "3.5 4WD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": null,
+      "modification": "3.5 4WD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": 189,
+      "power_hp": 257,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "chassis": null,
+      "modification": "3.5 FWD",
+      "engine_code": "J35Z4",
+      "engine_cc": 3471,
+      "power_kw": null,
+      "power_hp": 253,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "chassis": null,
+      "modification": "3.5",
+      "engine_code": "J35Y6",
+      "engine_cc": 3471,
+      "power_kw": 209,
+      "power_hp": 284,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2015,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "chassis": null,
+      "modification": "3.5 AWD",
+      "engine_code": "J35Y6",
+      "engine_cc": 3471,
+      "power_kw": 209,
+      "power_hp": 284,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2015,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "make": "HONDA",
+      "model": "PILOT",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HSBYF4R/1.jpg",
+      "image_url": "https://static.febest.de/images/big/q/q62d158_p0.jpg",
+      "source_id": "s1",
+      "sha256": "2fb7be2748ef42ab82894e10ca9c405216507e9ae9aa92175793634f1f6ce6e8",
+      "bytes": 195471
+    },
+    {
+      "file": "photos/FEBEST/HSBYF4R/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhsb-yf4r%2Fhsb-yf4r.jpg",
+      "source_id": "s3",
+      "sha256": "6ca7d1046ecd7187f9bf74541ac1392004c931d805aff096bdd15497f8afbe21",
+      "bytes": 159786
+    },
+    {
+      "file": "photos/FEBEST/HSBYF4R/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/62ec58d571f6f76fd1d65ed03b81b80dae7928db.jpg",
+      "source_id": "s2",
+      "sha256": "693b05a4dbe870af489fba2bd62625d8bb0c6ca8e051a8d0d52375bc070a1fc5",
+      "bytes": 24310
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as HSB-YF4R; the dealer wrote HSBYF4R. D25.4 in the FEBEST name is the bar diameter (25.4 mm).",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "OE 52306-SZB-A01 is given by gutap.am and trodo.com but not by the FEBEST catalog, which lists only 52306-SZA-A01.",
+    "gutap.am shows no fitting position for its analog list; only ZZVF ZV144TZ was confirmed as a rear part (trodo search by OE 52306SZAA01). The other gutap analogs are unverified. MOOG K201420 is listed by trodo in the OE block of this product.",
+    "Year conflict: gutap.am and trodo.com show the J35Z4 Pilot 2008 rows as open-ended, FEBEST gives Pilot YF3/YF4 up to 2011 or 2015 (depending on market). trodo.com rows with J35Y6 (2015-) match FEBEST Pilot YF6 2016-2021 by period but give no chassis.",
+    "The FEBEST catalog also lists Acura MDX YD3, Honda Passport YF7/YF8 and Ridgeline YK2/3; gutap.am and trodo.com do not show these."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HSBYF4R/febest/",
+      "at": "2026-11-21T10:16:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HSB-YF4R (after Clear + typed HSB-YF4R; shown article HSB-YF4R)",
+      "at": "2026-11-21T10:17:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d25_4-hsb_yf4r",
+      "at": "2026-11-21T10:17:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HSB-YF4R&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:17:47Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-hsb-yf4r",
+      "at": "2026-11-21T10:17:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52306SZAA01&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:18:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52306SZBA01&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:18:17Z",
+      "useful": false
+    }
+  ]
+}

@@ -1,0 +1,565 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HSBCMR",
+    "code_norm": "HSBCMR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:19:32Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d22_2-hsb_cmr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:17:45Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HSBCMR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:16:37Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/bearing-bush-stabiliser-febest-hsb-cmr",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:17:12Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/52315sed004",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:17:58Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=52315SED004&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:18:18Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D22.2",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի կայունացուցիչի ռետինե վտուլկա 22.2 մմ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52315-SED-004",
+      "code_norm": "52315SED004",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD1668W",
+      "code_norm": "TD1668W",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D300518",
+      "code_norm": "D300518",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4274016",
+      "code_norm": "J4274016",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00268131",
+      "code_norm": "00268131",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J74047YMT",
+      "code_norm": "J74047YMT",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-3873",
+      "code_norm": "723873",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV123TZ",
+      "code_norm": "ZV123TZ",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "F1-0089",
+      "code_norm": "F10089",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "B8128",
+      "code_norm": "B8128",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0307-CMR",
+      "code_norm": "0307CMR",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "BU2517",
+      "code_norm": "BU2517",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKDS 953001",
+      "code_norm": "VKDS953001",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL28049",
+      "code_norm": "BL28049",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZGS-HD-056",
+      "code_norm": "ZGSHD056",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "APEC BRAKING",
+      "code": "AST8282",
+      "code_norm": "AST8282",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-01078-SX",
+      "code_norm": "7901078SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG1991355",
+      "code_norm": "WG1991355",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2041161",
+      "code_norm": "WG2041161",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AYD OE - EXCELLENCE",
+      "code": "72-16542",
+      "code_norm": "7216542",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "APLUS",
+      "code": "27653AP",
+      "code_norm": "27653AP",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "Accord VII Tourer",
+      "chassis": "CM1",
+      "modification": "2.0",
+      "engine_code": "K20A6",
+      "engine_cc": 1998,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord VII Tourer",
+      "chassis": "CM2",
+      "modification": "2.4",
+      "engine_code": "K24A3",
+      "engine_cc": 2354,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Tourer",
+      "chassis": "CN2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "estate",
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Wagon (JP)",
+      "chassis": "CM1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Wagon (JP)",
+      "chassis": "CM2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Wagon (JP)",
+      "chassis": "CM3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "estate",
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Wagon Alma (JP)",
+      "chassis": "CM2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord Wagon Alma (JP)",
+      "chassis": "CM3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "estate",
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HSBCMR/1.jpg",
+      "sha256": "bdcf9d1c10b453538d72b52affa3bc8a6ebcba54ecf1ef2b30ebc4d2565a382b",
+      "bytes": 69657,
+      "image_url": "https://static.febest.de/images/big/k/k6i8197_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HSBCMR/2.jpg",
+      "sha256": "5b43775bd949610d6b12d7bf27856b589854d09fb39e563baa07835bcb38ef87",
+      "bytes": 20122,
+      "image_url": "https://picture.new.by/images/4674/9f0577bf848ef0559909d6ba89a5997544965b44.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/HSBCMR/3.jpg",
+      "sha256": "f5ad4100030490ecd35a1055a0f8e112ff245e7b3e7ac151c5f6c089efa60f47",
+      "bytes": 16008,
+      "image_url": "https://picture.new.by/images/4674/fd76033fa3176c4a20d799cf13a6342ea7cb21d2.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Dealer description matches the sources: rear stabilizer bar bush, inner diameter 22.2 mm (from the febest.de name).",
+    "gutap.am (shop) and trodo.com (aggregator) probably both come from TecDoc data.",
+    "Photo 3 is a FEBEST position scheme (drawing), not a product photo.",
+    "trodo.com gives engine codes \"K20Z2; K20A6\" for the 2.0 (CM1); gutap.am gives only K20A6. Only K20A6 is stored.",
+    "febest.de also lists \"HONDA ACTY CRAWLER HA4 [JP]\". amayama.com (Honda catalog) lists only Accord Tourer / Accord Wagon for OE 52315-SED-004, so this row looks like a febest.de data error and is not stored.",
+    "febest.de lists Accord Wagon CM3 and Accord Wagon Alma CM3 [JP] without years.",
+    "gutap.am lists ETS 07.SR.310 among analogs as a stabilizer bracket (Кронштейн стабилизатора), not a bush; it is not stored.",
+    "amayama.com names OE 52315-SED-004 \"BUSH, RR. STABILIZER HOLDER\" and lists FEBEST HSBCMR as an aftermarket alternative."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HSBCMR/febest/",
+      "at": "2026-11-21T10:16:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HSB-CMR&product_list_limit=48&product_list_order=price (one result) -> https://www.trodo.com/bearing-bush-stabiliser-febest-hsb-cmr",
+      "at": "2026-11-21T10:17:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HSB-CMR (form showed HSB-CMR, result HSB-CMR) -> https://febest.de/en/details/rear_stabilizer_bar_bush_d22_2-hsb_cmr",
+      "at": "2026-11-21T10:17:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52315sed004",
+      "at": "2026-11-21T10:17:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52315SED004&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:18:18Z",
+      "useful": true
+    }
+  ]
+}

@@ -1,0 +1,1265 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HAB156",
+    "code_norm": "HAB156",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней цапфы"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:07:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_knuckle_bushing-hab_156",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:05:26Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HAB156/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:05:46Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/bush-control-arm-mounting-febest-hab-156",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:06:28Z",
+      "gave": [
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/52210snaa50",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:06:45Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear knuckle bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի բռունցքի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-SNA-A50",
+      "code_norm": "52210SNAA50",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-SNA-A50",
+      "code_norm": "52215SNAA50",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-SNA-A00",
+      "code_norm": "52210SNAA00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-SNA-A00",
+      "code_norm": "52215SNAA00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-TR7-A00",
+      "code_norm": "52210TR7A00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-TR7-A00",
+      "code_norm": "52215TR7A00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52210-SVB-A10",
+      "code_norm": "52210SVBA10",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52215-SVB-A10",
+      "code_norm": "52215SVBA10",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "Accord Aerodeck",
+      "chassis": "CA1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic 4D",
+      "chassis": "AJ",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic 4D",
+      "chassis": "AK",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic 4D",
+      "chassis": "AU",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic 4D",
+      "chassis": "FD1",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic 4D",
+      "chassis": "FD2",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FA1",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FA1",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FA1",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FA1",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FA1",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FA1",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FA5",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FB2",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FB2",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FB7",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FB7",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2016,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FB8",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FB8",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": 2015,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FD1",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FD1",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FD1",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FD2",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FD2",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FD4",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FD4",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FD4",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FD6",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FD7",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FG1",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic",
+      "chassis": "FG1",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Hybrid",
+      "chassis": "FA3",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Hybrid",
+      "chassis": "FA3",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Hybrid",
+      "chassis": "FD3",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Hybrid",
+      "chassis": "FD3",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Hybrid",
+      "chassis": "FD3",
+      "modification": "GN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic Hybrid",
+      "chassis": "FD3",
+      "modification": "SEA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic/Hybrid",
+      "chassis": "FA3",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Civic/Hybrid",
+      "chassis": "FA3",
+      "modification": "US market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "body": "sedan",
+      "position": null,
+      "model": "Civic VIII Saloon",
+      "chassis": "FD, FA",
+      "modification": "1.8 EXS Flex",
+      "engine_code": "R18A1",
+      "engine_cc": 1799,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol/ethanol",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 5,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "body": "sedan",
+      "position": null,
+      "model": "Civic VIII Saloon",
+      "chassis": "FA3, FD3",
+      "modification": "1.3 IMA (FA3, FD3)",
+      "engine_code": "LDA2",
+      "engine_cc": 1339,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "hybrid",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "body": "sedan",
+      "position": null,
+      "model": "Civic VIII Saloon",
+      "chassis": "FD1, FD7, FA1",
+      "modification": "1.8 (FD1, FD7, FA1)",
+      "engine_code": "R18A1, R18A2",
+      "engine_cc": 1799,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 2,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "body": "sedan",
+      "position": null,
+      "model": "Civic VIII Saloon",
+      "chassis": "FD3",
+      "modification": "1.3 IMA (FD3)",
+      "engine_code": "LDA2",
+      "engine_cc": 1339,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "hybrid",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 2,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "body": "sedan",
+      "position": null,
+      "model": "Civic VIII Saloon",
+      "chassis": "FD6",
+      "modification": "1.6 (FD6)",
+      "engine_code": "R16A1",
+      "engine_cc": 1595,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "body": "sedan",
+      "position": null,
+      "model": "Civic VIII Saloon",
+      "chassis": "FD, FA",
+      "modification": "1.6",
+      "engine_code": "R16A1",
+      "engine_cc": 1595,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "body": "hatchback",
+      "position": null,
+      "model": "Civic VIII Hatchback",
+      "chassis": "FN1, FK2",
+      "modification": "1.8 (FN1, FK2)",
+      "engine_code": "R18A2",
+      "engine_cc": 1799,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 12,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "body": "sedan",
+      "position": null,
+      "model": "Civic IX Saloon",
+      "chassis": "FB2",
+      "modification": "1.8 (FB2)",
+      "engine_code": "R18Z1, R18Z4",
+      "engine_cc": 1798,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "year_from": 2012,
+      "month_from": 2,
+      "year_to": 2016,
+      "month_to": 12,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "body": "sedan",
+      "position": null,
+      "model": "Civic IX Saloon",
+      "chassis": "FB7, FB1",
+      "modification": "1.6 (FB7, FB1)",
+      "engine_code": "R16B1, R16B2",
+      "engine_cc": 1597,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 12,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HAB156/1.jpg",
+      "sha256": "e6f4084d818ca460e6c9ee3b83a5850dc6b384f1995d0a62b26adcff5d27fe9e",
+      "bytes": 175517,
+      "image_url": "https://static.febest.de/images/big/p/p3bpp25_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HAB156/2.jpg",
+      "sha256": "8815752822fae9da503afda5fcac4e34b72355122f92071d92449de23c252272",
+      "bytes": 6248,
+      "image_url": "https://picture.new.by/images/4674/7bb6002146eca08b6885626b4dc883e718c63dff.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/HAB156/3.jpg",
+      "sha256": "78dcea8ce6e3f2e620253b202a67135e3550fd8cce3e01ad4c35fac7e84b0d44",
+      "bytes": 6431,
+      "image_url": "https://picture.new.by/images/4674/7eb4d9c7c56fc332dc0d6696568cb17def31bb57.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "All OE numbers are Honda rear knuckle ASSEMBLY numbers (52210 = right rear, 52215 = left rear, per amayama for 52210-SNA-A50 \"KNUCKLE COMP., R. RR.\"); FEBEST marks 52210-SNA-A50 with \"#\" = assembled unit OE number. Honda does not list this bushing separately. The bushing itself has no side: gutap.am and trodo.com list both left and right knuckles.",
+    "No analogs stored: the knuckle carries two different bushings. amayama offers both FEBEST HAB-156 and HAB-157 for 52210-SNA-A50, and gutap.am lists HAB-157 and pairs such as LYNXauto C9435/C9436, ASVA 0301-156/0301-157, GSP 516252/516265S as \"analogs\" because they share the knuckle OE number. Which one of each pair equals HAB-156 is not shown by the sources.",
+    "Names differ: FEBEST says rear knuckle bushing (matches the dealer description); gutap.am says \"Сайлентблок рычага\", trodo.com says \"Bush, control arm mounting\".",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "FEBEST fitment rows are per frame and market ([JP], [EU], [US], [GN], [SEA]); stored as modification \"<market> market\". FEBEST also lists HONDA ACCORD AERODECK CA1 [JP], which is a 1985-1989 car and looks doubtful next to the 2005-2016 Civic list.",
+    "trodo.com also lists Civic VIII Hatchback (FN, FK) 1.8; FEBEST and gutap.am do not. The EU Civic VIII hatchback likely has a different rear axle, so this row is doubtful (unverified).",
+    "Small conflicts: FB2 engine codes gutap.am R18Z1,R18Z4 vs trodo.com R18Z4; R18A1; R18Z1; FB2 cc gutap.am 1798 vs trodo.com 1799 (1798 stored). Years: gutap.am gives only years, months come from trodo.com (1.8 EXS Flex: gutap 2006-2013; 1.8 FD1/FD7/FA1: gutap 2005-2012)."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=HAB-156 (shows HAB-156, Total 1)",
+      "at": "2026-11-21T10:05:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_knuckle_bushing-hab_156",
+      "at": "2026-11-21T10:05:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/HAB156/febest/",
+      "at": "2026-11-21T10:05:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20HAB-156&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:06:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-control-arm-mounting-febest-hab-156",
+      "at": "2026-11-21T10:06:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52210snaa50",
+      "at": "2026-11-21T10:06:45Z",
+      "useful": true
+    }
+  ]
+}

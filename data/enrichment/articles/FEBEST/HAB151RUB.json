@@ -1,0 +1,1666 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HAB151RUB",
+    "code_norm": "HAB151RUB",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок рычага HONDA ACCORD 98-02 пер.подв.верхн."
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:03:29Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/bushing_front_upper_control_arm-hab_151rub",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:00:31Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HAB151RUB/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:59:49Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-151rub",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:01:27Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=51455S84A01&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:02:23Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/honda/51450s84a01",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:01:53Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://partsouq.com/en/search/all?q=51455S84A01",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:02:52Z",
+      "gave": [
+        "name.en",
+        "made_in",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, front upper control arm",
+      "source_ids": [
+        "s1",
+        "s6"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի վերին լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, upper control arm, inner",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s6"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51450-S84-A01",
+      "code_norm": "51450S84A01",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51460-S84-A01",
+      "code_norm": "51460S84A01",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51455-S84-A01",
+      "code_norm": "51455S84A01",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51450-S2X-003",
+      "code_norm": "51450S2X003",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51460-S2X-003",
+      "code_norm": "51460S2X003",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51450-S3N-003",
+      "code_norm": "51450S3N003",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51460-S3N-003",
+      "code_norm": "51460S3N003",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51460-S86-K00",
+      "code_norm": "51460S86K00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "HAB-151Z",
+      "code_norm": "HAB151Z",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "ACURA",
+      "model": "CL",
+      "chassis": "YA4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "ACURA",
+      "model": "TL",
+      "chassis": "UA5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "3.2TL",
+      "chassis": "UA5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CF8",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CF9",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CG1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CG2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CG5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CH3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CH4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2001,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CK1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "CK2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD COUPE",
+      "chassis": "CG2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD COUPE",
+      "chassis": "CG3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2001,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD COUPE",
+      "chassis": "CG4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "S84",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 1998,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD",
+      "chassis": "S86",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ASCOT INNOVA",
+      "chassis": "CB3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ASCOT INNOVA",
+      "chassis": "CC5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "AVANCIER",
+      "chassis": "TA1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "AVANCIER",
+      "chassis": "TA2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "AVANCIER",
+      "chassis": "TA3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "AVANCIER",
+      "chassis": "TA4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "INSPIRE",
+      "chassis": "UA4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "INSPIRE",
+      "chassis": "UA5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY ALMAS",
+      "chassis": "RA6",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY ALMAS",
+      "chassis": "RA7",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA6",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA7",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA8",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA9",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SABER",
+      "chassis": "UA4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SABER",
+      "chassis": "UA5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, upper",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD V",
+      "chassis": "CE7",
+      "modification": "1.8 i",
+      "engine_code": "F18A3",
+      "engine_cc": 1850,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1996,
+      "month_from": 2,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD V",
+      "chassis": "CE8",
+      "modification": "2.0 i LS",
+      "engine_code": "F20Z1",
+      "engine_cc": 1997,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1996,
+      "month_from": 2,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD V",
+      "chassis": "CE9",
+      "modification": "2.2 i VTEC",
+      "engine_code": "F22Z2",
+      "engine_cc": 2156,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1996,
+      "month_from": 2,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD V",
+      "chassis": "CF1",
+      "modification": "2.0 TDi",
+      "engine_code": "20T2N",
+      "engine_cc": 1994,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 1996,
+      "month_from": 4,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI Hatchback",
+      "chassis": "CH6",
+      "modification": "1.8 i",
+      "engine_code": "F18B2, F18B4",
+      "engine_cc": 1850,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI Hatchback",
+      "chassis": "CL4",
+      "modification": "2.3",
+      "engine_code": "F23Z5",
+      "engine_cc": 2254,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2000,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI Hatchback",
+      "chassis": "CH7",
+      "modification": "2.0",
+      "engine_code": "F20B6",
+      "engine_cc": 1997,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI Hatchback",
+      "chassis": "CH8",
+      "modification": "2.0 TDi",
+      "engine_code": "20T2N",
+      "engine_cc": 1994,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 10,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI Hatchback",
+      "chassis": "CH5",
+      "modification": "1.6",
+      "engine_code": "D16B6",
+      "engine_cc": 1590,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 1999,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "SHUTTLE",
+      "chassis": "RA4, RA6",
+      "modification": "2.3 16V 4x4",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": null,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "ACURA",
+      "model": "TL (98-03)",
+      "chassis": null,
+      "modification": "3.2 Type S",
+      "engine_code": "J32A4",
+      "engine_cc": 3210,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD V Aerodeck",
+      "chassis": "CE2",
+      "modification": "2.0 i LS 16V",
+      "engine_code": "F20B3",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1993,
+      "month_from": 9,
+      "year_to": 1998,
+      "month_to": 2,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD V Aerodeck",
+      "chassis": "CE1",
+      "modification": "2.2 i ES",
+      "engine_code": "F22B5",
+      "engine_cc": 2156,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1993,
+      "month_from": 9,
+      "year_to": 1998,
+      "month_to": 2,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD V Coupe",
+      "chassis": "CD7",
+      "modification": "2.2 i ES",
+      "engine_code": "F22B5",
+      "engine_cc": 2156,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1993,
+      "month_from": 9,
+      "year_to": 1998,
+      "month_to": 2,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI",
+      "chassis": "CG7",
+      "modification": "1.6 i",
+      "engine_code": "D16B6",
+      "engine_cc": 1590,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI",
+      "chassis": "CG7",
+      "modification": "1.6 LS",
+      "engine_code": "D16B7",
+      "engine_cc": 1590,
+      "power_kw": 79,
+      "power_hp": 107,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI",
+      "chassis": "CG8",
+      "modification": "1.8 i",
+      "engine_code": "F18B2",
+      "engine_cc": 1850,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI",
+      "chassis": "CG9",
+      "modification": "2.0 i",
+      "engine_code": "F20B6",
+      "engine_cc": 1997,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 1,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI",
+      "chassis": "CH1",
+      "modification": "2.2 Type-R",
+      "engine_code": "H22A7",
+      "engine_cc": 2156,
+      "power_kw": 156,
+      "power_hp": 212,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI",
+      "chassis": "CG5, CF9, CF0, CF1, CF2",
+      "modification": "2.3",
+      "engine_code": "F23A2, F23A1",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1997,
+      "month_from": 3,
+      "year_to": 1999,
+      "month_to": 1,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI",
+      "chassis": "CL3, S86",
+      "modification": "2.3",
+      "engine_code": "F23Z5, F23W5, F23X5, F23A1",
+      "engine_cc": 2254,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI",
+      "chassis": "CH2",
+      "modification": "2.0 Turbo DI",
+      "engine_code": "20T2N",
+      "engine_cc": 1994,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1999,
+      "month_from": 2,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI",
+      "chassis": null,
+      "modification": "2.3",
+      "engine_code": "F23Z5, F23A1",
+      "engine_cc": 2254,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1997,
+      "month_from": 3,
+      "year_to": 2003,
+      "month_to": 3,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI",
+      "chassis": "CK1, CG1",
+      "modification": "3.0 Vtec",
+      "engine_code": "J30A1",
+      "engine_cc": 2997,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1997,
+      "month_from": 3,
+      "year_to": 2003,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI Coupe",
+      "chassis": "CG",
+      "modification": "2.0 i 16V",
+      "engine_code": "F20B7, F20B5",
+      "engine_cc": 1997,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 2,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI Coupe",
+      "chassis": "CG",
+      "modification": "2.0",
+      "engine_code": "F20B7",
+      "engine_cc": 1997,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1999,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI Coupe",
+      "chassis": "CG2",
+      "modification": "3.0 V6 24V",
+      "engine_code": "J30A1",
+      "engine_cc": 2997,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 2,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI Coupe",
+      "chassis": "CG3",
+      "modification": "2.3 VTi",
+      "engine_code": "F23A3",
+      "engine_cc": 2254,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 2,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VI Coupe",
+      "chassis": "CG",
+      "modification": "2.3",
+      "engine_code": "F23A1",
+      "engine_cc": 2254,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1997,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ACCORD VII",
+      "chassis": "CM5",
+      "modification": "2.4 Vtec E",
+      "engine_code": "K24A4, K24A2",
+      "engine_cc": 2354,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RA6",
+      "modification": "2.3",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "front axle, upper, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HAB151RUB/1.jpg",
+      "sha256": "d28185bd7332d07592640e36cf4ae9b7d159ba3574d2e55e789f37fa7a295663",
+      "bytes": 175382,
+      "image_url": "https://static.febest.de/images/big/n/n5421qc_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HAB151RUB/2.jpg",
+      "sha256": "95b140736f967fd801399bd22d24bbedc6fb939dbedf0677b46a02cbaf692aa7",
+      "bytes": 136771,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhab-151rub%2Fhab-151rub.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/HAB151RUB/3.jpg",
+      "sha256": "00381aa86d48d9d25d3b89990260d093a6220f189774ffd6f411c734fe0d328d",
+      "bytes": 6929,
+      "image_url": "https://picture.new.by/images/4674/3ad5af5c16a5a0a5692ce2674658aee486afe31a.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both take their data from TecDoc.",
+    "Assembly numbers: the HONDA 51450-xxx / 51460-xxx OE numbers are whole front upper arm assemblies, not the bushing alone. amayama names 51450-S84-A01 \"Arm comp., R. Fr. Upper\" and febest.de marks it \"#\" (assembled unit OE number). The bushing itself has no side (trodo: inner, upper front axle), so the numbers of both arms (51450 right, 51460 left by Honda numbering, the left name not checked) are kept.",
+    "51455-S84-A01: listed by gutap.am and trodo.com; amayama.com has no page for it, so its Honda name is unknown. partsouq.com search for it returns FEBEST HAB151RUB and HAB151Z.",
+    "Fitment conflict: gutap.am/trodo.com (TecDoc) list Accord V (CE, CD, CF1; 1993-1998), Accord VII (CM5, 2002-2005), Acura TL 3.2 Type S and Shuttle/Odyssey RA; febest.de lists the 1998-2002 Accord chassis (CF8, CF9, CG1-CG5, CH3, CH4, CK1, CK2, S84, S86), Acura CL/TL, Inspire/Saber UA4/UA5, Avancier TA1-TA4, Odyssey RA6-RA9 and Ascot Innova CB3/CC5, but not Accord V CE/CD or Accord VII CM. Each source is kept as its own rows.",
+    "febest.de lists each chassis per market (US, EU, GN, SEA, JP); rows here are merged across markets (widest years). JP rows on febest.de have no years.",
+    "trodo.com row \"Accord VI 2.3 F23Z5; F23A1 112kW 1997-2003\" has no chassis code on the page.",
+    "Not stored as analogs: the gutap.am analog list and the trodo.com search by 51450S84A01 show whole control arms and ball joints (NK 5012628, BLUE PRINT ADH28650, MOOG HO-WP-0824, TRW JTC694, FEBEST 0324-RA6UPR and others), which are assemblies, not bushings.",
+    "Dealer description (front upper arm bushing, Honda Accord 98-02) matches the sources."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HAB151RUB/febest/",
+      "at": "2026-11-21T09:59:49Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search HAB-151RUB (pressed Clear, typed HAB-151RUB, Find; shown code HAB-151RUB), then https://febest.de/en/details/bushing_front_upper_control_arm-hab_151rub",
+      "at": "2026-11-21T10:00:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HAB-151RUB&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:01:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-hab-151rub",
+      "at": "2026-11-21T10:01:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51455s84a01 (not found)",
+      "at": "2026-11-21T10:01:45Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51450s84a01",
+      "at": "2026-11-21T10:01:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51455S84A01&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:02:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51450S84A01&product_list_limit=48&product_list_order=price (only arms and ball joints)",
+      "at": "2026-11-21T10:02:39Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=51455S84A01",
+      "at": "2026-11-21T10:02:52Z",
+      "useful": true
+    }
+  ]
+}

@@ -78,7 +78,7 @@ test('admin notice once per chat per day', async () => {
   assert.equal(notices.length, 1);
   assert.match(notices[0]!, /-999101/);
   assert.match(notices[0]!, /Armen @armen_p/);
-  assert.match(notices[0]!, /10 за час/);
+  assert.match(notices[0]!, /10 ժամում/);
   clock = new Date('2026-11-19T00:01:00Z'); // next UTC day: blocked again -> one more notice
   await searches(CHAT, 10, new Date('2026-11-19T00:00:00Z'));
   assert.equal(await guard.allow(CHAT), false);

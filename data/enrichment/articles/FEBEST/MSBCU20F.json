@@ -1,0 +1,1634 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MSBCU20F",
+    "code_norm": "MSBCU20F",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка, стабилизатор"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:28:12Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/MSBCU20F/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:25:59Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-msb-cu20f",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:26:26Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_d26-msb_cu20f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:26:58Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MN100250&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:27:12Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mn100250",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:27:42Z",
+      "gave": [
+        "cross_refs",
+        "position"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush D26",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունացուցիչի վտուլկա D26",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s3",
+      "s2",
+      "s5"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MN100250",
+      "code_norm": "MN100250",
+      "source_ids": [
+        "s3",
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVM17",
+      "code_norm": "CVM17",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0367",
+      "code_norm": "GV0367",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K200261",
+      "code_norm": "K200261",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4265008",
+      "code_norm": "J4265008",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-541",
+      "code_norm": "GOM541",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADC48079",
+      "code_norm": "ADC48079",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "41160",
+      "code_norm": "41160",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "MI-SB-10886",
+      "code_norm": "MISB10886",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-541",
+      "code_norm": "RU541",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "270955",
+      "code_norm": "270955",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4275000",
+      "code_norm": "N4275000",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KRAFT AUTOMOTIVE",
+      "code": "4234302",
+      "code_norm": "4234302",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "513332",
+      "code_norm": "513332",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MP-1030",
+      "code_norm": "MP1030",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C8480",
+      "code_norm": "C8480",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "36503",
+      "code_norm": "36503",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAMOKA",
+      "code": "8800463",
+      "code_norm": "8800463",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-5517",
+      "code_norm": "SBS5517",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "BS10017",
+      "code_norm": "BS10017",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ541",
+      "code_norm": "GOJ541",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAWE",
+      "code": "8500 42816",
+      "code_norm": "850042816",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "57251",
+      "code_norm": "57251",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "53544HPS",
+      "code_norm": "53544HPS",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "80 94 1160",
+      "code_norm": "80941160",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS1139",
+      "code_norm": "DSS1139",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "F8-8257",
+      "code_norm": "F88257",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZGS-MS-027",
+      "code_norm": "ZGSMS027",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED70870",
+      "code_norm": "TED70870",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "871801",
+      "code_norm": "871801",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S5008",
+      "code_norm": "MS5008",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "SS-0234",
+      "code_norm": "SS0234",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "70Z5053-OYO",
+      "code_norm": "70Z5053OYO",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DENCKERMANN",
+      "code": "D300661",
+      "code_norm": "D300661",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "450 029",
+      "code_norm": "450029",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-3886",
+      "code_norm": "723886",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.0 4WD (CU2W)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.0 (CU2W)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.0 Turbo 4WD (CU2W)",
+      "engine_code": "4G63-T (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 148,
+      "power_hp": 201,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.0 Turbo-R 4WD (CU2W)",
+      "engine_code": "4G63 Turbo",
+      "engine_cc": 1997,
+      "power_kw": 177,
+      "power_hp": 241,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.4 4WD (CU4W)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.4 4WD (CU5W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.4 4WD (CU5W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 119,
+      "power_hp": 162,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER I",
+      "chassis": "CU_W",
+      "modification": "2.4 HDD Mivec (CU5W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII Estate",
+      "chassis": "CS_W, CT_W",
+      "modification": "1.6",
+      "engine_code": "4G18",
+      "engine_cc": 1584,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII Estate",
+      "chassis": "CS_W, CT_W",
+      "modification": "2.0 (CS9W)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "1.3",
+      "engine_code": "4G13 (16V)",
+      "engine_cc": 1299,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "1.6 (CS3A)",
+      "engine_code": "4G18",
+      "engine_cc": 1584,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 (CS9A)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 GDi (CS6A)",
+      "engine_code": "4G94 (GDI)",
+      "engine_cc": 1999,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 (CS6A)",
+      "engine_code": "4G94",
+      "engine_cc": 1999,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "EVO IX",
+      "engine_code": "4G63 Turbo",
+      "engine_cc": 1997,
+      "power_kw": 269,
+      "power_hp": 366,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 7,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER CARGO Estate Van",
+      "chassis": "CS_W",
+      "modification": "1.6 (CS3W)",
+      "engine_code": "4G18",
+      "engine_cc": 1584,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": "estate van",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER CARGO Estate Van",
+      "chassis": "CS_W",
+      "modification": "2.0 (CS9W)",
+      "engine_code": "4G63 (DOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "estate van",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "AIRTREK",
+      "chassis": "CU#",
+      "modification": "market JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "AIRTREK/OUTLANDER",
+      "chassis": "CU2-5W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "AIRTREK/OUTLANDER",
+      "chassis": "CU2W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "AIRTREK/OUTLANDER",
+      "chassis": "CU4W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "AIRTREK/OUTLANDER",
+      "chassis": "CU5W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS,CT#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS,CT#",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS,CT#",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS,CT#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS1A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS2A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS3A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS3W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS5A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS5W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS6A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS6A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS6W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS7A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS7A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS7W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CS9A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CT9A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER",
+      "chassis": "CT9A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER,LANCER CEDIA",
+      "chassis": "CS,CT#",
+      "modification": "market JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "LANCER/LANCER CLASSIC",
+      "chassis": "CS,CT#",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": 2011,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU2,5W",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU4,5W",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU4,5W",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU4,5W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU4W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU5W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "OUTLANDER",
+      "chassis": "CU5W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MSBCU20F/1.jpg",
+      "sha256": "f52fa9046b392dda2377323f2c347674ec432b1d274c5f795010d7af85077cae",
+      "bytes": 174284,
+      "image_url": "https://static.febest.de/images/big/r/r7e5t41_p0.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MSBCU20F/2.jpg",
+      "sha256": "f2a80d6895ae442e5851fbc34c9cf6d5c2337f1fd891ec40506d9f22d8ee59ed",
+      "bytes": 136917,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmsb-cu20f%2Fmsb-cu20f.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "febest.de form checked: after loading /catalog?code=MSB-CU20F the form field and the single result showed MSB-CU20F (Total 1).",
+    "Dealer description (stabilizer bush) matches the sources: front stabilizer bar bush, inner diameter 26 mm (D26 in the FEBEST name).",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "Analogs cited only by s4 come from the trodo.com search result list for OE MN100250 (all listed with a front axle fitting position); the products were not opened one by one.",
+    "MAPCO 53544HPS is listed on trodo.com as \"Repair Kit, stabiliser bush\" (likely a set of bushes, not a single bush). HERTH+BUSS JAKOPARTS J4265008 is listed on trodo.com with positions \"Left, Right, Rear Axle, Front Axle\".",
+    "gutap.am also lists BGA BU9975 among the analogs, but names it an arm bush (Сайлентблок рычага); it was not stored.",
+    "CTR CVM17, CTR GV0367 and MOOG K200261 are listed by trodo.com as OE numbers of this part; they are aftermarket codes and stored as analogs. amayama.com also shows CTR CVM17 as an aftermarket alternative to MN100250.",
+    "febest.de fitment is per frame and market (JPN, GE = general, NA, EUR) without engines; the market is stored in the modification field. gutap.am and trodo.com give per-engine rows; trodo.com additionally lists the Lancer VII sedan and Lancer Cargo.",
+    "Year differences: gutap.am gives years only (e.g. Outlander 2.4 4WD CU5W 160 hp 2003-2007), trodo.com months; trodo.com months are stored where both agree on the years.",
+    "FEBEST brand country was not shown on the pages read; left null.",
+    "The gutap.am photo (picture.new.by, about 6 KB) was too small and was not stored."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MSBCU20F/febest/",
+      "at": "2026-11-21T10:25:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MSB-CU20F&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:26:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-msb-cu20f",
+      "at": "2026-11-21T10:26:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=MSB-CU20F (form showed MSB-CU20F, Total 1)",
+      "at": "2026-11-21T10:26:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_d26-msb_cu20f",
+      "at": "2026-11-21T10:26:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MN100250&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:27:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mn100250",
+      "at": "2026-11-21T10:27:42Z",
+      "useful": true
+    }
+  ]
+}

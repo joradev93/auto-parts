@@ -1,0 +1,551 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MZAB039",
+    "code_norm": "MZAB039",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок передний переднего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:46:01Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_bushing_front_control_arm-mzab_039",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:43:31Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MZAB039/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:42:24Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mzab-039",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:42:57Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=LC6234470&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:45:53Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mazda/lc6234470",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:44:17Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mazda/lc6234300c",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:44:26Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/mazda/lc6234350c",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:44:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front bushing, front control arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ներքևի լծակի առջևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower control arm, front bushing",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "LC62-34-470",
+      "code_norm": "LC6234470",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "LC62 34 300",
+      "code_norm": "LC6234300",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "LC62 34 300A",
+      "code_norm": "LC6234300A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "LC62 34 300C",
+      "code_norm": "LC6234300C",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "LC62 34 350",
+      "code_norm": "LC6234350",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "LC62 34 350A",
+      "code_norm": "LC6234350A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "LC62 34 350C",
+      "code_norm": "LC6234350C",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD4335W",
+      "code_norm": "TD4335W",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MONROE",
+      "code": "L50806",
+      "code_norm": "L50806",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADM58075",
+      "code_norm": "ADM58075",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRISCAN",
+      "code": "8500 50806",
+      "code_norm": "850050806",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SCR-4533",
+      "code_norm": "SCR4533",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4203116",
+      "code_norm": "J4203116",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTP-MZ-042A",
+      "code_norm": "ZTPMZ042A",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0501-039",
+      "code_norm": "0501039",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J43032AYMT",
+      "code_norm": "J43032AYMT",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00390354",
+      "code_norm": "00390354",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "40Z3025A-OYO",
+      "code_norm": "40Z3025AOYO",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "87-71060-SX",
+      "code_norm": "8771060SX",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MAZDA",
+      "model": "MPV",
+      "chassis": "LW",
+      "modification": "2.0 (LWEW)",
+      "engine_code": "FS-DS",
+      "engine_cc": 1991,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2000,
+      "month_to": 8,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "MPV",
+      "chassis": "LW",
+      "modification": "2.0 (LWEW)",
+      "engine_code": "FS",
+      "engine_cc": 1991,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 7,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "MPV",
+      "chassis": "LW",
+      "modification": "2.3 (LW3W)",
+      "engine_code": "L3",
+      "engine_cc": 2261,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 2,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "MPV",
+      "chassis": "LW",
+      "modification": "2.5 V6 (LW5W)",
+      "engine_code": "GY-DE",
+      "engine_cc": 2495,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 3,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "MPV",
+      "chassis": "LW",
+      "modification": "3.0 i V6 (LWFW)",
+      "engine_code": "AJ",
+      "engine_cc": 2967,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "MPV",
+      "chassis": "LW",
+      "modification": "2.0 DI",
+      "engine_code": "RF5C",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 2,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MZAB039/1.jpg",
+      "image_url": "https://static.febest.de/images/big/d/d4vu7y5_p0.jpg",
+      "source_id": "s1",
+      "sha256": "5a82d8aeaadf505922579a747a94c6ed886f669ac5a0385368a4dc5537a1eb4a",
+      "bytes": 168587
+    },
+    {
+      "file": "photos/FEBEST/MZAB039/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmzab-039%2Fmzab-039.jpg",
+      "source_id": "s3",
+      "sha256": "b986129ce56cee9ec760443a5f9d83b74614431558b43fb2eb6f3470b7e6a27b",
+      "bytes": 100498
+    }
+  ],
+  "notes": [
+    "Dealer description matches the sources: front bushing of the front lower control arm (FEBEST: FRONT BUSHING, FRONT CONTROL ARM; trodo: Front, Lower Front Axle).",
+    "The bushing fits both sides; febest.de lists only LC62-34-470 as its OE number (amayama: FRONT RUBBER BUSHING, Mazda MPV).",
+    "LC62 34 300/300A/300C and LC62 34 350/350A/350C are assembly numbers: whole front lower control arms (amayama: LC6234300C Lower Arm (R), LC6234350C Lower Arm (L)). They are kept as OE refs only because the bushing is part of these arms; they are not the bushing itself.",
+    "gutap.am lists control arms and ball joints (QUINTON HAZELL QSA2287S, BLUE PRINT ADM58650, etc.) and FEBEST MZAB-038 as analogs; they are arms/other parts, not this bushing, so they are not stored.",
+    "DELPHI TD4335W appears in the trodo.com OE number list of MZAB-039; a trodo search for TD4335W returned only FEBEST MZAB-039, so its own part type was not confirmed. Unverified analog.",
+    "Analogs MONROE ... STELLOX come from one trodo.com search by OE LC6234470 (all listed as lower front axle arm bush/mounting); single source, unverified.",
+    "febest.de compatible models: MAZDA MPV LW 1999-2005 [JP], 1999-2006 [EU], 1999-2006 [GEN], 2000-2006 [USA] (no modifications given).",
+    "gutap.am and trodo.com fitment probably both come from TecDoc data. Years: gutap shows years only; months are from trodo.com."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MZAB039/febest/",
+      "at": "2026-11-21T10:42:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MZAB-039&product_list_limit=48&product_list_order=price (re-read 10:45:51Z, 1 result)",
+      "at": "2026-11-21T10:45:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mzab-039",
+      "at": "2026-11-21T10:42:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.febest.de/catalog?code=MZAB-039 (shown article code MZAB-039 checked)",
+      "at": "2026-11-21T10:43:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_bushing_front_control_arm-mzab_039",
+      "at": "2026-11-21T10:43:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=LC6234470&product_list_limit=48&product_list_order=price (re-read, 12 results)",
+      "at": "2026-11-21T10:45:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=TD4335W&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:43:48Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/lc6234470",
+      "at": "2026-11-21T10:44:17Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/lc6234300 (not found)",
+      "at": "2026-11-21T10:44:18Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/lc6234350 (not found)",
+      "at": "2026-11-21T10:44:19Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/lc6234300c",
+      "at": "2026-11-21T10:44:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/lc6234350c",
+      "at": "2026-11-21T10:44:28Z",
+      "useful": true
+    }
+  ]
+}

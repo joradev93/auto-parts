@@ -5,7 +5,9 @@ import type Anthropic from '@anthropic-ai/sdk';
 import type { PoolConnection, ResultSetHeader, RowDataPacket } from 'mysql2/promise';
 import { pool } from '../src/db.ts';
 import { getActiveConversation } from '../src/ai/conversation-store.ts';
-import { SYSTEM_PROMPT } from '../src/ai/system-prompt.ts';
+import { systemPrompt } from '../src/ai/system-prompt.ts';
+
+const SYSTEM_PROMPT = systemPrompt(null);
 import { TOOLS, newTurnCards, runTool, type ToolContext, type TurnCards } from '../src/ai/tools.ts';
 import { refreshDerived } from '../src/enrichment/load.ts';
 import { createChatVehicle, getChatVehicle, getChatVehicleById, type ChatVehicle } from '../src/vin/vin-store.ts';

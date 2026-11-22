@@ -149,10 +149,99 @@ export const TEXTS = {
     ru: '🤔 ...',
     en: '🤔 ...',
   },
-  orderButton: {
-    hy: 'Պատվիրել',
-    ru: 'Заказать',
-    en: 'Order',
+  // Cart (src/cart/). Toasts (noMoreStock, cartFull) stay short: a callback
+  // answer shows at most 200 characters.
+  cartButton: {
+    hy: '🛒 Ավելացնել զամբյուղ',
+    ru: '🛒 В корзину',
+    en: '🛒 Add to cart',
+  },
+  inCartButton: {
+    hy: '✅ Զամբյուղում է · Բացել',
+    ru: '✅ В корзине · Открыть',
+    en: '✅ In cart · Open',
+  },
+  // Sent as a message (not a toast) so the reply keyboard gets the new count.
+  // {n} = the number of lines in the cart.
+  addedToCart: {
+    hy: '✅ Ավելացվեց զամբյուղ։ Զամբյուղում՝ {n}',
+    ru: '✅ Добавлено в корзину. В корзине: {n}',
+    en: '✅ Added to cart. In the cart: {n}',
+  },
+  removedFromCart: {
+    hy: '🗑 Հեռացվեց զամբյուղից։ Զամբյուղում՝ {n}',
+    ru: '🗑 Удалено из корзины. В корзине: {n}',
+    en: '🗑 Removed from the cart. In the cart: {n}',
+  },
+  // Never says how many are left: the exact stock is not shown.
+  noMoreStock: {
+    hy: 'Ավելին առկա չէ',
+    ru: 'Больше нет в наличии',
+    en: 'No more in stock',
+  },
+  cartFull: {
+    hy: 'Զամբյուղը լիքն է',
+    ru: 'Корзина полна',
+    en: 'The cart is full',
+  },
+  cartTitle: {
+    hy: '🛒 Զամբյուղ',
+    ru: '🛒 Корзина',
+    en: '🛒 Cart',
+  },
+  cartEmpty: {
+    hy: 'Զամբյուղը դատարկ է։ Գրեք պահեստամասի կոդը կամ թե ինչ է պետք։',
+    ru: 'Корзина пуста. Напишите код детали или что нужно.',
+    en: 'Your cart is empty. Send a part code or tell me what you need.',
+  },
+  cartTotal: {
+    hy: 'Ընդամենը՝ {total}',
+    ru: 'Итого: {total}',
+    en: 'Total: {total}',
+  },
+  notAvailable: {
+    hy: 'առկա չէ',
+    ru: 'нет в наличии',
+    en: 'not available',
+  },
+  // "2 шт" on the line number button of the cart.
+  pieces: {
+    hy: 'հատ',
+    ru: 'шт',
+    en: 'pcs',
+  },
+  checkoutButton: {
+    hy: '✅ Ձևակերպել',
+    ru: '✅ Оформить',
+    en: '✅ Checkout',
+  },
+  // The reply keyboard under the input field: cartTitle with the line count,
+  // and this. Pressing one sends its text, which the bot reads as a command.
+  ordersButton: {
+    hy: '📦 Իմ պատվերները',
+    ru: '📦 Мои заказы',
+    en: '📦 My orders',
+  },
+  // Bot menu (setMyCommands descriptions) and /support.
+  menuCart: {
+    hy: 'Զամբյուղ',
+    ru: 'Корзина',
+    en: 'Cart',
+  },
+  menuOrders: {
+    hy: 'Իմ պատվերները',
+    ru: 'Мои заказы',
+    en: 'My orders',
+  },
+  menuSupport: {
+    hy: 'Կապ մեզ հետ',
+    ru: 'Связаться с нами',
+    en: 'Contact us',
+  },
+  supportReply: {
+    hy: 'Զանգահարեք մեզ՝ {phone}',
+    ru: 'Звоните нам: {phone}',
+    en: 'Call us: {phone}',
   },
   textOnly: {
     hy: 'Խնդրում ենք գրել պահեստամասի կոդը կամ մեքենայի VIN-ը տեքստով։',

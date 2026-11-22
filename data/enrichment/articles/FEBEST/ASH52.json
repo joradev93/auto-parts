@@ -1,0 +1,2037 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "ASH52",
+    "code_norm": "ASH52",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Крестовина карданного вала"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T09:49:55Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/ASH52/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T09:45:00Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/cross_shaft_joint_drive_shaft_20x31_53-ash_52",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T09:45:55Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/joint-propshaft-febest-ash-52",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:47:11Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=40100S10A01&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T09:47:42Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/honda/40100s10a01",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T09:47:56Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Propshaft universal joint (cross shaft joint) 20x31/53",
+      "source_ids": [
+        "s2",
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Муфта кардана",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Կարդանային լիսեռի խաչուկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-S10-A01",
+      "code_norm": "40100S10A01",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-S10-003",
+      "code_norm": "40100S10003",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-S3P-J01",
+      "code_norm": "40100S3PJ01",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-S9A-E01",
+      "code_norm": "40100S9AE01",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-S9A-J01",
+      "code_norm": "40100S9AJ01",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-SCA-A01",
+      "code_norm": "40100SCAA01",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-SJE-013",
+      "code_norm": "40100SJE013",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-SWA-A01",
+      "code_norm": "40100SWAA01",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-SWY-E01",
+      "code_norm": "40100SWYE01",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-SWY-E02",
+      "code_norm": "40100SWYE02",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "40100-SXS-A01",
+      "code_norm": "40100SXSA01",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "37000-H8500",
+      "code_norm": "37000H8500",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "37200-1CA1A",
+      "code_norm": "372001CA1A",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "37200-CG100",
+      "code_norm": "37200CG100",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "37200-CL70A",
+      "code_norm": "37200CL70A",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BTA",
+      "code": "G91009BTA",
+      "code_norm": "G91009BTA",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "49-2047",
+      "code_norm": "492047",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "NKW-HD-000",
+      "code_norm": "NKWHD000",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "39438",
+      "code_norm": "39438",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SPIDAN",
+      "code": "U 988",
+      "code_norm": "U988",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LÖBRO",
+      "code": "U 988",
+      "code_norm": "U988",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GMB",
+      "code": "GUN-45",
+      "code_norm": "GUN45",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "CP-3010",
+      "code_norm": "CP3010",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "DUJ-6511",
+      "code_norm": "DUJ6511",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "J2921004",
+      "code_norm": "J2921004",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "20-36022-SX",
+      "code_norm": "2036022SX",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "KG-1008",
+      "code_norm": "KG1008",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRIALLI",
+      "code": "CC 410",
+      "code_norm": "CC410",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MTN-145",
+      "code_norm": "MTN145",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2750-0003",
+      "code_norm": "27500003",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "758635",
+      "code_norm": "758635",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T439438",
+      "code_norm": "T439438",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "29086",
+      "code_norm": "29086",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.Z. MEISTERTEILE",
+      "code": "AZMT-42-041-1044",
+      "code_norm": "AZMT420411044",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P758635",
+      "code_norm": "P758635",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RD",
+      "modification": "2.0 16V 4WD (RD1, RD3)",
+      "engine_code": "B20B",
+      "engine_cc": 1973,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RD",
+      "modification": "2.0 16V 4WD (RD1, RD3)",
+      "engine_code": "B20Z1",
+      "engine_cc": 1973,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1999,
+      "month_from": 1,
+      "year_to": 2002,
+      "month_to": 2,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RD",
+      "modification": "2.0 (RD1)",
+      "engine_code": "B20Z1",
+      "engine_cc": 1973,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1999,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 2,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RD",
+      "modification": "2.0 (RD5)",
+      "engine_code": "K20A4",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RD",
+      "modification": "2.4 Vtec 4WD (RD7)",
+      "engine_code": "K24A1",
+      "engine_cc": 2354,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RD",
+      "modification": "2.2 CTDi (RD9)",
+      "engine_code": "N22A2",
+      "engine_cc": 2204,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RE",
+      "modification": "2.0 i-VTEC 4WD (RE5, RE2)",
+      "engine_code": "R20A1, R20A2",
+      "engine_cc": 1997,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RE",
+      "modification": "2.4 i-VTEC 4WD (RE7)",
+      "engine_code": "K24Z1, K24Z4",
+      "engine_cc": 2354,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RE",
+      "modification": "2.4 4WD (RE4)",
+      "engine_code": "K24Z1, K24A",
+      "engine_cc": 2354,
+      "power_kw": 124,
+      "power_hp": 168,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RE",
+      "modification": "2.4 (RE3)",
+      "engine_code": "K24A1, K24Z1",
+      "engine_cc": 2354,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RE",
+      "modification": "2.4 i-VTEC 4WD (RE4)",
+      "engine_code": "K24Z1",
+      "engine_cc": 2354,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RE",
+      "modification": "2.4 i-Vtec 4WD (RE4)",
+      "engine_code": "K24A1, K24Z1",
+      "engine_cc": 2354,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RE",
+      "modification": "2.2 i-CTDi 4WD (RE6)",
+      "engine_code": "N22A2",
+      "engine_cc": 2204,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 2,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RE",
+      "modification": "2.2 i-DTEC 4WD (RE6)",
+      "engine_code": "N22B3",
+      "engine_cc": 2199,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RE",
+      "modification": "2.4 (RE3)",
+      "engine_code": "K24Z1",
+      "engine_cc": 2354,
+      "power_kw": 124,
+      "power_hp": 168,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RE",
+      "modification": "2.0 i-VTEC (RE5, RE1)",
+      "engine_code": "R20A1, R20A2",
+      "engine_cc": 1997,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RA6",
+      "modification": "2.3 (RA6)",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Shuttle",
+      "chassis": "RA",
+      "modification": "2.3 16V 4x4 (RA4, RA6)",
+      "engine_code": "F23A",
+      "engine_cc": 2254,
+      "power_kw": null,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": "J50",
+      "modification": "25",
+      "engine_code": "VQ25HR",
+      "engine_cc": 2495,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": "J50",
+      "modification": "35",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": "J50",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3694,
+      "power_kw": 228,
+      "power_hp": 310,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": "J50",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": "J50",
+      "modification": "30d",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": "J50",
+      "modification": "25 AWD",
+      "engine_code": "VQ25HR",
+      "engine_cc": 2495,
+      "power_kw": 163,
+      "power_hp": 222,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "35 All-wheel Drive",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "35",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "45 All-wheel Drive",
+      "engine_code": "VK45DE",
+      "engine_cc": 4494,
+      "power_kw": 232,
+      "power_hp": 316,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "45",
+      "engine_code": "VK45DE",
+      "engine_cc": 4494,
+      "power_kw": 232,
+      "power_hp": 316,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S51",
+      "modification": "35",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 226,
+      "power_hp": 307,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S51",
+      "modification": "35 AWD",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 223,
+      "power_hp": 303,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S51",
+      "modification": "37 AWD",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S51",
+      "modification": "30d AWD",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S51",
+      "modification": "35 AWD",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 205,
+      "power_hp": 279,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2009,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S51",
+      "modification": "37 AWD",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S51",
+      "modification": "35 AWD",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 226,
+      "power_hp": 307,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S51",
+      "modification": "37 AWD",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 242,
+      "power_hp": 329,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G",
+      "chassis": "V36",
+      "modification": "35 X",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 228,
+      "power_hp": 310,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G",
+      "chassis": "V36",
+      "modification": "37 X",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G",
+      "chassis": "V36",
+      "modification": "37 X",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G",
+      "chassis": "V36",
+      "modification": "35",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 228,
+      "power_hp": 310,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M",
+      "chassis": "Y51",
+      "modification": "37 X",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 246,
+      "power_hp": 334,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M",
+      "chassis": "Y51",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": null,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35",
+      "chassis": null,
+      "modification": "3.5 X",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35",
+      "chassis": null,
+      "modification": "3.5 h",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": null,
+      "power_hp": 364,
+      "fuel": "hybrid",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "M37",
+      "chassis": null,
+      "modification": "3.7 Allrad",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 246,
+      "power_hp": 334,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M37",
+      "chassis": null,
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": null,
+      "power_hp": 334,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q70",
+      "chassis": "Y51",
+      "modification": "3.7 AWD",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2014,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q70",
+      "chassis": "Y51",
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": null,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RD2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RD4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RD6",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "CR-V",
+      "chassis": "RD8",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Edix",
+      "chassis": "BE1, BE2, BE3, BE4, BE8",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Odyssey",
+      "chassis": "RA7",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G35",
+      "chassis": "V35",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q40",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q50",
+      "chassis": "V37",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60",
+      "chassis": "CV36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2016,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX50",
+      "chassis": "J50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX70",
+      "chassis": "CLS51",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M45",
+      "chassis": "Y50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Fuga",
+      "chassis": "Y50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 10,
+      "year_to": 2009,
+      "month_to": 11,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Fuga",
+      "chassis": "Y51",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline Crossover",
+      "chassis": "J50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline",
+      "chassis": "V35",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Stagea",
+      "chassis": "M35",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/ASH52/1.jpg",
+      "image_url": "https://static.febest.de/images/big/o/o1t9xr1_p0.jpg",
+      "source_id": "s2",
+      "sha256": "31d1e1dd24f7b1eaeec98a740687ff4a906d4f2d8c4faef89122415c7c02bb2d",
+      "bytes": 192789
+    },
+    {
+      "file": "photos/FEBEST/ASH52/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fash-52%2Fash-52.jpg",
+      "source_id": "s3",
+      "sha256": "e58432961f4baf11a06ecb1fdf38b64669004c504f501e77ebf58a309fb97706",
+      "bytes": 86044
+    },
+    {
+      "file": "photos/FEBEST/ASH52/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/036c85064c2259ded0fba957471e5a1a2762c550.jpg",
+      "source_id": "s1",
+      "sha256": "d739df398b62a12d2498e896dbe4cd60c96f61d2c19bbb550b7010befb360b1e",
+      "bytes": 12311
+    }
+  ],
+  "notes": [
+    "FEBEST names the part \"CROSS SHAFT JOINT, DRIVE SHAFT 20X31/53\" (universal joint cross, dimensions 20x31/53); trodo calls it \"Joint, propshaft\"; the photos show a cross with four needle-bearing caps and circlips. The dealer description (propshaft cross) matches. gutap.am uses the generic category name \"Муфта кардана\".",
+    "All OE numbers are ASSEMBLY numbers (whole propeller shaft), not numbers of the joint itself: febest.de marks 40100-S10-A01 with \"#\" (assembled unit OE number) and amayama.com names it \"Shaft assy., propeller\" for Honda CR-V. The other Honda 40100-* and Nissan 37000-/37200-* numbers come from gutap.am and trodo.com and are propshaft assembly part-number families as well.",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "Position: trodo.com lists FEBEST ASH-52 with fitting position \"Rear Axle\" (rear propeller shaft).",
+    "febest.de gives fitment only by model, chassis code, market and years (no engines). It is cited on TecDoc-style rows whose chassis it lists (CR-V RD1/RD3/RD5/RD7, RE2-RE7, Odyssey RA6, Infiniti EX/QX50 J50, FX S50/S51, G/Q40 V36, M/Q70 Y51); febest-only chassis are stored as separate rows. febest.de also lists \"ODYSSEY ALMAS RA6/RA7 [JP]\"; these are covered by the Odyssey RA6/RA7 rows. febest lists Infiniti models also under NISSAN market catalogs (FX45/35 S50, Q70 UKY51, QX50 J50); not duplicated.",
+    "Year conflict: gutap.am shows many CR-V III, EX, FX S51, G, M and Q70 modifications as produced until now, while trodo.com gives end dates for the CR-V III rows (2010-2012). Trodo years are stored where trodo has the row.",
+    "gutap.am also lists front-wheel or rear-wheel-only versions (CR-V 2.4 RE3, CR-V 2.0 RE5/RE1 front-wheel drive; FX 35, M 37, M37 3.7, Q70 3.7 rear-wheel drive); stored as the sources show.",
+    "Analogs: the 6 analogs marked verified are listed by gutap.am and also returned by trodo.com for OE 40100-S10-A01 as \"Joint, propshaft\" (rear axle). The other 14 analogs come only from the gutap.am analog list and are not verified.",
+    "Brand country and country of manufacture were not researched (not shown on the pages read)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/ASH52/febest/",
+      "at": "2026-11-21T09:45:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=ASH-52 (search form checked: shows ASH-52, Total 1)",
+      "at": "2026-11-21T09:45:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/cross_shaft_joint_drive_shaft_20x31_53-ash_52",
+      "at": "2026-11-21T09:45:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=ASH-52&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:46:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/joint-propshaft-febest-ash-52",
+      "at": "2026-11-21T09:47:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=40100S10A01&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T09:47:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/40100s10a01",
+      "at": "2026-11-21T09:47:56Z",
+      "useful": true
+    }
+  ]
+}

@@ -51,5 +51,17 @@ export function parseSearchLimits(env: Record<string, string | undefined>): Sear
   };
 }
 
+const SUPPORT_PHONE_PATTERN = /^\+?[\d\s\-()]{6,30}$/;
+
+/** Office phone shown to customers; unset or blank means no support line. */
+export function parseSupportPhone(env: Record<string, string | undefined>): string | null {
+  const raw = env.SUPPORT_PHONE?.trim();
+  if (!raw) return null;
+  if (!SUPPORT_PHONE_PATTERN.test(raw)) {
+    throw new Error(`Invalid SUPPORT_PHONE "${raw}": expected a phone number like +374 10 123456`);
+  }
+  return raw;
+}
+
 /** Markup for dealers without their own dealers.markup_percent. */
 export const defaultMarkupPercent = parseMarkupPercent(process.env.DEFAULT_MARKUP_PERCENT);

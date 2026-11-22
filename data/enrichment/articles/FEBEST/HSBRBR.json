@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HSBRBR",
+    "code_norm": "HSBRBR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:19:36Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d15-hsb_rbr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:17:34Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HSBRBR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:17:13Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-hsb-rbr",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:19:00Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/52306sfe901",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:19:23Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D15",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստաբիլիզատորի վտուլկա D15",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "52306-SFE-901",
+      "code_norm": "52306SFE901",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL28062",
+      "code_norm": "BL28062",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J74060YMT",
+      "code_norm": "J74060YMT",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "B8135",
+      "code_norm": "B8135",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "535508",
+      "code_norm": "535508",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-535508",
+      "code_norm": "GSP535508",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "55581",
+      "code_norm": "55581",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY ALMAS",
+      "chassis": "RB1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY ALMAS",
+      "chassis": "RB2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RB1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RB2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RB3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RB3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "ODYSSEY",
+      "chassis": "RB4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HSBRBR/1.jpg",
+      "sha256": "d9565f8895f0ccd433cb2ed6624a1afd8c6c6c58f5c751f23f7c50485bef81ee",
+      "bytes": 141940,
+      "image_url": "https://static.febest.de/images/big/i/i6h91fa_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HSBRBR/2.jpg",
+      "sha256": "df7ff2a664897837d518fc844756e99583183904e9647e2f05b7ec22aa2ec8f7",
+      "bytes": 136141,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fhsb-rbr%2Fhsb-rbr.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/HSBRBR/3.jpg",
+      "sha256": "6ada3ecf02fed0074b9a2076375d235ea3bcd4faefc62c1b0c9e9029d72d0738",
+      "bytes": 21691,
+      "image_url": "https://picture.new.by/images/4674/0c495a34e5817f3adb089e9c50da245cb2a0be29.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both take their data from TecDoc.",
+    "Fitment comes only from febest.de (Japanese-market Honda Odyssey RB1-RB4 and \"Odyssey Almas\" RB1/RB2, as written there); gutap.am and trodo.com show no vehicle list. febest.de gives years only for RB3 2009-2013 (markets GN and SEA); the RB3 [JP] row has no years. All other rows are Japanese market [JP].",
+    "amayama.com names Honda 52306-SFE-901 \"Bush, Rr. Stabilizer Holder\" for Honda Odyssey (engines K24A, K24Z2) and lists FEBEST HSBRBR as its aftermarket alternative.",
+    "D15 in the febest.de name is the stabilizer bar diameter (15 mm).",
+    "Analogs come only from the gutap.am analog list (one shop source), so they are unverified; trodo.com search by 52306SFE901 showed only FEBEST HSB-RBR."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HSBRBR/febest/ (first try in a shared tab ended on another article, repeated in own tab)",
+      "at": "2026-11-21T10:17:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=HSB-RBR (result row HSB-RBR checked)",
+      "at": "2026-11-21T10:17:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d15-hsb_rbr",
+      "at": "2026-11-21T10:17:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HSB-RBR&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:17:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-hsb-rbr",
+      "at": "2026-11-21T10:19:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=52306SFE901&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:19:19Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/52306sfe901",
+      "at": "2026-11-21T10:19:23Z",
+      "useful": true
+    }
+  ]
+}

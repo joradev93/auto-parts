@@ -1,6 +1,7 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { parseAiConfig } from '../src/ai/config.ts';
+import { parseSupportPhone } from '../src/config.ts';
 
 test('parseAiConfig defaults', () => {
   assert.deepEqual(parseAiConfig({}), {
@@ -10,6 +11,7 @@ test('parseAiConfig defaults', () => {
     idleMinutes: 30,
     dailyTurnsPerChat: 50,
     maxMessagesPerConversation: 40,
+    supportPhone: null,
   });
 });
 
@@ -33,4 +35,10 @@ test('parseAiConfig rejects invalid values', () => {
   assert.throws(() => parseAiConfig({ AI_EFFORT: 'max' }), /AI_EFFORT/); // disabled thinking needs high or below
   assert.throws(() => parseAiConfig({ AI_IDLE_MINUTES: '0' }), /AI_IDLE_MINUTES/);
   assert.throws(() => parseAiConfig({ AI_DAILY_TURNS_PER_CHAT: '-1' }), /AI_DAILY_TURNS_PER_CHAT/);
+});
+
+test('parseAiConfig reads the support phone', () => {
+  const env = { SUPPORT_PHONE: '+374 10 123456' };
+  assert.equal(parseAiConfig(env).supportPhone, parseSupportPhone(env));
+  assert.equal(parseAiConfig(env).supportPhone, '+374 10 123456');
 });

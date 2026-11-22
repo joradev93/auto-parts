@@ -1,0 +1,454 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "HSBCF3F",
+    "code_norm": "HSBCF3F",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка переднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-21T10:18:02Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_d24_2-hsb_cf3f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-21T10:16:58Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/HSBCF3F/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-21T10:15:41Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-hsb-cf3f",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-21T10:16:06Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/honda/51306s0a005",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:17:15Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://partsouq.com/en/search/all?q=51306S0A005",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-21T10:17:34Z",
+      "gave": [
+        "cross_refs",
+        "made_in"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush D24.2",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունացուցիչի ռետինե վտուլկա D24.2",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s5"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "51306-S0A-005",
+      "code_norm": "51306S0A005",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J74064YMT",
+      "code_norm": "J74064YMT",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL28020",
+      "code_norm": "BL28020",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "536953",
+      "code_norm": "536953",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "Accord",
+      "chassis": "CF3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "4D",
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord",
+      "chassis": "CF4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "4D",
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord",
+      "chassis": "CF5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "4D",
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord",
+      "chassis": "CL1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "4D",
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Accord",
+      "chassis": "CL3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "4D",
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Torneo",
+      "chassis": "CF3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Torneo",
+      "chassis": "CF4",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Torneo",
+      "chassis": "CF5",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Torneo",
+      "chassis": "CL1",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "HONDA",
+      "model": "Torneo",
+      "chassis": "CL3",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/HSBCF3F/1.jpg",
+      "sha256": "cfbec7dc248a9208a59fd9027d0df6be717d7d4111625f9abe771cbca9a9c7ad",
+      "bytes": 61496,
+      "image_url": "https://static.febest.de/images/big/i/i5w219a_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/HSBCF3F/2.jpg",
+      "sha256": "6b7d4ddd26d26d88bb3f56ce1cf7d233f08de762a26db3b637396bfdf123174e",
+      "bytes": 18905,
+      "image_url": "https://picture.new.by/images/4674/90ce5f3a07cda9fdb8b2da411476d859c527cc43.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/HSBCF3F/3.jpg",
+      "sha256": "518530da5afb16c5303565bbeedec06d4f5ead58fd726d1dced581c35e92ba38",
+      "bytes": 16425,
+      "image_url": "https://picture.new.by/images/4674/ba694addc22dfe76d739fc8bc2d707a29a79ab51.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Dealer description (front stabilizer bush) matches febest.de and trodo.com (front axle).",
+    "febest.de lists only frames, no years or engines: HONDA ACCORD 4D and HONDA TORNEO, frames CF3, CF4, CF5, CL1, CL3, all marked [JP] (Japanese market). Fitment rows are from febest.de only.",
+    "amayama.com lists OE 51306-S0A-005 (Bush, rubber) for Honda Accord and Honda Torneo with engine F18B; partsouq.com names it BUSH,STABI HOLDER for Accord 4D and Torneo and lists FEBEST HSBCF3F as its substitution.",
+    "gutap.am and trodo.com show no fitment for this article. Their data probably comes from TecDoc.",
+    "Analogs YAMATO J74064YMT, JIKIU BL28020 and GSP 536953 come from gutap.am only; trodo.com searches for 536953 and BL28020 found no matching stabilizer bush, so they stay unverified.",
+    "made_in China is from the partsouq.com listing of FEBEST HSBCF3F only.",
+    "febest.de also lists HSB-CF3F-KIT (front shock absorber bushing kit, OE 51631-SV7-004), a different part; not stored.",
+    "Brand country left null: gutap.am shows FEBEST GmbH in Lautzenhausen but no country."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/HSBCF3F/febest/",
+      "at": "2026-11-21T10:15:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=HSB-CF3F&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:15:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-hsb-cf3f",
+      "at": "2026-11-21T10:16:06Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search form: HSB-CF3F (cleared, typed, result shows HSB-CF3F)",
+      "at": "2026-11-21T10:16:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_d24_2-hsb_cf3f",
+      "at": "2026-11-21T10:16:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=51306S0A005&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:17:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/51306s0a005",
+      "at": "2026-11-21T10:17:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=51306S0A005",
+      "at": "2026-11-21T10:17:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=536953&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:17:53Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BL28020&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-21T10:17:54Z",
+      "useful": false
+    }
+  ]
+}
