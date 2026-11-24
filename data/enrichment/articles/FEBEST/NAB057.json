@@ -1,0 +1,996 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB057",
+    "code_norm": "NAB057",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок рычага подвески"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:08:44Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/bushing_front_transversal_rod-nab_057",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:06:47Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NAB057/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:05:52Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-057",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:07:16Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=5458201J00&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:07:34Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/54582vc11b",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:08:12Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/nissan/5458201j00",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:08:14Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, front transversal rod",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի լայնակի ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54582-VC11B",
+      "code_norm": "54582VC11B",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54582-01J00",
+      "code_norm": "5458201J00",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54582-01J10",
+      "code_norm": "5458201J10",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54582-26J00",
+      "code_norm": "5458226J00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54582-32J00",
+      "code_norm": "5458232J00",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54582-VC000",
+      "code_norm": "54582VC000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54582-VC100",
+      "code_norm": "54582VC100",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54582-VC110",
+      "code_norm": "54582VC110",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "E4582-VB000",
+      "code_norm": "E4582VB000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-NS-030B",
+      "code_norm": "ZTTNS030B",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516417",
+      "code_norm": "516417",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "87-74121-SX",
+      "code_norm": "8774121SX",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "PATROL (GR)",
+      "chassis": "Y61",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL (GR)",
+      "chassis": "Y61",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SAFARI",
+      "chassis": "GCY61",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SAFARI PICK UP",
+      "chassis": "GCTY61",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "pickup",
+      "year_from": 2017,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SAFARI PICK UP",
+      "chassis": "TY61",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "pickup",
+      "year_from": 1999,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SAFARI",
+      "chassis": "Y60",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1987,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SAFARI",
+      "chassis": "Y60",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1989,
+      "month_from": 7,
+      "year_to": 1999,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SAFARI",
+      "chassis": "Y61",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SAFARI",
+      "chassis": "Y61",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SAFARI",
+      "chassis": "Y61",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SAFARI",
+      "chassis": "Y61",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Wagon",
+      "chassis": "Y61",
+      "modification": "2.8 TD",
+      "engine_code": "RD28Ti",
+      "engine_cc": 2826,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Wagon",
+      "chassis": "Y61",
+      "modification": "2.8 TDiC",
+      "engine_code": "RD28Ti",
+      "engine_cc": 2826,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2000,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Wagon",
+      "chassis": "Y61",
+      "modification": "4.2 TD",
+      "engine_code": "TD42T",
+      "engine_cc": 4169,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Wagon",
+      "chassis": "Y61",
+      "modification": "3.0 DTi",
+      "engine_code": "ZD30DDTi",
+      "engine_cc": 2953,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Wagon",
+      "chassis": "Y61",
+      "modification": "3.0 DTi",
+      "engine_code": "ZD30DDTi",
+      "engine_cc": 2953,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Wagon",
+      "chassis": "Y61",
+      "modification": "4.8",
+      "engine_code": "TB48DE",
+      "engine_cc": 4759,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Wagon",
+      "chassis": "Y61",
+      "modification": "4.2",
+      "engine_code": "TB42E,TB42S",
+      "engine_cc": 4169,
+      "power_kw": null,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Wagon",
+      "chassis": "Y61",
+      "modification": "4.5",
+      "engine_code": "TB45E",
+      "engine_cc": 4479,
+      "power_kw": 145,
+      "power_hp": 197,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": 12,
+      "year_to": 2001,
+      "month_to": 9,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Wagon",
+      "chassis": "Y61",
+      "modification": "4.8",
+      "engine_code": "TB48DE",
+      "engine_cc": 4759,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Platform/Chassis",
+      "chassis": "Y61",
+      "modification": "3.0 D 4x4 (TY61)",
+      "engine_code": "ZD30DDTi",
+      "engine_cc": 2953,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR V Pickup",
+      "chassis": "Y61",
+      "modification": "4.8 4WD",
+      "engine_code": "TB48DE",
+      "engine_cc": 4759,
+      "power_kw": 209,
+      "power_hp": 284,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2014,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR IV",
+      "chassis": "Y60",
+      "modification": "2.8 TD (Y60A)",
+      "engine_code": "RD28T",
+      "engine_cc": 2826,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1988,
+      "month_from": 9,
+      "year_to": 1997,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR IV",
+      "chassis": "Y60",
+      "modification": "4.2 D (CRGY60, KY60, KRY60, WRGY60)",
+      "engine_code": "TD42",
+      "engine_cc": 4169,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1988,
+      "month_from": 11,
+      "year_to": 1997,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR IV",
+      "chassis": "Y60",
+      "modification": "4.2 Cat",
+      "engine_code": "TB42E",
+      "engine_cc": 4169,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1988,
+      "month_from": 11,
+      "year_to": 1998,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR IV",
+      "chassis": "Y60",
+      "modification": "4.2 D 4x4 (CRGY60, VRY60, VRGY60, WRY60, WRGY60)",
+      "engine_code": "TD42",
+      "engine_cc": 4169,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1992,
+      "month_from": 7,
+      "year_to": 1994,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR IV",
+      "chassis": "Y60",
+      "modification": "4.2",
+      "engine_code": "TD42T",
+      "engine_cc": 4169,
+      "power_kw": null,
+      "power_hp": 145,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1993,
+      "month_from": null,
+      "year_to": 1997,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR IV",
+      "chassis": "Y60",
+      "modification": "2.8 TD",
+      "engine_code": "RD28T",
+      "engine_cc": 2826,
+      "power_kw": 82,
+      "power_hp": 111,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR IV",
+      "chassis": "Y60",
+      "modification": "2.8 D",
+      "engine_code": "RD28T",
+      "engine_cc": 2826,
+      "power_kw": 74,
+      "power_hp": 100,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1986,
+      "month_from": 1,
+      "year_to": 1998,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATROL GR IV",
+      "chassis": "Y60",
+      "modification": "3.0 4WD",
+      "engine_code": "RB30S",
+      "engine_cc": 2962,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1990,
+      "month_from": 1,
+      "year_to": 1997,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB057/1.jpg",
+      "sha256": "488f0b7c234a0dbf98797a05de1a434bb221a233bfcbc2e396292d8431655064",
+      "bytes": 152486,
+      "image_url": "https://static.febest.de/images/big/b/b1mas42_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB057/2.jpg",
+      "sha256": "fba04570d6dd1579ba7250dd0cd87231669fbd69bd09631cd903c0816c7a3c26",
+      "bytes": 93561,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-057%2Fnab-057.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NAB057/3.jpg",
+      "sha256": "0a62729386e746f549b31cdc68a3e7f330b5d8f73fe7323e9cb007171ad534f0",
+      "bytes": 6938,
+      "image_url": "https://picture.new.by/images/4674/ac8508ffdd244814a8d061c4a50eb2911b1a1e08.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Part is the bushing of the front transversal (Panhard) rod of Nissan Patrol / Safari Y60 and Y61 (febest.de). The dealer description (suspension arm bushing) is generic but not wrong.",
+    "All OE numbers are ASSEMBLY numbers of the rod, not of the bushing alone: febest.de marks 54582-VC11B with \"#\" (assembled unit OE number); amayama names 54582-VC11B \"Rod assembly-panhard\" and 54582-01J00 \"Rod, tension\". The other 54582-xxxxx / E4582-VB000 numbers come only from the gutap.am and trodo.com TecDoc lists and are assumed to be rod assemblies too.",
+    "Left out (other axle): Nissan 55130-VC000, 55130-VC100 and 55135-01J01 (rear suspension numbers, shown by gutap.am and trodo.com in the same TecDoc list). febest.de sells the rear transverse arm bushing as NAB-058 (55135-01J10).",
+    "Left out analogs: Metalcaucho 56502 and FEBEST NAB-058 (trodo.com shows them for the rear axle); FEBEST NAB-241Z/NAB-241RUB, NTY ZTT-NS-030D, MAXGEAR 72-6747 (rear axle on trodo.com). The other gutap.am analogs (JIKIU BH22025/BH22026, LYNXAUTO B8023/B8331, MASUMA RU-103/RU-104, 4U NS-SB-00213, G.U.D. GSP601707, MAXGEAR 72-6507, CAUTEX 754649, DYS 37-27320, STC T456502, TALOSA 57-12819, MDR GSP-516417, FARE SA 21418) were not stored: only one source, and that list mixes front and rear parts.",
+    "STELLOX 87-74121-SX is shown on trodo.com with fitting position \"Right Front\" only; NAB-057 itself has no side in any source.",
+    "Position: trodo.com says \"Lower Front Axle, outer\"; febest.de says front transversal rod.",
+    "gutap.am and trodo.com probably both come from TecDoc data. febest.de rows are stored per market code (ER, EL, GL, JP, AR, GR) without engines.",
+    "Year detail: gutap.am gives only years (e.g. 1997-2000); months on combined rows come from trodo.com. gutap.am shows \"11.2026\" as end for open ranges (still produced); stored as open (null)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB057/febest/",
+      "at": "2026-11-23T20:05:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=NAB-057 (form shows NAB-057, Total 1)",
+      "at": "2026-11-23T20:06:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_front_transversal_rod-nab_057",
+      "at": "2026-11-23T20:06:47Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-057&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:07:03Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-057",
+      "at": "2026-11-23T20:07:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54582VC11B&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:07:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=5458201J00&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:07:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54582VC100&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:07:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=E4582VB000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:07:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=5458232J00&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:07:59Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=5458226J00&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:08:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54582vc11b",
+      "at": "2026-11-23T20:08:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/5458201j00",
+      "at": "2026-11-23T20:08:14Z",
+      "useful": true
+    }
+  ]
+}

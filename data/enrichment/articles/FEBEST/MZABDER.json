@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MZABDER",
+    "code_norm": "MZABDER",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней балки"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:30:07Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/MZABDER/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:28:16Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/mounting-axle-beam-febest-mzab-der",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:28:46Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/rear_crossmember_bushing-mzab_der",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:29:59Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=D65128460&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:29:12Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear crossmember bushing",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок балки",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի բալկայի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s2",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "D651-28-460",
+      "code_norm": "D65128460",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LEMFÖRDER",
+      "code": "35457 01",
+      "code_norm": "3545701",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "34740",
+      "code_norm": "34740",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADM58068",
+      "code_norm": "ADM58068",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "37127",
+      "code_norm": "37127",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "829 0531 10",
+      "code_norm": "829053110",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "RU-650",
+      "code_norm": "RU650",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METZGER",
+      "code": "52069809",
+      "code_norm": "52069809",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "MD-SB-10651",
+      "code_norm": "MDSB10651",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "851302",
+      "code_norm": "851302",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "271610",
+      "code_norm": "271610",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BIRTH",
+      "code": "2000",
+      "code_norm": "2000",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4253004",
+      "code_norm": "N4253004",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FSK7775",
+      "code_norm": "FSK7775",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BSK7775",
+      "code_norm": "BSK7775",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "UNIGOM",
+      "code": "392429",
+      "code_norm": "392429",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "02145",
+      "code_norm": "02145",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MONROE",
+      "code": "L50L05",
+      "code_norm": "L50L05",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BGA",
+      "code": "BU2135",
+      "code_norm": "BU2135",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SPIDAN CHASSIS PARTS",
+      "code": "412870",
+      "code_norm": "412870",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J53031AYMT",
+      "code_norm": "J53031AYMT",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "CAS-1342",
+      "code_norm": "CAS1342",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "83 93 4740",
+      "code_norm": "83934740",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CRB3533",
+      "code_norm": "CRB3533",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0501-DER",
+      "code_norm": "0501DER",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MAZDA",
+      "model": "2",
+      "chassis": "DE_, DH_",
+      "modification": "1.5 (DE5FS)",
+      "engine_code": "ZY66, ZY84",
+      "engine_cc": 1498,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 7,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "2",
+      "chassis": "DE_, DH_",
+      "modification": "1.5 MZR (DE5FS)",
+      "engine_code": "ZY05, ZY66",
+      "engine_cc": 1498,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2011,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "2",
+      "chassis": "DE_, DH_",
+      "modification": "1.4 MZR-CD",
+      "engine_code": null,
+      "engine_cc": 1399,
+      "power_kw": 50,
+      "power_hp": 68,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "2",
+      "chassis": "DE_, DH_",
+      "modification": "1.6 MZ-CD",
+      "engine_code": "Y406, Y646",
+      "engine_cc": 1560,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "2",
+      "chassis": "DE_, DH_",
+      "modification": "1.5 (DE5FS, DE10Y)",
+      "engine_code": "ZY84, ZY66",
+      "engine_cc": 1498,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "2",
+      "chassis": "DE",
+      "modification": "GEN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "2",
+      "chassis": "DE",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "DEMIO",
+      "chassis": "DE",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MZABDER/1.jpg",
+      "image_url": "https://static.febest.de/images/big/t/t2gk434_p0.jpg",
+      "source_id": "s3",
+      "sha256": "fb823aba84def384ceee9e8fee3cd4feba5b4b819a4bd65f928f3b9dbe622b3c",
+      "bytes": 173918
+    },
+    {
+      "file": "photos/FEBEST/MZABDER/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/82c9db67e2e177359604e6e8b98a5113089ba1e2.jpg",
+      "source_id": "s1",
+      "sha256": "6d9b9585d2045be9025638a36fc9c21368eebb6cf579ca190c4ec15a4a54afac",
+      "bytes": 23492
+    },
+    {
+      "file": "photos/FEBEST/MZABDER/3.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmzab-der%2Fmzab-der.jpg",
+      "source_id": "s2",
+      "sha256": "d89885909437d7f9404fd6165c0d4b34c48e7dce64112db9b627552571fad252",
+      "bytes": 107302
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both take their fitment and cross-reference data from TecDoc.",
+    "FEBEST calls the part \"REAR CROSSMEMBER BUSHING\"; trodo.com calls it \"Mounting, axle beam\" (rear axle); gutap.am \"Сайлентблок балки\". All match the dealer description (rear beam bushing).",
+    "Mazda 2 1.4 MZR-CD: gutap.am gives engine code Y404, trodo.com gives Y407; engine_code left null in the merged row. gutap.am gives years 2007-2010, trodo.com 10/2007-12/2010.",
+    "Mazda 2 1.5 rows: gutap.am gives years only (2007-2015, 2011-2015); months come from trodo.com. Power in kW comes from trodo.com.",
+    "FEBEST fitment is per market only (GEN, EU, JP), without engines.",
+    "Analogs from trodo.com (s4) are the products listed in a trodo.com search by the Mazda OE number D65128460; all of them show rear axle (left, right or both sides), so the same part fits both sides.",
+    "gutap.am lists MASUMA RU-650, NIPPARTS N4253004 and BGA BU2135 as \"Сайлентблок рычага\" (arm bushing) among the analogs; they are kept as unverified analogs."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MZABDER/febest/",
+      "at": "2026-11-23T20:28:16Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search \"MZAB-DER\" -> https://www.trodo.com/mounting-axle-beam-febest-mzab-der",
+      "at": "2026-11-23T20:28:46Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search by OE \"D65128460\"",
+      "at": "2026-11-23T20:29:12Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search \"MZAB-DER\" (form cleared, code typed; result shows MZAB-DER)",
+      "at": "2026-11-23T20:29:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_crossmember_bushing-mzab_der",
+      "at": "2026-11-23T20:29:59Z",
+      "useful": true
+    }
+  ]
+}

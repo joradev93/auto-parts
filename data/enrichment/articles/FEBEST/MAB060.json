@@ -1,0 +1,407 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB060",
+    "code_norm": "MAB060",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего дифференциала"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:09:43Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_differential_bushing-mab_060",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:07:56Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MAB060/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:07:08Z",
+      "gave": [
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-060",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:07:34Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR369082&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:08:07Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr369082",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:08:20Z",
+      "gave": [
+        "name.en",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear differential bushing",
+      "source_ids": [
+        "s1",
+        "s5"
+      ]
+    },
+    "ru": null,
+    "hy": {
+      "value": "Հետևի դիֆերենցիալի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR369082",
+      "code_norm": "MR369082",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0401-060",
+      "code_norm": "0401060",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH23073",
+      "code_norm": "BH23073",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH23074",
+      "code_norm": "BH23074",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9950",
+      "code_norm": "C9950",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "MAB-080",
+      "code_norm": "MAB080",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "Chariot Grandis",
+      "chassis": "N80, N90",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Pajero Sport / Montero Sport / Challenger",
+      "chassis": "K8#W, K9#W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N60, N70",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N61W, N64W, N64WG, N71W, N73W, N73WG, N74W, N74WG",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N80, N90",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 7,
+      "year_to": 2004,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.4 GDI 4WD (N94W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.4 GDI 4WD (N94W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Grandis",
+      "chassis": "N9_, N8_",
+      "modification": "2.4 GDi GLX 4WD (N94W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB060/1.jpg",
+      "sha256": "b22314b29c3d93f8f817169e099e82af8acc8ee1bfa0b0ab12359fea63a6df16",
+      "bytes": 189885,
+      "image_url": "https://static.febest.de/images/big/w/w6t61g8_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MAB060/2.jpg",
+      "sha256": "f5d4481bdf3f1bc2405b6c071e076f5c7a80149cdfd9521754340921cb3fd733",
+      "bytes": 21921,
+      "image_url": "https://picture.new.by/images/4674/3c09e560c030df51adaf323d52b44cc3c4c24301.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/MAB060/3.jpg",
+      "sha256": "6a7babde56f164b9e1abb374c4392c4676102032ab53656ee3f4568e76e1299b",
+      "bytes": 128248,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-060%2Fmab-060.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "Dealer description matches: febest.de names MAB-060 \"Rear differential bushing\" and amayama.com names OE MR369082 \"Bushing, rear diff rear mounting\". gutap.am (\"Сайлентблок рычага\") and trodo.com (\"Control Arm-/Trailing Arm Bush\", Rear Axle) use a generic TecDoc category; name.ru left null because no source gives a Russian name with the differential meaning.",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "febest.de lists OE MR369082 without the # (assembly) or * (unit component) marker.",
+    "Pajero/Montero Sport (Challenger) K8#W/K9#W fitment comes only from febest.de; amayama.com lists MR369082 for Chariot Grandis, RVR and Space Wagon only.",
+    "febest.de model rows: Chariot Grandis and RVR N60/N70 marked JPN market, Space Wagon N80/N90 marked EUR market.",
+    "trodo.com Grandis (N9_, N8_) N94W row is probably the Japanese Chariot Grandis; shown only by trodo.com.",
+    "FEBEST MAB-080 is listed by amayama.com as an aftermarket alternative for MR369082; not checked on febest.de.",
+    "JIKIU BH23073, BH23074 and LYNXAUTO C9950 analogs are shown only by gutap.am.",
+    "Brand country not set: no opened source states it (gutap.am shows FEBEST GmbH, Lautzenhausen address only)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MAB060/febest/",
+      "at": "2026-11-23T20:07:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-060&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:07:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-060",
+      "at": "2026-11-23T20:07:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MAB-060 (form showed MAB-060; results MAB-060 and BMAB-060), then https://febest.de/en/details/rear_differential_bushing-mab_060",
+      "at": "2026-11-23T20:07:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR369082&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:08:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr369082",
+      "at": "2026-11-23T20:08:20Z",
+      "useful": true
+    }
+  ]
+}

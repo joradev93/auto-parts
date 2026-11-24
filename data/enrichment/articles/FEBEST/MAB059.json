@@ -1,0 +1,743 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB059",
+    "code_norm": "MAB059",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "САЙЛЕНТБЛОК"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:11:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_crossmember_bushing-mab_059",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:07:06Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MAB059/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:07:20Z",
+      "gave": [
+        "name.ru",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-059",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:09:16Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mb242680",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:09:29Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MB515563&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:10:05Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear crossmember bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի սուբֆրեյմի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MB242680",
+      "code_norm": "MB242680",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MB515563",
+      "code_norm": "MB515563",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR403141",
+      "code_norm": "MR403141",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0401-059",
+      "code_norm": "0401059",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00641-SX",
+      "code_norm": "7700641SX",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH23073",
+      "code_norm": "BH23073",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "550141",
+      "code_norm": "550141",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9949",
+      "code_norm": "C9949",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.4 GDI 4WD (N94W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.4 GDI 4WD (N94W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Grandis",
+      "chassis": "N9_, N8_",
+      "modification": "2.4 GDi GLX 4WD (N94W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Runner",
+      "chassis": "N1_W, N2_W",
+      "modification": "1.8 4WD (N21W)",
+      "engine_code": "4G93 (SOHC 16V)",
+      "engine_cc": 1834,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Runner",
+      "chassis": "N1_W, N2_W",
+      "modification": "1.8 4WD (N21W)",
+      "engine_code": "4G93 (SOHC 16V)",
+      "engine_cc": 1834,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "D0_V/W",
+      "modification": "2.0 GLX 4WD (D08W)",
+      "engine_code": "G63B",
+      "engine_cc": 1997,
+      "power_kw": 62,
+      "power_hp": 84,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1986,
+      "month_from": 6,
+      "year_to": 1988,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "D0_V/W",
+      "modification": "2.0 GLXi 4WD (D08W)",
+      "engine_code": "4G63 (SOHC 8V)",
+      "engine_cc": 1997,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1988,
+      "month_from": 6,
+      "year_to": 1991,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "D0_V/W",
+      "modification": "2.0 4WD (D08W)",
+      "engine_code": "4G63 (SOHC 8V)",
+      "engine_cc": 1997,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1985,
+      "month_from": 3,
+      "year_to": 1991,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N3_W, N4_W",
+      "modification": "1.8 4WD (N41W)",
+      "engine_code": "4G93 (SOHC 16V)",
+      "engine_cc": 1834,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.0 4WD (N43W)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.4 4WD (N44W)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N31W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N33W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Space Wagon",
+      "chassis": "N38W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Chariot",
+      "chassis": "D02W-D09W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1983,
+      "month_from": 1,
+      "year_to": 1991,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Chariot",
+      "chassis": "N30, N40",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 3,
+      "year_to": 1997,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Chariot Grandis",
+      "chassis": "N80, N90",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N10, N20",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 1,
+      "year_to": 1997,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N60, N70",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Expo",
+      "chassis": "N34W, N44W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Expo LRV",
+      "chassis": "N1_, N2_",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 1995,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB059/1.jpg",
+      "sha256": "7eed048bbf55e1fc3bafd207a47253c4657c481c87cac9b1dfbcaa9daee17344",
+      "bytes": 181006,
+      "image_url": "https://static.febest.de/images/big/v/v5j41md_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MAB059/2.jpg",
+      "sha256": "4efefdac4c8fea869f40062900f6043a0386af6beb25510e323e85a484704437",
+      "bytes": 121341,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-059%2Fmab-059.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MAB059/3.jpg",
+      "sha256": "4edf6f0cf840790bc18fdb1c281071b87692ad285c8466ed587a9433564f0d15",
+      "bytes": 22644,
+      "image_url": "https://picture.new.by/images/4674/a3b92476f37b3aeac7893681b984370f5f1592ab.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "The part names differ by source: febest.de calls MAB-059 a rear crossmember bushing; gutap.am and trodo.com use the generic TecDoc name control arm / trailing arm bush; amayama.com names all three OE numbers (MB242680, MB515563, MR403141) \"Bushing, Rr Diff Rr Mounting\" (rear differential rear mounting bushing). So it is most likely the bushing of the rear differential mount in the rear crossmember on 4WD versions. The dealer description (silent block) fits.",
+    "gutap.am and trodo.com probably both come from TecDoc data. Every TecDoc fitment row is a 4WD version.",
+    "febest.de gives fitment only per model and frame with years (no engine). Rows citing s1 together with s3 match the frame code listed on febest.de. febest.de years for Space Wagon N30/N40 run to 2000-11, TecDoc rows end 1997-1998. febest.de also lists \"CHRYSLER IMPORT 1982-1996 [NA]\" (not stored, model unclear), Chariot/Space Wagon Grandis N84W/N94W 1997-2003 and RVR N11W...N28WG 1992-1997, N61W...N74WG 1997-2002 (covered by the frame rows).",
+    "Analogs: ASVA 0401-059 is on gutap.am and in the trodo.com search for OE MB515563. STELLOX 77-00641-SX only in the trodo.com OE search (listed for rear axle, inner/outer, left and right). JIKIU BH23073, GSP 550141 and LYNXAUTO C9949 (named differential mount on gutap.am) only on gutap.am.",
+    "amayama.com lists FEBEST MAB-059 as an aftermarket alternative for Mitsubishi MB242680; amayama shows MB242680 for Chariot and Space Wagon, MB515563 also for Chariot Grandis, Expo, Expo LRV, RVR, Space Runner, and MR403141 for Chariot Grandis, RVR, Space Wagon."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/en/catalog?code=MAB-059 (form showed MAB-059, result MAB-059 REAR CROSSMEMBER BUSHING)",
+      "at": "2026-11-23T20:06:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_crossmember_bushing-mab_059",
+      "at": "2026-11-23T20:07:06Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/MAB059/febest/",
+      "at": "2026-11-23T20:07:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-059&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:07:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-059",
+      "at": "2026-11-23T20:09:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mb242680",
+      "at": "2026-11-23T20:09:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr403141",
+      "at": "2026-11-23T20:09:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mb515563",
+      "at": "2026-11-23T20:09:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MB242680&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:10:03Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MB515563&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:10:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR403141&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:10:07Z",
+      "useful": false
+    }
+  ]
+}

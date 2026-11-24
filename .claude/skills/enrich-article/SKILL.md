@@ -134,7 +134,10 @@ gutap search box. gutap photos are hosted on picture.new.by (robots has no
 rules). amayama.com: `get_page_text` returns only "enable Javascript" — use
 `read_page`. trodo.com: "Best Match" search order repeats items across pages,
 so always sort by price with `product_list_limit=48`. Do not guess product
-URLs; open them from search.
+URLs; open them from search. trodo.com search results load late: the list
+shows only empty loading placeholders for about 8-9 s after the page loads.
+Wait ~10 s (`computer` `wait`) before you read a search page or run
+`trodo.js` on it. Only an empty list after that wait means "no results".
 febest.de: search results appear ~2 s after load (JavaScript). Parallel
 researchers share one Chrome session, and the febest.de search form keeps the
 code another researcher typed: the `/catalog?code=` URL can show "Total 0" or

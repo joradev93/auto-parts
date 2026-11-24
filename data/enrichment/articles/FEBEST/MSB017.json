@@ -1,0 +1,2572 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MSB017",
+    "code_norm": "MSB017",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка переднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:17:23Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_d29-msb_017",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:15:34Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MSB017/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:15:01Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-msb-017",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:16:21Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR150093&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:16:37Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://febest.de/catalog?code=MSB-017",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:15:27Z",
+      "gave": [
+        "name.en",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush D29",
+      "source_ids": [
+        "s1",
+        "s5"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունացուցիչի ռետինե վտուլկա D29",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR150093",
+      "code_norm": "MR150093",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "41123",
+      "code_norm": "41123",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADC48029",
+      "code_norm": "ADC48029",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-563",
+      "code_norm": "RU563",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ563",
+      "code_norm": "GOJ563",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J75046YMT",
+      "code_norm": "J75046YMT",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0407-017",
+      "code_norm": "0407017",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-563",
+      "code_norm": "GOM563",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "517673",
+      "code_norm": "517673",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "80 94 1123",
+      "code_norm": "80941123",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "SS-0363",
+      "code_norm": "SS0363",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4265007",
+      "code_norm": "J4265007",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "871807",
+      "code_norm": "871807",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VAICO",
+      "code": "V37-0138",
+      "code_norm": "V370138",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-5531",
+      "code_norm": "SBS5531",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4275013",
+      "code_norm": "N4275013",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE2576",
+      "code_norm": "PSE2576",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "QUINTON HAZELL",
+      "code": "EMB7402",
+      "code_norm": "EMB7402",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "55095",
+      "code_norm": "55095",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SPIDAN CHASSIS PARTS",
+      "code": "412169",
+      "code_norm": "412169",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-1164",
+      "code_norm": "GM1164",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA / SPACE GEAR",
+      "chassis": null,
+      "modification": "2.0 (PA3V)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA / SPACE GEAR",
+      "chassis": null,
+      "modification": "2.4 (PA4W, PB4W, PC4W)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400 Bus",
+      "chassis": "PD_W, PC_W, PA_V, PB_V, PA_W",
+      "modification": "2.0 16V (PA3V/W, PB3V, PA3W)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 1995,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400 Bus",
+      "chassis": "PD_W, PC_W, PA_V, PB_V, PA_W",
+      "modification": "2.0 (PA3W)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400 Bus",
+      "chassis": "PD_W, PC_W, PA_V, PB_V, PA_W",
+      "modification": "2.4 (PA4W)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 1995,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400 Bus",
+      "chassis": "PD_W, PC_W, PA_V, PB_V, PA_W",
+      "modification": "2.4 (PA4W)",
+      "engine_code": "4G64 (16V)",
+      "engine_cc": 2351,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400 Bus",
+      "chassis": "PD_W, PC_W, PA_V, PB_V, PA_W",
+      "modification": "2.5 TD (PA5V/W, PB5V)",
+      "engine_code": "4D56-TD",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": "bus",
+      "year_from": 1995,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400 Bus",
+      "chassis": "PD_W, PC_W, PA_V, PB_V, PA_W",
+      "modification": "2500 TD (PA5W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 64,
+      "power_hp": 87,
+      "fuel": "diesel",
+      "body": "bus",
+      "year_from": 1995,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400 Van",
+      "chassis": "PD_W, PC_W, PB_V, PA_W, PA_V",
+      "modification": "2500 TD (PD5W, PD5V, PA5W, PA5V)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 64,
+      "power_hp": 87,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400 Van",
+      "chassis": "PD_W, PC_W, PB_V, PA_W, PA_V",
+      "modification": "2.0",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400 Van",
+      "chassis": "PD_W, PC_W, PB_V, PA_W, PA_V",
+      "modification": "2.0 (PA3W)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 83,
+      "power_hp": 113,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 1994,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "2.5 TD 4WD (V24W)",
+      "engine_code": "4D56-TD",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 1999,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "2.8 TD (V46W, V26W)",
+      "engine_code": "4M40-T",
+      "engine_cc": 2835,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "2.4 (V21W)",
+      "engine_code": "4G64 (8V)",
+      "engine_cc": 2351,
+      "power_kw": 82,
+      "power_hp": 112,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1991,
+      "month_from": 4,
+      "year_to": 1999,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "3.0 V6 4WD (V23W, V43W)",
+      "engine_code": "6G72 (SOHC 12V)",
+      "engine_cc": 2972,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 1997,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "3.0 V6 24V (V43W, V23W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 133,
+      "power_hp": 181,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 1997,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "3.0 V6 24V (V43W, V23W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1997,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "3.5 V6 24V (V25W, V45W)",
+      "engine_code": "6G74 (DOHC 24V)",
+      "engine_cc": 3497,
+      "power_kw": 153,
+      "power_hp": 208,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "3.5 V6 24V (V45W, V25W)",
+      "engine_code": "6G74 (DOHC 24V); 6G74 (SOHC 24V)",
+      "engine_cc": 3497,
+      "power_kw": 143,
+      "power_hp": 194,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1997,
+      "month_from": 7,
+      "year_to": 1999,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "3.0 4WD",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1997,
+      "month_from": 11,
+      "year_to": 2000,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "2.5 TDiC (V44W, V24W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1991,
+      "month_from": 3,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V3_W, V2_W, V4_W, V5_W",
+      "modification": "2.8 D (V46W, V26W)",
+      "engine_code": "4M40-T",
+      "engine_cc": 2835,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1993,
+      "month_from": 11,
+      "year_to": 1999,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II Canvas Top",
+      "chassis": "V2_C, V4_C",
+      "modification": "2.5 TD 4WD (V24C)",
+      "engine_code": "4D56-TD",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": "open off-road vehicle",
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II Canvas Top",
+      "chassis": "V2_C, V4_C",
+      "modification": "2.4 (V21C)",
+      "engine_code": "4G64 (8V)",
+      "engine_cc": 2351,
+      "power_kw": 82,
+      "power_hp": 112,
+      "fuel": "petrol",
+      "body": "open off-road vehicle",
+      "year_from": 1991,
+      "month_from": 4,
+      "year_to": 2000,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II Canvas Top",
+      "chassis": "V2_C, V4_C",
+      "modification": "3.0 V6 (V23C)",
+      "engine_code": "6G72 (SOHC 12V)",
+      "engine_cc": 2972,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "open off-road vehicle",
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 1995,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II Canvas Top",
+      "chassis": "V2_C, V4_C",
+      "modification": "3.0 V6 24V (V23C)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 133,
+      "power_hp": 181,
+      "fuel": "petrol",
+      "body": "open off-road vehicle",
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II Canvas Top",
+      "chassis": "V2_C, V4_C",
+      "modification": "2.5 TDiC (V24W, V24C)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": "open off-road vehicle",
+      "year_from": 1991,
+      "month_from": 3,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO CLASSIC",
+      "chassis": "V2_W, V6_W, V7_W",
+      "modification": "2.5 TD (V24W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "closed off-road vehicle",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA",
+      "chassis": "P05W/P15W/P25W/P35W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1989,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA",
+      "chassis": "PD4W/PD6W/PD8W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA SPACE GEAR/CARGO",
+      "chassis": "PA/PB/PC",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "DELICA SPACE GEAR/CARGO",
+      "chassis": "PA-PF#",
+      "modification": "market: JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 3,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400",
+      "chassis": "PA3W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400",
+      "chassis": "PA4W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400",
+      "chassis": "PA-PD#",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400",
+      "chassis": "PC3W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400",
+      "chassis": "PD3W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "L400",
+      "chassis": "PD4W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO",
+      "chassis": "V43,45W",
+      "modification": "market: NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 4,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO",
+      "chassis": "V43,45W",
+      "modification": "market: NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO II",
+      "chassis": "V14W-V55W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V20-40W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V20-50#",
+      "modification": "market: JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V23W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V25W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V33W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V36W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V43W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V45W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V46W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V10-40#",
+      "modification": "market: EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V20,40#",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V23C",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V23W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V24C",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V24W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V25W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V26W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V43W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V44W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V45W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V46W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V30,40#",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V31V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V31W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V32V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V32W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V33V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V34V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V34W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V36V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V36W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V43W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V44W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V45W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <LONG>",
+      "chassis": "V46W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V10,20#",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V11V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V11W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V12C",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V12V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V12W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V13V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V14C",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V14V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V23W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V24W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V25W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO <SHORT>",
+      "chassis": "V26W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 12,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PA3V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PA3W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PA4W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PA5W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PA-PD#",
+      "modification": "market: EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PA-PD#",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PB3V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PB4V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PB5V",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PC3W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PC5W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PD3W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PD4W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE GEAR/L400 VAN",
+      "chassis": "PD5W",
+      "modification": "market: GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MSB017/1.jpg",
+      "image_url": "https://static.febest.de/images/big/l/l884qsi_p0.jpg",
+      "source_id": "s1",
+      "sha256": "12a83f9d30cfacb2458c2bd03258711fd3889208559556495d8dae6954addc58",
+      "bytes": 147309
+    },
+    {
+      "file": "photos/FEBEST/MSB017/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/85f1584d30b91bcce8389d999bf72ddd5821435c.jpg",
+      "source_id": "s2",
+      "sha256": "7f4fb4f299d48bc1bfb0994dc1f405c4ea54b783ff304a5e047be79fd64d1ae9",
+      "bytes": 18657
+    },
+    {
+      "file": "photos/FEBEST/MSB017/3.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmsb-017%2Fmsb-017.jpg",
+      "source_id": "s3",
+      "sha256": "aaa46498a50ed593f04568b3da7cc2910586504aa70b1a4156292b580c1817ec",
+      "bytes": 93644
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as MSB-017. febest.de search form was checked: it showed MSB-017 with OE MR150093.",
+    "febest.de names the part a front stabilizer bar bush for a 29 mm bar (D29). Dealer description matches.",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "febest.de fitment is per chassis code and market (GE, NA, EUR, JPN) without engine data; it is stored as separate rows. trodo.com/gutap.am rows are per modification. In febest.de lists, # marks an assembled unit OE number and * a unit component OE number (legend on the page).",
+    "Analogs from gutap.am only (HERTH+BUSS JAKOPARTS, SIDEM, VAICO, KAVO PARTS, NIPPARTS, PATRON, QUINTON HAZELL, WXQP, SPIDAN, ZEKKERT) and GOOM SS-0363 from trodo only are not verified. Analog bar diameters were not checked.",
+    "gutap.am also lists NPS M400I29 as an analog but names it a control arm bush (Сайлентблок рычага); it is left out.",
+    "PAJERO II Canvas Top 2.4 (V21C): trodo.com gives engine 4G64 (8V), gutap.am gives 4G64 (12V); trodo value stored. PAJERO CLASSIC 2.5 TD: trodo.com shows no end date, gutap.am shows \"2001 — 11.2026\" (still produced); year_to left null.",
+    "brand.country and made_in were not shown by the sources read."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MSB017/febest/",
+      "at": "2026-11-23T20:15:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=MSB-017 (form value and result checked: MSB-017)",
+      "at": "2026-11-23T20:15:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_d29-msb_017",
+      "at": "2026-11-23T20:15:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MSB-017&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:15:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-msb-017",
+      "at": "2026-11-23T20:16:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR150093&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:16:37Z",
+      "useful": true
+    }
+  ]
+}

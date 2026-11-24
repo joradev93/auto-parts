@@ -1,0 +1,966 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MZAB104",
+    "code_norm": "MZAB104",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок подушки дифференциала"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:20:49Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/MZAB104/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:17:00Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/mounting-differential-febest-mzab-104",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:17:31Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/differential_mount_bushing-mzab_104",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:18:43Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mazda/eg252869xa",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:19:14Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=EG252869XA&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:19:27Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Differential mount bushing",
+      "source_ids": [
+        "s3",
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Опора, дифференциал",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Դիֆերենցիալի բարձիկի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, upper",
+    "source_ids": [
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG25-28-69XA",
+      "code_norm": "EG252869XA",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG25-28-69X",
+      "code_norm": "EG252869X",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "G21D-28-69XC",
+      "code_norm": "G21D2869XC",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "G21D-28-69XD",
+      "code_norm": "G21D2869XD",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "GP9A-28-69XA",
+      "code_norm": "GP9A2869XA",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0709",
+      "code_norm": "GV0709",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0501-ERRD",
+      "code_norm": "0501ERRD",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH25085",
+      "code_norm": "BH25085",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00398078",
+      "code_norm": "00398078",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SATO TECH",
+      "code": "PS24033",
+      "code_norm": "PS24033",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AND",
+      "code": "41407224",
+      "code_norm": "41407224",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "550369",
+      "code_norm": "550369",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-1681",
+      "code_norm": "23071681",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S5224",
+      "code_norm": "MS5224",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AMITY",
+      "code": "AP 38-DM-0001",
+      "code_norm": "AP38DM0001",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MTR",
+      "code": "13311773",
+      "code_norm": "13311773",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MAZDA",
+      "model": "6 MPS",
+      "chassis": "GG",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Wagon",
+      "chassis": "GY",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "wagon",
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Wagon",
+      "chassis": "GY",
+      "modification": "general market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "wagon",
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "Atenza Sedan & Sport",
+      "chassis": "GH",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "Atenza Sport Wagon",
+      "chassis": "GH",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "wagon",
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "Atenza Sport Wagon",
+      "chassis": "GY",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "wagon",
+      "year_from": 2002,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "general market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "USA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "Mazdaspeed Atenza",
+      "chassis": "GG",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Station Wagon",
+      "chassis": "GY",
+      "modification": "2.3 AWD (GY3W)",
+      "engine_code": "L3C1",
+      "engine_cc": 2261,
+      "power_kw": 119,
+      "power_hp": 162,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.2 MZR-CD AWD (ER10A)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.2 MZR-CD AWD (ER10A)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo AWD (ER3P)",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo AWD (ER3P)",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo AWD (ER103, ER3P)",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 AWD",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 182,
+      "power_hp": 248,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 DISi",
+      "engine_code": "L3K7",
+      "engine_cc": 2261,
+      "power_kw": 177,
+      "power_hp": 241,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo (ER3P)",
+      "engine_code": "L3-VDT; L3Y7",
+      "engine_cc": 2261,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GG",
+      "modification": "2.3 MPS Turbo (GG3P)",
+      "engine_code": "L3-VDT; L3KG",
+      "engine_cc": 2261,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GG",
+      "modification": "1.8",
+      "engine_code": "L829; L8-DE; L813",
+      "engine_cc": 1798,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GG",
+      "modification": "2.0 (GGEP, GG10)",
+      "engine_code": "LF-DE; LF17; LF18",
+      "engine_cc": 1999,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GG",
+      "modification": "2.0 (GGEP, GG10)",
+      "engine_code": "LFF7; LF-VE",
+      "engine_cc": 1999,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GG",
+      "modification": "2.3 (GG3P)",
+      "engine_code": "L3C1; L3-VE",
+      "engine_cc": 2261,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GG",
+      "modification": "2.3",
+      "engine_code": "L3C1",
+      "engine_cc": 2261,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GG",
+      "modification": "2.0 DI (GG14)",
+      "engine_code": "RF5C",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GG",
+      "modification": "2.0 DI (GG14)",
+      "engine_code": "RF7J; RF5C",
+      "engine_cc": 1998,
+      "power_kw": 89,
+      "power_hp": 121,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GG",
+      "modification": "2.0 DI (GG14)",
+      "engine_code": "RF7J",
+      "engine_cc": 1998,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MZAB104/1.jpg",
+      "sha256": "32842775f1853fdfa3dabfa6ab37fd813e9a86ceea454e7eb7122f4ef9695faf",
+      "bytes": 208616,
+      "image_url": "https://static.febest.de/images/big/p/p1bbx92_p0.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MZAB104/2.jpg",
+      "sha256": "1fb6ba66a8565003fdd35f183892ad5eb6541cecf6becdf09ef87fba659a5908",
+      "bytes": 170569,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmzab-104%2Fmzab-104.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both take their fitment and OE data from TecDoc.",
+    "FEBEST marks EG25-28-69XA as an assembled unit OE number (#). amayama.com names it \"REAR DIFFERENTIAL MOUNT RUBBER\", 4.9 kg, Mazda CX-7, and lists FEBEST MZAB104 (BUSH) as its aftermarket alternative. So all Mazda OE numbers here are likely numbers of the whole differential mount assembly; MZAB-104 is only the bushing for it.",
+    "The Mazda OE numbers EG25-28-69X, G21D-28-69XC, G21D-28-69XD and GP9A-28-69XA come from gutap.am and trodo.com only; FEBEST lists only EG25-28-69XA.",
+    "Position \"Rear, Rear Axle Upper\" is from trodo.com; amayama.com also calls the OE part a rear differential mount.",
+    "trodo.com lists MAZDA 6 Saloon (GG) front-wheel-drive modifications (1.8, 2.0, 2.3, 2.0 DI). FEBEST lists from the GG only the MPS / Mazdaspeed Atenza (AWD). Those saloon rows are unverified and doubtful: a front-wheel-drive car has no rear differential.",
+    "trodo.com group \"MAZDA 6 Hatchback (GG)\" did not load its modifications after two tries; fitment from it is missing.",
+    "trodo.com search by EG252869XA and G21D2869XC also shows NTY ZTT-MZ-014A, TEDGUM TED50810 and MAXGEAR 72-6675 (also on gutap.am), all with fitting position \"Front Axle\"; not stored because the axle conflicts and they may be complete mounts. ASVA 0501-ERRD is shown with \"Front Axle, Rear Axle, Centre\".",
+    "gutap.am analog list is a shop list (unverified); JIKIU BH25085 and CTR GV0709 are named there as control arm bushings, but trodo.com lists CTR GV0709 among the MZAB-104 reference numbers."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MZAB104/febest/",
+      "at": "2026-11-23T20:17:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MZAB-104&product_list_limit=48&product_list_order=price (no own time stamp; time of the product page opened from it)",
+      "at": "2026-11-23T20:17:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/mounting-differential-febest-mzab-104",
+      "at": "2026-11-23T20:17:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MZAB-104 (form cleared, code typed, result shows MZAB-104)",
+      "at": "2026-11-23T20:18:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/differential_mount_bushing-mzab_104",
+      "at": "2026-11-23T20:18:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/eg252869xa",
+      "at": "2026-11-23T20:19:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=EG252869XA&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:19:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=G21D2869XC&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:19:30Z",
+      "useful": true
+    }
+  ]
+}

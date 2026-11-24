@@ -1,0 +1,788 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB197",
+    "code_norm": "NAB197",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней продольной тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:27:58Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_trailing_rod_bushing-nab_197",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:24:55Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NAB197/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:24:10Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-197",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:26:32Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/55110ca000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:26:51Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55110CA000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:27:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear trailing rod bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի երկայնական ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle lower, front",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-CA000",
+      "code_norm": "55110CA000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00466366",
+      "code_norm": "00466366",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-197",
+      "code_norm": "0201197",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-01185-SX",
+      "code_norm": "7701185SX",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516235",
+      "code_norm": "516235",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516235",
+      "code_norm": "GSP516235",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "516235",
+      "code_norm": "516235",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXauto",
+      "code": "C9761",
+      "code_norm": "C9761",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22125",
+      "code_norm": "BH22125",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5763",
+      "code_norm": "GM5763",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "CAB02059",
+      "code_norm": "CAB02059",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10271",
+      "code_norm": "PSE10271",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-NS-043A",
+      "code_norm": "ZTTNS043A",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PRESAGE",
+      "chassis": "U31",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 9,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PRESAGE",
+      "chassis": "U31",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TEANA",
+      "chassis": "J31",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TEANA",
+      "chassis": "J31",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TEANA",
+      "chassis": "J31",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TEANA",
+      "chassis": "J31",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 2,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TEANA (PRC make)",
+      "chassis": "J31Z",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5 4x4",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 172,
+      "power_hp": 234,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear axle lower, front",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5 4x4",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear axle lower, front",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5 4x4",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle lower, front",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 172,
+      "power_hp": 234,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "rear axle lower, front",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TEANA I",
+      "chassis": "J31",
+      "modification": "2.0",
+      "engine_code": "QR20DE",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle lower, front",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TEANA I",
+      "chassis": "J31",
+      "modification": "2.3",
+      "engine_code": "VQ23DE",
+      "engine_cc": 2349,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle lower, front",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TEANA I",
+      "chassis": "J31",
+      "modification": "3.5 (PJ31)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle lower, front",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN (DFAC)",
+      "model": "TEANA",
+      "chassis": "J31",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": null,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle lower, front",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB197/1.jpg",
+      "sha256": "19f48ccc000b9c09f2a182e7761b3a3f5f3ecd97e7d5b26ceeb2666de90cb5b8",
+      "bytes": 215756,
+      "image_url": "https://static.febest.de/images/big/l/l2pgqb3_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB197/2.jpg",
+      "sha256": "8dee8d2e4a359864ae09c993fa89e97946bdff3e7f622a2469cec6d98aa3d1ae",
+      "bytes": 158403,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-197%2Fnab-197.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "NISSAN 55110-CA000 is an assembly number, not the bushing alone: febest.de marks it \"#\" (assembled unit OE number) and amayama.com names it \"ROD COMPLETE, RADIUS\" (Murano, Presage, Teana). The bushing is not sold separately by Nissan under its own number in the sources seen.",
+    "The dealer description (rear trailing rod bushing) matches febest.de \"REAR TRAILING ROD BUSHING\"; trodo.com gives fitting position \"Rear Axle Lower, Front\".",
+    "gutap.am and trodo.com probably both use TecDoc data. gutap.am lists Murano 3.5 4x4 234 hp 2003-2008 without engine code; trodo.com gives VQ35DE 08/2003-09/2008.",
+    "febest.de fitment rows are per market (CA, US, GL, JP, EL, ER, AR, GR); the market code is stored in modification. Only febest.de lists NISSAN PRESAGE U31.",
+    "Analogs from gutap.am that are whole arms (KAVO PARTS SCA-6673, FEBEST 0225-J31R, MASUMA MA-222, GSP S063293, S063458, OYODO 90Z1024-OYO, DELPHI TC4065, STELLOX 57-00734A-SX) were not stored as analogs. YAMATO J91023YMT (listed as a strut mount) was left out. STELLOX 77-01185-SX is shown by trodo.com for left and right rear axle."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB197/febest/ (gutap.js)",
+      "at": "2026-11-23T20:24:10Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search form: Clear, typed NAB-197, result NAB-197 REAR TRAILING ROD BUSHING; then https://febest.de/en/details/rear_trailing_rod_bushing-nab_197",
+      "at": "2026-11-23T20:24:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20NAB-197&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:25:06Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-197 (trodo.js)",
+      "at": "2026-11-23T20:26:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55110ca000",
+      "at": "2026-11-23T20:26:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55110CA000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:27:58Z",
+      "useful": true
+    }
+  ]
+}

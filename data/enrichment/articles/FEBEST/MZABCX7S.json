@@ -1,0 +1,622 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MZABCX7S",
+    "code_norm": "MZABCX7S",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок передний переднего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:31:47Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_bushing_front_control_arm-mzab_cx7s",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "fetched_at": "2026-11-23T20:28:38Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ],
+      "brand": "FEBEST"
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MZABCX7S/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:28:08Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mzab-cx7s",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:29:04Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=EH4434300&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:29:40Z",
+      "gave": [
+        "notes"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mazda/eg2134300d",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:30:22Z",
+      "gave": [
+        "notes"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mazda/l2063430zb",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:30:26Z",
+      "gave": [
+        "cross_refs",
+        "notes"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=TD1858W&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:30:01Z",
+      "gave": [
+        "notes"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front bushing, front control arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի լծակի առջևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower control arm, front bushing",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EH44-34-300",
+      "code_norm": "EH4434300",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EH44-34-300C",
+      "code_norm": "EH4434300C",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EH44-34-350",
+      "code_norm": "EH4434350",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EH44-34-350C",
+      "code_norm": "EH4434350C",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG21-34-300D",
+      "code_norm": "EG2134300D",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG21-34-350D",
+      "code_norm": "EG2134350D",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "L206-34-30ZB",
+      "code_norm": "L2063430ZB",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "L206-34-35ZB",
+      "code_norm": "L2063435ZB",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD1858W",
+      "code_norm": "TD1858W",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.5 MZR (ER10L)",
+      "engine_code": "L5-VE",
+      "engine_cc": 2488,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.2 MZR-CD AWD (ER10A)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.2 MZR-CD AWD (ER10A)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo AWD (ER3P)",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo AWD (ER3P)",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 DISi",
+      "engine_code": "L3K7",
+      "engine_cc": 2261,
+      "power_kw": 177,
+      "power_hp": 241,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo AWD (ER103, ER3P)",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 AWD",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 182,
+      "power_hp": 248,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo (ER3P)",
+      "engine_code": "L3-VDT; L3Y7",
+      "engine_cc": 2261,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "GEN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "USA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "MPV",
+      "chassis": "LY",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MZABCX7S/1.jpg",
+      "sha256": "77c839a2bb8d87494c3e135a722f6f1a80c6504cac8d4ca72f884d159244eca9",
+      "bytes": 160558,
+      "image_url": "https://static.febest.de/images/big/d/d12am12_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MZABCX7S/2.jpg",
+      "sha256": "df4e020db4bbce298bc84aa70f58a00de6e414577283d226f73630bd1f036e92",
+      "bytes": 90266,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmzab-cx7s%2Fmzab-cx7s.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MZABCX7S/3.jpg",
+      "sha256": "e410a4b5c71251000f8927af2e463a708cbdc9262472ad71dd5cb6ac4654154f",
+      "bytes": 3932,
+      "image_url": "https://picture.new.by/images/4674/493ca765080323fd5e07263867cd5bb6908fd32c.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "All MAZDA OE numbers are lower control arm ASSEMBLY numbers, not numbers of the bushing alone: febest.de marks EH44-34-300 with \"#\" (assembled unit OE number); trodo search for EH4434300 returns only front right lower control arms; amayama names EG2134300D \"Lower arm (R)\" for CX-7 and L2063430ZB \"Lower arm (R)\" for MPV. The 34-300 numbers are right arms and the 34-350 numbers left arms (inferred from the same Mazda pattern; the 350 pages were not opened). The bushing itself has no side and fits both arms, so both sides are kept.",
+    "trodo.com also lists MOOG RK620895 and RK620896 under OE numbers; they were not stored: trodo search for RK620895 returns a whole control arm (TALOSA 40-02050) among other parts, so they are probably arm assemblies, which are never stored as analogs.",
+    "DELPHI TD1858W is listed by gutap.am only as an analog; trodo shows its fitting position as front axle, inner, in front of axle, both sides, which matches a front bushing of the lower arm. Unverified. Other gutap analogs (ASVA 0501-CX7BR, FAI SS10383/SS10384, ball joints, arms) were not stored: different part or unclear position (trodo shows ASVA 0501-CX7BR as front axle right mounting).",
+    "gutap.am and trodo.com probably both use TecDoc data. The row \"2.3 MZR DISI Turbo (ER3P), L3-VDT; L3Y7, 238 hp, 01/2007-03/2013\" is shown by trodo.com only. gutap.am gives only years; months come from trodo.com.",
+    "febest.de gives model-level fitment per market only (CX-7 ER JP/GEN/EU/USA, MPV LY JP); these are stored as separate rows with the market in modification. gutap.am and trodo.com do not list the Mazda MPV; amayama lists FEBEST MZABCX7S as an alternative for the MPV arm L2063430ZB.",
+    "Dealer description (front bushing of the front arm) matches the sources."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MZABCX7S/febest/",
+      "at": "2026-11-23T20:28:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MZAB-CX7S (form code and result checked: MZAB-CX7S), then https://febest.de/en/details/front_bushing_front_control_arm-mzab_cx7s",
+      "at": "2026-11-23T20:28:38Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search: MZAB-CX7S",
+      "at": "2026-11-23T20:28:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mzab-cx7s",
+      "at": "2026-11-23T20:29:04Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search: EH4434300",
+      "at": "2026-11-23T20:29:40Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search: RK620895",
+      "at": "2026-11-23T20:29:43Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search: TD1858W",
+      "at": "2026-11-23T20:30:01Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search: SS10383",
+      "at": "2026-11-23T20:30:04Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search: 0501-CX7BR",
+      "at": "2026-11-23T20:30:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/eg2134300d",
+      "at": "2026-11-23T20:30:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/l2063430zb",
+      "at": "2026-11-23T20:30:26Z",
+      "useful": true
+    }
+  ]
+}

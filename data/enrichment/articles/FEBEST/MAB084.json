@@ -1,0 +1,767 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB084",
+    "code_norm": "MAB084",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней нижней продольной тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:19:28Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/bushing_rear_lower_trailing_rod-mab_084",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:16:57Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MAB084/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:16:14Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-084",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:17:24Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR223792&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:17:37Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr223792",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:18:06Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://febest.de/en/imprint",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:18:37Z",
+      "gave": [
+        "brand.country"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear lower trailing rod",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստորին երկայնական ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s6"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR223792",
+      "code_norm": "MR223792",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "514941",
+      "code_norm": "514941",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-6711",
+      "code_norm": "726711",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-5102",
+      "code_norm": "RU5102",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-5102",
+      "code_norm": "GOM5102",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ5102",
+      "code_norm": "GOJ5102",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J55021BYMT",
+      "code_norm": "J55021BYMT",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-01700-SX",
+      "code_norm": "7701700SX",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-MS-014D",
+      "code_norm": "ZTTMS014D",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "CAS-0572",
+      "code_norm": "CAS0572",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SCR-5504",
+      "code_norm": "SCR5504",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9954",
+      "code_norm": "C9954",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0401-084",
+      "code_norm": "0401084",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TENACITY",
+      "code": "AAMMI1043",
+      "code_norm": "AAMMI1043",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "RU-269",
+      "code_norm": "RU269",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE1730",
+      "code_norm": "PSE1730",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "52848",
+      "code_norm": "52848",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5618",
+      "code_norm": "GM5618",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH23086",
+      "code_norm": "BH23086",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "58658",
+      "code_norm": "58658",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "760462",
+      "code_norm": "760462",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "37-28473",
+      "code_norm": "3728473",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "1.8 GDI (H66W, H76W)",
+      "engine_code": "4G93 (GDI)",
+      "engine_cc": 1834,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 10,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "2.0 GDI (H67W, H77W)",
+      "engine_code": "4G94 (GDI)",
+      "engine_cc": 1999,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "1.8 (H76W, H66W)",
+      "engine_code": "4G93 (SOHC 16V)",
+      "engine_cc": 1834,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H60,70#",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H65,76W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H65W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H76W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H76W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ/IO",
+      "chassis": "H61W-H77W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ/MONTERO IO",
+      "chassis": "H60,70#",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 2,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H60,70#",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H65W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H66W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H67W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H76W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H77W",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB084/1.jpg",
+      "sha256": "c6ee66dcebe0858d777ee5dbb14723252161ba41ee08d484468cc0b1c66b21ad",
+      "bytes": 231390,
+      "image_url": "https://static.febest.de/images/big/g/g1b9rv1_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MAB084/3.jpg",
+      "sha256": "d7fc34739a7c67709ef3ca5abaf4a6499e43a58e0a34bbb610aa1f3830e8a316",
+      "bytes": 206609,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-084%2Fmab-084.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "Dealer description matches the sources: FEBEST catalog names it a bushing of the rear lower trailing rod; trodo gives fitting position rear axle lower; amayama names OE MR223792 \"Bushing, rr susp lwr arm\" and lists FEBEST MAB084 as its aftermarket alternative.",
+    "gutap.am and trodo.com fitment and analogs probably both come from TecDoc data.",
+    "FEBEST catalog fitment is given by frame code and market (JPN, GE, EUR) for Pajero IO / Pajero Pinin / Montero IO (1998-2007); stored as separate rows next to the TecDoc rows for Pajero Pinin I.",
+    "gutap.am gives only years; months in the TecDoc rows come from trodo.com.",
+    "The trodo search by MR223792 lists the products linked to that OE number; GOOM CAS-0572 appears only there, the other unverified analogs only on gutap.am.",
+    "A gutap.am photo (picture.new.by) was only a 4.7 KB thumbnail and was not kept."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MAB084/febest/",
+      "at": "2026-11-23T20:16:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MAB-084 (Clear, typed MAB-084, Find: shows MAB-084, Total 1)",
+      "at": "2026-11-23T20:16:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_lower_trailing_rod-mab_084",
+      "at": "2026-11-23T20:16:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-084&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:17:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-084",
+      "at": "2026-11-23T20:17:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR223792&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:17:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr223792",
+      "at": "2026-11-23T20:18:06Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/about",
+      "at": "2026-11-23T20:18:30Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/imprint",
+      "at": "2026-11-23T20:18:37Z",
+      "useful": true
+    }
+  ]
+}

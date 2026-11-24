@@ -1,0 +1,762 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB208",
+    "code_norm": "NAB208",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:29:28Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_rod_bushing-nab_208",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:27:16Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NAB208/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:25:47Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-208",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:26:18Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=551B0EA500&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:27:50Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=551B07S000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:27:52Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/nissan/551b0ea500",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:27:29Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/nissan/551b07s000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:27:38Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear rod bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ձգաձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower, inner",
+    "source_ids": [
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551B0-EA500",
+      "code_norm": "551B0EA500",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551B0-7S000",
+      "code_norm": "551B07S000",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-NS-038A",
+      "code_norm": "ZTTNS038A",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "57-00721-SX",
+      "code_norm": "5700721SX",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-208",
+      "code_norm": "0201208",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J51032AYMT",
+      "code_norm": "J51032AYMT",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516401",
+      "code_norm": "516401",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "B8002",
+      "code_norm": "B8002",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE11807",
+      "code_norm": "PSE11807",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-6051",
+      "code_norm": "GM6051",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22130",
+      "code_norm": "BH22130",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "QX56",
+      "chassis": "JA60",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX56",
+      "chassis": "JA60",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX56",
+      "chassis": "JA60",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ARMADA",
+      "chassis": "TA60",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R51",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 9,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ARMADA",
+      "chassis": "TA60",
+      "modification": "5.6",
+      "engine_code": "VK56DE",
+      "engine_cc": 5552,
+      "power_kw": 236,
+      "power_hp": 321,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ARMADA",
+      "chassis": "TA60",
+      "modification": "5.6",
+      "engine_code": "VK56DE",
+      "engine_cc": 5552,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ARMADA",
+      "chassis": "TA60",
+      "modification": "5.6 4x4",
+      "engine_code": "VK56DE",
+      "engine_cc": 5550,
+      "power_kw": 227,
+      "power_hp": 309,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ARMADA",
+      "chassis": "TA60",
+      "modification": "5.6 4x4",
+      "engine_code": "VK56DE",
+      "engine_cc": 5552,
+      "power_kw": 233,
+      "power_hp": 317,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ARMADA",
+      "chassis": "TA60",
+      "modification": "5.6 4x4",
+      "engine_code": "VK56DE",
+      "engine_cc": 5552,
+      "power_kw": 265,
+      "power_hp": 360,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ARMADA",
+      "chassis": "TA60",
+      "modification": "5.6",
+      "engine_code": "VK56DE",
+      "engine_cc": 5552,
+      "power_kw": 265,
+      "power_hp": 360,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ARMADA",
+      "chassis": "TA60",
+      "modification": "5.6 4x4",
+      "engine_code": "VK56DE",
+      "engine_cc": 5552,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 12,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R51",
+      "modification": "4.0 4WD",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 198,
+      "power_hp": 269,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R51",
+      "modification": "4.0 4WD",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R51",
+      "modification": "4.0",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R51",
+      "modification": "5.6",
+      "engine_code": "VK56DE",
+      "engine_cc": 5552,
+      "power_kw": 233,
+      "power_hp": 317,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TITAN",
+      "chassis": "A60",
+      "modification": "5.6",
+      "engine_code": "VK56DE",
+      "engine_cc": 5552,
+      "power_kw": 227,
+      "power_hp": 309,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TITAN",
+      "chassis": "A60",
+      "modification": "5.6 4x4",
+      "engine_code": "VK56DE",
+      "engine_cc": 5550,
+      "power_kw": 227,
+      "power_hp": 309,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TITAN",
+      "chassis": "A60",
+      "modification": "5.6 Flex-Fuel 4WD",
+      "engine_code": "VK56DE",
+      "engine_cc": 5552,
+      "power_kw": 227,
+      "power_hp": 309,
+      "fuel": "petrol/ethanol",
+      "body": "pickup",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TITAN",
+      "chassis": "A60",
+      "modification": "5.6 4WD",
+      "engine_code": "VK56DE",
+      "engine_cc": 5552,
+      "power_kw": 236,
+      "power_hp": 321,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower, inner",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB208/1.jpg",
+      "sha256": "dec0017b693e505458ca6a28be33c7619be4504705620318a817d87a78b5bd27",
+      "bytes": 240325,
+      "image_url": "https://static.febest.de/images/big/u/u48uky5_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB208/2.jpg",
+      "sha256": "d569752a80fcb409ebdd4e902ce8779fe3c7a3064a56842971719a7d34ab826d",
+      "bytes": 20676,
+      "image_url": "https://picture.new.by/images/4674/51e24f900c1be3a35b1c25166ce29bd1efaa4e5a.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NAB208/3.jpg",
+      "sha256": "eeef8ab1b416efd89f1d4d20a6d6b80750643d24225b19c3071d50f4158979ed",
+      "bytes": 136500,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-208%2Fnab-208.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "Both Nissan OE numbers are assembly numbers: amayama.com names 551B0-EA500 and 551B0-7S000 \"Link complete, rear suspension lower, rear\" (whole rear lower link); febest.de marks 551B0-EA500 with # (assembled unit OE number). The bushing is not sold by Nissan separately.",
+    "gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent sources.",
+    "febest.de fitment is by chassis and market: Infiniti QX56 JA60 2004.01-2010.05 [CA, US] and 2008.04- [EL]; Nissan QX56 JA60 2004.10-2010.05 [GL]; Nissan Armada TA60 2003.08- [CA, US] and 2004.10- [GL]; Nissan Pathfinder R51 2004.08-2012.09 [CA, US] and 2006.01-2012.09 [GL]. Market rows were merged per chassis with the widest years.",
+    "Nissan Titan A60 is listed only by gutap.am and trodo.com (TecDoc), not by febest.de or amayama.com. Pathfinder R51 5.6 VK56DE is listed only by trodo.com.",
+    "gutap.am also lists whole control arms (TEKNOROT N-1228, DELPHI TC6088/TC7314, ETS 18.TC.636, DYS 26-01141, TALOSA 46-14681, GSP S065434, RODRUNNER TC-N-1228, DLZ AM5570) among analogs; they are assemblies, not stored. Its entries \"MDR GSP-516401\" and \"GSP-BR 516401\" look like relabels of GSP 516401 and are not stored.",
+    "ASVA 0201-208 shows \"Rear Axle, both sides\" and YAMATO J51032AYMT \"Rear Axle, Left, Right, Centre\" on trodo.com; NTY ZTT-NS-038A matches \"Rear Axle Lower, inner\". GSP 516401 and PATRON PSE11807 were not found on trodo.com."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB208/febest/",
+      "at": "2026-11-23T20:25:47Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-208&product_list_limit=48&product_list_order=price (time not taken for this page; this is the time of the product page read right after it)",
+      "at": "2026-11-23T20:26:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-208",
+      "at": "2026-11-23T20:26:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-208 (form cleared, code typed, result NAB-208 checked)",
+      "at": "2026-11-23T20:26:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_rod_bushing-nab_208",
+      "at": "2026-11-23T20:27:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551b0ea500",
+      "at": "2026-11-23T20:27:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551b07s000",
+      "at": "2026-11-23T20:27:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=551B0EA500&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:27:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=551B07S000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:27:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=GSP%20516401&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:28:05Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=PSE11807&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:28:07Z",
+      "useful": false
+    }
+  ]
+}

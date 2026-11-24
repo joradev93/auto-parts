@@ -1,0 +1,672 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NSBL32F",
+    "code_norm": "NSBL32F",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка переднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-24T06:51:01Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_d24-nsb_l32f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-24T06:50:09Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/imprint",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:52:46Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/NSBL32F/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:49:21Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/54613ja10a",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-24T06:50:24Z",
+      "gave": [
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/54613ja00a",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:51:53Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/nissan/54613ja000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:51:57Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/nissan/54613ja00b",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:52:01Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://partsouq.com/en/search/all?q=54613JA10A",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:52:53Z",
+      "gave": [
+        "name.en",
+        "position",
+        "made_in",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-nsb-l32f",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:48:24Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush D24",
+      "source_ids": [
+        "s1",
+        "s8"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունացուցիչի ռետինե վտուլկա D24",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s8",
+      "s9"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s8"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54613-JA10A",
+      "code_norm": "54613JA10A",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54613-JA00A",
+      "code_norm": "54613JA00A",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54613-JA000",
+      "code_norm": "54613JA000",
+      "source_ids": [
+        "s3",
+        "s6",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54613-JA00B",
+      "code_norm": "54613JA00B",
+      "source_ids": [
+        "s3",
+        "s7",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TENACITY",
+      "code": "ASBNI1014",
+      "code_norm": "ASBNI1014",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OSSCA",
+      "code": "64943",
+      "code_norm": "64943",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD5076W",
+      "code_norm": "TD5076W",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "75-27021",
+      "code_norm": "7527021",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RAPRO",
+      "code": "R53405",
+      "code_norm": "R53405",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "65-12475",
+      "code_norm": "6512475",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WTI AUTOMOTIVE",
+      "code": "A823682",
+      "code_norm": "A823682",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "NI-BS076",
+      "code_norm": "NIBS076",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "NI-BS076ST",
+      "code_norm": "NIBS076ST",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA",
+      "chassis": "L32",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA COUPE",
+      "chassis": "CL32",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA",
+      "chassis": "L32",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s9",
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA",
+      "chassis": "L32",
+      "modification": "3.5 CVTC",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s9",
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA",
+      "chassis": "L32",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s9",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA",
+      "chassis": "L32",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 201,
+      "power_hp": 273,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s9",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA COUPE",
+      "chassis": "CL32",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s9",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA COUPE",
+      "chassis": "CL32",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 201,
+      "power_hp": 273,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s9",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA COUPE",
+      "chassis": "CL32",
+      "modification": "3.5 CVTC",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s9",
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NSBL32F/1.jpg",
+      "sha256": "13c0c8b7d5f5d73408612656a6831e8b77bfe64aebdd987a06deafce7abbaa0f",
+      "bytes": 171089,
+      "image_url": "https://static.febest.de/images/big/d/d6871u9_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NSBL32F/2.jpg",
+      "sha256": "441f354ce16a5369b952629fc84c65afc3a969d4e453e7107fafcaa6565c3837",
+      "bytes": 6760,
+      "image_url": "https://picture.new.by/images/4674/2a783d5b8c6d04123c7154a080864bc93ac59645.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NSBL32F/3.jpg",
+      "sha256": "3d701cf36c3f8be46cbad32ff1a098861e5948107fb71826bfcb20e2e90a0b22",
+      "bytes": 7235,
+      "image_url": "https://picture.new.by/images/4674/d66d461f043ebd431c1dd5e0bb97d9710386a12c.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "Dealer description (front stabilizer bush) matches febest.de and partsouq.com (front stabilizer bar bush, diameter 24 mm).",
+    "febest.de dates for ALTIMA L32 differ by market: 2006.10-2012.05 for US and CA, 2006.10-2013.07 for GL; the L32 row uses the widest range. gutap.am lists only 2010-2012 for its two L32 sedan modifications.",
+    "Amayama.com lists FEBEST NSBL32F as an aftermarket alternative on all four Nissan OE pages (54613-JA10A, -JA00A, -JA000, -JA00B); all four show Nissan Altima, engines QR25DE and VQ35DE.",
+    "made_in China is given only by partsouq.com.",
+    "trodo.com (aggregator) lists the same four Nissan OE numbers and Front Axle; gutap.am and trodo.com probably both come from TecDoc data.",
+    "trodo.com engine rows are cited together with febest.de, which lists the whole ALTIMA L32 (2006.10-2013.07 GL) and ALTIMA COUPE CL32 (2007.04-2013.06) as compatible without engine detail. Year conflict: trodo.com gives ALTIMA COUPE CL32 3.5 CVTC until 12/2013, febest.de ends CL32 at 2013.06. amayama.com gives only model Altima with engines QR25DE and VQ35DE.",
+    "Analogs come only from the gutap.am analog list (probably TecDoc data) and stay unverified. trodo.com searches by all four OE numbers returned only FEBEST NSB-L32F (Front Axle); DELPHI TD5076W and KAUTEK NI-BS076 are not on trodo.com, so the analogs axle could not be checked there. They share the front-axle OE numbers on gutap.am. gutap.am also listed SYD 1416032 and 1416033 (stabilizer bearing repair kits) and DLZ ST0984 (arm bushing); these were left out as different part types.",
+    "trodo.com shows EAN 4056111105963 for FEBEST NSB-L32F."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NSBL32F/febest/",
+      "at": "2026-11-23T20:49:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=NSB-L32F (form showed NSB-L32F, Total 1)",
+      "at": "2026-11-23T20:49:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_d24-nsb_l32f",
+      "at": "2026-11-23T20:50:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20NSB-L32F&product_list_limit=48&product_list_order=price (only loading placeholders)",
+      "at": "2026-11-23T20:50:12Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSB-L32F&product_list_limit=48&product_list_order=price (only loading placeholders)",
+      "at": "2026-11-23T20:50:23Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613JA10A&product_list_limit=48&product_list_order=price (only loading placeholders)",
+      "at": "2026-11-23T20:50:26Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613-JA10A&product_list_limit=48&product_list_order=price (only loading placeholders)",
+      "at": "2026-11-23T20:51:01Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSBL32F&product_list_limit=48&product_list_order=price (only loading placeholders)",
+      "at": "2026-11-23T20:52:18Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613ja10a",
+      "at": "2026-11-23T20:51:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613ja00a",
+      "at": "2026-11-23T20:51:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613ja000",
+      "at": "2026-11-23T20:51:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613ja00b",
+      "at": "2026-11-23T20:52:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/about",
+      "at": "2026-11-23T20:52:42Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/imprint",
+      "at": "2026-11-23T20:52:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=54613JA10A",
+      "at": "2026-11-23T20:52:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSB-L32F&product_list_limit=48&product_list_order=price (1 result after ~9 s: FEBEST NSB-L32F)",
+      "at": "2026-11-24T06:51:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613JA10A&product_list_limit=48&product_list_order=price (only FEBEST NSB-L32F, Front Axle)",
+      "at": "2026-11-24T06:51:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613JA00A&product_list_limit=48&product_list_order=price (only FEBEST NSB-L32F, Front Axle)",
+      "at": "2026-11-24T06:48:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-nsb-l32f",
+      "at": "2026-11-24T06:48:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613JA000&product_list_limit=48&product_list_order=price (only FEBEST NSB-L32F, Front Axle)",
+      "at": "2026-11-24T06:48:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613JA00B&product_list_limit=48&product_list_order=price (only FEBEST NSB-L32F, Front Axle)",
+      "at": "2026-11-24T06:49:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=TD5076W&product_list_limit=48&product_list_order=price (No products found)",
+      "at": "2026-11-24T06:49:09Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=DELPHI%20TD5076W&product_list_limit=48&product_list_order=price (unrelated DELPHI products)",
+      "at": "2026-11-24T06:49:37Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NI-BS076&product_list_limit=48&product_list_order=price (unrelated MOOG products)",
+      "at": "2026-11-24T06:49:47Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_d24-nsb_l32f (re-read: no engine detail)",
+      "at": "2026-11-24T06:50:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613ja10a (re-read: model Altima, engines QR25DE VQ35DE only)",
+      "at": "2026-11-24T06:50:24Z",
+      "useful": true
+    }
+  ]
+}

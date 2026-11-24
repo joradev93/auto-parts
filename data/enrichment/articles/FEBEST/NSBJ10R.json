@@ -1,0 +1,1148 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NSBJ10R",
+    "code_norm": "NSBJ10R",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-24T06:57:37Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NSBJ10R/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:44:48Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d19-nsb_j10r",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:46:32Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.amayama.com/en/part/nissan/54613jd18c",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:46:42Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://partsouq.com/en/search/all?q=54613JD18C",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:47:20Z",
+      "gave": [
+        "name.en",
+        "made_in",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://partsouq.com/en/search/all?q=562302346R",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:47:06Z",
+      "gave": [
+        "made_in",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://partsouq.com/en/search/all?q=54613JY19C",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:47:16Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/bearing-bush-stabiliser-febest-nsb-j10r",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:53:37Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/catalogsearch/result?product_list_limit=48&product_list_order=price&q=54613JD18C",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:54:14Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.trodo.com/catalogsearch/result?product_list_limit=48&product_list_order=price&q=562302346R",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:54:57Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s10",
+      "url": "https://www.trodo.com/catalogsearch/result?product_list_limit=48&product_list_order=price&q=54613JY19C",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:55:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D19",
+      "source_ids": [
+        "s2",
+        "s4"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի կայունացուցիչի վտուլկա D19",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s2",
+      "s3",
+      "s4",
+      "s7"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s4",
+      "s5"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54613-JD18C",
+      "code_norm": "54613JD18C",
+      "source_ids": [
+        "s2",
+        "s1",
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "562302346R",
+      "code_norm": "562302346R",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "562302346R",
+      "code_norm": "562302346R",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "54613JY19C",
+      "code_norm": "54613JY19C",
+      "source_ids": [
+        "s1",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVN27",
+      "code_norm": "CVN27",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "517362",
+      "code_norm": "517362",
+      "source_ids": [
+        "s1",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADN18074",
+      "code_norm": "ADN18074",
+      "source_ids": [
+        "s1",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "42562",
+      "code_norm": "42562",
+      "source_ids": [
+        "s1",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "QUINTON HAZELL",
+      "code": "EMB7358",
+      "code_norm": "EMB7358",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "841900",
+      "code_norm": "841900",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-166",
+      "code_norm": "RU166",
+      "source_ids": [
+        "s1",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-6541",
+      "code_norm": "SBS6541",
+      "source_ids": [
+        "s1",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "271034",
+      "code_norm": "271034",
+      "source_ids": [
+        "s1",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-166",
+      "code_norm": "GOM166",
+      "source_ids": [
+        "s1",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "BS20059",
+      "code_norm": "BS20059",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ166",
+      "code_norm": "GOJ166",
+      "source_ids": [
+        "s1",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J71056YMT",
+      "code_norm": "J71056YMT",
+      "source_ids": [
+        "s1",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00249-SX",
+      "code_norm": "7900249SX",
+      "source_ids": [
+        "s1",
+        "s9",
+        "s10"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS1969",
+      "code_norm": "DSS1969",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SPIDAN CHASSIS PARTS",
+      "code": "411670",
+      "code_norm": "411670",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.Z. MEISTERTEILE",
+      "code": "AZMT-40-040-8032",
+      "code_norm": "AZMT400408032",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0567",
+      "code_norm": "GV0567",
+      "source_ids": [
+        "s7",
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZGS-NS-056",
+      "code_norm": "ZGSNS056",
+      "source_ids": [
+        "s8",
+        "s9",
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4291000",
+      "code_norm": "N4291000",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "SS-0346",
+      "code_norm": "SS0346",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "36-14 615 0000",
+      "code_norm": "36146150000",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SASIC",
+      "code": "2306378",
+      "code_norm": "2306378",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ALTE AUTOMOTIVE",
+      "code": "92689AL",
+      "code_norm": "92689AL",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S5030",
+      "code_norm": "MS5030",
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00461778",
+      "code_norm": "00461778",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0207-J10R",
+      "code_norm": "0207J10R",
+      "source_ids": [
+        "s8",
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "461 035",
+      "code_norm": "461035",
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "36528",
+      "code_norm": "36528",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ACKOJA",
+      "code": "A38-0542",
+      "code_norm": "A380542",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "82 94 2562",
+      "code_norm": "82942562",
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RE-SB-13919",
+      "code_norm": "RESB13919",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV193TZ",
+      "code_norm": "ZV193TZ",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10",
+      "modification": "2.0 FWD",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10",
+      "modification": "2.0 AWD",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10",
+      "modification": "1.6 dCi AWD",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10",
+      "modification": "1.6 dCi FWD",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10",
+      "modification": "1.6 FWD",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10",
+      "modification": "1.5 dCi FWD",
+      "engine_code": "K9K 282, K9K 292",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10",
+      "modification": "2.0 dCi FWD",
+      "engine_code": "M1D, M9R",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10",
+      "modification": "2.0 dCi AWD",
+      "engine_code": "M1D, M9R",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY",
+      "modification": "2.0 dCi (HY0K) FWD",
+      "engine_code": "M9R 855, M9R 856, M9R 862, M9R 865, M9R 866",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY",
+      "modification": "2.0 dCi 4x4 (HY0K)",
+      "engine_code": "M9R 832, M9R 833, M9R 834, M9R 835, M9R 836, M9R 838, M9R 850, M9R 855, M9R 856, M9R 862, M9R 865, M9R 866",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY",
+      "modification": "2.0 dCi 4x4 (HY0B)",
+      "engine_code": "M9R 830",
+      "engine_cc": 1995,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY",
+      "modification": "2.5 (HY0C, HY0N) FWD",
+      "engine_code": "2TR 700, 2TR 702, 2TR 703",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY",
+      "modification": "2.5 4x4 (HY0C, HY0N)",
+      "engine_code": "2TR 700, 2TR 702, 2TR 703",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "DUALIS",
+      "chassis": "J10E",
+      "modification": "Japan market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI+2",
+      "chassis": "JJ10E",
+      "modification": "Europe market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI+2",
+      "chassis": "JJ10E",
+      "modification": "UK market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I VAN",
+      "chassis": "J10",
+      "modification": "1.6 dCi FWD",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I VAN",
+      "chassis": "J10",
+      "modification": "2.0 dCi AWD",
+      "engine_code": "M9R",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NSBJ10R/1.jpg",
+      "sha256": "2cffd5ad3c3df4d6b5acbc33147a07993ada9322aafccde8da4e11b22dd982eb",
+      "bytes": 133169,
+      "image_url": "https://static.febest.de/images/big/m/m1icxg2_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NSBJ10R/2.jpg",
+      "sha256": "6718377c48d5e6ecb6db57f7bc6d97af91a98cec2ec52d95ca6297f2276a9872",
+      "bytes": 5612,
+      "image_url": "https://picture.new.by/images/4674/54225a3ba44dc9df02fe1bcf21245049921ff7a5.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NSBJ10R/3.jpg",
+      "sha256": "350147aee0eba468a13d34029ed7ff64a497535711218a082a4b817a92781b5a",
+      "bytes": 148794,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnsb-j10r%2Fnsb-j10r.jpg",
+      "source_id": "s7"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as NSB-J10R. febest.de names it rear stabilizer bar bush with 19 mm inner diameter (D19). Do not confuse with NSB-J10R18 (D18, OE 54613-JD17A), a different article.",
+    "Diameter conflict: febest.de names the article D19 (19 mm inner diameter); trodo.com technical info gives Inner Diameter 18 mm for NSB-J10R. FEBEST NSB-J10R18 (D18, OE 54613-JD17A) is a separate article on febest.de. Not resolved; check the diameter before selling as a match for an 18 mm bar.",
+    "The dealer description (rear stabilizer bushing) matches the sources: febest.de, trodo.com (Rear Axle), amayama.com and partsouq.com all give the rear axle.",
+    "gutap.am and trodo.com data probably both come from TecDoc. In this run trodo.com search results appeared after about 9 seconds and trodo.js worked on the product page (3 models, complete).",
+    "Analog side check: trodo.com searches by OE 54613JD18C, 562302346R and 54613JY19C list every analog stored here with fitting position Rear Axle (some Rear Axle Left/Right or both sides, which are the same pair of bushings). ORIGINAL IMPERIUM 71574 was removed: trodo.com shows it as Front Axle, although gutap.am lists it as an analog and trodo lists it under these rear OE numbers. TEDGUM 00461091 (wheel suspension repair kit) from the 54613JD18C search was left out: not the same part.",
+    "Analogs QUINTON HAZELL EMB7358, SIDEM 841900, FENOX BS20059, DAYCO DSS1969, SPIDAN 411670 and A.Z. MEISTERTEILE AZMT-40-040-8032 come only from gutap.am (unverified): trodo.com searches by EMB7358, BS20059 and DSS1969 showed other brands only, not these products. Analogs found only in trodo.com OE searches (NTY, NIPPARTS, GOOM, MEYLE, SASIC, ALTE, MERTZ, TEDGUM, ASVA, HART, MAPCO, ACKOJA, SWAG, MOOG, ZZVF, CTR GV0567) are unverified; their inner diameter was not checked.",
+    "Earlier run left out from the gutap list: BGA BU9755 (control arm bush) and BORG & BECK BSK8110K / FIRST LINE FSK8110K (stabilizer link repair kits), not the same part.",
+    "partsouq.com searches for 562302346R and 54613JY19C show FEBEST NSBJ10R as a substitution but do not name the car maker; the NISSAN/RENAULT labels of these OE numbers come from gutap.am and trodo.com. amayama.com did not find 562302346R or 54613JY19C as Nissan parts.",
+    "Renault Koleos I (HY) fitment is shown by gutap.am and trodo.com (verified); febest.de, amayama.com and partsouq.com list only Nissan Dualis, Qashqai and Qashqai+2. Both gutap.am and trodo.com give Koleos with no end date, stored with year_to null.",
+    "Year conflict: gutap.am gives Qashqai I (J10) 2007-2013 (1.5 dCi 2006-2013); trodo.com gives 02/2007-12/2013 (1.5 dCi 11/2006-11/2013, 1.6 dCi 10/2011-12/2013; months stored from trodo); febest.de gives Qashqai J10E 2006.12-2013.12 (Europe), 2008.05-2014.03 (GR), 2007.07-2014.03 (UK make, GL), 2007.10- (AR). Qashqai I Van (J10) 2013-2014 rows come only from trodo.com.",
+    "Drive type (FWD/AWD/4x4) is put in the modification text; power_kw from trodo.com."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NSBJ10R/febest/ (gutap.js)",
+      "at": "2026-11-23T20:44:48Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search q=NSB-J10R and q=NSBJ10R (results did not load)",
+      "at": "2026-11-23T20:45:28Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search q=562302346R (results did not load)",
+      "at": "2026-11-23T20:45:53Z",
+      "useful": false
+    },
+    {
+      "what": "febest.de catalog search: Clear, typed NSB-J10R (Total 2: NSB-J10R18, NSB-J10R)",
+      "at": "2026-11-23T20:46:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d19-nsb_j10r",
+      "at": "2026-11-23T20:46:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613jd18c",
+      "at": "2026-11-23T20:46:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/562302346r (not found)",
+      "at": "2026-11-23T20:46:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613jy19c (not found)",
+      "at": "2026-11-23T20:46:58Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=562302346R",
+      "at": "2026-11-23T20:47:06Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=54613JY19C",
+      "at": "2026-11-23T20:47:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=54613JD18C",
+      "at": "2026-11-23T20:47:20Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search q=54613JD18C (results did not load)",
+      "at": "2026-11-23T20:47:51Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search q=ADN18074 (results did not load)",
+      "at": "2026-11-23T20:48:16Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search q=FEBEST NSB-J10R (results did not load)",
+      "at": "2026-11-23T20:48:30Z",
+      "useful": false
+    },
+    {
+      "what": "https://gutap.am/detail/ADN18074/blue-print/ (OE numbers)",
+      "at": "2026-11-23T20:48:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/42562/febi-bilstein/ (OE numbers)",
+      "at": "2026-11-23T20:48:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/517362/gsp/ (OE numbers)",
+      "at": "2026-11-23T20:48:48Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search q=NSB-J10R (trodo.js: NSB-J10R18 and NSB-J10R, both Rear Axle)",
+      "at": "2026-11-24T06:53:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bearing-bush-stabiliser-febest-nsb-j10r (trodo.js)",
+      "at": "2026-11-24T06:53:37Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search q=54613JD18C (trodo.js, 24 results)",
+      "at": "2026-11-24T06:54:14Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search q=562302346R (trodo.js, 15 results)",
+      "at": "2026-11-24T06:54:57Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search q=54613JY19C (trodo.js, 5 results)",
+      "at": "2026-11-24T06:55:28Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search q=EMB7358 (QUINTON HAZELL product not listed)",
+      "at": "2026-11-24T06:55:59Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search q=BS20059 (FENOX product not listed)",
+      "at": "2026-11-24T06:56:14Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search q=DSS1969 (DAYCO product not listed)",
+      "at": "2026-11-24T06:56:25Z",
+      "useful": false
+    }
+  ]
+}

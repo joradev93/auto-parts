@@ -1,0 +1,761 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MABCU20DM2",
+    "code_norm": "MABCU20DM2",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего дифференциала"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:09:34Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_differential_bushing-mab_cu20dm2",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "fetched_at": "2026-11-23T20:05:48Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ],
+      "brand": "FEBEST"
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MABCU20DM2/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:04:56Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/mounting-differential-febest-mab-cu20dm2",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:06:30Z",
+      "gave": [
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mitsubishi/MR961408",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:06:46Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/MR961407",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:06:57Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR961407&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:07:18Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR961408&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:07:56Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://gutap.am/detail/57250/metalcaucho/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:08:18Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://gutap.am/detail/ZTTMS007H/nty/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:08:19Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear differential bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора, дифференциал",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի դիֆերենցիալի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear differential",
+    "source_ids": [
+      "s1"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR961408",
+      "code_norm": "MR961408",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR961407",
+      "code_norm": "MR961407",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516156",
+      "code_norm": "516156",
+      "source_ids": [
+        "s2",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "57250",
+      "code_norm": "57250",
+      "source_ids": [
+        "s2",
+        "s6",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-MS-007H",
+      "code_norm": "ZTTMS007H",
+      "source_ids": [
+        "s2",
+        "s6",
+        "s7",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0708",
+      "code_norm": "GV0708",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH23121",
+      "code_norm": "BH23121",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "RU-555",
+      "code_norm": "RU555",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "FSB00016",
+      "code_norm": "FSB00016",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10333",
+      "code_norm": "PSE10333",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0401-CU20DM2",
+      "code_norm": "0401CU20DM2",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4U",
+      "code": "MT-SB-00279",
+      "code_norm": "MTSB00279",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "G.U.D.",
+      "code": "GSP601512",
+      "code_norm": "GSP601512",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU2W",
+      "modification": "2.0 4WD",
+      "engine_code": "4G63",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear differential",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU2W",
+      "modification": "2.0 Turbo 4WD",
+      "engine_code": "4G63-T",
+      "engine_cc": 1997,
+      "power_kw": 148,
+      "power_hp": 201,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear differential",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU2W",
+      "modification": "2.0 Turbo-R 4WD",
+      "engine_code": "4G63 Turbo",
+      "engine_cc": 1997,
+      "power_kw": 177,
+      "power_hp": 241,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear differential",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU4W",
+      "modification": "2.4 4WD",
+      "engine_code": "4G64",
+      "engine_cc": 2351,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear differential",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU5W",
+      "modification": "2.4 4WD (160 hp)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear differential",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU5W",
+      "modification": "2.4 4WD (162 hp)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 119,
+      "power_hp": 162,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear differential",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU5W",
+      "modification": "2.4 HDD Mivec",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear differential",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Airtrek",
+      "chassis": "CU#",
+      "modification": "market JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Airtrek/Outlander",
+      "chassis": "CU2-5W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Airtrek/Outlander",
+      "chassis": "CU2W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Airtrek/Outlander",
+      "chassis": "CU4W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Airtrek/Outlander",
+      "chassis": "CU5W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander",
+      "chassis": "CU2,5W",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander",
+      "chassis": "CU4,5W",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander",
+      "chassis": "CU4,5W",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander",
+      "chassis": "CU4,5W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander",
+      "chassis": "CU4W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander",
+      "chassis": "CU5W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "rear differential",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MABCU20DM2/1.jpg",
+      "sha256": "0b486e5416e8894a43ca3b3ce3719f5622e1cebed9abad36372e321311e024cf",
+      "bytes": 200406,
+      "image_url": "https://static.febest.de/images/big/m/m58313c_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MABCU20DM2/2.jpg",
+      "sha256": "25e06c67d2e8c6dfcb153ff143897dd38be9a34b329c2d07510e7324185533f2",
+      "bytes": 108913,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-cu20dm2%2Fmab-cu20dm2.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MABCU20DM2/3.jpg",
+      "sha256": "fb7729249c95bc857b4c7fecf932e09f2564e531c3bc32de45a976ac790b4df9",
+      "bytes": 5925,
+      "image_url": "https://picture.new.by/images/4674/b38c5650a41b102f36effaefd6c8a40219a566d2.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as MAB-CU20DM2. The dealer description (rear differential silent block) matches the sources.",
+    "Both OE numbers are assembly numbers, not the bushing alone: amayama names MITSUBISHI MR961408 \"BRACKET,RR DIFF SUPPORT,RH\" and MR961407 \"BRACKET,RR DIFF SUPPORT,LH\". FEBEST marks MR961408 as an assembled unit OE number (#) and lists only it; gutap and trodo list both. amayama shows FEBEST MAB-CU20DM2 as an alternative for both the LH and the RH bracket, so the bushing is not side-specific and both brackets are kept.",
+    "trodo search lists show MAB-CU20DM2 with fitting position \"Rear Axle Left\", but its product page gives no position and amayama links it to both the LH and RH brackets.",
+    "Not stored as analogs because the sources do not show they are the bushing alone (they may be complete brackets or other parts): FEBEST MM-CU5WRL / MM-CU5WRR, MAXGEAR 40-0457 / 40-0458, LYNXauto C9458, PROFIT 2307-0744, MILES DA13061, ZEKKERT GM-5648, JIKIU MD23006, WXQP 53296, STELLOX 71-11395-SX, NPS M421I119 (control arm), and the trodo OE-search hits HART 483 526, MAXGEAR 72-6542, TEDGUM 00445882, YAMATO I55103YMT, MPBS 4202879-00/80SHA, NTY ZPS-MS-092 / ZPS-MS-093.",
+    "METALCAUCHO 57250 (0.18 kg, 14/46 mm) and NTY ZTT-MS-007H (installation type silent block, 14.3/44.9 mm) are confirmed as bushings on their gutap pages.",
+    "CTR GV0708 appears only in the trodo OE numbers list of this article.",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "FEBEST fitment rows are per market (JPN, GE, EUR, NA) without engine data; gutap/trodo rows are per engine (Outlander I CU_W, 4WD)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MABCU20DM2/febest/",
+      "at": "2026-11-23T20:04:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=MAB-CU20DM2 (form cleared, code typed, result MAB-CU20DM2 REAR DIFFERENTIAL BUSHING #MR961408)",
+      "at": "2026-11-23T20:05:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_differential_bushing-mab_cu20dm2",
+      "at": "2026-11-23T20:05:48Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search MAB-CU20DM2 (1 result) and product page /mounting-differential-febest-mab-cu20dm2",
+      "at": "2026-11-23T20:06:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/MR961408",
+      "at": "2026-11-23T20:06:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/MR961407",
+      "at": "2026-11-23T20:06:57Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search MR961407 (18 results)",
+      "at": "2026-11-23T20:07:18Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search MR961408 (bot check page at first, page loaded by itself after waiting; 18 results)",
+      "at": "2026-11-23T20:07:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/57250/metalcaucho/",
+      "at": "2026-11-23T20:08:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/ZTTMS007H/nty/",
+      "at": "2026-11-23T20:08:19Z",
+      "useful": true
+    }
+  ]
+}

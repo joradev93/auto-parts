@@ -1,0 +1,4279 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB265",
+    "code_norm": "NAB265",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего поперечного рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:43:31Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NAB265/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:39:05Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-265",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:40:43Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/bushing_rear_transverse_arm-nab_265",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:40:13Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/55120jd000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:41:18Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/55121jd000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:41:36Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/nissan/55110en100",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:41:40Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://partsouq.com/en/search/all?q=55045JD00A",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:41:51Z",
+      "gave": [
+        "cross_refs",
+        "made_in"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear transverse arm",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լայնական լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, upper transverse arm",
+    "source_ids": [
+      "s2",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s7"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120-JD04A",
+      "code_norm": "55120JD04A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55121-JD05B",
+      "code_norm": "55121JD05B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55121-JD02B",
+      "code_norm": "55121JD02B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55121-5HA0B",
+      "code_norm": "551215HA0B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55121-5HA0A",
+      "code_norm": "551215HA0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120-JD05B",
+      "code_norm": "55120JD05B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120-JD02B",
+      "code_norm": "55120JD02B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120-5HA0B",
+      "code_norm": "551205HA0B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120-5HA0A",
+      "code_norm": "551205HA0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55045-JD00A",
+      "code_norm": "55045JD00A",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55045-EN100",
+      "code_norm": "55045EN100",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120-EN100",
+      "code_norm": "55120EN100",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55121-JD00B",
+      "code_norm": "55121JD00B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120-JD000",
+      "code_norm": "55120JD000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120-JD03C",
+      "code_norm": "55120JD03C",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-EN100",
+      "code_norm": "55110EN100",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55121-EN100",
+      "code_norm": "55121EN100",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55121-JD03C",
+      "code_norm": "55121JD03C",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-1KD0A",
+      "code_norm": "551101KD0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55121-JD000",
+      "code_norm": "55121JD000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55121-EN10A",
+      "code_norm": "55121EN10A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120-JD00B",
+      "code_norm": "55120JD00B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "55121-2916R",
+      "code_norm": "551212916R",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "55120-JD04A",
+      "code_norm": "55120JD04A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "55120-JD00B",
+      "code_norm": "55120JD00B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "55120-6813R",
+      "code_norm": "551206813R",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "55120-JD000",
+      "code_norm": "55120JD000",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "55120-2536R",
+      "code_norm": "551202536R",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "RENAULT",
+      "code": "55121-5061R",
+      "code_norm": "551215061R",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516250",
+      "code_norm": "516250",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22159",
+      "code_norm": "BH22159",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXauto",
+      "code": "C9350",
+      "code_norm": "C9350",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "CAB03007",
+      "code_norm": "CAB03007",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00463851",
+      "code_norm": "00463851",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00396-SX",
+      "code_norm": "7700396SX",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-265",
+      "code_norm": "0201265",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5781",
+      "code_norm": "GM5781",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOBILAND",
+      "code": "142202550",
+      "code_norm": "142202550",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS1899",
+      "code_norm": "DSS1899",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4U",
+      "code": "NS-SB-00265",
+      "code_norm": "NSSB00265",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "G.U.D.",
+      "code": "GSP601554",
+      "code_norm": "GSP601554",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SATO TECH",
+      "code": "PS11792",
+      "code_norm": "PS11792",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516250",
+      "code_norm": "GSP516250",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "516250",
+      "code_norm": "516250",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MCHANIX",
+      "code": "NSSPB-031",
+      "code_norm": "NSSPB031",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "IBERIS",
+      "code": "IB116200",
+      "code_norm": "IB116200",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "50Z1042A-OYO",
+      "code_norm": "50Z1042AOYO",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 430",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "2.0",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "2.0 All-wheel Drive",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "1.6 dCi All-wheel Drive",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "1.6 dCi",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "1.6",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 292, K9K 282",
+      "engine_cc": 1461,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "2.0 dCi",
+      "engine_code": "M9R, M1D",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "2.0 dCi All-wheel Drive",
+      "engine_code": "M9R, M1D",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 292, K9K 282",
+      "engine_cc": 1461,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2010,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "1.2 DIG-T",
+      "engine_code": "HRA2DDT",
+      "engine_cc": 1197,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 646, K9K 636",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "1.6 dCi",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "1.6 dCi ALL MODE 4x4-i",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "2.0 (J11E)",
+      "engine_code": "MR20DD",
+      "engine_cc": 1997,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "2.0 ALL MODE 4x4-i (J11R)",
+      "engine_code": "MR20DD",
+      "engine_cc": 1997,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "1.3 DIG-T",
+      "engine_code": "HR13DDT",
+      "engine_cc": 1332,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2018,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "1.3 DIG-T",
+      "engine_code": "HR13DDT",
+      "engine_cc": 1332,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2018,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 872",
+      "engine_cc": 1461,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2018,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "1.7 dCi",
+      "engine_code": "R9N 401",
+      "engine_cc": 1749,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2019,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "1.7 dCi ALL MODE 4x4-i",
+      "engine_code": "R9N 401",
+      "engine_cc": 1749,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2019,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "2.0 (T32)",
+      "engine_code": "MR20DD",
+      "engine_cc": 1997,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "2.0 ALL MODE 4x4-i (NT32)",
+      "engine_code": "MR20DD",
+      "engine_cc": 1997,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T 4x4",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": null,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO 4x4",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": null,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO RS",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": null,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO RS 4x4",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 157,
+      "power_hp": 214,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 8,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY_",
+      "modification": "2.0 dCi (HY0K)",
+      "engine_code": "M9R 855, M9R 856, M9R 865, M9R 866, M9R 862",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY_",
+      "modification": "2.0 dCi 4x4 (HY0K)",
+      "engine_code": "M9R 855, M9R 856, M9R 865, M9R 866, M9R 834, M9R 833, M9R 835, M9R 836, M9R 838, M9R 832, M9R 862, M9R 850",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY_",
+      "modification": "2.0 dCi 4x4 (HY0B)",
+      "engine_code": "M9R 830",
+      "engine_cc": 1995,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY_",
+      "modification": "2.5 (HY0C, HY0N)",
+      "engine_code": "2TR 700, 2TR 703, 2TR 702",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY_",
+      "modification": "2.5 4x4 (HY0C, HY0N)",
+      "engine_code": "2TR 700, 2TR 703, 2TR 702",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY_",
+      "modification": "2.0",
+      "engine_code": "M4R 737",
+      "engine_cc": 1997,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS II",
+      "chassis": "HC_",
+      "modification": "1.6 dCi 130",
+      "engine_code": "R9M 409, R9M 414",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS II",
+      "chassis": "HC_",
+      "modification": "2.0 dCi 175 4WD",
+      "engine_code": "M9R 868",
+      "engine_cc": 1995,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS II",
+      "chassis": "HC_",
+      "modification": "2.5 Sce 4WD",
+      "engine_code": "2TR707",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS II",
+      "chassis": "HC_",
+      "modification": "2.0 dCi 175 (HCAK)",
+      "engine_code": "M9R 868",
+      "engine_cc": 1995,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS II",
+      "chassis": "HC_",
+      "modification": "2.0 TCe",
+      "engine_code": "M5R 402",
+      "engine_cc": 1997,
+      "power_kw": 107,
+      "power_hp": 145,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": "HA_, HL_",
+      "modification": "1.5 dCi 110 (HLA3)",
+      "engine_code": "K9K 649, K9K 648, K9K 646, K9K 647",
+      "engine_cc": 1461,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": "HA_, HL_",
+      "modification": "1.6 dCi 130 (HLA4)",
+      "engine_code": "R9M 414",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": "HA_, HL_",
+      "modification": "1.6 dCi 130 4x4 (HLA4)",
+      "engine_code": "R9M 414",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": "HA_, HL_",
+      "modification": "1.2 TCe 130 (HLMR)",
+      "engine_code": "H5F 408",
+      "engine_cc": 1197,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": "HA_, HL_",
+      "modification": "1.6 TCe 165 (HLMH)",
+      "engine_code": "M5M460",
+      "engine_cc": 1618,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": "HA_, HL_",
+      "modification": "1.3 TCe 140 (HLNB, HLN1)",
+      "engine_code": "H5H 490, H5H 470",
+      "engine_cc": 1332,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2018,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": "HA_, HL_",
+      "modification": "1.5 BLUE dCi 115 (HLA6)",
+      "engine_code": "K9K 873, K9K 872",
+      "engine_cc": 1461,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2018,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": "HA_, HL_",
+      "modification": "1.3 TCe 160 (HLNC)",
+      "engine_code": "H5H 470",
+      "engine_cc": 1332,
+      "power_kw": 117,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2018,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": "HA_, HL_",
+      "modification": "1.7 Blue dCi 150 4WD (HLA7)",
+      "engine_code": "R9N 401",
+      "engine_cc": 1749,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2018,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": "HA_, HL_",
+      "modification": "1.7 Blue dCi 150 (HLA7)",
+      "engine_code": "R9N 401",
+      "engine_cc": 1749,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2018,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "2.0",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "2.0 All-wheel Drive",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I",
+      "chassis": "J10, NJ10",
+      "modification": "1.6 LPG",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol/LPG",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II",
+      "chassis": "J11, J11_",
+      "modification": "1.6 DIG-T",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I VAN",
+      "chassis": "J10",
+      "modification": "1.6 CVTC",
+      "engine_code": "HR16DE",
+      "engine_cc": 1598,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I VAN",
+      "chassis": "J10",
+      "modification": "2.0",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I VAN",
+      "chassis": "J10",
+      "modification": "2.0 All-wheel Drive",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I VAN",
+      "chassis": "J10",
+      "modification": "1.6 dCi",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI I VAN",
+      "chassis": "J10",
+      "modification": "2.0 dCi All-wheel Drive",
+      "engine_code": "M9R",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI II VAN",
+      "chassis": "J11_",
+      "modification": "1.5 dCi",
+      "engine_code": "K9K 872",
+      "engine_cc": 1461,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2018,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.0 dCi",
+      "engine_code": "M9R",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.0 dCi 4x4",
+      "engine_code": "M9R 760",
+      "engine_cc": 1995,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.0 dCi 4x4",
+      "engine_code": "M9R",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.0 4x4",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.0 FWD",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.0 FWD",
+      "engine_code": "MR20DE",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.0 4x4",
+      "engine_code": "MR20DE",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.0 4x4",
+      "engine_code": "MR20DE",
+      "engine_cc": 1997,
+      "power_kw": 101,
+      "power_hp": 137,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.5 4x4",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 124,
+      "power_hp": 169,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.5 4x4",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL II",
+      "chassis": "T31",
+      "modification": "2.0 dCi 4x4",
+      "engine_code": "M9R 760",
+      "engine_cc": 1995,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "1.6 dCi (T32)",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "1.6 dCi ALL MODE 4x4-i (NT32)",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "1.6 DIG-T (T32)",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2015,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "2.5 ALL MODE 4x4-i (NT32)",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "2.0 dCi (T32)",
+      "engine_code": "M9R",
+      "engine_cc": 1995,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "2.0 dCi ALL MODE 4x4-i (NT32)",
+      "engine_code": "M9R",
+      "engine_cc": 1995,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "1.7 dCi",
+      "engine_code": "R9N",
+      "engine_cc": 1749,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2019,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "1.7 dCi ALL MODE 4x4-i",
+      "engine_code": "R9N",
+      "engine_cc": 1749,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2019,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "1.3 DIG-T",
+      "engine_code": "HR13DDT",
+      "engine_cc": 1332,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2019,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "1.7 dCi ALL MODE 4x4-i",
+      "engine_code": "R9N",
+      "engine_cc": 1749,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2019,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "1.7 dCi",
+      "engine_code": "R9N",
+      "engine_cc": 1749,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2019,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "1.7 dCi ALL MODE 4x4-i",
+      "engine_code": "R9N",
+      "engine_cc": 1749,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2019,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL III",
+      "chassis": "T32",
+      "modification": "2.5 (T32)",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL VAN",
+      "chassis": "T31",
+      "modification": "dCi 4x4",
+      "engine_code": "M9R",
+      "engine_cc": 1995,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL VAN",
+      "chassis": "T31",
+      "modification": "dCi 4x4",
+      "engine_code": "M9R 760",
+      "engine_cc": 1995,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL VAN",
+      "chassis": "T32",
+      "modification": "dCi 4x4",
+      "engine_code": "R9M",
+      "engine_cc": 1598,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2014,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY_",
+      "modification": "2.0 dCi 4x4",
+      "engine_code": "M9R 830",
+      "engine_cc": 1995,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS I",
+      "chassis": "HY_",
+      "modification": "2.0 dCi",
+      "engine_code": "M9R 865",
+      "engine_cc": 1995,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS II",
+      "chassis": "HC_",
+      "modification": "2.5 Sce",
+      "engine_code": "2TR707",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "AD/AD EXPERT",
+      "chassis": "VY12",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "DUALIS",
+      "chassis": "J10",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "DUALIS",
+      "chassis": "J10E",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "DUALIS JAPAN",
+      "chassis": "J10",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ESQ",
+      "chassis": "JF15",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE",
+      "chassis": "F15",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE JPN MAKE",
+      "chassis": "F15",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE JPN MAKE",
+      "chassis": "F15",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": 2011,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE UK MAKE",
+      "chassis": "F15E",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE UK MAKE",
+      "chassis": "F15E",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "JUKE UK MAKE",
+      "chassis": "F15E",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "LAFESTA",
+      "chassis": "B30",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI",
+      "chassis": "J10E",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI",
+      "chassis": "J10E",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI",
+      "chassis": "J10E",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI",
+      "chassis": "J10E",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 5,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI",
+      "chassis": "J11",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI PRCMAKE",
+      "chassis": "J10Z",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2015,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI PRCMAKE",
+      "chassis": "J11Z",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI RUSSIA",
+      "chassis": "J11R",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI UK MAKE",
+      "chassis": "J10E",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 7,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI UK MAKE",
+      "chassis": "J11E",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI UK MAKE",
+      "chassis": "J11E",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI UK MAKE",
+      "chassis": "J11E",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI UK MAKE",
+      "chassis": "J11E",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI+2",
+      "chassis": "JJ10E",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI+2",
+      "chassis": "JJ10E",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI+2",
+      "chassis": "JJ10E",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI+2",
+      "chassis": "JJ10E",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QASHQAI+2",
+      "chassis": "JJ10E",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE HYBRID",
+      "chassis": "T32HVU",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE HYBRID",
+      "chassis": "T32HVU",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE JP MAKE",
+      "chassis": "T32J",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE JP MAKE",
+      "chassis": "T32J",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE KRA MAKE",
+      "chassis": "T32D",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE",
+      "chassis": "S35",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE",
+      "chassis": "S35",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE",
+      "chassis": "S35",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE SPORT",
+      "chassis": "J11",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE US MAKE",
+      "chassis": "T32U",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ROGUE US MAKE",
+      "chassis": "T32U",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C25",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C26",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL",
+      "chassis": "AGT32",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL INNMAKE",
+      "chassis": "T31N",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL INNMAKE",
+      "chassis": "T32N",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 9,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL INNMAKE",
+      "chassis": "T32NN",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL JPNMAKE",
+      "chassis": "T31",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL JPNMAKE",
+      "chassis": "T31",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL JPNMAKE",
+      "chassis": "T31",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL MLYMAKE",
+      "chassis": "T32L",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL MLYMAKE",
+      "chassis": "T32LL",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL PHIMAKE",
+      "chassis": "T31P",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL PRCMAKE",
+      "chassis": "T31Z",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2014,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL PRCMAKE",
+      "chassis": "T32Z",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL RUSMAKE",
+      "chassis": "T31R",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 10,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL RUSMAKE",
+      "chassis": "T32R",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 12,
+      "year_to": 2016,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL RUSMAKE",
+      "chassis": "T32RR",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL",
+      "chassis": "T31",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 5,
+      "year_to": 2014,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL",
+      "chassis": "T31",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL",
+      "chassis": "T31",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL",
+      "chassis": "T32",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL",
+      "chassis": "T32",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL",
+      "chassis": "T32",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL",
+      "chassis": "T32",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL",
+      "chassis": "T32T",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL",
+      "chassis": "T32TT",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL TAIWAN",
+      "chassis": "T32W",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2015,
+      "month_from": 4,
+      "year_to": 2017,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL TAIWAN",
+      "chassis": "T32WW",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2017,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL VIETNAM",
+      "chassis": "T32H",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-TRAIL/ROGUE",
+      "chassis": "T32",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KADJAR",
+      "chassis": null,
+      "modification": "market EU",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "RENAULT",
+      "model": "KOLEOS",
+      "chassis": null,
+      "modification": "market EU",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB265/1.jpg",
+      "image_url": "https://static.febest.de/images/big/m/m63a1c9_p0.jpg",
+      "source_id": "s3",
+      "sha256": "d65436f140478e12ced1657d4b0774689fa2e5184fd236196cb8ea36a0cdafdd",
+      "bytes": 186873
+    },
+    {
+      "file": "photos/FEBEST/NAB265/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-265%2Fnab-265.jpg",
+      "source_id": "s2",
+      "sha256": "93dc58bbe36069b058f32ed8516002e10412574f41894558d55ba86f5184161e",
+      "bytes": 134847
+    },
+    {
+      "file": "photos/FEBEST/NAB265/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/28ea6dc9d4ea9e2be399f8ccab6f2140995c851e.jpg",
+      "source_id": "s1",
+      "sha256": "4beb565ed1c47a2ced72b1e977be28d596bc01ae1dee3d810ccb2a44b4223b25",
+      "bytes": 6792
+    }
+  ],
+  "notes": [
+    "gutap.am (shop) and trodo.com (aggregator) probably both take their OE numbers and fitment from TecDoc data.",
+    "febest.de lists one OE number, 55120-JD000, marked \"#\" = assembled unit OE number: amayama.com shows it is the complete RH upper link of the rear suspension (LINK COMPLETE, UPPER REAR SUSPENSION RH). It is an assembly number, not the bushing itself.",
+    "Assembly numbers: Nissan 55120-* and 55121-* are complete upper rear suspension links (amayama.com: 55120-JD000 = RH, 55121-JD000 = LH; the other 55120/55121 codes are judged by prefix only, not checked). 55110-EN100 is a complete LOWER rear link (amayama.com), and 55110-1KD0A is judged by prefix only. Renault 55120-*/55121-* codes are likely the same link assemblies (not checked). They are kept only as assembly numbers: the bushing is pressed into the link.",
+    "The bushing itself has no side: TecDoc lists both the RH (55120) and LH (55121) link numbers, so both sides are kept.",
+    "Doubt: gutap.am and trodo.com list the lower link 55110-EN100 / 55110-1KD0A while febest.de and trodo name the part as the upper / transverse arm bushing (trodo fitting position: Upper, Rear Axle). The bushing may fit both links, or the TecDoc list may be wider than the real fit.",
+    "55045-JD00A and 55045-EN100: partsouq.com shows FEBEST NAB265 (\"ARM BUSH FOR TRACK CONTROL ARM\", made in China) as a substitution for 55045-JD00A; amayama.com has no page for 55045-JD00A, so the Nissan name of these numbers is unknown (possibly the bushing alone).",
+    "Analogs come from gutap.am only (unverified). Left out from the gutap analog list: ALTE AUTOMOTIVE 92703AL (a complete suspension arm, assembly) and MI.R.A. 37/6551 (named \"axle beam bushing\", a different part name). trodo.com search by OE 55120JD000 and 55045JD00A returned no products.",
+    "febest.de fitment is the Nissan/Renault EPC frame list (with market codes) and includes models that TecDoc does not show for this part: Nissan AD VY12, Dualis, ESQ, Lafesta B30, Serena C25/C26, Rogue S35/T32, X-Trail T31 (trodo shows T31 too). febest.de gives no engines.",
+    "trodo.com lists only the 4x4 versions of Juke F15; gutap.am lists FWD and 4x4. gutap.am shows \"11.2026\" as the end year for models still listed as in production; stored as open end (year_to null).",
+    "Year/power difference: NISSAN QASHQAI II 1.2 DIG-T: power 115 hp on gutap.am, 116 PS on trodo.com (row merged, trodo value kept)",
+    "Year/power difference: RENAULT KOLEOS II 2.5 Sce 4WD: power 170 hp on gutap.am, 171 PS on trodo.com (row merged, trodo value kept)",
+    "Dealer description matches the sources: rear transverse (upper) arm bushing."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB265/febest/",
+      "at": "2026-11-23T20:39:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-265 (Clear, typed NAB-265, shown code checked)",
+      "at": "2026-11-23T20:39:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_transverse_arm-nab_265",
+      "at": "2026-11-23T20:40:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-265&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:40:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-265",
+      "at": "2026-11-23T20:40:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55120jd000",
+      "at": "2026-11-23T20:41:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55045jd00a (not found)",
+      "at": "2026-11-23T20:41:21Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55121jd000",
+      "at": "2026-11-23T20:41:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55110en100",
+      "at": "2026-11-23T20:41:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=55045JD00A",
+      "at": "2026-11-23T20:41:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55045JD00A&product_list_limit=48&product_list_order=price (no products)",
+      "at": "2026-11-23T20:42:22Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55120JD000&product_list_limit=48&product_list_order=price (no products)",
+      "at": "2026-11-23T20:42:27Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55120%20JD000&product_list_limit=48&product_list_order=price (no products)",
+      "at": "2026-11-23T20:42:42Z",
+      "useful": false
+    }
+  ]
+}

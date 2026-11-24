@@ -1,0 +1,1914 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB114RUB",
+    "code_norm": "MAB114RUB",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней цапфы"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:26:26Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/MAB114RUB/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:20:45Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/bush-control-arm-mounting-febest-mab-114rub",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:22:31Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/rear_knuckle_bushing-mab_114rub",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:21:22Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://febest.de/ru/details/rear_knuckle_bushing-mab_114rub",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:25:20Z",
+      "gave": [
+        "name.ru"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/4110a033",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:23:30Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr554111",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:23:32Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mn100109",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:23:33Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear knuckle bushing",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок задней цапфы",
+      "source_ids": [
+        "s4"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ցապֆայի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s2",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4110A033",
+      "code_norm": "4110A033",
+      "source_ids": [
+        "s3",
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR554111",
+      "code_norm": "MR554111",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MN100109",
+      "code_norm": "MN100109",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "CHRYSLER",
+      "code": "05105270AA",
+      "code_norm": "05105270AA",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "CHRYSLER",
+      "code": "5105270AA",
+      "code_norm": "5105270AA",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "CHRYSLER",
+      "code": "05105270AB",
+      "code_norm": "05105270AB",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "CHRYSLER",
+      "code": "5105270AB",
+      "code_norm": "5105270AB",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "CHRYSLER",
+      "code": "05105270AC",
+      "code_norm": "05105270AC",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "CHRYSLER",
+      "code": "5105270AC",
+      "code_norm": "5105270AC",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD4265W",
+      "code_norm": "TD4265W",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK641226",
+      "code_norm": "RK641226",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK641774",
+      "code_norm": "RK641774",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K200267",
+      "code_norm": "K200267",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "MAB-114Z",
+      "code_norm": "MAB114Z",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9462",
+      "code_norm": "C9462",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9475",
+      "code_norm": "C9475",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516608",
+      "code_norm": "516608",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "517761",
+      "code_norm": "517761",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-0711",
+      "code_norm": "23070711",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "57257",
+      "code_norm": "57257",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MILES",
+      "code": "DB69060",
+      "code_norm": "DB69060",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-CH-006D",
+      "code_norm": "ZTTCH006D",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-6644",
+      "code_norm": "GM6644",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOBILAND",
+      "code": "142203250",
+      "code_norm": "142203250",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU_W",
+      "modification": "2.0 4WD (CU2W)",
+      "engine_code": "4G63",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU_W",
+      "modification": "2.0 (CU2W)",
+      "engine_code": "4G63",
+      "engine_cc": 1997,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU_W",
+      "modification": "2.0 Turbo 4WD (CU2W)",
+      "engine_code": "4G63-T",
+      "engine_cc": 1997,
+      "power_kw": 148,
+      "power_hp": 201,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU_W",
+      "modification": "2.0 Turbo-R 4WD (CU2W)",
+      "engine_code": "4G63 Turbo",
+      "engine_cc": 1997,
+      "power_kw": 177,
+      "power_hp": 241,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU_W",
+      "modification": "2.4 4WD (CU4W)",
+      "engine_code": "4G64",
+      "engine_cc": 2351,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU_W",
+      "modification": "2.4 4WD (CU5W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU_W",
+      "modification": "2.4 4WD (CU5W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 119,
+      "power_hp": 162,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander I",
+      "chassis": "CU_W",
+      "modification": "2.4 HDD Mivec (CU5W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Lancer VII Estate",
+      "chassis": "CS_W, CT_W",
+      "modification": "1.6 (CS3W)",
+      "engine_code": "4G18",
+      "engine_cc": 1584,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Lancer VII Estate",
+      "chassis": "CS_W, CT_W",
+      "modification": "2.0 (CS9W)",
+      "engine_code": "4G63",
+      "engine_cc": 1997,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Lancer Cargo Estate Van",
+      "chassis": "CS_W",
+      "modification": "1.6 (CS3W)",
+      "engine_code": "4G18",
+      "engine_cc": 1584,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": "estate van",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Lancer Cargo Estate Van",
+      "chassis": "CS_W",
+      "modification": "2.0 (CS9W)",
+      "engine_code": "4G63",
+      "engine_cc": 1997,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "estate van",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Lancer VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 (CS9A)",
+      "engine_code": "4G63",
+      "engine_cc": 1997,
+      "power_kw": 99,
+      "power_hp": 135,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2003,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Lancer VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 GDi (CS6A)",
+      "engine_code": "4G94",
+      "engine_cc": 1999,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Lancer VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 (CS6A)",
+      "engine_code": "4G94",
+      "engine_cc": 1999,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Lancer VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "2.0 i",
+      "engine_code": "4B11",
+      "engine_cc": 1998,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Lancer VII",
+      "chassis": "CS_A, CT_A",
+      "modification": "EVO IX",
+      "engine_code": "4G63 Turbo",
+      "engine_cc": 1997,
+      "power_kw": 269,
+      "power_hp": 366,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2006,
+      "month_from": 7,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Galant IX",
+      "chassis": "DJ_, ED_, EF_",
+      "modification": "2.4",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Galant IX",
+      "chassis": "DJ_, ED_, EF_",
+      "modification": "3.8 4WD",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 171,
+      "power_hp": 232,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Galant IX",
+      "chassis": "DJ_, ED_, EF_",
+      "modification": "3.8",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 171,
+      "power_hp": 232,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Endeavor",
+      "chassis": "D8_W, D7_W",
+      "modification": "3.8",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 168,
+      "power_hp": 228,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Endeavor",
+      "chassis": "D8_W, D7_W",
+      "modification": "3.8 4WD",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Endeavor",
+      "chassis": "D8_W, D7_W",
+      "modification": "3.8 4WD",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Eclipse IV",
+      "chassis": "DK_A",
+      "modification": "2.4 GS",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Eclipse IV",
+      "chassis": "DK_A",
+      "modification": "3.8 GT",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 192,
+      "power_hp": 261,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Eclipse IV",
+      "chassis": "DK_A",
+      "modification": "3.8",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 196,
+      "power_hp": 267,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Airtrek",
+      "chassis": "CU",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Eclipse Spyder",
+      "chassis": "DK2A, DK4A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "convertible",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Diamante",
+      "chassis": "F31A, F34A, F36A, F41A, F46A, F47A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Diamante",
+      "chassis": "F38A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 7,
+      "year_to": 2004,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Sigma/Magna",
+      "chassis": "F36A, F38A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "1.8",
+      "engine_code": "EBA",
+      "engine_cc": 1798,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "2.0",
+      "engine_code": "ECN",
+      "engine_cc": 1998,
+      "power_kw": 115,
+      "power_hp": 156,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "2.4",
+      "engine_code": "ED3",
+      "engine_cc": 2359,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "2.4",
+      "engine_code": "ED3",
+      "engine_cc": 2359,
+      "power_kw": 126,
+      "power_hp": 172,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "2.4 AWD",
+      "engine_code": "ED3",
+      "engine_cc": 2359,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "2.4 SRT4 AWD",
+      "engine_code": "ED4",
+      "engine_cc": 2360,
+      "power_kw": 223,
+      "power_hp": 303,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "2.4 Turbo",
+      "engine_code": "ED4",
+      "engine_cc": 2359,
+      "power_kw": 217,
+      "power_hp": 295,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "2.0 CRD",
+      "engine_code": "ECD, ECE",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "2.2 CRD",
+      "engine_code": "ENE",
+      "engine_cc": 2143,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 7,
+      "year_to": 2011,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "2.0 CRD",
+      "engine_code": "ECD",
+      "engine_cc": 1968,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DODGE",
+      "model": "Caliber",
+      "chassis": null,
+      "modification": "2.0 CRD",
+      "engine_code": "ECD",
+      "engine_cc": 1968,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "JEEP",
+      "model": "Compass",
+      "chassis": "MK49",
+      "modification": "2.2 CRD 4x4",
+      "engine_code": "OM 651.925",
+      "engine_cc": 2143,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Compass",
+      "chassis": "MK49",
+      "modification": "2.2 CRD",
+      "engine_code": "ENE",
+      "engine_cc": 2143,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Compass",
+      "chassis": "MK49",
+      "modification": "2.2 CRD 4x4",
+      "engine_code": "ENE",
+      "engine_cc": 2143,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Compass",
+      "chassis": "MK49",
+      "modification": "2.0",
+      "engine_code": "ECN",
+      "engine_cc": 1998,
+      "power_kw": 115,
+      "power_hp": 156,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Compass",
+      "chassis": "MK49",
+      "modification": "2.0",
+      "engine_code": "ECN",
+      "engine_cc": 1998,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "JEEP",
+      "model": "Compass",
+      "chassis": "MK49",
+      "modification": "2.4 4x4",
+      "engine_code": "ED3",
+      "engine_cc": 2360,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Compass",
+      "chassis": "MK49",
+      "modification": "2.4",
+      "engine_code": "ED3, EDG",
+      "engine_cc": 2360,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Compass",
+      "chassis": "MK49",
+      "modification": "2.0 CRD 4x4",
+      "engine_code": "ECE",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Compass",
+      "chassis": "MK49",
+      "modification": "2.0 CRD",
+      "engine_code": "ECD, ECE",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Compass",
+      "chassis": "MK49",
+      "modification": "2.0 CRD 4x4",
+      "engine_code": "ECD",
+      "engine_cc": 1968,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.2 CRD 4x4",
+      "engine_code": "ENE",
+      "engine_cc": 2143,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.2 CRD 4x4",
+      "engine_code": "ENE",
+      "engine_cc": 2143,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.2 CRD",
+      "engine_code": "ENE",
+      "engine_cc": 2143,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.0",
+      "engine_code": "ECN",
+      "engine_cc": 1998,
+      "power_kw": 115,
+      "power_hp": 156,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.0 4x4",
+      "engine_code": "ECN",
+      "engine_cc": 1998,
+      "power_kw": 115,
+      "power_hp": 156,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.4 4x4",
+      "engine_code": "ED3, EDG",
+      "engine_cc": 2360,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 1,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.4 4x4",
+      "engine_code": "ED3",
+      "engine_cc": 2360,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.4 Eco + 4x4",
+      "engine_code": "ED3",
+      "engine_cc": 2360,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol/LPG",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.4",
+      "engine_code": "ED3, EDG",
+      "engine_cc": 2360,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.0 CRD 4x4",
+      "engine_code": "ECD, ECE",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.0 CRD",
+      "engine_code": "ECD, ECE",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "JEEP",
+      "model": "Patriot",
+      "chassis": "MK74",
+      "modification": "2.0 CRD 4x4",
+      "engine_code": "ECD",
+      "engine_cc": 1968,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2017,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB114RUB/1.jpg",
+      "sha256": "d738157870618deb7e2f483aba4ecc8b1fc7cd3bc5b446090b253e4093281224",
+      "bytes": 188797,
+      "image_url": "https://static.febest.de/images/big/m/m3lqq65_p0.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MAB114RUB/2.jpg",
+      "sha256": "646a4327787bc75f14661d7863e2df56379ece714f75f463b40b97e629ed65bd",
+      "bytes": 127077,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-114rub%2Fmab-114rub.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/MAB114RUB/3.jpg",
+      "sha256": "9c717ca521d5b1879842875e32e6916fabda7d066d9dc74e57015434831c5ae7",
+      "bytes": 3969,
+      "image_url": "https://picture.new.by/images/4674/3f31a328d82673ba02e4b15260f876e5f1ba86de.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "FEBEST code is written MAB-114RUB. febest.de names it rear knuckle bushing (RU: сайлентблок задней цапфы), which matches the dealer description; trodo.com calls it \"Bush, control arm mounting\" with fitting position \"Rear Axle, behind the axle\"; gutap.am calls it \"Сайлентблок рычага\".",
+    "gutap.am and trodo.com fitment and OE lists probably both come from TecDoc data.",
+    "febest.de lists only one OE number: Mitsubishi 4110A033 (amayama.com: \"BUSHING,RR AXLE\").",
+    "Mitsubishi MR554111 and MN100109 are assembly numbers: amayama.com names both \"LINK,RR SUSP ASSIST\" (the rear suspension link that carries this bushing). They are kept as OE references only, not as the bushing itself.",
+    "Chrysler 05105270AA/AB/AC (also written without the leading 0) come from gutap.am and trodo.com only. A trodo.com search for 5105270AB also returns rear lower control arms, stabilizer links and other rear bushings, so this number may be an assembly (arm) number; not checked in a Chrysler catalog.",
+    "Analogs from trodo.com (DELPHI TD4265W, MOOG RK641226, RK641774, K200267) appear in the trodo OE-number block of this product; trodo searches for them returned no products, so their part type and position are not confirmed.",
+    "Analogs from gutap.am are kept only for bushings. Left out from the gutap analog list: control arms (FEBEST 0425-CU20L, ASVA 0425-CU20L, FENOX CA21016, CA21037, NTY ZWT-MS-026A, ZEKKERT QL-3411, MILES DB61091; assemblies), the stabilizer link VAICO V33-0106 (other part type), and FEBEST MAB-022 (trodo.com gives it a different position: rear axle lower, in front of the axle).",
+    "febest.de fitment is per model and chassis only (no engine). It is cited on the Mitsubishi modification rows whose chassis family it lists (Outlander/Airtrek CU2W/CU4W/CU5W, Lancer CS/CT, Galant DJ, Endeavor D71W/D81W, Eclipse DK). febest.de also lists Dodge Caliber 2006-2012 and Jeep Compass/Patriot 2006-2017 without chassis codes; it is not cited on those rows.",
+    "gutap.am shows open-ended years as \"11.2026\" and trodo.com as \"0/0\"; stored as year_to null.",
+    "trodo.com lists Lancer VII saloon 2.0 i 4B11 (2007-2013) and EVO IX; only trodo.com shows them, unverified."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MAB114RUB/febest/ (gutap.js extractor)",
+      "at": "2026-11-23T20:20:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MAB-114RUB (form code field checked: MAB-114RUB, Total 1)",
+      "at": "2026-11-23T20:21:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_knuckle_bushing-mab_114rub",
+      "at": "2026-11-23T20:21:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-114RUB&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:21:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-control-arm-mounting-febest-mab-114rub (trodo.js extractor)",
+      "at": "2026-11-23T20:22:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4110A033 (no results)",
+      "at": "2026-11-23T20:23:07Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR554111 (no results)",
+      "at": "2026-11-23T20:23:09Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MN100109 (no results)",
+      "at": "2026-11-23T20:23:11Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=5105270AB (arms, links and several rear bushings)",
+      "at": "2026-11-23T20:23:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/4110a033",
+      "at": "2026-11-23T20:23:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr554111",
+      "at": "2026-11-23T20:23:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mn100109",
+      "at": "2026-11-23T20:23:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=RK641226 (no results)",
+      "at": "2026-11-23T20:24:03Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=RK641774 (no results)",
+      "at": "2026-11-23T20:24:05Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=TD4265W (no results)",
+      "at": "2026-11-23T20:24:06Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-114Z (FEBEST MAB-114Z, Rear Axle, Rear)",
+      "at": "2026-11-23T20:24:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/ru/details/rear_knuckle_bushing-mab_114rub",
+      "at": "2026-11-23T20:25:20Z",
+      "useful": true
+    }
+  ]
+}

@@ -1,0 +1,289 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB254",
+    "code_norm": "NAB254",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней поперечной тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:44:20Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_transverse_rod_bushing-nab_254",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:40:21Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NAB254/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:39:24Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-254",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:40:45Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/55136ve000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:41:35Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://partsouq.com/en/search/all?q=55136VE000",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:41:58Z",
+      "gave": [
+        "cross_refs",
+        "made_in"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/nissan/55130ve020",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:42:21Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear transverse rod bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լայնական ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, inner, behind the axle",
+    "source_ids": [
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s5"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55136-VE000",
+      "code_norm": "55136VE000",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55130-VE020",
+      "code_norm": "55130VE020",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "RU-400",
+      "code_norm": "RU400",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "B8015",
+      "code_norm": "B8015",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "ELGRAND",
+      "chassis": "E50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB254/1.jpg",
+      "sha256": "29aa6c3fc1d286e63554cf1f8806de49b85a822b40fafc6794506dc037c9e559",
+      "bytes": 169852,
+      "image_url": "https://static.febest.de/images/big/c/c5p31o7_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB254/2.jpg",
+      "sha256": "8920e29dfbdba804bcd5fe099ea557c6cd616f89d225ff2bfcf674039115b5ad",
+      "bytes": 121146,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-254%2Fnab-254.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NAB254/3.jpg",
+      "sha256": "50c15ba85135f345a779408074489a92f9d57cbdbab5ce4e8fd4543778a5ea57",
+      "bytes": 4243,
+      "image_url": "https://picture.new.by/images/4674/6c03d14995d06eae97c907f97866f116418bbcb4.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "NISSAN 55136-VE000 is the bushing itself (amayama and partsouq: \"BUSH LATERAL\", both list FEBEST NAB254 as its aftermarket alternative).",
+    "NISSAN 55130-VE020 is an assembly number: the complete rear lateral link/rod (amayama: \"LINK COMPLETE, LATERAL\", 5.5 kg). febest.de marks it with # (assembled unit OE number). Kept only as an assembly reference.",
+    "The rear lateral rod carries two different bushings: febest.de lists both NAB-254 and NAB-255 as \"REAR TRANSVERSE ROD BUSHING\" for #55130-VE020. NAB-255 is therefore not an analog and is not stored.",
+    "gutap.am lists the same pairs GSP 516205/516206, JIKIU BH22152/BH22153, PATRON PSE10683/10684 and MDR GSP-516205/GSP-516206 as analogs of both NAB-254 and NAB-255, so it is unclear which code of each pair matches NAB-254; these are not stored. Only MASUMA RU-400 and LYNXAUTO B8015 differ between the two lists (NAB-255 shows RU-401 and B8016), so only these two are stored (unverified).",
+    "Fitment only from febest.de: NISSAN ELGRAND E50 1997.05-2002.05 (Japan market). gutap.am and trodo.com show no vehicle list. amayama lists Elgrand engines QD32ETI, VG33E, VQ35DE, ZD30DDTI for 55136-VE000 without frames; VQ35DE may mean the later E51 also uses it, which is not confirmed and not stored.",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "brand.country unknown: no opened source states the FEBEST brand country. made_in China is from partsouq.com only."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB254/febest/",
+      "at": "2026-11-23T20:39:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-254 (form cleared, code typed, result NAB-254 confirmed)",
+      "at": "2026-11-23T20:39:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_transverse_rod_bushing-nab_254",
+      "at": "2026-11-23T20:40:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-254&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:40:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-254",
+      "at": "2026-11-23T20:40:45Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search 55136VE000 and 55130VE020 (no results)",
+      "at": "2026-11-23T20:41:12Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search \"55136 VE000\" and \"55130 VE020\" (only unrelated products)",
+      "at": "2026-11-23T20:41:27Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55136ve000",
+      "at": "2026-11-23T20:41:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=55136VE000",
+      "at": "2026-11-23T20:41:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55130ve020",
+      "at": "2026-11-23T20:42:21Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search NAB-255, 516205, 516206 (no results)",
+      "at": "2026-11-23T20:42:46Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-255 (form cleared, code typed; NAB-255 = REAR TRANSVERSE ROD BUSHING, #55130-VE020)",
+      "at": "2026-11-23T20:43:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/NAB255/febest/ (analog list compared with NAB-254)",
+      "at": "2026-11-23T20:43:21Z",
+      "useful": true
+    }
+  ]
+}

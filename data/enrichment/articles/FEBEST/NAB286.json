@@ -1,0 +1,435 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB286",
+    "code_norm": "NAB286",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего поперечного рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-24T07:00:53Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/bushing_rear_transverse_arm-nab_286",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:51:52Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NAB286/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:51:23Z",
+      "gave": [
+        "name.ru",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.amayama.com/en/part/nissan/551b03z000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:52:39Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/551b09j400",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:53:03Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://partsouq.com/en/search/all?q=55158ZX00B",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:53:15Z",
+      "gave": [
+        "made_in",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-286",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:00:53Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear transverse arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լայնական լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, transverse (lower rear) arm",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s6"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s5"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551B0-3Z000",
+      "code_norm": "551B03Z000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551B0-9J400",
+      "code_norm": "551B09J400",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551B0-8J000",
+      "code_norm": "551B08J000",
+      "source_ids": [
+        "s2",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55158ZX00B",
+      "code_norm": "55158ZX00B",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA",
+      "chassis": "L31",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA",
+      "chassis": "L31",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA",
+      "chassis": "L31",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA",
+      "chassis": "L31",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ALTIMA",
+      "chassis": "L31",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA",
+      "chassis": "A34",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA",
+      "chassis": "A34",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle lower",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB286/1.jpg",
+      "sha256": "b38ec9bdd4f201cf402a6e275339a74540d403c7477cc2858fd68cb477137e8f",
+      "bytes": 294126,
+      "image_url": "https://static.febest.de/images/big/u/u4y5x41_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB286/2.jpg",
+      "sha256": "d597f2f02381eb9597c9e28224681459a81abb02132bd1a6b2d8f9adcfa3d02e",
+      "bytes": 25649,
+      "image_url": "https://picture.new.by/images/4674/09885fe6bf7939e2325459440faee6540d9c03af.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NAB286/3.jpg",
+      "sha256": "b0328ac09b155a6bddd98f9f0e080a48958e6cbc6cf68fe8d94baa29dd9d2979",
+      "bytes": 26854,
+      "image_url": "https://picture.new.by/images/4674/2a6538d69014b3950896ed3df6ef72c32e8ce119.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "All four Nissan OE numbers are assembly numbers, not the bushing alone: febest.de marks 551B0-3Z000 with \"#\" (assembled unit OE number); amayama names 551B0-3Z000, 551B0-8J000 and 551B0-9J400 \"Link complete - rear suspension lower, rear RH\". The bushing is sold by Nissan only inside the link.",
+    "The OE assemblies are right-hand (RH) links. Neither febest.de nor gutap.am gives the bushing itself a side; no left-hand link numbers were found or stored.",
+    "55158ZX00B: gutap.am lists it as a NISSAN number and a partsouq.com search for it shows FEBEST NAB286 as substitution, but amayama.com has no Nissan part 55158ZX00B (\"Not found\"). Treat with care.",
+    "551B0-8J000 comes from gutap.am only; its amayama page confirms the Nissan RH link for Altima/Maxima but does not list FEBEST NAB286.",
+    "gutap.am analogs (DELPHI TC7235, TC7264, SH AUTO PARTS SH-49175, CTR CQ1107) are whole suspension arms, not bushings, so they are not stored as analogs.",
+    "gutap.am lists only ALTIMA L31 2.5 QR25DE; febest.de also lists MAXIMA A34 2003-2008. gutap.am fitment probably comes from TecDoc data.",
+    "Fitment market codes from febest.de: [CA] Canada, [US] USA, [GL] general market.",
+    "trodo.com (2026-11-24) lists FEBEST NAB-286 as control arm/trailing arm bush, fitting position Rear Axle Lower, with the same four Nissan OE numbers (all assembly numbers, see above; trodo gives them no side). gutap.am and trodo.com data probably both come from TecDoc.",
+    "The three trodo.com searches of 2026-11-23 gave no results because of a temporary block on trodo search, not because the product is missing.",
+    "trodo.com adds ALTIMA L31 3.5 VQ35DE and a 2.5 QR25DE 130kW/177PS version, and MAXIMA A34 3.5 VQ35DE only from 09/2006; febest.de lists MAXIMA A34 from 01/2003. These trodo-only rows stay unverified.",
+    "Since all OE numbers are assembly numbers, trodo.com was not searched by OE number for analogs.",
+    "The febest.de search page, the 2026-11-23 trodo.com searches and the 2026-11-24 trodo.com search had no own time reading; their searched.at is the next real reading taken right after them."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB286/febest/",
+      "at": "2026-11-23T20:51:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-286 (form checked: code NAB-286, result NAB-286)",
+      "at": "2026-11-23T20:51:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_transverse_arm-nab_286",
+      "at": "2026-11-23T20:51:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-286&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:52:39Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB286&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:52:39Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=551B03Z000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:52:39Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551b03z000",
+      "at": "2026-11-23T20:52:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551b08j000",
+      "at": "2026-11-23T20:52:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551b09j400",
+      "at": "2026-11-23T20:53:03Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55158zx00b (Not found)",
+      "at": "2026-11-23T20:53:06Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=55158ZX00B",
+      "at": "2026-11-23T20:53:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-286&product_list_limit=48&product_list_order=price (1 result: FEBEST NAB-286)",
+      "at": "2026-11-24T07:00:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-286",
+      "at": "2026-11-24T07:00:53Z",
+      "useful": true
+    }
+  ]
+}

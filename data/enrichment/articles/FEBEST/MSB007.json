@@ -1,0 +1,1068 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MSB007",
+    "code_norm": "MSB007",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:14:26Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d20-msb_007",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:12:07Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MSB007/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:11:18Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-msb-007",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:12:39Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MB871062&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:12:50Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mb871062",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:13:00Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bushing, D20",
+      "source_ids": [
+        "s1",
+        "s5"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի կայունացուցիչի վտուլկա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3",
+      "s5"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MB871062",
+      "code_norm": "MB871062",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J75051YMT",
+      "code_norm": "J75051YMT",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516839",
+      "code_norm": "516839",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "MP-504",
+      "code_norm": "MP504",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-5562",
+      "code_norm": "SBS5562",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYNAMATRIX",
+      "code": "DS17-0023",
+      "code_norm": "DS170023",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "89-72008-SX",
+      "code_norm": "8972008SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE2416",
+      "code_norm": "PSE2416",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "50657",
+      "code_norm": "50657",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-1318",
+      "code_norm": "GM1318",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0407-007",
+      "code_norm": "0407007",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL23042",
+      "code_norm": "BL23042",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "G.U.D.",
+      "code": "GSP001267",
+      "code_norm": "GSP001267",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516839",
+      "code_norm": "GSP516839",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "516839",
+      "code_norm": "516839",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZENTPARTS",
+      "code": "Z02900",
+      "code_norm": "Z02900",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "70Z5048-OYO",
+      "code_norm": "70Z5048OYO",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JPN",
+      "code": "70Z5048-JPN",
+      "code_norm": "70Z5048JPN",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF2279",
+      "code_norm": "TEF2279",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-5155",
+      "code_norm": "RU5155",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-5155",
+      "code_norm": "GOM5155",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N1_W, N2_W",
+      "modification": "1.8 (N11W)",
+      "engine_code": "4G93",
+      "engine_cc": 1834,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N1_W, N2_W",
+      "modification": "1.8 4WD (N21W)",
+      "engine_code": "4G93",
+      "engine_cc": 1834,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N1_W, N2_W",
+      "modification": "1.8 (N11W)",
+      "engine_code": "4G93",
+      "engine_cc": 1834,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N1_W, N2_W",
+      "modification": "1.8 4WD (N21W)",
+      "engine_code": "4G93",
+      "engine_cc": 1834,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N1_W, N2_W",
+      "modification": "2.0 TD (N18W)",
+      "engine_code": "4D68T",
+      "engine_cc": 1998,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "1.8 TD (N35W)",
+      "engine_code": "4D65T",
+      "engine_cc": 1795,
+      "power_kw": 55,
+      "power_hp": 75,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.0 TD (N38W)",
+      "engine_code": "4D68T",
+      "engine_cc": 1998,
+      "power_kw": 60,
+      "power_hp": 82,
+      "fuel": "diesel",
+      "body": "MPV",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "1.8 (N31W)",
+      "engine_code": "4G93",
+      "engine_cc": 1834,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "1.8 4WD (N41W)",
+      "engine_code": "4G93",
+      "engine_cc": 1834,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.0 (N33W)",
+      "engine_code": "4G63",
+      "engine_cc": 1997,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.0 4WD (N43W)",
+      "engine_code": "4G63",
+      "engine_cc": 1997,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.4 i (N34W)",
+      "engine_code": "4G64",
+      "engine_cc": 2351,
+      "power_kw": 102,
+      "power_hp": 139,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1992,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.4 (N34W)",
+      "engine_code": "4G64",
+      "engine_cc": 2351,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.4 4WD (N44W)",
+      "engine_code": "4G64",
+      "engine_cc": 2351,
+      "power_kw": 86,
+      "power_hp": 117,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1991,
+      "month_from": 10,
+      "year_to": 1997,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N3_W, N4_W",
+      "modification": "2.4",
+      "engine_code": "4G64",
+      "engine_cc": 2351,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1992,
+      "month_from": 4,
+      "year_to": 1995,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.4 GDI (N84W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.4 GDI (N84W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "MPV",
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHRYSLER",
+      "model": "IMPORT",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1982,
+      "month_from": null,
+      "year_to": 1996,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "CHARIOT GRANDIS",
+      "chassis": "N80, N90",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "CHARIOT",
+      "chassis": "N30, N40",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 3,
+      "year_to": 1997,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "CHARIOT/SPACE WAGON GRANDIS",
+      "chassis": "N33W/N43W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": null,
+      "year_to": 2000,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "CHARIOT/SPACE WAGON GRANDIS",
+      "chassis": "N84W/N94W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "EXPO",
+      "chassis": "N34W, N44W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 1996,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "EXPO",
+      "chassis": "N44",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": null,
+      "year_to": 1996,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "EXPO LRV",
+      "chassis": "N1, N2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 1995,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "EXPO LRV",
+      "chassis": "N21/N24",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": null,
+      "year_to": 1995,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "EXPO LRV",
+      "chassis": "N21W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 5,
+      "year_to": 1992,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N10, N20",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 1,
+      "year_to": 1997,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N11W/N13W/N21W/N21WG/N23W/N23WG/N28W/N28WG",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": null,
+      "year_to": 1997,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N60, N70",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N61W/N64W/N64WG/N71W/N73W/N73WG/N74W/N74WG",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MSB007/1.jpg",
+      "sha256": "0431bb8bc5a8690c52ff2d25aaac698ff27d3d0634248b26532865f8275c4321",
+      "bytes": 18375,
+      "image_url": "https://static.febest.de/3d/o/o1jdwm2/42.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MSB007/2.jpg",
+      "sha256": "b99be37638067d454bab89047f26b42c39081dea4480b732dc0988ab8c714d23",
+      "bytes": 127215,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmsb-007%2Fmsb-007.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MSB007/3.jpg",
+      "sha256": "23aa7c4c7e03f38c04df919208846c83ad8b831b57df034da0904ba1496079f8",
+      "bytes": 5789,
+      "image_url": "https://picture.new.by/images/4674/d1cde638adb0b4f7dd95b4ca5e86357a2d238dc5.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Dealer description matches: FEBEST, trodo and Amayama (MB871062 \"BUSHING,RR SUSP STABILIZER\") all say rear stabilizer bushing.",
+    "FEBEST and trodo give inner diameter 20 mm (FEBEST name \"D20\"). trodo EAN 4056111008073.",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "Analogs other than YAMATO J75051YMT come only from the gutap.am analog list (shop, unverified); gutap does not show their axle. YAMATO J75051YMT is also listed by trodo for MB871062 with fitting position Rear.",
+    "GSP 516839, MDR GSP-516839 and GSP-BR 516839 are listed by gutap as separate brands; kept as shown.",
+    "FEBEST-only fitment rows keep FEBEST model and frame names as written (e.g. \"CHARIOT/SPACE WAGON GRANDIS N33W/N43W\"); \"CHRYSLER IMPORT 1982-1996 [NA]\" is FEBEST wording for Chrysler-badged Mitsubishi imports, model not named.",
+    "Year differences: FEBEST lists SPACE WAGON N30,40# 1991.05-2000.11 and SPACE RUNNER 1991.06-1999.05, trodo gives 10/1991-10/1998 and 10/1991-08/1999; SPACE WAGON N84W FEBEST 1997.08-2004.04, trodo 10/1998-12/2004, gutap 1998-2004."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MSB007/febest/",
+      "at": "2026-11-23T20:11:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MSB-007 (form code checked: MSB-007)",
+      "at": "2026-11-23T20:11:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d20-msb_007",
+      "at": "2026-11-23T20:12:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MSB-007&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:14:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-msb-007",
+      "at": "2026-11-23T20:12:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MB871062&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:12:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mb871062",
+      "at": "2026-11-23T20:13:00Z",
+      "useful": true
+    }
+  ]
+}

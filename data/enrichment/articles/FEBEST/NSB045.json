@@ -1,0 +1,1417 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NSB045",
+    "code_norm": "NSB045",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка задней рессоры задняя"
+  },
+  "status": "done",
+  "researched_at": "2026-11-24T06:55:36Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NSB045/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:43:34Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/rear_leaf_spring_bushing_rear-nsb_045",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:44:09Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/imprint",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:47:29Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/55046eb000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:46:32Z",
+      "gave": [
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://partsouq.com/en/search/all?q=55046EB000",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:47:23Z",
+      "gave": [
+        "made_in",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/bush-leaf-spring-febest-nsb-045",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:53:36Z",
+      "gave": [
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55046EB000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:54:00Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55046EB70C&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:55:19Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.trodo.com/catalogsearch/result?q=550467Z000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:55:36Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear leaf spring bushing, rear",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Втулка листовой рессоры",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ռեսորի վտուլկա",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3"
+      ]
+    }
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s5"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55046-EB000",
+      "code_norm": "55046EB000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55046-EB70C",
+      "code_norm": "55046EB70C",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55046-7Z000",
+      "code_norm": "550467Z000",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55046-3LM0A",
+      "code_norm": "550463LM0A",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-5008",
+      "code_norm": "725008",
+      "source_ids": [
+        "s1",
+        "s7",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBL-6509",
+      "code_norm": "SBL6509",
+      "source_ids": [
+        "s1",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00383-SX",
+      "code_norm": "7700383SX",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "47063",
+      "code_norm": "47063",
+      "source_ids": [
+        "s1",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE2599",
+      "code_norm": "PSE2599",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-1704",
+      "code_norm": "GM1704",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "SR22003",
+      "code_norm": "SR22003",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "23397",
+      "code_norm": "23397",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "760853",
+      "code_norm": "760853",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "74-27297",
+      "code_norm": "7427297",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T423397",
+      "code_norm": "T423397",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "64-12796",
+      "code_norm": "6412796",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "34649",
+      "code_norm": "34649",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P760853",
+      "code_norm": "P760853",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "NI-BS088",
+      "code_norm": "NIBS088",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE-CO",
+      "code": "34649",
+      "code_norm": "34649",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE-RCH",
+      "code": "34649",
+      "code_norm": "34649",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOODREM",
+      "code": "RR4382",
+      "code_norm": "RR4382",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "519042",
+      "code_norm": "519042",
+      "source_ids": [
+        "s1",
+        "s7",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00468036",
+      "code_norm": "00468036",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00463417",
+      "code_norm": "00463417",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "50Z1033A-OYO",
+      "code_norm": "50Z1033AOYO",
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "LSB-0034",
+      "code_norm": "LSB0034",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "193326",
+      "code_norm": "193326",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ1174",
+      "code_norm": "GOJ1174",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-1174",
+      "code_norm": "GOM1174",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-1174",
+      "code_norm": "RU1174",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADBP800599",
+      "code_norm": "ADBP800599",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "PICK UP",
+      "chassis": "D22",
+      "modification": "2.4",
+      "engine_code": "KA24DE",
+      "engine_cc": 2389,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PICK UP",
+      "chassis": "D22",
+      "modification": "3.3 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 4,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA",
+      "chassis": "D22",
+      "modification": "2.4",
+      "engine_code": "KA24DE",
+      "engine_cc": 2389,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 9,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA",
+      "chassis": "D22",
+      "modification": "3.3 4x4",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 4,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D23, D23T",
+      "modification": "2.5 dCi 4x4",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "XTERRA",
+      "chassis": "N50",
+      "modification": "4.0 4x4",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 195,
+      "power_hp": 265,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "XTERRA",
+      "chassis": "N50",
+      "modification": "4.0 4x4",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 198,
+      "power_hp": 269,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "XTERRA",
+      "chassis": "N50",
+      "modification": "4.0 4x4",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "E-NV200",
+      "chassis": "ME0M",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FRONTIER",
+      "chassis": "D22U",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FRONTIER",
+      "chassis": "D40",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FRONTIER",
+      "chassis": "D40B",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FRONTIER",
+      "chassis": "D40BB",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2016,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA",
+      "chassis": "D40M",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA",
+      "chassis": "D40L",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA",
+      "chassis": "D40T",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA",
+      "chassis": "D40TT",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200",
+      "chassis": "M20X",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NV200 TAXI",
+      "chassis": "M20XY",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2013,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "XTERRA",
+      "chassis": "N50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "XTERRA",
+      "chassis": "WD22",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40TT, D40T, D40M, D40BB",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "2.5 dCi",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "2.5 dCi",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "2.5 dCi",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "3.0 dCi 4WD",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2004,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "2.5 dCi",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 106,
+      "power_hp": 144,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D40",
+      "modification": "3.0 dCi",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D23, D23T",
+      "modification": "2.5 dCi 4x4",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D23, D23T",
+      "modification": "2.5 dCi",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "NAVARA NP300",
+      "chassis": "D23, D23T",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 124,
+      "power_hp": 169,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "XTERRA",
+      "chassis": "N50",
+      "modification": "4.0",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 198,
+      "power_hp": 269,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "at leaf spring hanger",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NSB045/1.jpg",
+      "sha256": "a71afed3ad06d1f38c74b1b1d08a42223f03665a47c266d1d6128f449b51ab17",
+      "bytes": 180586,
+      "image_url": "https://static.febest.de/images/big/r/r1o8ro1_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NSB045/2.jpg",
+      "sha256": "f2f3d0bafe7e3189e722c80769488d9d2032148e23d63bc4396032db5f0ee949",
+      "bytes": 40017,
+      "image_url": "https://static.amayama.com/amayama2/1676253372611_big.jpg",
+      "source_id": "s4"
+    },
+    {
+      "file": "photos/FEBEST/NSB045/3.jpg",
+      "sha256": "f4e711f3d34f93ba173ea67f967f15c0bf144c6010603a569ac01f6b4f0ef3e7",
+      "bytes": 6112,
+      "image_url": "https://picture.new.by/images/4674/4de7ff266f82007e614a4ef134f309356b266366.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "febest.de names the part \"REAR LEAF SPRING BUSHING REAR\" (a rear-axle leaf spring bushing; the second \"rear\" probably means the rear eye of the spring, not confirmed). The dealer description matches.",
+    "OE 55046-EB000 is confirmed by febest.de, amayama.com (FEBEST NSB045 listed as aftermarket alternative of 55046-EB000 \"BUSH-REAR SPRING\") and partsouq.com (FEBEST NSB045 \"BUSH REAR SPRING\" offered for 55046EB000).",
+    "OE 55046-EB70C, 55046-7Z000 and 55046-3LM0A come only from gutap.am. amayama.com names each of them Nissan \"Bush-Rear Spring\" (55046-EB70C: Frontier, Navara; 55046-7Z000: Frontier, Xterra), but does not link them to NSB045.",
+    "Fitment differs by source: febest.de lists Frontier D22/D40, Navara D40, Xterra WD22/N50, NV200 and E-NV200 (no engines); gutap.am lists Pick Up D22, Navara D22, Navara NP300 D23 and Xterra N50 with engines. Navara NP300 D23 is shown only by gutap.am. amayama.com lists Frontier, Navara, Xterra and engines QR25DE, V9X, VQ40DE, YD25DDTI for 55046-EB000.",
+    "febest.de start dates for regional variants were merged to the earliest one (E-NV200 2014.04-2014.06, Frontier D40 2004.10/2009.08, Navara D40M 2005.05/2007.05, Navara D40T 2006.12-2008.03). gutap.am year_to \"11.2026\" (still in production) is stored as null.",
+    "FEBEST brand country Germany: Febest Autoteile GmbH, Berlin (febest.de imprint). made_in China from partsouq.com.",
+    "gutap.am and trodo.com data both probably come from TecDoc. trodo.com (product page and OE searches, 2026-11-24) gives the fitting position \"at leaf spring hanger\" for NSB-045; febest.de gives rear axle.",
+    "OE 55046-EB70C and 55046-7Z000 are now confirmed by gutap.am and trodo.com (trodo NSB-045 OE list: 55046 EB70C, 55046 7Z000, 55046 EB000). 55046-3LM0A comes only from gutap.am; trodo search for 550463LM0A found no products.",
+    "All analogs found on trodo.com are rear-axle leaf spring bushes or mountings (positions shown in the search list: Rear Axle, Rear Axle Upper, at leaf spring hanger, Rear Axle both sides). No front-axle part was found.",
+    "GSP 519042: gutap.am names it a stabilizer bushing, trodo.com lists it as \"Bush, leaf spring\", Rear Axle, under OE 55046EB000, 55046EB70C and 550467Z000. Stored as an analog because trodo shows the same part type; check before selling.",
+    "Analogs GOOM LSB-0034, FEBI BILSTEIN 193326, JAPKO GOJ1174, ASHIKA GOM-1174, JAPANPARTS RU-1174 and BLUE PRINT ADBP800599 were found only by the trodo.com search for OE 55046EB70C (position Rear Axle / Rear Axle Upper); TEDGUM 00468036 and 00463417 only by the search for 55046EB000. They are not linked to NSB-045 directly.",
+    "NPS N400N116 (gutap.am: control arm bushing) is still left out: part type does not match and trodo did not list it.",
+    "trodo.com lists Navara NP300 D40 (pickup and Platform/Chassis) with engines YD25DDTi, V9X and QR25DE; febest.de lists Navara D40 chassis variants without engines. They are kept as separate rows. trodo \"0/0\" end dates are stored as null."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NSB045/febest/ (gutap.js)",
+      "at": "2026-11-23T20:43:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=NSB-045 (form showed NSB-045)",
+      "at": "2026-11-23T20:43:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_leaf_spring_bushing_rear-nsb_045",
+      "at": "2026-11-23T20:44:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSB-045&product_list_limit=48&product_list_order=price and then q=NSB045 (time is the reading after both)",
+      "at": "2026-11-23T20:44:45Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55046EB000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:45:17Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20NSB-045&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:45:56Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=72-5008&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:46:22Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55046eb000",
+      "at": "2026-11-23T20:46:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/550467z000",
+      "at": "2026-11-23T20:46:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55046eb70c",
+      "at": "2026-11-23T20:46:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/550463lm0a",
+      "at": "2026-11-23T20:46:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=55046EB000",
+      "at": "2026-11-23T20:47:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/imprint",
+      "at": "2026-11-23T20:47:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSB-045&product_list_limit=48&product_list_order=price (trodo.js, 1 result: FEBEST NSB-045)",
+      "at": "2026-11-24T06:52:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-leaf-spring-febest-nsb-045 (trodo.js, 6 models complete)",
+      "at": "2026-11-24T06:53:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55046EB000&product_list_limit=48&product_list_order=price (trodo.js, 9 results)",
+      "at": "2026-11-24T06:54:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=550463LM0A&product_list_limit=48&product_list_order=price (no products found)",
+      "at": "2026-11-24T06:54:57Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55046EB70C&product_list_limit=48&product_list_order=price (trodo.js, 12 results)",
+      "at": "2026-11-24T06:55:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=550467Z000&product_list_limit=48&product_list_order=price (trodo.js, 3 results)",
+      "at": "2026-11-24T06:55:36Z",
+      "useful": true
+    }
+  ]
+}

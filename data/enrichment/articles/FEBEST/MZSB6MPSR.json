@@ -1,0 +1,668 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MZSB6MPSR",
+    "code_norm": "MZSB6MPSR",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:05:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d22_5-mzsb_6mpsr",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:02:26Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MZSB6MPSR/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:02:38Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-mzsb-6mpsr",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:03:33Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mazda/gp9a28156",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:04:12Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D22.5",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի կայունացուցիչի (ստաբիլիզատորի) վտուլկա D22.5",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "GP9A-28-156",
+      "code_norm": "GP9A28156",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD5510W",
+      "code_norm": "TD5510W",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K200807",
+      "code_norm": "K200807",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV175TZ",
+      "code_norm": "ZV175TZ",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL25035",
+      "code_norm": "BL25035",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "75-13981",
+      "code_norm": "7513981",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "65-22099",
+      "code_norm": "6522099",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "MZ-BS108",
+      "code_norm": "MZBS108",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "550110",
+      "code_norm": "550110",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.3 MPS Turbo (GG3P)",
+      "engine_code": "L3-VDT; L3KG",
+      "engine_cc": 2261,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "Mazdaspeed Atenza",
+      "chassis": "GG",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "1.8",
+      "engine_code": "L829; L8-DE; L813",
+      "engine_cc": 1798,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.0 (GGEP, GG10)",
+      "engine_code": "LF-DE; LF17; LF18",
+      "engine_cc": 1999,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.0 (GGEP, GG10)",
+      "engine_code": "LFF7; LF-VE",
+      "engine_cc": 1999,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.3 (GG3P)",
+      "engine_code": "L3C1; L3-VE",
+      "engine_cc": 2261,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.3",
+      "engine_code": "L3C1",
+      "engine_cc": 2261,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.0 DI (GG14)",
+      "engine_code": "RF5C",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.0 DI (GG14)",
+      "engine_code": "RF7J; RF5C",
+      "engine_cc": 1998,
+      "power_kw": 89,
+      "power_hp": 121,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.0 DI (GG14)",
+      "engine_code": "RF7J",
+      "engine_cc": 1998,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "1.8",
+      "engine_code": "L8-VE; L813",
+      "engine_cc": 1798,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.0 (GGES)",
+      "engine_code": "LF-DE; LF17; LF18",
+      "engine_cc": 1999,
+      "power_kw": 104,
+      "power_hp": 141,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.0 (GGES)",
+      "engine_code": "LFF7; LF-VE",
+      "engine_cc": 1999,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.3 (GG3S)",
+      "engine_code": "L3C1; L3-VE",
+      "engine_cc": 2261,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.0 DI (GG14)",
+      "engine_code": "RF5C",
+      "engine_cc": 1998,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.0 DI (GG14)",
+      "engine_code": "RF7J; RF5C",
+      "engine_cc": 1998,
+      "power_kw": 89,
+      "power_hp": 121,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6",
+      "chassis": "GG",
+      "modification": "2.0 DI (GG14)",
+      "engine_code": "RF7J",
+      "engine_cc": 1998,
+      "power_kw": 105,
+      "power_hp": 143,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MZSB6MPSR/1.jpg",
+      "sha256": "2f3f8a4056c7525999b35d5d8740c2cfaee2fbff7ba6f5935a6f5a6bd6605105",
+      "bytes": 79254,
+      "image_url": "https://static.febest.de/images/big/i/i5n3158_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MZSB6MPSR/2.jpg",
+      "sha256": "7af52cb96dda7926f61619ce8ee17db47ce042bd5c49f50fe706473a8a0eabc6",
+      "bytes": 130103,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmzsb-6mpsr%2Fmzsb-6mpsr.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MZSB6MPSR/3.jpg",
+      "sha256": "c4f6dc637af52cd70a86d8bac105ccc38f26ec406f4a0bf7aaf03b761dd768d3",
+      "bytes": 23645,
+      "image_url": "https://picture.new.by/images/4674/370a11a5def4d8cb700b9065c62776727ffee170.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Fitment conflict: FEBEST (brand catalog) lists only MAZDA 6 MPS GG 2005-2007 [EU] and MAZDA SPEED ATENZA GG 2005-2007 [JP], bar diameter 22.5 mm. trodo.com and gutap.am list all Mazda 6 GG saloon/hatchback engines 2002-2007. amayama.com lists Mazda Atenza and Mazda6 MPS for OE GP9A28156. Treat non-MPS Mazda 6 GG rows (trodo/gutap only) with care: check the rear bar diameter.",
+    "The MPS Turbo row combines trodo (2.3 MPS Turbo GG3P, 12/2005-08/2007) with FEBEST \"MAZDA 6 MPS GG 2005-2007\"; FEBEST gives no body type or engine.",
+    "Mazdaspeed Atenza is the Japanese-market name of the Mazda 6 MPS; FEBEST marks it [JP] and gives no body or engine.",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "gutap.am analogs (ZZVF, JIKIU, DYS, TALOSA, KAUTEK, GSP) are from one shop only; their axle position was not confirmed (not found on trodo.com). gutap also listed FIRST LINE FSK7317K and BORG & BECK BSK7317K as \"stabilizer link repair kit\"; left out as a different part type.",
+    "DELPHI TD5510W and MOOG K200807 come from the trodo.com OE number list of this product; searching trodo.com for them returns only FEBEST MZSB-6MPSR.",
+    "Dealer description (rear stabilizer bush) matches the sources."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/catalog?code=MZSB-6MPSR (shows MZSB-6MPSR, Total 1)",
+      "at": "2026-11-23T20:02:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d22_5-mzsb_6mpsr",
+      "at": "2026-11-23T20:02:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/MZSB6MPSR/febest/",
+      "at": "2026-11-23T20:02:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MZSB-6MPSR&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:02:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=GP9A28156&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-23T20:03:08Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=GP9A-28-156&product_list_limit=48&product_list_order=price (unrelated results)",
+      "at": "2026-11-23T20:03:16Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-mzsb-6mpsr",
+      "at": "2026-11-23T20:03:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=TD5510W&product_list_limit=48&product_list_order=price (only FEBEST MZSB-6MPSR, Rear Axle)",
+      "at": "2026-11-23T20:03:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=K200807&product_list_limit=48&product_list_order=price (only FEBEST MZSB-6MPSR, Rear Axle)",
+      "at": "2026-11-23T20:03:57Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=550110&product_list_limit=48&product_list_order=price (no GSP product)",
+      "at": "2026-11-23T20:04:00Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FSK7317K&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-23T20:04:02Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/gp9a28156",
+      "at": "2026-11-23T20:04:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=65-22099&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-23T20:04:40Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MZ-BS108&product_list_limit=48&product_list_order=price (unrelated results)",
+      "at": "2026-11-23T20:04:42Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BL25035&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-23T20:04:45Z",
+      "useful": false
+    }
+  ]
+}

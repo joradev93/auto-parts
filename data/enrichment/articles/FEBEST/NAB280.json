@@ -1,0 +1,717 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB280",
+    "code_norm": "NAB280",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего дифференциала"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:50:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_differential_bushing-nab_280",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:46:51Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NAB280/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:46:19Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.amayama.com/en/part/nissan/55470eb300",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:49:09Z",
+      "gave": [
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/mounting-differential-febest-nab-280",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:59:11Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55470EB300&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:59:26Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear differential bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора дифференциала",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի դիֆերենցիալի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55470-EB300",
+      "code_norm": "55470EB300",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-6547",
+      "code_norm": "726547",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-R51DIF",
+      "code_norm": "0201R51DIF",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-02039-SX",
+      "code_norm": "7702039SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED35897",
+      "code_norm": "TED35897",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J51050AYMT",
+      "code_norm": "J51050AYMT",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22203",
+      "code_norm": "BH22203",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-NS-060B",
+      "code_norm": "ZTTNS060B",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-1256",
+      "code_norm": "GOM1256",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ1256",
+      "code_norm": "GOJ1256",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-1256",
+      "code_norm": "RU1256",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0702",
+      "code_norm": "GV0702",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASLYX",
+      "code": "AS-506876",
+      "code_norm": "AS506876",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ALP",
+      "code": "ALP-005409",
+      "code_norm": "ALP005409",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "550212",
+      "code_norm": "550212",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R51M",
+      "modification": "[AR]",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R51M",
+      "modification": "[EL]",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R51M",
+      "modification": "[ER]",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R51M",
+      "modification": "[GR]",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER SPN",
+      "chassis": "R51M",
+      "modification": "[GL]",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "4.0 4WD",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 198,
+      "power_hp": 269,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "2.5 dCi (RWD)",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "3.0 dCi 4WD",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M",
+      "chassis": "Y51",
+      "modification": "30d",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "4.0 4WD",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "4.0",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III VAN",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4x4 (R51M)",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III VAN",
+      "chassis": "R51",
+      "modification": "3.0 dCi 4x4 (R51M)",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s4",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB280/1.jpg",
+      "sha256": "cdb22c8fe039cec830e7b99e1b2fbac9d12a0943baa00175a75c51d89bb283d1",
+      "bytes": 101574,
+      "image_url": "https://static.febest.de/images/big/n/n2ti6k3_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB280/3.jpg",
+      "sha256": "68623a2c20ba54ea9708c4b2f50b8841518aeab4c5cc350f527d90405f8c1ce2",
+      "bytes": 23556,
+      "image_url": "https://picture.new.by/images/4674/956610415d61b19a009d7fe0a96b1290175c1103.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NAB280/4.jpg",
+      "sha256": "630e0fbc1167b945f5855aaed0617313096340d959ef7c47ce8bd71515b0357b",
+      "bytes": 130331,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-280%2Fnab-280.jpg",
+      "source_id": "s4"
+    }
+  ],
+  "notes": [
+    "Dealer description matches the sources: FEBEST NAB-280 is a rear differential mount bushing for Nissan Pathfinder R51 (OE 55470-EB300, Nissan name \"Insulator-Differential Mounting\").",
+    "gutap.am and trodo.com data (fitment, OE, analogs) probably both come from TecDoc. On 2026-11-23 trodo.com search showed no results (a temporary block); on 2026-11-24 trodo.com showed the product \"Mounting, differential FEBEST NAB-280\" with fitting position Rear Axle, Rear, OE NISSAN 55470 EB300 and CTR GV0702.",
+    "Pathfinder R51 rows are marked verified with amayama.com, which lists 55470-EB300 for Nissan Pathfinder with engines V9X, VQ40DE, YD25DDTI (no years or chassis given there), and now also with trodo.com. gutap.am shows years_to 11.2026 (open end), stored as null; trodo.com also shows an open end (0/0) for these rows.",
+    "febest.de fitment uses frame R51M with market codes [AR] [EL] [ER] [GR] [GL] and years 2005.01 to 2013.06 / 2014.11 / 2015.07; gutap.am uses PATHFINDER III (R51) with engines and years 2005-2010 or open end.",
+    "INFINITI M (Y51) 30d is shown by gutap.am and trodo.com (03/2010, open end).",
+    "Analogs come from the gutap.am analog list. trodo.com search by 55470EB300 confirms YAMATO J51050AYMT (Rear Axle, Left, Right), MAXGEAR 72-6547 (Rear) and NTY ZTT-NS-060B (Rear); trodo.com lists CTR GV0702 among the NAB-280 OE numbers. The other analogs are gutap.am only (unverified). GOOM GM-0096 is listed under 55470EB300 by both gutap.am and trodo.com, but both name it a manual transmission mount, so it was left out as the part type does not match.",
+    "amayama.com lists FEBEST NAB280 as an aftermarket alternative for Nissan 55470EB300.",
+    "Photo 3.jpg is the FEBEST scheme showing NAB-280 at the rear subframe (gutap.am, picture.new.by). The gutap.am product photo looked the same as the febest.de photo, so it was not kept.",
+    "Year conflict: NISSAN PATHFINDER III 2.5 dCi (RWD) 174 hp is open-ended on gutap.am, but trodo.com (\"2.5 dCi\", 128 kW/174 PS) gives 01/2005-01/2010; year_to stays null.",
+    "New rows from trodo.com: PATHFINDER III 4.0 / 4.0 4WD VQ40DE 291 PS (01/2010-08/2014) and PATHFINDER III VAN (R51M) 2.5 dCi 190 PS and 3.0 dCi 231 PS (03/2013-08/2014); verified together with amayama.com engine list. They overlap the febest.de R51M rows, which give no engines.",
+    "Photo 4.jpg is the trodo.com product photo of NAB-280: the same picture as the febest.de photo 1.jpg, but without the FEBEST watermark."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB280/febest/",
+      "at": "2026-11-23T20:46:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog (form search NAB-280 after Clear, Total 1)",
+      "at": "2026-11-23T20:46:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_differential_bushing-nab_280",
+      "at": "2026-11-23T20:46:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-280&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:46:58Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20NAB-280&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:47:15Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55470EB300&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:47:18Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55470-EB300&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:47:56Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=72-6547&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:48:07Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20differential&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:48:45Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB280&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:48:59Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55470eb300",
+      "at": "2026-11-23T20:49:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-280&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T06:58:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/mounting-differential-febest-nab-280",
+      "at": "2026-11-24T06:59:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55470EB300&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T06:59:26Z",
+      "useful": true
+    }
+  ]
+}

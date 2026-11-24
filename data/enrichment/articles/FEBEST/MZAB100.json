@@ -1,0 +1,859 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MZAB100",
+    "code_norm": "MZAB100",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего продольного рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:18:40Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/bushing_rear_trailing_arm-mzab_100",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:15:53Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MZAB100/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:15:08Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mzab-100",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:16:26Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=EG2128200&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:16:52Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mazda/eh4628200",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:17:10Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mazda/eh4628250",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:17:24Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/mazda/eg2128200c",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:17:25Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear trailing arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի երկայնական լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, trailing arm",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EH46-28-200",
+      "code_norm": "EH4628200",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EH46-28-250",
+      "code_norm": "EH4628250",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EH44-28-200",
+      "code_norm": "EH4428200",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EH44-28-250",
+      "code_norm": "EH4428250",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG21-28-200B",
+      "code_norm": "EG2128200B",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG21-28-200C",
+      "code_norm": "EG2128200C",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG21-28-250B",
+      "code_norm": "EG2128250B",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG21-28-250C",
+      "code_norm": "EG2128250C",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG25-28-200A",
+      "code_norm": "EG2528200A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG25-28-200B",
+      "code_norm": "EG2528200B",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG25-28-200C",
+      "code_norm": "EG2528200C",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG25-28-250A",
+      "code_norm": "EG2528250A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG25-28-250B",
+      "code_norm": "EG2528250B",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "EG25-28-250C",
+      "code_norm": "EG2528250C",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-6687",
+      "code_norm": "726687",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J53023AYMT",
+      "code_norm": "J53023AYMT",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-MZ-015C",
+      "code_norm": "ZTTMZ015C",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0501-ERR1",
+      "code_norm": "0501ERR1",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED13460",
+      "code_norm": "TED13460",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD5602W",
+      "code_norm": "TD5602W",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD5602W-11B1",
+      "code_norm": "TD5602W11B1",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "K201449",
+      "code_norm": "K201449",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9980",
+      "code_norm": "C9980",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-0773",
+      "code_norm": "23070773",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MILES",
+      "code": "DB69148",
+      "code_norm": "DB69148",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH25086",
+      "code_norm": "BH25086",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "535832",
+      "code_norm": "535832",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "536983",
+      "code_norm": "536983",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "37-34634",
+      "code_norm": "3734634",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "57-25604",
+      "code_norm": "5725604",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5714",
+      "code_norm": "GM5714",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "MZ-BS106",
+      "code_norm": "MZBS106",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZENTPARTS",
+      "code": "Z43451",
+      "code_norm": "Z43451",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RIDEX",
+      "code": "251T1050",
+      "code_norm": "251T1050",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RODRUNNER",
+      "code": "R0131106",
+      "code_norm": "R0131106",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "JP market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "GEN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "EU market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "USA market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.5 MZR (ER10L)",
+      "engine_code": "L5-VE",
+      "engine_cc": 2488,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.2 MZR-CD AWD (ER10A)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.2 MZR-CD AWD (ER10A)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo AWD (ER3P)",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2009,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo AWD (ER3P)",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo AWD (ER103, ER3P)",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 DISi",
+      "engine_code": "L3K7",
+      "engine_cc": 2261,
+      "power_kw": 177,
+      "power_hp": 241,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 AWD",
+      "engine_code": "L3-VDT",
+      "engine_cc": 2261,
+      "power_kw": 182,
+      "power_hp": 248,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "CX-7",
+      "chassis": "ER",
+      "modification": "2.3 MZR DISI Turbo (ER3P)",
+      "engine_code": "L3-VDT; L3Y7",
+      "engine_cc": 2261,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MZAB100/1.jpg",
+      "sha256": "b545bd884f5d65946028ad889bd4b4242fb1233c92a34042266118a5c1d191d1",
+      "bytes": 192388,
+      "image_url": "https://static.febest.de/images/big/y/y3rqe65_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MZAB100/2.jpg",
+      "sha256": "a8f4cec74379e6ed4d6376b7493ddd532850d2f972da83a0619b6b575a69d759",
+      "bytes": 97794,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmzab-100%2Fmzab-100.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MZAB100/3.jpg",
+      "sha256": "e6e737fe7b76427e839469b2804c8a278be6d9c4263d21cd4b1d274d8e5e4200",
+      "bytes": 5436,
+      "image_url": "https://picture.new.by/images/4674/1858bfe27c93f570cf7698c402f783bf0cf4bc63.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "All Mazda OE numbers are whole trailing link (arm) assembly numbers, not the bushing alone: febest.de marks EH46-28-200 with \"#\" (assembled unit OE number); amayama names EH46-28-200 and EG21-28-200C \"Trailing link (R)\" and EH46-28-250 \"Trailing link (L)\". The bushing has no side, so links of both sides are kept; it is not sold separately by Mazda in these sources.",
+    "Position: febest.de says rear trailing arm; trodo.com says \"Rear Axle Upper, Front\" (front bushing of the rear trailing link).",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "DELPHI analog differs between sources: trodo.com lists TD5602W, gutap.am lists TD5602W-11B1; kept both, unverified.",
+    "febest.de fitment rows are per market (JP 2006-2010, GEN 2007-2011, EU 2007-2012, USA 2007-2012), no engine data.",
+    "Fitment row \"2.3 MZR DISI Turbo (ER3P) L3-VDT; L3Y7\" is shown only by trodo.com."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MZAB100/febest/ (gutap.js extractor)",
+      "at": "2026-11-23T20:15:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MZAB-100 (form and result showed code MZAB-100), then https://febest.de/en/details/bushing_rear_trailing_arm-mzab_100",
+      "at": "2026-11-23T20:15:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MZAB-100&product_list_limit=48&product_list_order=price, then product page https://www.trodo.com/control-arm-trailing-arm-bush-febest-mzab-100 (trodo.js)",
+      "at": "2026-11-23T20:16:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=EH4628200&product_list_limit=48&product_list_order=price (0 results)",
+      "at": "2026-11-23T20:16:51Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=EG2128200&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:16:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/eh4628200",
+      "at": "2026-11-23T20:17:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/eh4628250",
+      "at": "2026-11-23T20:17:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/eg2128200c",
+      "at": "2026-11-23T20:17:25Z",
+      "useful": true
+    }
+  ]
+}

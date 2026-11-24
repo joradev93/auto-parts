@@ -1,0 +1,1895 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB2Y34",
+    "code_norm": "NAB2Y34",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок переднего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-24T07:03:42Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NAB2Y34/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:54:33Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/front_arm_bushing-nab_2y34",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:55:20Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.amayama.com/en/part/suzuki/4623165j00",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:57:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/54500ag500",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:57:33Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/545609x501",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:57:46Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/toyota/48068b4011",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:57:53Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-2y34",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:02:41Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/catalogsearch/result?q=545609X501&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:03:40Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4623165J00&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:03:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front arm bushing",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower, rear",
+    "source_ids": [
+      "s7",
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-AG500",
+      "code_norm": "54500AG500",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501AG500",
+      "code_norm": "54501AG500",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500AR000",
+      "code_norm": "54500AR000",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501AR000",
+      "code_norm": "54501AR000",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500MD00A",
+      "code_norm": "54500MD00A",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501MD00A",
+      "code_norm": "54501MD00A",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500MB40C",
+      "code_norm": "54500MB40C",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501MB40C",
+      "code_norm": "54501MB40C",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500LC10A",
+      "code_norm": "54500LC10A",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501LC10A",
+      "code_norm": "54501LC10A",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54560-9X501",
+      "code_norm": "545609X501",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUZUKI",
+      "code": "46231-65J00",
+      "code_norm": "4623165J00",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUZUKI",
+      "code": "4623165J00000",
+      "code_norm": "4623165J00000",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48068-B4011",
+      "code_norm": "48068B4011",
+      "source_ids": [
+        "s1",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48068B4010",
+      "code_norm": "48068B4010",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48069B4010",
+      "code_norm": "48069B4010",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "TOYOTA",
+      "code": "48069B4011",
+      "code_norm": "48069B4011",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "DAIHATSU",
+      "code": "48068B4011",
+      "code_norm": "48068B4011",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "DAIHATSU",
+      "code": "48068B4010",
+      "code_norm": "48068B4010",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "DAIHATSU",
+      "code": "48069B4010",
+      "code_norm": "48069B4010",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "DAIHATSU",
+      "code": "48069B4011",
+      "code_norm": "48069B4011",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "514992",
+      "code_norm": "514992",
+      "source_ids": [
+        "s1",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "N400N51",
+      "code_norm": "N400N51",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0701-GVRU",
+      "code_norm": "0701GVRU",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-896",
+      "code_norm": "RU896",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ896",
+      "code_norm": "GOJ896",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-896",
+      "code_norm": "GOM896",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10067",
+      "code_norm": "PSE10067",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5794",
+      "code_norm": "GM5794",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22054",
+      "code_norm": "BH22054",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "B8735K",
+      "code_norm": "B8735K",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "58673",
+      "code_norm": "58673",
+      "source_ids": [
+        "s1",
+        "s8",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "760489",
+      "code_norm": "760489",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T458673",
+      "code_norm": "T458673",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "21440",
+      "code_norm": "21440",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P760489",
+      "code_norm": "P760489",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "700105",
+      "code_norm": "700105",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "37-14109",
+      "code_norm": "3714109",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "57-22211",
+      "code_norm": "5722211",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OSSCA",
+      "code": "58843",
+      "code_norm": "58843",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MPBS",
+      "code": "4304807-00/80SHA",
+      "code_norm": "43048070080SHA",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "842611",
+      "code_norm": "842611",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "CAS-0911",
+      "code_norm": "CAS0911",
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-6798",
+      "code_norm": "726798",
+      "source_ids": [
+        "s8",
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J41065AYMT",
+      "code_norm": "J41065AYMT",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00425-SX",
+      "code_norm": "7700425SX",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "1.6 4WD (JB416)",
+      "engine_code": "M16A",
+      "engine_cc": 1586,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "2.0 4WD (TD54V, JB420)",
+      "engine_code": "J20A",
+      "engine_cc": 1995,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "1.9 DDiS 4WD (JT419, TD44, JB419WD)",
+      "engine_code": "F9QB, F9QC",
+      "engine_cc": 1870,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "2.0 RWD (JB420)",
+      "engine_code": "J20A",
+      "engine_cc": 1995,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "1.6 RWD (JB416)",
+      "engine_code": "M16A",
+      "engine_cc": 1586,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "3.2 4WD (TDB4, JT632, JB632)",
+      "engine_code": "N32A",
+      "engine_cc": 3195,
+      "power_kw": 171,
+      "power_hp": 233,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "2.4 4WD (JB424)",
+      "engine_code": "J24B",
+      "engine_cc": 2393,
+      "power_kw": 124,
+      "power_hp": 169,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "2.4 4WD (JT424, JB424, TDA4)",
+      "engine_code": "J24B",
+      "engine_cc": 2393,
+      "power_kw": 122,
+      "power_hp": 166,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "2.4 RWD (JB424)",
+      "engine_code": "J24B",
+      "engine_cc": 2393,
+      "power_kw": 124,
+      "power_hp": 169,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "2.7 4WD (JB627, TD94V)",
+      "engine_code": "H27A",
+      "engine_cc": 2737,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "ESCUDO",
+      "chassis": "JB416, JB420, JB627",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "LIANA",
+      "chassis": null,
+      "modification": "1.6 FWD (RH416)",
+      "engine_code": "M16A",
+      "engine_cc": 1586,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "LIANA",
+      "chassis": null,
+      "modification": "1.6 4WD",
+      "engine_code": "M16A",
+      "engine_cc": 1586,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "LIANA",
+      "chassis": null,
+      "modification": "1.6 4WD",
+      "engine_code": "M16A",
+      "engine_cc": 1586,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 4,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "LIANA",
+      "chassis": null,
+      "modification": "1.6 4WD",
+      "engine_code": "M16A",
+      "engine_cc": 1586,
+      "power_kw": 79,
+      "power_hp": 107,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "LIANA",
+      "chassis": null,
+      "modification": "1.6 FWD",
+      "engine_code": "M16A",
+      "engine_cc": 1586,
+      "power_kw": 79,
+      "power_hp": 107,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "J2_, F7__",
+      "modification": "1.5 4x4",
+      "engine_code": "3SZ-VE",
+      "engine_cc": 1495,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "J2_, F7__",
+      "modification": "1.5 VVT-i RWD",
+      "engine_code": "3SZ-VE",
+      "engine_cc": 1495,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "J2_, F7__",
+      "modification": "1.3 VVT-i 4x4",
+      "engine_code": "K3-VE",
+      "engine_cc": 1298,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "J2_, F7__",
+      "modification": "1.5 VVT-i 4x4",
+      "engine_code": "3SZ-VE",
+      "engine_cc": 1495,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "J2_, F7__",
+      "modification": "1.5 VVT-i RWD",
+      "engine_code": "3SZ-VE",
+      "engine_cc": 1495,
+      "power_kw": 75,
+      "power_hp": 102,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q45 III",
+      "chassis": "F50",
+      "modification": "4.5",
+      "engine_code": "VK45DE",
+      "engine_cc": 4494,
+      "power_kw": 250,
+      "power_hp": 340,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RUSH",
+      "chassis": "F700_",
+      "modification": "1.5 RWD (J200E, F700)",
+      "engine_code": "3SZ-VE",
+      "engine_cc": 1495,
+      "power_kw": null,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "TOYOTA",
+      "model": "RUSH",
+      "chassis": "F700_",
+      "modification": "1.5 4WD (J210E)",
+      "engine_code": "3SZ-VE",
+      "engine_cc": 1495,
+      "power_kw": null,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CABSTAR",
+      "chassis": "F24M, F24W",
+      "modification": "28.11 / 32.11 / 35.11 DCI 2.5 (F24M)",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 81,
+      "power_hp": 110,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CABSTAR",
+      "chassis": "F24M, F24W",
+      "modification": "35.13 / 45.13 DCI 2.5 (F24M)",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CABSTAR",
+      "chassis": "F24M, F24W",
+      "modification": "35.14 DCI 3.0 (F24M)",
+      "engine_code": "ZD30DDTi",
+      "engine_cc": 2953,
+      "power_kw": 101,
+      "power_hp": 137,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CABSTAR",
+      "chassis": "F24M, F24W",
+      "modification": "35.15 / 45.15 DCI 3.0 (F24M)",
+      "engine_code": "ZD30, ZD30DDTi, ZD30H HD-5",
+      "engine_cc": 2953,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CABSTAR",
+      "chassis": "F24M, F24W",
+      "modification": "28.12 / 32.12 / 34.12 / 35.12 DCI 2.5 (F24M)",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CABSTAR",
+      "chassis": "F24M, F24W",
+      "modification": "35.14 / 45.14 DCI 2.5 (F24M)",
+      "engine_code": "YD25DDTi, YD25K3LD-5MI",
+      "engine_cc": 2488,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NT400 CABSTAR",
+      "chassis": "F24M",
+      "modification": "28.12 / 32.12 / 35.12 (F91AN, F24M)",
+      "engine_code": "YD25K3LD-5LO",
+      "engine_cc": 2488,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2014,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NT400 CABSTAR",
+      "chassis": "F24M",
+      "modification": "35.14 / 45.14",
+      "engine_code": "YD25K3LD-5MI",
+      "engine_cc": 2488,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2014,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NT400 CABSTAR",
+      "chassis": "F24M",
+      "modification": "35.15 / 45.15",
+      "engine_code": "YD25K3LD-5HO",
+      "engine_cc": 2488,
+      "power_kw": 107,
+      "power_hp": 146,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2014,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NT400 CABSTAR",
+      "chassis": "F24M",
+      "modification": "35.13",
+      "engine_code": "ZD30DDTi",
+      "engine_cc": 2953,
+      "power_kw": 96,
+      "power_hp": 130,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2016,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "NT400 CABSTAR",
+      "chassis": "F24M",
+      "modification": "35.15 / 45.15",
+      "engine_code": "ZD30DDTi",
+      "engine_cc": 2953,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2016,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CABSTAR",
+      "chassis": "F24W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CEDRIC/GLORIA",
+      "chassis": "Y34",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2004,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CIMA",
+      "chassis": "F50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PRESIDENT",
+      "chassis": "PF50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q45",
+      "chassis": "F50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2008,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q45",
+      "chassis": "F50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2005,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "J2_, F7__",
+      "modification": "1.3 VVT-i LPG 4x4",
+      "engine_code": "K3-VE",
+      "engine_cc": 1298,
+      "power_kw": 63,
+      "power_hp": 86,
+      "fuel": "petrol/LPG",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DAIHATSU",
+      "model": "TERIOS",
+      "chassis": "J2_, F7__",
+      "modification": "1.5 LPG 4x4",
+      "engine_code": "3SZ-VE",
+      "engine_cc": 1495,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol/LPG",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "CABSTAR",
+      "chassis": "F24M, F24W",
+      "modification": "34.110 DCI 2.5 (F24M)",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 82,
+      "power_hp": 111,
+      "fuel": "diesel",
+      "body": "platform/chassis",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUZUKI",
+      "model": "APV",
+      "chassis": null,
+      "modification": "1.6",
+      "engine_code": "G16A",
+      "engine_cc": 1590,
+      "power_kw": 68,
+      "power_hp": 92,
+      "fuel": "petrol",
+      "body": "bus",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUZUKI",
+      "model": "APV",
+      "chassis": null,
+      "modification": "1.6",
+      "engine_code": "G16A",
+      "engine_cc": 1590,
+      "power_kw": 68,
+      "power_hp": 92,
+      "fuel": "petrol",
+      "body": "platform/chassis",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "2.7 (JB627)",
+      "engine_code": "H27A",
+      "engine_cc": 2736,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "2.7 4WD (JB627)",
+      "engine_code": "H27A",
+      "engine_cc": 2737,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "1.9 DDiS (JB419WD, JB419XD)",
+      "engine_code": "F9QB",
+      "engine_cc": 1870,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 3,
+      "year_to": 2008,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "1.6 4WD (JB416)",
+      "engine_code": "M16A",
+      "engine_cc": 1586,
+      "power_kw": 77,
+      "power_hp": 105,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "1.6 4WD (TA74, JB416)",
+      "engine_code": "M16A",
+      "engine_cc": 1586,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUZUKI",
+      "model": "GRAND VITARA II",
+      "chassis": "JT, TE, TD",
+      "modification": "3.2 4WD (JB632, TDB4)",
+      "engine_code": "N32A",
+      "engine_cc": 3195,
+      "power_kw": 165,
+      "power_hp": 224,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 6,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB2Y34/1.jpg",
+      "sha256": "d882b13c586cb49506f6e2b6f313874aa5f90fd75b9e7c97a49925edf8238067",
+      "bytes": 167384,
+      "image_url": "https://static.febest.de/images/big/m/mig4awu_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NAB2Y34/2.jpg",
+      "sha256": "eec86ec65d012a66648d7043738e832f8d5839c24ae0757258d14fee158e29c8",
+      "bytes": 6768,
+      "image_url": "https://picture.new.by/images/4674/f65d3f02bfae72a0ca06d981f26e6fa4a4ca7f39.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB2Y34/3.jpg",
+      "sha256": "d6d6a710d248b034ba78dd0860f361660cfa5c976cae324d4ec546689f26bf1e",
+      "bytes": 6886,
+      "image_url": "https://picture.new.by/images/4674/810ac4ae4821d35fdea49b2f59c928c8d160e4f9.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "The dealer description (front arm bushing) matches febest.de (\"FRONT ARM BUSHING\").",
+    "This bushing has no side: it fits the left and right arms, so OE numbers of both arm sides are kept.",
+    "Assembly numbers: NISSAN 54500-AG500 is a complete front transverse link RH (amayama) and TOYOTA 48068-B4011 is a front lower arm sub-assembly RH (amayama); febest.de marks 54500-AG500 as an assembled unit OE number. The other NISSAN 54500/54501 numbers and the TOYOTA/DAIHATSU 48068/48069 numbers from gutap.am are most likely arm assemblies too (not checked one by one). They are OE numbers of whole arms, not of the bushing alone.",
+    "Component numbers: NISSAN 54560-9X501 is \"Bush-Lower Link\" (Cabstar) and SUZUKI 46231-65J00 is \"BUSH, REAR\" (Escudo) on amayama; both list FEBEST NAB2Y34 as an alternative. \"REAR\" probably means the rear bushing of the front lower arm; febest.de calls the part a front arm bushing.",
+    "Year conflicts: gutap.am shows DAIHATSU TERIOS and TOYOTA RUSH as still in production (to 11.2026); febest.de gives TERIOS J200/J210/J211 2006-2013 and RUSH 2006.01-2016.05 (JP) / 2008.11-2018.06 (GR, US). gutap.am Grand Vitara II 1.6 RWD and 2.4 rows are open-ended. Open-ended years are stored as year_to null.",
+    "gutap.am and trodo.com fitment and cross-refs probably both come from TecDoc data.",
+    "trodo.com gives the fitting position \"Rear, Lower Front Axle\" (the rear bushing of the front lower arm); febest.de says front arm bushing. This matches amayama SUZUKI 46231-65J00 \"BUSH, REAR\".",
+    "trodo.com lists the same 20 OE numbers as gutap.am, so they are verified; the assembly-number note above still applies to them.",
+    "trodo.com does not list TOYOTA RUSH or the febest.de-only Nissan models (Cedric/Gloria, Cima, President, Q45, Cabstar F24W).",
+    "Month conflict: INFINITI Q45 III 4.5 is 01.2001-07.2006 on gutap.am and 02.2001-06.2006 on trodo.com (gutap.am months kept). Months for other rows were added from trodo.com where gutap.am gave only years.",
+    "SUZUKI APV (Bus and Platform/Chassis), extra GRAND VITARA II versions, DAIHATSU TERIOS LPG versions and NISSAN CABSTAR 34.110 come from trodo.com only: unverified.",
+    "Removed NIPPARTS N4258001 (gutap.am analog): trodo.com shows it for the rear axle. Also left out from the trodo.com OE searches as other axle or unclear position: NTY ZTP-SU-016A, MERTZ M-S5875, OYODO 50Z8009A-OYO, TEDGUM 00659477 (rear axle); TEDGUM TED26439 and KAVO PARTS SCR-8521 (both axles listed).",
+    "New analogs MPBS, SIDEM, GOOM, MAXGEAR, YAMATO, STELLOX come from trodo.com searches by the component OE numbers NISSAN 54560-9X501 and SUZUKI 46231-65J00 (front axle positions). Arm assembly OE numbers were not searched."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB2Y34/febest/ (gutap.js)",
+      "at": "2026-11-23T20:54:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-2Y34 (form cleared, code typed, 1 result NAB-2Y34)",
+      "at": "2026-11-23T20:55:03Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_arm_bushing-nab_2y34",
+      "at": "2026-11-23T20:55:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/suzuki/4623165j00",
+      "at": "2026-11-23T20:57:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54500ag500",
+      "at": "2026-11-23T20:57:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/545609x501",
+      "at": "2026-11-23T20:57:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/toyota/48068b4011",
+      "at": "2026-11-23T20:57:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54500ar000 (page did not open, stopped amayama after a short browser check page)",
+      "at": "2026-11-23T20:57:53Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-2Y34&product_list_limit=48&product_list_order=price (trodo.js, 1 result FEBEST NAB-2Y34)",
+      "at": "2026-11-24T07:02:17Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-2y34 (trodo.js)",
+      "at": "2026-11-24T07:02:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=545609X501&product_list_limit=48&product_list_order=price (13 results)",
+      "at": "2026-11-24T07:03:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4623165J00&product_list_limit=48&product_list_order=price (13 results)",
+      "at": "2026-11-24T07:03:42Z",
+      "useful": true
+    }
+  ]
+}

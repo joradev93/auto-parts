@@ -1,0 +1,359 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NABS50B",
+    "code_norm": "NABS50B",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "САЙЛЕНТБЛОК"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:42:16Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_bushing_without_bracket_front_control_arm_hydro-nab_s50b",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:40:31Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NABS50B/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:40:00Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-s50b",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:40:59Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=54500CG200&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:41:32Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear bushing without bracket, front lower control arm (hydro)",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ստորին լծակի հետևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower control arm, rear bushing",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-CG200",
+      "code_norm": "54500CG200",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-CG000",
+      "code_norm": "54500CG000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-CG200",
+      "code_norm": "54501CG200",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-CG000",
+      "code_norm": "54501CG000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED37621",
+      "code_norm": "TED37621",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00276-SX",
+      "code_norm": "7700276SX",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "35 AWD",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle, lower control arm, rear bushing",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "35",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle, lower control arm, rear bushing",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "45 AWD",
+      "engine_code": "VK45DE",
+      "engine_cc": 4494,
+      "power_kw": 232,
+      "power_hp": 316,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle, lower control arm, rear bushing",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "45",
+      "engine_code": "VK45DE",
+      "engine_cc": 4494,
+      "power_kw": 232,
+      "power_hp": 316,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle, lower control arm, rear bushing",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "45 AWD",
+      "engine_code": "VK45DE",
+      "engine_cc": 4494,
+      "power_kw": 241,
+      "power_hp": 328,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower control arm, rear bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NABS50B/1.jpg",
+      "sha256": "622b0aafa049c82c9fa13efab3ce05c7e236632adf35c85f775453fe95f54875",
+      "bytes": 180603,
+      "image_url": "https://static.febest.de/images/big/i/i4ot4s5_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NABS50B/2.jpg",
+      "sha256": "b6cb06f31087d21f762cfe9790235725ead7f0b564e4fa379ca36c19a0a75a96",
+      "bytes": 133136,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-s50b%2Fnab-s50b.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NABS50B/3.jpg",
+      "sha256": "d91806f052a5375492e63f1f940f03f4fc5b03f0183d4f3b235ddd8bf97fa23a",
+      "bytes": 5893,
+      "image_url": "https://picture.new.by/images/4674/cd8ce043d1ca9455a83a1bb8a0a5125f2dc17662.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "All four NISSAN OE numbers are assembly numbers of the front lower control arm (febest.de marks 54500-CG200 with \"#\" = assembled unit OE number); the bushing itself has no separate OE number in the sources. 54500 is the right arm and 54501 the left arm (trodo search lists right/left arms for them); the bushing has no side (trodo: Lower Front Axle, Rear), so both sides are kept.",
+    "febest.de lists only the first generation S50: INFINITI FX45/35 S50 2002.11-2008.03 (CA, US markets), 2006.07-2008.08 (EL market), NISSAN FX45/35 S50 2003.03-2008.06 (GL market). trodo.com gives 2003-2008/12 for the same cars. Chassis S50 in the fitment rows comes from febest.de.",
+    "gutap.am and trodo.com also list INFINITI FX 45 AWD 328 hp from 2008 (second generation); febest.de does not list it. Kept as a separate row; chassis not given by the sources.",
+    "Analogs TEDGUM TED37621 and STELLOX 77-00276-SX come only from a trodo.com search by the arm OE number 54500CG200 (listed as rear bushing, front axle); not verified. ASVA 0201-S50B, GSP 516242 and A.B.S. 271561 from the same search were left out: their position does not show the rear bushing. FEBEST NAB-S50S is the front bushing of the same arm.",
+    "gutap.am analogs (JAPANPARTS BS-156R, KAVO SCA-6550 and others) are whole control arms, and FEBEST KAB-K5S/KAB-K5B, LEMFOERDER 45494 01, MOOG HY-SB-19413 look like bushings for other cars (Hyundai/Kia codes) linked by the shared number; none stored as analogs.",
+    "gutap.am and trodo.com probably both come from TecDoc data."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NABS50B/febest/",
+      "at": "2026-11-23T20:40:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=NAB-S50B (form shows NAB-S50B, Total 1)",
+      "at": "2026-11-23T20:40:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_bushing_without_bracket_front_control_arm_hydro-nab_s50b",
+      "at": "2026-11-23T20:40:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-S50B&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:40:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-s50b",
+      "at": "2026-11-23T20:40:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54500CG200&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:41:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54501CG000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:41:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=0201-S50B&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:41:35Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/mounting-control-trailing-arm-asva-0201-s50b (page did not load in time)",
+      "at": "2026-11-23T20:41:48Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=516242&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:41:51Z",
+      "useful": false
+    }
+  ]
+}

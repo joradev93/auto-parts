@@ -1,0 +1,374 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB127",
+    "code_norm": "MAB127",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "САЙЛЕНТБЛОК"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:33:06Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/bushing_rear_upper_trailing_rod-mab_127",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:30:11Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MAB127/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:29:26Z",
+      "gave": [
+        "name.ru",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-127",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:30:51Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr267543",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:31:40Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr210670",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:31:41Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear upper trailing rod",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի վերին ձգաձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, upper, front",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR267543",
+      "code_norm": "MR267543",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR210670",
+      "code_norm": "MR210670",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9964",
+      "code_norm": "C9964",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "RU-239",
+      "code_norm": "RU239",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH23130",
+      "code_norm": "BH23130",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF2013",
+      "code_norm": "TEF2013",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "550331",
+      "code_norm": "550331",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "fuel": "petrol",
+      "position": "rear axle, upper, front",
+      "model": "Pajero Junior",
+      "chassis": "H57A",
+      "modification": "1.1 4WD",
+      "engine_code": "4A31",
+      "engine_cc": 1095,
+      "power_kw": 59,
+      "power_hp": 80,
+      "body": "SUV",
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 4,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "petrol",
+      "position": "rear axle, upper, front",
+      "model": "Pajero Mini",
+      "chassis": "H51A, H53A",
+      "modification": "0.7",
+      "engine_code": "4A30",
+      "engine_cc": 659,
+      "power_kw": 38,
+      "power_hp": 52,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 8,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "petrol",
+      "position": "rear axle, upper, front",
+      "model": "Pajero Mini",
+      "chassis": "H56A, H58A",
+      "modification": "0.7 4WD",
+      "engine_code": "4A30T",
+      "engine_cc": 659,
+      "power_kw": 47,
+      "power_hp": 64,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 8,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "fuel": "petrol",
+      "position": "rear axle, upper, front",
+      "model": "Pajero Mini",
+      "chassis": "H56A, H58A",
+      "modification": "0.7 4WD",
+      "engine_code": "4A30",
+      "engine_cc": 659,
+      "power_kw": 38,
+      "power_hp": 52,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 8,
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB127/1.jpg",
+      "sha256": "9e28b3e8446bae4baf7a17efbfada1c949a078d73c5b323f36f37f805ea3759c",
+      "bytes": 207181,
+      "image_url": "https://static.febest.de/images/big/q/q65916e_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MAB127/2.jpg",
+      "sha256": "d22474977e4b7db123cb260d9e8282f30994602b53e4eeaaad9355db5fe6726d",
+      "bytes": 169573,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-127%2Fmab-127.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MAB127/3.jpg",
+      "sha256": "bbe59f698da984712fe0dc18e161c8c6e4a2f56dd4e4c1811c5f0dc1ead04bcb",
+      "bytes": 3859,
+      "image_url": "https://picture.new.by/images/4674/5098c79aad502d334977df91d49d3206872ef861.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "Position: febest.de names it the rear upper trailing rod bushing; trodo.com gives \"Rear Axle Upper, Front\". amayama.com names both OE numbers \"BUSHING,RR SUSP LWR ARM;BUSHING,RR SUSP UPR ARM\" (the same bushing is listed for the rear lower and upper arms).",
+    "febest.de lists only MR267543; MR210670 comes from gutap.am, trodo.com and amayama.com (same name, same weight 0.18 kg, same models Pajero Junior and Pajero Mini).",
+    "Pajero Mini years: trodo.com gives 10/1994-08/2012 for all three modifications; febest.de gives H51A/H56A 1994.10-1998.08 and H53A/H58A 1998.08-2012.06 [JPN] (also H51A/H56A 1996.06-1998.08 [GE]). Chassis H51A/H56A are the earlier cars, H53A/H58A the later ones.",
+    "Analogs (LYNXAUTO C9964, MASUMA RU-239, JIKIU BH23130, TATSUMI TEF2013, GSP 550331) come only from gutap.am; trodo.com searches for BH23130, 550331, C9964 found no matching bushing, and RU-239 found only a JAPANPARTS part (lower front axle), not MASUMA. Unverified.",
+    "Dealer description \"САЙЛЕНТБЛОК\" matches the sources."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MAB127/febest/",
+      "at": "2026-11-23T20:29:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MAB-127 (form cleared, code typed, result MAB-127)",
+      "at": "2026-11-23T20:29:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_upper_trailing_rod-mab_127",
+      "at": "2026-11-23T20:30:11Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search: MAB-127, then https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-127",
+      "at": "2026-11-23T20:30:51Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search: MR210670 (only FEBEST MAB-127)",
+      "at": "2026-11-23T20:31:13Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search: MR267543 (only FEBEST MAB-127)",
+      "at": "2026-11-23T20:31:25Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr267543",
+      "at": "2026-11-23T20:31:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr210670",
+      "at": "2026-11-23T20:31:41Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search: BH23130 (no results)",
+      "at": "2026-11-23T20:32:00Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search: 550331 (no matching bushing)",
+      "at": "2026-11-23T20:32:02Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search: RU-239 (only JAPANPARTS RU-239)",
+      "at": "2026-11-23T20:32:04Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search: C9964 (no results)",
+      "at": "2026-11-23T20:32:07Z",
+      "useful": false
+    }
+  ]
+}

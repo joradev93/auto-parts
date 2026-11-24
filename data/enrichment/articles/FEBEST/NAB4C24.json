@@ -1,0 +1,388 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB4C24",
+    "code_norm": "NAB4C24",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок подушки дифференциала"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:45:31Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NAB4C24/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:43:18Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/differential_mount_bushing-nab_4c24",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:44:29Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.amayama.com/en/part/nissan/554764n200",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:44:41Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/554194n200",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:45:03Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/55419ae400",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:45:07Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/mounting-differential-febest-nab-4c24",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:03:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=554764N200&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:04:20Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Differential mount bushing",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Опора дифференциала",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Դիֆերենցիալի բարձիկի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, both sides",
+    "source_ids": [
+      "s7"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55476-4N200",
+      "code_norm": "554764N200",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55419-4N200",
+      "code_norm": "554194N200",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55419-AE400",
+      "code_norm": "55419AE400",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "514970",
+      "code_norm": "514970",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-4C24",
+      "code_norm": "02014C24",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10949",
+      "code_norm": "PSE10949",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-514970",
+      "code_norm": "GSP514970",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "BASSARA",
+      "chassis": "JU30",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 11,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PRESAGE",
+      "chassis": "U30",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SERENA",
+      "chassis": "C24",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB4C24/1.jpg",
+      "sha256": "f45bea577dad05bbb7d668ff49a1fca1731f20df55d7e13784f73079e81a745a",
+      "bytes": 174961,
+      "image_url": "https://static.febest.de/images/big/g/g33o2q4_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NAB4C24/2.jpg",
+      "sha256": "6ad7e8a179462322e06101d8ba5219f4315a80d62a0d54336538ff93d841a7a9",
+      "bytes": 20355,
+      "image_url": "https://picture.new.by/images/4674/9652ceae638feb493511b8a9f4c7d201885398c5.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB4C24/3.jpg",
+      "sha256": "265d5524e21efd71e14907db3dd4f2a6e0af052d915d7cab470c84d1bbd622e0",
+      "bytes": 21547,
+      "image_url": "https://picture.new.by/images/4674/65c362d170a527f3aeefa88d5666349d25a5abbf.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "Dealer description (differential mount bushing) matches febest.de (DIFFERENTIAL MOUNT BUSHING) and gutap.am (Опора, дифференциал).",
+    "55419-4N200 and 55419-AE400 are assembly numbers: amayama.com names both BRACKET ASSEMBLY, DIFFERENTIAL MOUNTING (about 1.5 kg) and lists FEBEST NAB4C24 as their aftermarket alternative. The bushing alone is 55476-4N200 (INSULATOR, DIFFERENTIAL MOUNTING). febest.de lists only 55476-4N200.",
+    "amayama.com: 55419-4N200 and 55476-4N200 fit Nissan Serena (QR20DE, SR20DE, YD25DDTI); 55419-AE400 fits Nissan Bassara and Presage (QR25DE). amayama gives no chassis, so these are not stored as fitment rows.",
+    "Fitment rows come only from febest.de (all marked [JP], Japanese-market cars). gutap.am showed no applicability list; the trodo.com product page shows no compatible vehicles list either.",
+    "trodo.com lists the same three Nissan OE numbers as febest.de/gutap.am (incl. the two assembly numbers). trodo search by 55476-4N200 shows FEBEST NAB-4C24 and ASVA 0201-4C24, both with fitting position Rear Axle, both sides. gutap.am and trodo.com probably both come from TecDoc data.",
+    "Analogs GSP 514970, PATRON PSE10949 and MDR GSP-514970 come only from gutap.am (shop), so they are unverified; trodo search for GSP 514970 did not show it. gutap labels GSP 514970 as stabilizer bushing and ASVA 0201-4C24 as arm bushing (generic shop categories); trodo names ASVA 0201-4C24 a control/trailing arm mounting.",
+    "Position rear axle comes from trodo.com search results; the FEBEST scheme (photo 3) also shows the part on the rear subframe near the differential.",
+    "Brand country left null: gutap.am shows the maker address FEBEST GmbH, Lautzenhausen, but no country.",
+    "Photo 3 is the FEBEST position scheme, not a product photo."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB4C24/febest/",
+      "at": "2026-11-23T20:43:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-4C24 (no results)",
+      "at": "2026-11-23T20:43:28Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB4C24 (no results)",
+      "at": "2026-11-23T20:43:38Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=554194N200 (no results)",
+      "at": "2026-11-23T20:44:03Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55419AE400 (no results)",
+      "at": "2026-11-23T20:44:05Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=554764N200 (no results)",
+      "at": "2026-11-23T20:44:07Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-4C24 (form showed NAB-4C24, Total 1)",
+      "at": "2026-11-23T20:44:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/differential_mount_bushing-nab_4c24",
+      "at": "2026-11-23T20:44:29Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/554764n200",
+      "at": "2026-11-23T20:44:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/554194n200",
+      "at": "2026-11-23T20:45:03Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55419ae400",
+      "at": "2026-11-23T20:45:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=514970 (no results)",
+      "at": "2026-11-23T20:45:21Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=PSE10949 (no results)",
+      "at": "2026-11-23T20:45:24Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-4C24 (1 product: FEBEST NAB-4C24)",
+      "at": "2026-11-24T07:03:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/mounting-differential-febest-nab-4c24 (OE numbers, photo; no fitment list)",
+      "at": "2026-11-24T07:03:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=554764N200 (FEBEST NAB-4C24, ASVA 0201-4C24; rear axle, both sides)",
+      "at": "2026-11-24T07:04:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=GSP 514970 (other GSP products only)",
+      "at": "2026-11-24T07:04:36Z",
+      "useful": false
+    }
+  ]
+}

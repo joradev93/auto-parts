@@ -1,0 +1,605 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NSBZ50R18",
+    "code_norm": "NSBZ50R18",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка заднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-24T07:03:58Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NSBZ50R18/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:51:27Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/rear_stabilizer_bar_bush_d18-nsb_z50r18",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:52:45Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/54613cc48a",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:52:58Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://partsouq.com/en/search/all?q=54613CC48A",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:53:15Z",
+      "gave": [
+        "made_in",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://febest.de/en/about",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:52:54Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-nsb-z50r18",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:59:01Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/bearing-bush-stabiliser-zzvf-zv208tz",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:03:10Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear stabilizer bar bush D18",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի կայունացուցիչի (ստաբիլիզատորի) վտուլկա D18",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s3",
+      "s4",
+      "s7"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s6"
+      ]
+    }
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s5"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54613-CC48A",
+      "code_norm": "54613CC48A",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s5",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0207-Z50R18",
+      "code_norm": "0207Z50R18",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV208TZ",
+      "code_norm": "ZV208TZ",
+      "source_ids": [
+        "s1",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "NI-BS161",
+      "code_norm": "NIBS161",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "NI-BS161ST",
+      "code_norm": "NIBS161ST",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL22070",
+      "code_norm": "BL22070",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RBI",
+      "code": "N21Z50E",
+      "code_norm": "N21Z50E",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market [CA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market [GL]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market [EL]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market [AR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": "Z50",
+      "modification": "market [GR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5 4x4",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 172,
+      "power_hp": 234,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5 4x4",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5 4x4",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO I",
+      "chassis": "Z50",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 172,
+      "power_hp": 234,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MURANO",
+      "chassis": null,
+      "modification": null,
+      "engine_code": "VQ35DE",
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NSBZ50R18/1.jpg",
+      "sha256": "b08f62d2b4d94dd9c6efaa5335845c4cd5be6c3b114716aaf0d5a2cd2b0c3f36",
+      "bytes": 169581,
+      "image_url": "https://static.febest.de/images/big/g/g3inhn4_p0.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NSBZ50R18/2.jpg",
+      "sha256": "3dee84f47a2d49bbba89ec22d4acfe92b15726249f2aa154b1141151d60d5581",
+      "bytes": 30116,
+      "image_url": "https://picture.new.by/images/4674/22ccaf18b0acb0d4a7cfb401436a18720c4da754.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NSBZ50R18/3.jpg",
+      "sha256": "1d3faf37c50621809c9a1177e85003de637254d6288c3a51cd4a71ec744d80ea",
+      "bytes": 12818,
+      "image_url": "https://picture.new.by/images/4674/a7e46eb77f797660026bdfad484513b78f220e3b.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as NSB-Z50R18. febest.de names it REAR STABILIZER BAR BUSH D18 (D18 = 18 mm bar diameter); the dealer description (rear stabilizer bush) matches.",
+    "febest.de search form was checked: it showed code NSB-Z50R18 and the result row NSB-Z50R18 / 54613-CC48A before reading.",
+    "febest.de lists Murano Z50 by market code in brackets (CA, GL, EL, AR, GR); stored as the modification text \"market [XX]\".",
+    "amayama.com lists Nissan 54613-CC48A as BUSH-REAR STABILIZER for Murano with engine VQ35DE (no years); it lists FEBEST NSBZ50R18 as an aftermarket alternative. partsouq.com lists FEBEST NSBZ50R18 and RBI N21Z50E as substitutions of 54613CC48A.",
+    "gutap.am analogs FIRST LINE FSK7561K and BORG & BECK BSK7561K are stabilizer link repair kits, not the same part: not stored.",
+    "brand.country Germany: febest.de about page names the company Febest Autoteile GmbH. made_in China only from partsouq.com.",
+    "trodo.com (2026-11-24, results appear about 9 s after load) shows FEBEST NSB-Z50R18 as Stabiliser Mounting, Rear Axle, inner diameter 18 mm, OE Nissan 54613 CC48A, fitment Murano I (Z50) 3.5 / 3.5 4x4 VQ35DE 2003-2008. gutap.am and trodo.com data probably both come from TecDoc.",
+    "gutap.am gives Murano I Z50 3.5 4x4 234 hp 2003-2008 without months or kW; trodo gives 172 kW, 08/2003-09/2008 and rear axle for the same row. The other three trodo rows (170 kW/231 PS, 180 kW/245 PS, 2WD 3.5) have only trodo as source.",
+    "Size conflict: trodo search by 54613CC48A also returns JAPKO GOJ1151, JAPANPARTS RU-1151, SRLINE S2627004 (inner diameter 20 mm) and SIDEM 841902 (19.5 mm); gutap.am shows GSP 517823 as 19.5 mm. These list both Nissan 54613CA000 and 54613CC48A, and they cross to FEBEST NSB-038 (another FEBEST bush), not to NSB-Z50R18 (18 mm). They were removed as analogs, together with GSP clones (MDR GSP-517823, GSP-BR 517823) and ASHIKA GOM-1151, NIPPARTS N4291001, STELLOX 79-00236-SX, SPIDAN 412049, which trodo lists in the same 20 mm cross group (KAVO PARTS SBS-6525, 20 mm). A customer with one of these codes may have a 20 mm bar.",
+    "ZZVF ZV208TZ: trodo shows rear, inner diameter 18 mm, OE only Nissan 54613 CC48A; it matches gutap.am, so it is kept as a verified analog.",
+    "Remaining unverified analogs (gutap.am or partsouq.com only, no size seen): ASVA 0207-Z50R18, KAUTEK NI-BS161 / NI-BS161ST, JIKIU BL22070, RBI N21Z50E. trodo search found none of them (BL22070: no products; NI-BS161: only unrelated items)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NSBZ50R18/febest/",
+      "at": "2026-11-23T20:51:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSB-Z50R18&product_list_limit=48&product_list_order=price (earlier run: only loading placeholders)",
+      "at": "2026-11-23T20:51:50Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20NSBZ50R18&product_list_limit=48&product_list_order=price (earlier run: no results)",
+      "at": "2026-11-23T20:52:09Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613CC48A&product_list_limit=48&product_list_order=price (earlier run: only loading placeholders)",
+      "at": "2026-11-23T20:52:11Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613-CC48A&product_list_limit=48&product_list_order=price (earlier run: no results)",
+      "at": "2026-11-23T20:52:22Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NSB-Z50R18",
+      "at": "2026-11-23T20:52:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_stabilizer_bar_bush_d18-nsb_z50r18",
+      "at": "2026-11-23T20:52:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/about",
+      "at": "2026-11-23T20:52:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613cc48a",
+      "at": "2026-11-23T20:52:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=54613CC48A",
+      "at": "2026-11-23T20:53:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSB-Z50R18&product_list_limit=48&product_list_order=price (1 result: FEBEST NSB-Z50R18, Rear Axle)",
+      "at": "2026-11-24T06:58:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-nsb-z50r18 (trodo.js)",
+      "at": "2026-11-24T06:59:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613CC48A&product_list_limit=48&product_list_order=price (6 results, all rear axle)",
+      "at": "2026-11-24T06:59:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=517823&product_list_limit=48&product_list_order=price (only KAVO SBS-6525 and an unrelated ball joint)",
+      "at": "2026-11-24T07:00:02Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=GOM-1151&product_list_limit=48&product_list_order=price (unrelated items only)",
+      "at": "2026-11-24T07:00:13Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=N4291001&product_list_limit=48&product_list_order=price (20 mm cross group)",
+      "at": "2026-11-24T07:00:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=79-00236-SX&product_list_limit=48&product_list_order=price (unrelated items only)",
+      "at": "2026-11-24T07:00:54Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NI-BS161&product_list_limit=48&product_list_order=price (unrelated items only)",
+      "at": "2026-11-24T07:01:05Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BL22070&product_list_limit=48&product_list_order=price (no products)",
+      "at": "2026-11-24T07:01:16Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/bearing-bush-stabiliser-kavo-parts-sbs-6525 (20 mm, OE 54613CA000, FEBEST NSB-038)",
+      "at": "2026-11-24T07:01:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bushing-stabiliser-bar-asva-0207-038 (OE 54613CA000, FEBEST NSB-038; Teana)",
+      "at": "2026-11-24T07:01:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bushing-stabiliser-bar-japko-goj1151 (20 mm)",
+      "at": "2026-11-24T07:02:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/mounting-stabiliser-bar-sidem-841902 (19.5 mm)",
+      "at": "2026-11-24T07:02:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bearing-bush-stabiliser-japanparts-ru-1151 (20 mm)",
+      "at": "2026-11-24T07:02:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bushing-stabiliser-bar-srline-s2627004 (20 mm)",
+      "at": "2026-11-24T07:02:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bearing-bush-stabiliser-zzvf-zv208tz (18 mm, OE 54613CC48A)",
+      "at": "2026-11-24T07:03:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/517823/gsp/ (inner diameter 19.5 mm)",
+      "at": "2026-11-24T07:03:15Z",
+      "useful": true
+    }
+  ]
+}

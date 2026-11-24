@@ -1,0 +1,934 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB001S",
+    "code_norm": "NAB001S",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок передний переднего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:07:12Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_bushing_front_control_arm-nab_001s",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:02:42Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NAB001S/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:02:12Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-001s",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:04:13Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=545602Y020&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:04:35Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://partsouq.com/en/search/all?q=545602Y020",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:05:51Z",
+      "gave": [
+        "cross_refs",
+        "made_in"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/nissan/545002y411",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:05:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front bushing, front control arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի լծակի առջևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower control arm, front bushing",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s5"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54560-2Y020",
+      "code_norm": "545602Y020",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54560-2Y411",
+      "code_norm": "545602Y411",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-2Y411",
+      "code_norm": "545002Y411",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-2Y411",
+      "code_norm": "545012Y411",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-2Y412",
+      "code_norm": "545002Y412",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-2Y412",
+      "code_norm": "545012Y412",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-2Y470",
+      "code_norm": "545002Y470",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-2Y470",
+      "code_norm": "545012Y470",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-6Y301",
+      "code_norm": "545006Y301",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-6Y301",
+      "code_norm": "545016Y301",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVN14",
+      "code_norm": "CVN14",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0405",
+      "code_norm": "GV0405",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "511196",
+      "code_norm": "511196",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J41064AYMT",
+      "code_norm": "J41064AYMT",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-001S",
+      "code_norm": "0201001S",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "RBI",
+      "code": "N24A33WS",
+      "code_norm": "N24A33WS",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MALCORP",
+      "code": "545602Y020",
+      "code_norm": "545602Y020",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516648",
+      "code_norm": "516648",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "7102",
+      "code_norm": "7102",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-0785",
+      "code_norm": "23070785",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "37-26206",
+      "code_norm": "3726206",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "57-11573",
+      "code_norm": "5711573",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-511196",
+      "code_norm": "GSP511196",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516648",
+      "code_norm": "GSP516648",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "NI-BS063",
+      "code_norm": "NIBS063",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "I30",
+      "chassis": null,
+      "modification": "3.0",
+      "engine_code": "VQ30DE",
+      "engine_cc": 2988,
+      "power_kw": 142,
+      "power_hp": 193,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1997,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "I35",
+      "chassis": null,
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 188,
+      "power_hp": 256,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA / MAXIMA QX V",
+      "chassis": "A33",
+      "modification": "2.0 V6 24V",
+      "engine_code": "VQ20DE",
+      "engine_cc": 1995,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 3,
+      "year_to": 2003,
+      "month_to": 11,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA / MAXIMA QX V",
+      "chassis": "A33",
+      "modification": "3.0 V6 24V",
+      "engine_code": "VQ30DE",
+      "engine_cc": 2988,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 3,
+      "year_to": 2003,
+      "month_to": 11,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA / MAXIMA QX V",
+      "chassis": "A33",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 188,
+      "power_hp": 256,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 2,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA / MAXIMA QX V",
+      "chassis": "A33",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 3,
+      "year_to": 2003,
+      "month_to": 11,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA / MAXIMA QX IV Station Wagon",
+      "chassis": "A32",
+      "modification": "2.0 QX",
+      "engine_code": "VQ20DE",
+      "engine_cc": 1995,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA / MAXIMA QX IV Station Wagon",
+      "chassis": "A32",
+      "modification": "3.0 QX",
+      "engine_code": "VQ30DE",
+      "engine_cc": 2988,
+      "power_kw": 142,
+      "power_hp": 193,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CEFIRO III",
+      "chassis": "A33",
+      "modification": "2.0",
+      "engine_code": "VQ20DE",
+      "engine_cc": 1995,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CEFIRO III",
+      "chassis": "A33",
+      "modification": "3.0",
+      "engine_code": "VQ30DE",
+      "engine_cc": 2988,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 9,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "I30/I35",
+      "chassis": "CA33",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 7,
+      "year_to": 2004,
+      "month_to": 7,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "I30/I35",
+      "chassis": "CA33",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 7,
+      "year_to": 2004,
+      "month_to": 7,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "CEFIRO",
+      "chassis": "CA33",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA",
+      "chassis": "A33B",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA",
+      "chassis": "A33B",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 12,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA",
+      "chassis": "CA33",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 8,
+      "year_to": 2008,
+      "month_to": 3,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA",
+      "chassis": "CA33",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 8,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA",
+      "chassis": "CA33",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 7,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA",
+      "chassis": "CA33",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 1,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MAXIMA",
+      "chassis": "CA33",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 3,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB001S/1.jpg",
+      "sha256": "7a981836e5ee17c66609e3314a6d8baad784a9e155abeeb3bc09f276b846b222",
+      "bytes": 185183,
+      "image_url": "https://static.febest.de/images/big/y/y13a052_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB001S/2.jpg",
+      "sha256": "2288132813e29fb81aa738b770ec6e9120c9b3d1e7bfdd6935df41ae08bc8f23",
+      "bytes": 118541,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-001s%2Fnab-001s.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NAB001S/3.jpg",
+      "sha256": "88f73148a8f88ada111d57a1cb687161e1b4c5bdf6e4144815e18dceb882ecaf",
+      "bytes": 4362,
+      "image_url": "https://picture.new.by/images/4674/b4c7ecbc1b82490d06ae788f7c0b3445d2760852.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Dealer description matches the sources: front bushing of the front lower control arm (FEBEST: front bushing, front control arm; trodo: Lower Front Axle, Front). Not sided: fits the left and the right arm.",
+    "Nissan 54560-2Y020 and 54560-2Y411 are bushing numbers (partsouq: low arm bush). 54500-xxxxx and 54501-xxxxx are assembly numbers of the complete lower arm (amayama: 54500-2Y411 = link complete, transverse RH); kept only to find the part, they are not the bushing itself. Arms of both sides are kept because the bushing fits both.",
+    "trodo lists MOOG RK620354 and RK620355 in the OE list; a trodo search for RK620354 shows the FEBEST arm 0224-CA33RH, its bushings and ball joint, so these look like complete arm codes. Not stored as analogs.",
+    "gutap analog list also shows arms (PATRON, STELLOX, CTE, DYS 20-, TALOSA 40-, SATO TECH, DELPHI, DLZ) and ball joints (LEMFORDER, ASVA 0220-2Y4, METALCAUCHO); not stored. gutap bushing analogs are stored unverified; GSP 516648 did not appear in the trodo search by OE 54560-2Y020, so treat it with care.",
+    "gutap.am and trodo.com probably both come from TecDoc data. Fitment year conflicts: gutap gives years only (A33 2000-2003, A32 1997-2000), trodo gives months; trodo months kept. INFINITI I30 has no end year (gutap: to 11.2026, trodo: 0/0).",
+    "febest.de gives fitment by frame and market (CA33, A33B) without engines; stored as separate rows with modification = market code. FEBEST GL market Maxima CA33 runs to 2008.03.",
+    "made_in China comes only from the partsouq listing. EAN 4056111000237 (trodo)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB001S/febest/ (gutap.js)",
+      "at": "2026-11-23T20:02:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-001S (search form showed NAB-001S), then https://febest.de/en/details/front_bushing_front_control_arm-nab_001s",
+      "at": "2026-11-23T20:02:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-001S&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:02:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-001s (trodo.js)",
+      "at": "2026-11-23T20:04:13Z",
+      "useful": true
+    },
+    {
+      "what": "trodo search 545602Y020",
+      "at": "2026-11-23T20:04:35Z",
+      "useful": true
+    },
+    {
+      "what": "trodo search 545602Y411",
+      "at": "2026-11-23T20:04:38Z",
+      "useful": true
+    },
+    {
+      "what": "trodo search RK620354",
+      "at": "2026-11-23T20:04:41Z",
+      "useful": true
+    },
+    {
+      "what": "trodo search CVN14",
+      "at": "2026-11-23T20:04:44Z",
+      "useful": true
+    },
+    {
+      "what": "trodo search 516648",
+      "at": "2026-11-23T20:05:09Z",
+      "useful": false
+    },
+    {
+      "what": "trodo search 57-11573",
+      "at": "2026-11-23T20:05:12Z",
+      "useful": false
+    },
+    {
+      "what": "trodo search 37-26206",
+      "at": "2026-11-23T20:05:15Z",
+      "useful": false
+    },
+    {
+      "what": "trodo search NAB-001B",
+      "at": "2026-11-23T20:05:18Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/545602y020 (not found)",
+      "at": "2026-11-23T20:05:29Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/545602y411 (not found)",
+      "at": "2026-11-23T20:05:36Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/545002y411",
+      "at": "2026-11-23T20:05:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=545602Y020",
+      "at": "2026-11-23T20:05:51Z",
+      "useful": true
+    }
+  ]
+}

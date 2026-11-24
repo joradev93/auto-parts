@@ -1,0 +1,649 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB101",
+    "code_norm": "MAB101",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок подрамника передний"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:19:57Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/subframe_front_bushing-mab_101",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:17:06Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MAB101/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:16:33Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/mounting-axle-beam-febest-mab-101",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:17:30Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr316027",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:17:43Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://febest.de/en/imprint",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:19:16Z",
+      "gave": [
+        "brand.country"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Subframe front bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок балки",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Ենթաշրջանակի առջևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower",
+    "source_ids": [
+      "s3",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s5"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR316027",
+      "code_norm": "MR316027",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516131",
+      "code_norm": "516131",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE13553",
+      "code_norm": "PSE13553",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "53600",
+      "code_norm": "53600",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516131",
+      "code_norm": "GSP516131",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "516131",
+      "code_norm": "516131",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "N9_, N8_",
+      "modification": "2.4 GDi GLX 4WD (N94W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 5,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N6_W, N7_W",
+      "modification": "2.4 GDI (N64W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1999,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N6_W, N7_W",
+      "modification": "2.4 GDI (N64W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1999,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.0",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 98,
+      "power_hp": 133,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.4 GDI (N84W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.4 GDI 4WD (N94W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.4 GDI (N84W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.4 GDI 4WD (N94W)",
+      "engine_code": "4G64 (GDI)",
+      "engine_cc": 2351,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N9_W, N8_W",
+      "modification": "2.0 (N83W)",
+      "engine_code": "4G63 (SOHC 16V)",
+      "engine_cc": 1997,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 12,
+      "year_to": 2002,
+      "month_to": 6,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "CHARIOT GRANDIS",
+      "chassis": "N80,90#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "CHARIOT/SPACE WAGON GRANDIS",
+      "chassis": "N84W/N94W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2003,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N60,70#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "RVR",
+      "chassis": "N61W/N64W/N64WG/N71W/N73W/N73WG/N74W/N74WG",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE RUNNER",
+      "chassis": "N63,64W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N80,90#",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 7,
+      "year_to": 2004,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N84W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2004,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N84W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 7,
+      "year_to": 2002,
+      "month_to": 4,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "SPACE WAGON",
+      "chassis": "N84W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 7,
+      "year_to": 2004,
+      "month_to": 1,
+      "position": "front axle, lower",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB101/1.jpg",
+      "sha256": "f9432cb81c955c6dcd9d79087c7344ca0bc106e3c085bd5dfc20ea2528a607a0",
+      "bytes": 149704,
+      "image_url": "https://static.febest.de/images/big/w/w1ycyj2_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MAB101/2.jpg",
+      "sha256": "7ede42b1ed00b79f3af442509e45cf8b0282724de46ab89b051bb06d3a60b53f",
+      "bytes": 120535,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-101%2Fmab-101.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MAB101/3.jpg",
+      "sha256": "9b1fe4e3ec437646913f689c65bc38d706d96b6c2dda3138c509afe35160eeaf",
+      "bytes": 20762,
+      "image_url": "https://picture.new.by/images/4674/c1279466c28bbfbcc3db36e0c323d0f25e52cb48.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Dealer description (front subframe bushing) matches FEBEST (SUBFRAME FRONT BUSHING), amayama (MR316027 = BUSHING, FR AXLE CROSSMEMBER) and trodo (Lower Front Axle).",
+    "gutap.am names it \"Сайлентблок балки\" and lists it under rear beam bushings; FEBEST, amayama and trodo all place it on the front axle crossmember, so the rear-beam category on gutap.am looks wrong.",
+    "gutap.am and trodo.com probably both take their data from TecDoc.",
+    "FEBEST fitment rows are model level with market codes: CHARIOT GRANDIS and RVR N60,70# [JPN], SPACE RUNNER N63,64W [EUR], SPACE WAGON N80,90# [EUR], SPACE WAGON N84W [GE]. The \"#\" belongs to the FEBEST chassis text, not to the assembly footnote.",
+    "trodo GRANDIS (N9_, N8_) and SPACE WAGON 2.0 / N94W / N83W rows are not confirmed by a second source with the same chassis code, so they stay unverified.",
+    "Analogs (GSP 516131, PATRON PSE13553, WXQP 53600, MDR GSP-516131, GSP-BR 516131) come only from gutap.am; trodo has no product for 516131, patron.ru search found nothing for PSE13553.",
+    "Year differences: trodo SPACE RUNNER 150 hp ends 01/2003, gutap.am shows 1999-2003; FEBEST SPACE RUNNER ends 2002.08."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MAB101/febest/",
+      "at": "2026-11-23T20:16:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MAB-101 (form cleared, code typed, result MAB-101 SUBFRAME FRONT BUSHING)",
+      "at": "2026-11-23T20:16:57Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/subframe_front_bushing-mab_101",
+      "at": "2026-11-23T20:17:06Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-101&product_list_limit=48&product_list_order=price (one result), then https://www.trodo.com/mounting-axle-beam-febest-mab-101",
+      "at": "2026-11-23T20:17:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR316027&product_list_limit=48&product_list_order=price (only FEBEST MAB-101)",
+      "at": "2026-11-23T20:17:42Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr316027",
+      "at": "2026-11-23T20:17:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=516131&product_list_limit=48&product_list_order=price (no GSP product)",
+      "at": "2026-11-23T20:17:56Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=PSE13553&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-23T20:17:59Z",
+      "useful": false
+    },
+    {
+      "what": "patron.ru number search PSE13553 (not found)",
+      "at": "2026-11-23T20:18:37Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/imprint",
+      "at": "2026-11-23T20:19:16Z",
+      "useful": true
+    }
+  ]
+}

@@ -1,0 +1,822 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NABR51RL2",
+    "code_norm": "NABR51RL2",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "САЙЛЕНБЛОК ЗАДНИЙ ЗАДНЕГО НИЖНЕГО РЫЧАГА"
+  },
+  "status": "done",
+  "researched_at": "2026-11-24T07:07:49Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NABR51RL2/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-24T07:03:12Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-r51rl2",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:03:48Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/catalogsearch/result?q=NABR51RL2&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:03:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55153EB30B&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:05:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://febest.de/en/details/rear_bushing_rear_lower_control_arm-nab_r51rl2",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-24T07:04:52Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://febest.de/en/imprint",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-24T07:06:33Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/nissan/551a0eb300",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-24T07:05:04Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/nissan/551a1eb300",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-24T07:05:14Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://partsouq.com/en/search/all?q=55153EB30B",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-24T07:05:36Z",
+      "gave": [
+        "cross_refs",
+        "made_in"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear bushing, rear lower control arm",
+      "source_ids": [
+        "s5"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ստորին լծակի հետևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower control arm, rear bushing",
+    "source_ids": [
+      "s5",
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s6"
+      ]
+    }
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s9"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55153-EB30B",
+      "code_norm": "55153EB30B",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551A0-EB300",
+      "code_norm": "551A0EB300",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551A1-EB300",
+      "code_norm": "551A1EB300",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551A0-EB31A",
+      "code_norm": "551A0EB31A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551A1-EB31A",
+      "code_norm": "551A1EB31A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516192",
+      "code_norm": "516192",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0403",
+      "code_norm": "GV0403",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVN-12",
+      "code_norm": "CVN12",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9339",
+      "code_norm": "C9339",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "CAB22001",
+      "code_norm": "CAB22001",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MILES",
+      "code": "DB69123",
+      "code_norm": "DB69123",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5814",
+      "code_norm": "GM5814",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22177",
+      "code_norm": "BH22177",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "57970",
+      "code_norm": "57970",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "4U",
+      "code": "NS-SB-00287",
+      "code_norm": "NSSB00287",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "G.U.D.",
+      "code": "GSP601605",
+      "code_norm": "GSP601605",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "759426",
+      "code_norm": "759426",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T457970",
+      "code_norm": "T457970",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516192",
+      "code_norm": "GSP516192",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "26962",
+      "code_norm": "26962",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P759426",
+      "code_norm": "P759426",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "516192",
+      "code_norm": "516192",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZENTPARTS",
+      "code": "Z25848",
+      "code_norm": "Z25848",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "700216",
+      "code_norm": "700216",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-6745",
+      "code_norm": "726745",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-R51RLB",
+      "code_norm": "0201R51RLB",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 1,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III",
+      "chassis": "R51",
+      "modification": "2.5 dCi",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 1,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III",
+      "chassis": "R51",
+      "modification": "3.0 dCi",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III",
+      "chassis": "R51",
+      "modification": "4.0 4WD",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 198,
+      "power_hp": 269,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III",
+      "chassis": "R51",
+      "modification": "4.0 4WD",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III",
+      "chassis": "R51",
+      "modification": "4.0",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III Van",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4x4 (R51M)",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder III Van",
+      "chassis": "R51",
+      "modification": "3.0 dCi 4x4 (R51M)",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "M",
+      "chassis": "Y51",
+      "modification": "30d",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder",
+      "chassis": "R51M",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 7,
+      "position": "rear axle, lower arm",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NABR51RL2/1.jpg",
+      "sha256": "d00adaf0ebd3426c88b40e1aef9858e9fa347ea62f48e7191b69f552027a9cf9",
+      "bytes": 208453,
+      "image_url": "https://static.febest.de/images/big/n/n2ifz23_p0.jpg",
+      "source_id": "s5"
+    },
+    {
+      "file": "photos/FEBEST/NABR51RL2/2.jpg",
+      "sha256": "9464a6f79258f9eca2f36363299df63bb976b44d05c3fafddef4db678a44ac6c",
+      "bytes": 137939,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-r51rl2%2Fnab-r51rl2.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NABR51RL2/3.jpg",
+      "sha256": "38b6dbc1ce85dd8be6977992926d7d067f2414d24857c3eaf45d32018616ec5c",
+      "bytes": 7519,
+      "image_url": "https://picture.new.by/images/4674/70405ab608668ee8801c0da9812772d4a86c3598.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as NAB-R51RL2. It is the rear bushing of the rear lower control arm (febest.de, trodo.com); this matches the dealer description.",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "NISSAN 551A0-EB300, 551A1-EB300, 551A0-EB31A and 551A1-EB31A are assembly numbers (complete rear lower link, front link of the rear suspension per amayama for 551A0-EB300 and 551A1-EB300), not the bushing alone. febest.de marks 551A0-EB300 as an assembled unit OE number. 55153-EB30B is the bushing number (partsouq search for it lists FEBEST NABR51RL2 and CTR CVN12).",
+    "The bushing itself has no side. trodo search by 551A0-EB300 shows arms for the right side (e.g. FEBEST 0224-R51RLR), so 551A0 is the right arm and 551A1 the left arm; both arms use this bushing per gutap.am and trodo.com, so both are kept.",
+    "STELLOX 77-00388-SX is listed as an analog by gutap.am and appears in trodo searches for NABR51RL2 and 55153EB30B, but trodo gives its position as front axle lower inner; left out because of the axle conflict.",
+    "Analogs shown only by gutap.am (LYNXauto, FENOX, MILES, ZEKKERT, JIKIU, METALCAUCHO, 4U, G.U.D., CAUTEX, STC, MDR, FARE SA, PLYOM, GSP-BR, ZENTPARTS, ORIGINAL IMPERIUM) are unverified; gutap names some of them axle beam bushings. MAXGEAR 72-6745 and ASVA 0201-R51RLB come only from the trodo search for NABR51RL2 (positions: rear axle lower / rear axle).",
+    "Year conflict for Pathfinder III R51 2.5 dCi (2WD, 174 hp): trodo.com gives 01/2005-01/2010, gutap.am gives 2005 with no end; trodo end kept. gutap shows the 4WD 174 hp row as 2005-2010, trodo 01/2005-01/2010.",
+    "febest.de fitment by market: Pathfinder R51M 2005.01-2013.06 [AR], 2005.01-2014.11 [EL], 2005.01-2015.07 [ER], [GR], and Pathfinder SPN R51M 2005.01-2015.07 [GL]; stored as one row 2005-01 to 2015-07.",
+    "made_in China comes only from partsouq.com."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NABR51RL2/febest/",
+      "at": "2026-11-24T07:03:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NABR51RL2&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T07:03:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-r51rl2",
+      "at": "2026-11-24T07:03:48Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-R51RL2 (form cleared, code typed, result NAB-R51RL2 checked)",
+      "at": "2026-11-24T07:04:23Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_bushing_rear_lower_control_arm-nab_r51rl2",
+      "at": "2026-11-24T07:04:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551a0eb300",
+      "at": "2026-11-24T07:05:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551a1eb300",
+      "at": "2026-11-24T07:05:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55153eb30b (product not found)",
+      "at": "2026-11-24T07:05:17Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=55153EB30B",
+      "at": "2026-11-24T07:05:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55153EB30B&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T07:05:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=551A0EB300&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T07:06:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/about",
+      "at": "2026-11-24T07:06:28Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/imprint",
+      "at": "2026-11-24T07:06:33Z",
+      "useful": true
+    }
+  ]
+}

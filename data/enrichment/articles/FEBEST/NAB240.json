@@ -1,0 +1,585 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB240",
+    "code_norm": "NAB240",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок передний переднего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:33:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/catalog?code=NAB-240",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:29:53Z",
+      "gave": [
+        "name.en",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/front_bushing_front_control_arm-nab_240",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:30:07Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/NAB240/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:29:19Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-240",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:30:38Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/545008h310",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:31:52Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front bushing, front control arm",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի լծակի առջևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower control arm, front bushing",
+    "source_ids": [
+      "s2",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-8H310",
+      "code_norm": "545008H310",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-8H310",
+      "code_norm": "545018H310",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-8H31A",
+      "code_norm": "545008H31A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-8H31A",
+      "code_norm": "545018H31A",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54560-8H300",
+      "code_norm": "545608H300",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "270613",
+      "code_norm": "270613",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FAG",
+      "code": "829 0416 10",
+      "code_norm": "829041610",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD778W",
+      "code_norm": "TD778W",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.0 4x4",
+      "engine_code": "QR20DE",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.0 (FWD)",
+      "engine_code": "QR20DE",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.0 4x4",
+      "engine_code": "QR20DE",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.0 (FWD)",
+      "engine_code": "QR20DE",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.5 4x4",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.5 4x4",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 132,
+      "power_hp": 179,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.5 4x4",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 134,
+      "power_hp": 182,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 2,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.2 Di 4x4",
+      "engine_code": "YD22ETI; YD22DDTi",
+      "engine_cc": 2184,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 7,
+      "year_to": 2005,
+      "month_to": 10,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.2 dCi 4x4",
+      "engine_code": "YD22ETI; YD22DDTi",
+      "engine_cc": 2184,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.2 dCi (FWD)",
+      "engine_code": "YD22ETI; YD22DDTi",
+      "engine_cc": 2184,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.2 dCi (FWD)",
+      "engine_code": "YD22ETI; YD22DDTi",
+      "engine_cc": 2184,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 1,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "modification": "2.2 dCi FWD",
+      "engine_code": "YD22ETI",
+      "engine_cc": 2184,
+      "power_kw": null,
+      "power_hp": 114,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": "front axle, lower control arm, front bushing",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB240/1.jpg",
+      "sha256": "edf9e8d1e881d2a48130a0081ab451946f8f5fbdc859706c12233d5816c1eae3",
+      "bytes": 112554,
+      "image_url": "https://static.febest.de/images/big/a/a2rgba3_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NAB240/2.jpg",
+      "sha256": "944fc327527e19fb9102db86cee56c39fdc44b86903208ea6e5720dd53cd82d2",
+      "bytes": 118095,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-240%2Fnab-240.jpg",
+      "source_id": "s4"
+    }
+  ],
+  "notes": [
+    "All NISSAN OE numbers are whole lower control arm (transverse link) assembly numbers, not the bushing alone: FEBEST marks 54500-8H310 with \"#\" (assembled unit OE number) and amayama names 54500-8H310 \"Link complete, transverse RH\". 54501-8H310/54501-8H31A are kept because the bushing fits both arms (trodo lists both sides); 54560-8H300 was not found on amayama, its part name is unconfirmed.",
+    "FEBEST lists X-Trail T30 per market: JP 2000.10-2007.08, EL/ER 2001.06-2013.01, GR/GL 2001.08/09-2013.07, AR 2001.09-2007.09, CA 2004.03-2006.12; the T30 row uses the overall range.",
+    "gutap.am and trodo.com probably both come from TecDoc data. Year ranges: gutap gives years only, months come from trodo.",
+    "Analogs: gutap lists bushings in pairs per brand (front and rear bushing of the arm). Only those shown as the FRONT bushing were kept: A.B.S. 270613 (trodo: in front of axle) and FAG 829 0416 10 (trodo: front). A.B.S. 270614 is the rear bushing (trodo: behind the axle) and was left out. ASVA 0201-239/0201-240/0201-T30, PROFIT 2307-0800/2307-0801, ORIGINAL IMPERIUM 7091, FAG 829 0564 10 were left out because their front/rear position was not checked. Whole arms in the gutap analog list (DELPHI TC1536, FAI SS2373, COMLINE CCA2175 etc.) are not analogs.",
+    "trodo lists MOOG RK621725 and RK621726 in the OE section of NAB-240; a trodo search found neither, so their position (front or rear bushing) is unknown and they were left out. DELPHI TD778W is shown by trodo as front lower bushing.",
+    "Only gutap shows the 2.2 dCi FWD 114 hp YD22ETI 2001-2004 row; only trodo shows the 2.5 4x4 182 PS 2001-2007 row.",
+    "The searched times of the trodo searches for NAB-240, 545008H310 and \"54560 8H300\" are the last real time reading taken just before each visit (the page time was not read)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB240/febest/",
+      "at": "2026-11-23T20:29:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-240 (form cleared, code typed, shown code NAB-240 checked)",
+      "at": "2026-11-23T20:29:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_bushing_front_control_arm-nab_240",
+      "at": "2026-11-23T20:30:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-240",
+      "at": "2026-11-23T20:30:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-240",
+      "at": "2026-11-23T20:30:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=545608H300",
+      "at": "2026-11-23T20:31:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=545008H310 (only whole arms, right side)",
+      "at": "2026-11-23T20:31:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54560 8H300",
+      "at": "2026-11-23T20:31:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/545608h300 (not found)",
+      "at": "2026-11-23T20:31:42Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/545008h310",
+      "at": "2026-11-23T20:31:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=RK621725",
+      "at": "2026-11-23T20:32:21Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=RK621726",
+      "at": "2026-11-23T20:32:25Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=TD778W",
+      "at": "2026-11-23T20:32:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=270613",
+      "at": "2026-11-23T20:32:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=270614",
+      "at": "2026-11-23T20:32:34Z",
+      "useful": true
+    }
+  ]
+}

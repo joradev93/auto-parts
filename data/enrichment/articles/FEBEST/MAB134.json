@@ -1,0 +1,1067 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB134",
+    "code_norm": "MAB134",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего верхнего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:04:01Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/bushing_rear_upper_control_arm-mab_134",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:02:22Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MAB134/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:01:55Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-134",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:02:46Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr589459",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:03:25Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mn101158",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:03:26Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr589460",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:03:26Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mn101159",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:03:27Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear upper control arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի վերին լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, upper control arm, inner front",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR589459",
+      "code_norm": "MR589459",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR589460",
+      "code_norm": "MR589460",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MN101158",
+      "code_norm": "MN101158",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MN101159",
+      "code_norm": "MN101159",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0672",
+      "code_norm": "GV0672",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "ENDEAVOR",
+      "chassis": "D8_W, D7_W",
+      "modification": "3.8 4WD",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle, upper control arm, inner front",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ENDEAVOR",
+      "chassis": "D8_W, D7_W",
+      "modification": "3.8",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 168,
+      "power_hp": 228,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear axle, upper control arm, inner front",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ENDEAVOR",
+      "chassis": "D8_W, D7_W",
+      "modification": "3.8 4WD",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle, upper control arm, inner front",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT IX",
+      "chassis": "DJ_, ED_, EF_",
+      "modification": "2.4",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper control arm, inner front",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT IX",
+      "chassis": "DJ_, ED_, EF_",
+      "modification": "3.8 4WD",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 171,
+      "power_hp": 232,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper control arm, inner front",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT IX",
+      "chassis": "DJ_, ED_, EF_",
+      "modification": "3.8",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 171,
+      "power_hp": 232,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle, upper control arm, inner front",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE IV",
+      "chassis": "DK_A",
+      "modification": "2.4 GS",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, upper control arm, inner front",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE IV",
+      "chassis": "DK_A",
+      "modification": "3.8 GT",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 192,
+      "power_hp": 261,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, upper control arm, inner front",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE IV",
+      "chassis": "DK_A",
+      "modification": "3.8",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 196,
+      "power_hp": 267,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, upper control arm, inner front",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK0#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK0#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 1,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK0#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK0#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK2,4A",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK2A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK2A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK2A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK4A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK4A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE",
+      "chassis": "DK4A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 2,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE SPYDER",
+      "chassis": "DK2,4A",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ECLIPSE SPYDER",
+      "chassis": "DK4A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 6,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ENDEAVOR",
+      "chassis": "D71,81W",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ENDEAVOR",
+      "chassis": "D71,81W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ENDEAVOR",
+      "chassis": "D71W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 8,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ENDEAVOR",
+      "chassis": "D71W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ENDEAVOR",
+      "chassis": "D71W/D81W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2011,
+      "month_to": null,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "ENDEAVOR",
+      "chassis": "D81W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ,DM#",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 7,
+      "year_to": 2010,
+      "month_to": 6,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ0#",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ0#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 7,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ1,3A",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ1,3A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": 2009,
+      "month_to": 7,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ1A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ1A/DJ3A/DJ5A",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": 2012,
+      "month_to": null,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ3A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GALANT",
+      "chassis": "DJ5A",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear upper control arm",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB134/1.jpg",
+      "sha256": "c4dacd5baa9409acd7f91611329109ef33628b6a6ba346c1673052abd5f00551",
+      "bytes": 245700,
+      "image_url": "https://static.febest.de/images/big/l/l4awac6_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MAB134/2.jpg",
+      "sha256": "9071ee4ff6d9ff818e08473a03ffb3350bc6e5e392bc11bea1190d8816339de1",
+      "bytes": 158799,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-134%2Fmab-134.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MAB134/3.jpg",
+      "sha256": "09ab434a573989e1dd95d8b92cf5f31f0fd41ea0e110cd8074e70f455294993c",
+      "bytes": 3867,
+      "image_url": "https://picture.new.by/images/4674/e1a5e7ab341d02b74b0c0eaa2a6f4eb124c56771.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "All four MITSUBISHI OEM numbers are ASSEMBLY numbers of the whole rear upper control arm, not of the bushing alone: amayama.com names MR589459 and MN101158 \"ARM ASSY,RR SUSP,UPR LH\", MR589460 and MN101159 \"ARM ASSY,RR SUSP,UPR RH\"; febest.de marks MR589459 with \"#\" (assembled unit OE number). The bushing itself has no side and fits both the left and the right arm, so both sides are kept.",
+    "The same arm numbers are shared with FEBEST MAB-135 (the rear inner bushing of the same arm, trodo position \"Rear Axle Upper, Rear, inner\"); a search by arm OE number can find both bushings, they are not interchangeable.",
+    "gutap.am \"Аналоги и заменители\" lists JIKIU BH23136, BH23137, CTR GV0725, PATRON PSE12491, TATSUMI TEF2502, GSP 536268, DYS 37-34629, TALOSA 57-25599, KAUTEK MI-BS119 and FEBEST MAB-135 too; that list mixes the front and the rear bushing of the arm (it includes MAB-135), so only CTR GV0672 (also listed by trodo.com) is stored as an analog.",
+    "gutap.am and trodo.com fitment probably both come from TecDoc data. febest.de rows are by frame code and market (GE = general, NA = North America, EUR = Europe) without engine data, so they are stored as separate rows.",
+    "Year ends: trodo.com shows \"0/0\" and gutap.am \"11.2026\" (current) for open-ended Galant IX rows; stored as year_to null. Galant IX 3.8 2WD and all Eclipse IV rows come from trodo.com only.",
+    "Dealer description (rear upper arm bushing) matches the sources."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MAB134/febest/",
+      "at": "2026-11-23T20:01:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MAB-134 (form showed MAB-134), then https://febest.de/en/details/bushing_rear_upper_control_arm-mab_134",
+      "at": "2026-11-23T20:02:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-134&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:02:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-134",
+      "at": "2026-11-23T20:02:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR589459&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:03:03Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MN101158&product_list_limit=48&product_list_order=price (only FEBEST MAB-134 and MAB-135)",
+      "at": "2026-11-23T20:03:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr589459",
+      "at": "2026-11-23T20:03:25Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mn101158",
+      "at": "2026-11-23T20:03:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr589460",
+      "at": "2026-11-23T20:03:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mn101159",
+      "at": "2026-11-23T20:03:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=GV0672&product_list_limit=48&product_list_order=price (only FEBEST MAB-134)",
+      "at": "2026-11-23T20:03:37Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BH23136&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-23T20:03:39Z",
+      "useful": false
+    }
+  ]
+}

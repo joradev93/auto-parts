@@ -21,6 +21,15 @@ const out = { at: new Date().toISOString().replace(/\.\d+Z$/, 'Z'), url: locatio
 await sleep(1000);
 
 if (/catalogsearch/.test(location.pathname)) {
+  // The result list is filled in by JavaScript after load. Wait for products
+  // or for the "No products found" text. Empty boxes without titles mean the
+  // list is still loading: trodo was slow or limiting requests.
+  const noneFound = () => /No products found/i.test(document.body.innerText);
+  for (let i = 0; i < 24 && !document.querySelector('a.product-title') && !noneFound(); i++) await sleep(500);
+  if (!document.querySelector('a.product-title') && !noneFound()) {
+    out.error = 'Search results did not load (only empty boxes). Wait about 1 minute, reload this search page and run trodo.js once more. If still empty, skip this trodo search and add a note.';
+  }
+  out.none = noneFound();
   // One line per product: name ; fitting position. The side and axle are shown
   // in the list, so a product page is needed only for its fitment. (Product
   // URLs are left out: the tool blocks results that look like URL data.)
@@ -37,6 +46,15 @@ if (/catalogsearch/.test(location.pathname)) {
   const infoTitles = () => [...document.querySelectorAll('span.title')].filter((s) => /:$/.test(s.innerText.trim()));
   for (let i = 0; i < 16 && !infoTitles().some((s) => /Manufacturer Part Number/.test(s.innerText)); i++) await sleep(500);
   out.info = infoTitles().map((s) => clean(s.parentElement.innerText));
+}
+// After a click on a search result the address can change while the old page
+// stays on screen (the title still says "Search results"). Then nothing here is
+// this product's data: stop with a clear error instead of returning empty fields.
+const notLoaded = !/catalogsearch/.test(location.pathname)
+  && !out.info.length && /search results/i.test(document.title);
+if (notLoaded) {
+  out.error = 'Product page not loaded. Navigate to this product URL directly (navigate tool), then run trodo.js again.';
+} else if (!/catalogsearch/.test(location.pathname)) {
   let C = null;
   for (let i = 0; i < 16 && !(C = document.querySelector('.compatible-vehicles-container')); i++) await sleep(500);
   if (C) {

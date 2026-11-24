@@ -1,0 +1,243 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB250",
+    "code_norm": "NAB250",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней верхней продольной тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:32:48Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NAB250/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:30:19Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/bushing_rear_upper_trailing_rod-nab_250",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:30:45Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-250",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:31:05Z",
+      "gave": [
+        "cross_refs",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/55046ve020",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:31:39Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://partsouq.com/en/search/all?q=55046VE020",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:32:02Z",
+      "gave": [
+        "cross_refs",
+        "made_in"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear upper trailing rod",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի վերին երկայնական ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, upper",
+    "source_ids": [
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s5"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55046-VE020",
+      "code_norm": "55046VE020",
+      "source_ids": [
+        "s2",
+        "s1",
+        "s3",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55046-VE010",
+      "code_norm": "55046VE010",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "Elgrand",
+      "chassis": "E50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB250/1.jpg",
+      "sha256": "5380cfdc7bfa05522e8075f86cdabe017e789e6963d95b56a47303e996b705cb",
+      "bytes": 169932,
+      "image_url": "https://static.febest.de/images/big/d/d3bpzx4_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NAB250/2.jpg",
+      "sha256": "cc84d1a61259f41e5e9a30f43d4faeff0e51f75616bee2e1aab2642578623c39",
+      "bytes": 114016,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-250%2Fnab-250.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NAB250/3.jpg",
+      "sha256": "bcad464faeaa52b1f66fe4543cfa76586adebe2a79a364cd8c36d9c63c1953de",
+      "bytes": 4941,
+      "image_url": "https://picture.new.by/images/4674/a49743852c3606dc6cc21126ace0dea9957acdbb.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both take their data from TecDoc.",
+    "febest.de lists only 55046-VE020 as OE; gutap.am and trodo.com also list 55046-VE010 (amayama.com: 55046-VE010 not found, probably superseded by VE020).",
+    "Both OE numbers are bushings (amayama: BUSH, REAR SUSPENSION LINK), not link assemblies.",
+    "Position: febest.de says rear upper trailing rod and partsouq.com says upper lateral control rod; trodo.com gives fitting position 'Front, Rear Axle Upper' (the 'Front' probably means the front end of the rear link). Dealer description (rear upper trailing rod) matches febest.de.",
+    "amayama.com lists 55046-VE020 for Nissan Elgrand with engines QD32ETI, VG33E, VQ35DE, ZD30DDTI (no frame or years shown); not stored as separate fitment rows.",
+    "febest.de marks the Elgrand E50 fitment as Japan market [JP]. gutap.am and trodo.com show no fitment for this article.",
+    "made_in China comes only from the partsouq.com listing of FEBEST NAB250."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB250/febest/",
+      "at": "2026-11-23T20:30:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-250 (form showed NAB-250)",
+      "at": "2026-11-23T20:30:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_upper_trailing_rod-nab_250",
+      "at": "2026-11-23T20:30:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-250&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:31:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-250",
+      "at": "2026-11-23T20:31:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55046VE020 (only FEBEST NAB-250)",
+      "at": "2026-11-23T20:31:27Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55046VE010 (only FEBEST NAB-250)",
+      "at": "2026-11-23T20:31:30Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55046ve020",
+      "at": "2026-11-23T20:31:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55046ve010 (not found)",
+      "at": "2026-11-23T20:31:49Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=55046VE020",
+      "at": "2026-11-23T20:32:02Z",
+      "useful": true
+    }
+  ]
+}

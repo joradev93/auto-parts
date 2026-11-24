@@ -1,0 +1,1841 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB091",
+    "code_norm": "NAB091",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего верхнего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:23:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NAB091/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:18:45Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-091",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:19:19Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/bushing_rear_upper_control_arm-nab_091",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "fetched_at": "2026-11-23T20:20:09Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ],
+      "brand": "FEBEST"
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/55502al505",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:20:59Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/55501al505",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:21:01Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mitsubishi/4110a157",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:21:03Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55502AL505&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:21:16Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/catalogsearch/result?q=550458J000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:21:18Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear upper control arm",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի վերին լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, upper",
+    "source_ids": [
+      "s2",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-AL505",
+      "code_norm": "55502AL505",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-5MP0A",
+      "code_norm": "555025MP0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-5MP0A",
+      "code_norm": "555015MP0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-6US0A",
+      "code_norm": "555026US0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-6RR0B",
+      "code_norm": "555026RR0B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-6RR0A",
+      "code_norm": "555026RR0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-6RA0A",
+      "code_norm": "555026RA0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-6US0A",
+      "code_norm": "555016US0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-6RR0B",
+      "code_norm": "555016RR0B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-6RR0A",
+      "code_norm": "555016RR0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-6RA0A",
+      "code_norm": "555016RA0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-JL01A",
+      "code_norm": "55502JL01A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-AL505",
+      "code_norm": "55501AL505",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-JA00A",
+      "code_norm": "55501JA00A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-3JA0B",
+      "code_norm": "555013JA0B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-JA00A",
+      "code_norm": "55502JA00A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-3JA0B",
+      "code_norm": "555023JA0B",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-JA000",
+      "code_norm": "55501JA000",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-3JA0A",
+      "code_norm": "555013JA0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-JA000",
+      "code_norm": "55502JA000",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-3JA0A",
+      "code_norm": "555023JA0A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-AL50E",
+      "code_norm": "55501AL50E",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55045-8J000",
+      "code_norm": "550458J000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-AL50E",
+      "code_norm": "55502AL50E",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-JL01A",
+      "code_norm": "55501JL01A",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4110A157",
+      "code_norm": "4110A157",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4110A158",
+      "code_norm": "4110A158",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-091",
+      "code_norm": "0201091",
+      "source_ids": [
+        "s1",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J51040BYMT",
+      "code_norm": "J51040BYMT",
+      "source_ids": [
+        "s1",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516174",
+      "code_norm": "516174",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516174",
+      "code_norm": "GSP516174",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "516174",
+      "code_norm": "516174",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9519",
+      "code_norm": "C9519",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22111",
+      "code_norm": "BH22111",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SIDEM",
+      "code": "841700",
+      "code_norm": "841700",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE12034",
+      "code_norm": "PSE12034",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SPIDAN CHASSIS PARTS",
+      "code": "412318",
+      "code_norm": "412318",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ETS",
+      "code": "58.SB.100",
+      "code_norm": "58SB100",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "IN-BS008",
+      "code_norm": "INBS008",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF1653",
+      "code_norm": "TEF1653",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "G Coupe",
+      "chassis": "CV36",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3694,
+      "power_kw": 243,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Coupe",
+      "chassis": "CV36",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Coupe",
+      "chassis": "CV36",
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G35 Saloon",
+      "chassis": "V35",
+      "modification": "35",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Convertible",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Convertible",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 242,
+      "power_hp": 329,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Convertible",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Saloon (2007-)",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3694,
+      "power_kw": 243,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Saloon (2007-)",
+      "chassis": null,
+      "modification": "37 X",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Saloon (2007-)",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Saloon (2007-)",
+      "chassis": null,
+      "modification": "37 X",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Saloon (2007-)",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 240,
+      "power_hp": 327,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "JX / QX60",
+      "chassis": "L50",
+      "modification": "3.5 AWD",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 195,
+      "power_hp": 265,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 9,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "JX / QX60",
+      "chassis": "L50",
+      "modification": "3.5 AWD",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 198,
+      "power_hp": 269,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2011,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 9,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Coupe",
+      "chassis": "CV36",
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Coupe",
+      "chassis": "CV36",
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 242,
+      "power_hp": 329,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Coupe",
+      "chassis": "CV36",
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Convertible",
+      "chassis": null,
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Convertible",
+      "chassis": null,
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 242,
+      "power_hp": 329,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Convertible",
+      "chassis": null,
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX60 Hybrid",
+      "chassis": "L50HV",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander IV",
+      "chassis": "GM_W, DG, GN_W",
+      "modification": "2.5 (GM4W, ZM2)",
+      "engine_code": "PR25DD",
+      "engine_cc": 2488,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2021,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "Outlander IV",
+      "chassis": "GM_W, DG, GN_W",
+      "modification": "2.5 All-wheel Drive (GM4W, ZM4)",
+      "engine_code": "PR25DD",
+      "engine_cc": 2488,
+      "power_kw": 135,
+      "power_hp": 184,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2021,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Coupe",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Coupe",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Coupe",
+      "chassis": "Z33",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Coupe",
+      "chassis": "Z33",
+      "modification": "3.5 (BAZ33)",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "modification": "3.5 (BAZ33)",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Fairlady Z",
+      "chassis": "Z33",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Altima",
+      "chassis": "L32",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Altima",
+      "chassis": "L32",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 201,
+      "power_hp": 273,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Altima",
+      "chassis": "L32",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 138,
+      "power_hp": 188,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Altima",
+      "chassis": "L32",
+      "modification": "3.5 CVTC",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 7,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Altima Hybrid",
+      "chassis": "L32HV",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2011,
+      "month_to": 7,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Altima Coupe",
+      "chassis": "CL32",
+      "modification": "2.5",
+      "engine_code": "QR25DE",
+      "engine_cc": 2488,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Altima Coupe",
+      "chassis": "CL32",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 201,
+      "power_hp": 273,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Altima Coupe",
+      "chassis": "CL32",
+      "modification": "3.5 CVTC",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 210,
+      "power_hp": 286,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder IV",
+      "chassis": "R52",
+      "modification": "3.5 4WD",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 183,
+      "power_hp": 249,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder IV",
+      "chassis": "R52",
+      "modification": "3.5 4WD",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 194,
+      "power_hp": 264,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder IV",
+      "chassis": "R52",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder IV",
+      "chassis": "R52",
+      "modification": "3.5 4WD",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 187,
+      "power_hp": 254,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder IV",
+      "chassis": "R52",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 187,
+      "power_hp": 254,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder IV",
+      "chassis": "R52",
+      "modification": "3.5",
+      "engine_code": "VQ35DD",
+      "engine_cc": 3498,
+      "power_kw": 199,
+      "power_hp": 270,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder IV",
+      "chassis": "R52",
+      "modification": "3.5 4WD",
+      "engine_code": "VQ35DD",
+      "engine_cc": 3498,
+      "power_kw": 199,
+      "power_hp": 270,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2016,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder IV",
+      "chassis": "R52",
+      "modification": "2.5 Hybrid 4WD",
+      "engine_code": "QR25DER",
+      "engine_cc": 2488,
+      "power_kw": 186,
+      "power_hp": 253,
+      "fuel": "petrol/electric hybrid",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder IV",
+      "chassis": "R52",
+      "modification": "2.5 Hybrid 4WD",
+      "engine_code": "QR25DER",
+      "engine_cc": 2488,
+      "power_kw": null,
+      "power_hp": 256,
+      "fuel": "petrol/electric hybrid",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Pathfinder IV",
+      "chassis": "R52",
+      "modification": "2.5 Hybrid 4WD",
+      "engine_code": "QR25DER",
+      "engine_cc": 2488,
+      "power_kw": null,
+      "power_hp": 234,
+      "fuel": "petrol/electric hybrid",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline",
+      "chassis": "V36",
+      "modification": "370GT (KV36)",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 243,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline Coupe",
+      "chassis": "CV36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline",
+      "chassis": "V35",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Ariya",
+      "chassis": "ZAA",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2020,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB091/1.jpg",
+      "image_url": "https://static.febest.de/images/big/o/o6gc1gc_p0.jpg",
+      "source_id": "s3",
+      "sha256": "65b8362919e6474ccd50951e2732fe1cc37988db634a8088d5bcb429699c3580",
+      "bytes": 223179
+    },
+    {
+      "file": "photos/FEBEST/NAB091/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-091%2Fnab-091.jpg",
+      "source_id": "s2",
+      "sha256": "af2d5550d8585c75d9e83cb26de2c44750d186776c0245d651a4250ed0e75ff1",
+      "bytes": 171633
+    },
+    {
+      "file": "photos/FEBEST/NAB091/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/b19f7861445d4f52893a8b8ce3552fff9bf154c0.jpg",
+      "source_id": "s1",
+      "sha256": "6be8e196b298a34689037b2579e22c5bf0b6be03b75ff84cd04767f417087732",
+      "bytes": 25757
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as NAB-091. The dealer description (rear upper arm bushing) matches febest.de (BUSHING, REAR UPPER CONTROL ARM).",
+    "gutap.am and trodo.com probably both take their fitment, OE numbers and analogs from TecDoc data.",
+    "OE numbers are assembly numbers: febest.de marks 55502-AL505 with \"#\" (assembled unit OE number). amayama.com shows NISSAN 55502-AL505 = arm assembly rear suspension LH, 55501-AL505 = arm assembly rear suspension RH, and MITSUBISHI 4110A157 = arm assy rear suspension upper LH. The other 55501-/55502- and 4110A158 numbers are probably also left/right arm assemblies (not checked one by one). They are kept because the bushing itself has no side (trodo: Rear Axle Upper; ASVA 0201-091: both sides); a search by any of them means the customer has this arm.",
+    "NISSAN 55045-8J000 is listed by gutap.am and trodo.com; amayama.com has no page for it, so its part type is unknown (a trodo search for it shows only bushings: FEBEST NAB-091, ASVA 0201-091, YAMATO J51040BYMT).",
+    "trodo.com lists MOOG RK622766, RK621689, RK623397, RK621762, RK623398, RK622765 among the OE numbers. MOOG is an aftermarket brand and RK codes are probably complete arms, so they are not stored.",
+    "gutap.am analog list also shows arms (KAVO PARTS SCA-6741, GSP S066063), ball joints and boot kits; they are not stored as analogs. MDR GSP-516174 and GSP-BR 516174 are rebrands of GSP 516174 as shown by gutap.am.",
+    "Year conflicts: febest.de gives INFINITI Q60/G COUPE CV36 2007.06-2016.05 while trodo.com starts the Q60 Coupe rows at 10/2013 with no end; febest.de gives INFINITI G35 V35 2002.01-2007.06 while trodo.com gives the G Saloon 35 row 10/2002 with no end; gutap.am gives INFINITI JX L50 3.5 AWD 269 hp 2012 to now while trodo.com gives 08/2011-09/2013. Trodo values are stored in the rows.",
+    "febest.de does not list the INFINITI G37 saloon (2007-), the G Convertible, the Q60 Convertible or the NISSAN Skyline V36 saloon; those rows come from trodo.com (and gutap.am) only. febest.de also lists NISSAN Ariya ZAA (2020-), Fairlady Z Z33, Skyline V35, Skyline Coupe CV36, Altima Hybrid L32HV and INFINITI QX60 Hybrid L50HV (stored as febest-only rows) and the same cars under NISSAN names for other markets (G35 V35, Q60/G COUPE CV36, QX60/JX L50; not stored twice). Ariya is an electric car; listed only by febest.de.",
+    "Mitsubishi Outlander IV chassis: trodo.com says GM_W, DG, GN_W; febest.de says GM0#.",
+    "Pathfinder Hybrid 256 hp and 234 hp rows come from gutap.am; febest.de lists PATHFINDER HYBR R52HV 2013.09-."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB091/febest/",
+      "at": "2026-11-23T20:18:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-091&product_list_limit=48&product_list_order=price (one result), then its product page https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-091",
+      "at": "2026-11-23T20:19:19Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search form: Clear, typed NAB-091 (result row NAB-091 checked)",
+      "at": "2026-11-23T20:19:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_upper_control_arm-nab_091",
+      "at": "2026-11-23T20:20:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/550458j000 (not found)",
+      "at": "2026-11-23T20:20:57Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55502al505",
+      "at": "2026-11-23T20:20:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55501al505",
+      "at": "2026-11-23T20:21:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/4110a157",
+      "at": "2026-11-23T20:21:03Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55502AL505&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:21:16Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=550458J000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:21:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55501AL505&product_list_limit=48&product_list_order=price (no new analog bushings)",
+      "at": "2026-11-23T20:21:31Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4110A158&product_list_limit=48&product_list_order=price (no new analog bushings)",
+      "at": "2026-11-23T20:21:33Z",
+      "useful": false
+    }
+  ]
+}

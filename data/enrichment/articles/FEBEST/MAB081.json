@@ -1,0 +1,1252 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB081",
+    "code_norm": "MAB081",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней поперечной тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:15:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/MAB081/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:12:11Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-081",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:12:39Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/rear_transverse_rod_bushing-mab_081",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:13:52Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR448438&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:12:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=4121A039&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:13:00Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR353961&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:13:02Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=515093&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:13:04Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr353961",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:14:04Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr448438",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:14:05Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s10",
+      "url": "https://www.amayama.com/en/part/mitsubishi/4121a039",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:14:07Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear transverse rod bushing",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լայնական ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, inner, behind the axle",
+    "source_ids": [
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR353961",
+      "code_norm": "MR353961",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s6",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR448438",
+      "code_norm": "MR448438",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "4121A039",
+      "code_norm": "4121A039",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5",
+        "s10"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "CITROËN/PEUGEOT",
+      "code": "5150 93",
+      "code_norm": "515093",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-MS-014A",
+      "code_norm": "ZTTMS014A",
+      "source_ids": [
+        "s1",
+        "s4",
+        "s5",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-5105",
+      "code_norm": "RU5105",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-5105",
+      "code_norm": "GOM5105",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ5105",
+      "code_norm": "GOJ5105",
+      "source_ids": [
+        "s1",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "1.8 GDI (H66W, H76W)",
+      "engine_code": "4G93 (GDI)",
+      "engine_cc": 1834,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1999,
+      "month_from": 10,
+      "year_to": 2001,
+      "month_to": 10,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "2.0 GDI (H67W, H77W)",
+      "engine_code": "4G94 (GDI)",
+      "engine_cc": 1999,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ I",
+      "chassis": "H6_W, H7_W",
+      "modification": "1.8 (H76W, H66W)",
+      "engine_code": "4G93 (SOHC 16V)",
+      "engine_cc": 1834,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "i",
+      "chassis": "HA_",
+      "modification": "MiEV (HA4W)",
+      "engine_code": "Y4F1",
+      "engine_cc": null,
+      "power_kw": 49,
+      "power_hp": 67,
+      "fuel": "electric",
+      "body": "hatchback",
+      "year_from": 2011,
+      "month_from": 2,
+      "year_to": 2020,
+      "month_to": 5,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "i",
+      "chassis": "HA_",
+      "modification": "MiEV (HA4W, HA3W)",
+      "engine_code": "Y4F1",
+      "engine_cc": null,
+      "power_kw": 47,
+      "power_hp": 64,
+      "fuel": "electric",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2020,
+      "month_to": 5,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "i",
+      "chassis": "HA_",
+      "modification": "MiEV (HA4W, HA3W)",
+      "engine_code": "Y4F1",
+      "engine_cc": null,
+      "power_kw": 35,
+      "power_hp": 48,
+      "fuel": "electric",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2020,
+      "month_to": 5,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CITROËN",
+      "model": "C-ZERO",
+      "chassis": null,
+      "modification": "C-Zero",
+      "engine_code": "Y4F1",
+      "engine_cc": null,
+      "power_kw": 35,
+      "power_hp": 48,
+      "fuel": "electric",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CITROËN",
+      "model": "C-ZERO",
+      "chassis": null,
+      "modification": "C-Zero",
+      "engine_code": "Y4F1",
+      "engine_cc": null,
+      "power_kw": 47,
+      "power_hp": 64,
+      "fuel": "electric",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CITROËN",
+      "model": "C-ZERO",
+      "chassis": null,
+      "modification": "C-Zero",
+      "engine_code": "Y4F1",
+      "engine_cc": null,
+      "power_kw": 49,
+      "power_hp": 67,
+      "fuel": "electric",
+      "body": null,
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "ION",
+      "chassis": null,
+      "modification": "Electric",
+      "engine_code": "Y4F1",
+      "engine_cc": null,
+      "power_kw": 47,
+      "power_hp": 64,
+      "fuel": "electric",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "ION",
+      "chassis": null,
+      "modification": "Electric",
+      "engine_code": "Y4F1",
+      "engine_cc": null,
+      "power_kw": 35,
+      "power_hp": 48,
+      "fuel": "electric",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "ION",
+      "chassis": null,
+      "modification": "Electric",
+      "engine_code": "Y4F1",
+      "engine_cc": null,
+      "power_kw": 49,
+      "power_hp": 67,
+      "fuel": "electric",
+      "body": "hatchback",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, inner, behind the axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CITROËN",
+      "model": "C-ZERO",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I [AI]",
+      "chassis": "HA1W/HA3W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2013,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I",
+      "chassis": "HA1W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I",
+      "chassis": "HA1W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 7,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I<AI>",
+      "chassis": "HA1W",
+      "modification": "market JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 4,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I<AI>",
+      "chassis": "HAD#",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2007,
+      "month_to": 11,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I-MIEV",
+      "chassis": "HA0#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2018,
+      "month_to": 7,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I-MIEV",
+      "chassis": "HA0#",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2020,
+      "month_to": 5,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I-MIEV",
+      "chassis": "HA0#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I-MIEV",
+      "chassis": "HA0#",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 8,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I-MIEV",
+      "chassis": "HA0#",
+      "modification": "market NA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": 2017,
+      "month_to": 8,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I-MIEV",
+      "chassis": "HA0W",
+      "modification": "market JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2021,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I-MIEV",
+      "chassis": "HA3W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I-MIEV",
+      "chassis": "HA3W/HA3V/HA4W/H4V",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": 2014,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I-MIEV",
+      "chassis": "HA4W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "I-MIEV",
+      "chassis": "HAD#",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H60,70#",
+      "modification": "market JPN",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H65,76W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H65W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H76W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 1,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IO",
+      "chassis": "H76W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 8,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ/IO",
+      "chassis": "H61W-H77W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": null,
+      "year_to": 2005,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO PININ/MONTERO IO",
+      "chassis": "H60,70#",
+      "modification": "market EUR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 8,
+      "year_to": 2005,
+      "month_to": 2,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H60,70#",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H65W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H66W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H67W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H76W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO IO",
+      "chassis": "H77W",
+      "modification": "market GE",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "PEUGEOT",
+      "model": "ION",
+      "chassis": null,
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": null,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB081/1.jpg",
+      "sha256": "d6987fc03aeb42eb9801e05c0fdbdc838990fbb9108f47915d8c19299680fefc",
+      "bytes": 208933,
+      "image_url": "https://static.febest.de/images/big/l/l5921j9_p0.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MAB081/2.jpg",
+      "sha256": "e86afa1a793d536909369bc0980fbf6363f562c5c9e9d97ead555aa5a7036a07",
+      "bytes": 158974,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-081%2Fmab-081.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/MAB081/3.jpg",
+      "sha256": "6212ae997b562a8a65aeb99e8a1c6a26d9111476eb4701cd717f481d5bfa762a",
+      "bytes": 5030,
+      "image_url": "https://picture.new.by/images/4674/58f947bd557238902f32a62aed99ff0a4eff5d1d.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com show the same OE numbers and fitment; both probably come from TecDoc data.",
+    "febest.de names the part \"REAR TRANSVERSE ROD BUSHING\" and lists only MR353961; this matches the dealer description. trodo.com gives the position \"behind the axle, Rear Axle, inner\".",
+    "amayama.com names MR353961 and MR448438 \"Bushing, Rr Sway Bar\" (Mitsubishi EPC wording); the other sources call it a rear transverse rod / arm bushing.",
+    "4121A039 is an assembly number: amayama.com names it \"Rod, Rr Susp Lateral\" (the whole lateral rod). It is kept only as an OE reference, not as the bushing itself.",
+    "CITROËN/PEUGEOT 5150 93 and MITSUBISHI 4121A039 are also listed on FEBEST MAB-082 (the outer bushing) on trodo.com, so 5150 93 is probably also the rod assembly number (not confirmed).",
+    "Not stored as analogs: FEBEST MAB-082 and NTY ZTT-MS-014B (outer bushing per trodo.com); ASVA 0401-082 (trodo.com: Rear Axle, Left); TEDGUM TED14812 and YAMATO J55020AYMT (trodo.com: Rear Axle Right, not on gutap.am); STELLOX 77-01748-SX on trodo.com vs 77-01747-SX on gutap.am (code conflict).",
+    "gutap.am analogs not stored because its list mixes inner and outer bushings (e.g. MAB-082, ZTT-MS-014A/B, GM-5615/GM-5616, PSE10263/PSE10264, BH23083/BH23084): GSP 514952, GSP 514933, JIKIU BH23083, BH23084, LYNXauto C9957, C9958, PATRON PSE10641, PSE10263, PSE10264, ZEKKERT GM-5615, GM-5616, MASUMA RU-234.",
+    "TecDoc rows (gutap.am, trodo.com) show C-Zero and ION without an end date; gutap.am shows \"11.2026\" as the end, meaning still current. CITROËN C-ZERO 67 PS is on trodo.com only.",
+    "febest.de fitment rows are kept as given (model, frame, market, years); febest.de shows no engine data and position only through the name \"rear\".",
+    "Brand country and country of manufacture are not shown by the sources read."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MAB081/febest/",
+      "at": "2026-11-23T20:12:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20MAB-081&product_list_limit=48&product_list_order=price (time = read of the product page opened from it)",
+      "at": "2026-11-23T20:12:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-081",
+      "at": "2026-11-23T20:12:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR448438&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:12:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=4121A039&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:13:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR353961&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:13:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=515093&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:13:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MAB-081 (search result showed MAB-081, Total 1)",
+      "at": "2026-11-23T20:13:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_transverse_rod_bushing-mab_081",
+      "at": "2026-11-23T20:13:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr353961",
+      "at": "2026-11-23T20:14:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr448438",
+      "at": "2026-11-23T20:14:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/4121a039",
+      "at": "2026-11-23T20:14:07Z",
+      "useful": true
+    }
+  ]
+}

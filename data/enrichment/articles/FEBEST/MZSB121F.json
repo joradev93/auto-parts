@@ -1,0 +1,891 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MZSB121F",
+    "code_norm": "MZSB121F",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка переднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:05:21Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_d24-mzsb_121f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:03:22Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MZSB121F/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:02:12Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/stabiliser-mounting-febest-mzsb-121f",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:02:46Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mazda/d10734156",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:03:59Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?product_list_limit=48&product_list_order=price&q=D10734156",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:03:37Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?product_list_limit=48&product_list_order=price&q=D06134156",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:03:39Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?product_list_limit=48&product_list_order=price&q=D03134156",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:03:41Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush D24",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ստաբիլիզատորի վտուլկա D24",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "D107-34-156",
+      "code_norm": "D10734156",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "D061-34-156",
+      "code_norm": "D06134156",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "D031-34-156",
+      "code_norm": "D03134156",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBI BILSTEIN",
+      "code": "41493",
+      "code_norm": "41493",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-K74",
+      "code_norm": "RUK74",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-K74",
+      "code_norm": "GOMK74",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADG080203",
+      "code_norm": "ADG080203",
+      "source_ids": [
+        "s2",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "517389",
+      "code_norm": "517389",
+      "source_ids": [
+        "s2",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J4260309",
+      "code_norm": "J4260309",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "QUINTON HAZELL",
+      "code": "EMB7006",
+      "code_norm": "EMB7006",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "MD-SB-6720",
+      "code_norm": "MDSB6720",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SWAG",
+      "code": "91 94 1493",
+      "code_norm": "91941493",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-4525",
+      "code_norm": "SBS4525",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "N4270303",
+      "code_norm": "N4270303",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FENOX",
+      "code": "BS10249",
+      "code_norm": "BS10249",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJK74",
+      "code_norm": "GOJK74",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "89-71017-SX",
+      "code_norm": "8971017SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "MEM-8K74",
+      "code_norm": "MEM8K74",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE2310",
+      "code_norm": "PSE2310",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "DCC010780",
+      "code_norm": "DCC010780",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "DCC010796",
+      "code_norm": "DCC010796",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2039249",
+      "code_norm": "WG2039249",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2254727",
+      "code_norm": "WG2254727",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0507-121F",
+      "code_norm": "0507121F",
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "89-71032-SX",
+      "code_norm": "8971032SX",
+      "source_ids": [
+        "s5",
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J73009YMT",
+      "code_norm": "J73009YMT",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00393410",
+      "code_norm": "00393410",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "RU-3090",
+      "code_norm": "RU3090",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "SS-0433",
+      "code_norm": "SS0433",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-4536",
+      "code_norm": "SBS4536",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ3090",
+      "code_norm": "GOJ3090",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-3090",
+      "code_norm": "GOM3090",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "271603",
+      "code_norm": "271603",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MAZDA",
+      "fuel": "petrol",
+      "position": "front axle",
+      "model": "121",
+      "chassis": "DB",
+      "modification": "1.1",
+      "engine_code": "B1",
+      "engine_cc": 1138,
+      "power_kw": 40,
+      "power_hp": 54,
+      "body": null,
+      "year_from": 1990,
+      "month_from": 11,
+      "year_to": 1993,
+      "month_to": 10,
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MAZDA",
+      "fuel": "petrol",
+      "position": "front axle",
+      "model": "121",
+      "chassis": "DB",
+      "modification": "1.3 16V (DB3PA)",
+      "engine_code": "B3C9",
+      "engine_cc": 1324,
+      "power_kw": 39,
+      "power_hp": 53,
+      "body": "sedan",
+      "year_from": 1990,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 3,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": "petrol",
+      "position": "front axle",
+      "model": "121",
+      "chassis": "DB",
+      "modification": "1.3 i 16V (DB3PA)",
+      "engine_code": "B3C9",
+      "engine_cc": 1324,
+      "power_kw": 53,
+      "power_hp": 72,
+      "body": "sedan",
+      "year_from": 1990,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 3,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": "petrol",
+      "position": "front axle",
+      "model": "Demio",
+      "chassis": "DW",
+      "modification": "1.3 16V (DW3W, DW19)",
+      "engine_code": "B3 ME",
+      "engine_cc": 1324,
+      "power_kw": 46,
+      "power_hp": 63,
+      "body": "hatchback",
+      "year_from": 1998,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 7,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": "petrol",
+      "position": "front axle",
+      "model": "Demio",
+      "chassis": "DW",
+      "modification": "1.3 i 16V (DW3W) 72 hp",
+      "engine_code": "B33L",
+      "engine_cc": 1324,
+      "power_kw": 53,
+      "power_hp": 72,
+      "body": "hatchback",
+      "year_from": 1998,
+      "month_from": 8,
+      "year_to": 2000,
+      "month_to": 4,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": "petrol",
+      "position": "front axle",
+      "model": "Demio",
+      "chassis": "DW",
+      "modification": "1.3 i 16V (DW3W) 83 hp",
+      "engine_code": "B3 ME",
+      "engine_cc": 1324,
+      "power_kw": 61,
+      "power_hp": 83,
+      "body": "hatchback",
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 2002,
+      "month_to": 10,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": null,
+      "position": "front axle",
+      "model": "121",
+      "chassis": "DB",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": null,
+      "position": "front axle",
+      "model": "121",
+      "chassis": "DB",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": null,
+      "year_to": 1998,
+      "month_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": null,
+      "position": "front axle",
+      "model": "Demio",
+      "chassis": "DW",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": null,
+      "position": "front axle",
+      "model": "Demio",
+      "chassis": "DW",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": null,
+      "position": "front axle",
+      "model": "Demio",
+      "chassis": "DW",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2007,
+      "month_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": null,
+      "position": "front axle",
+      "model": "Festiva Cargo",
+      "chassis": "DA",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": null,
+      "year_to": 1992,
+      "month_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": null,
+      "position": "front axle",
+      "model": "Festiva",
+      "chassis": "D2",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": null,
+      "year_to": 1997,
+      "month_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": null,
+      "position": "front axle",
+      "model": "Festiva",
+      "chassis": "DA",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "year_from": 1985,
+      "month_from": null,
+      "year_to": 1992,
+      "month_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": null,
+      "position": "front axle",
+      "model": "Festiva Miniwagon",
+      "chassis": "DW",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": null,
+      "year_to": 2002,
+      "month_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "fuel": null,
+      "position": "front axle",
+      "model": "Review",
+      "chassis": "DB",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "body": null,
+      "year_from": 1990,
+      "month_from": null,
+      "year_to": 1999,
+      "month_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MZSB121F/1.jpg",
+      "sha256": "4cf42c25b123718d60a604863a87edbcac2f2b18a14488e38ad47a0b1b7e8403",
+      "bytes": 238463,
+      "image_url": "https://static.febest.de/images/big/s/s5wzxy6_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MZSB121F/2.jpg",
+      "sha256": "35c7b299ffc7ecc545615c2266f6ce4cca3785e6ccb4530e45373ebc6e5a48ad",
+      "bytes": 114332,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmzsb-121f%2Fmzsb-121f.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MZSB121F/3.jpg",
+      "sha256": "463a2e33138897abceac860d5c09689d1c1d5f3050081f332ab14f10d45c6721",
+      "bytes": 6255,
+      "image_url": "https://picture.new.by/images/4674/ebc904f932dbcac8b0a7d90489829949671137d9.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as MZSB-121F. Inner diameter 24 mm: febest.de name \"D24\" and trodo.com \"Inner Diameter [mm]: 24\".",
+    "Dealer description (front stabilizer bush) matches febest.de, trodo.com and amayama.com (Mazda D10734156 = FRONT STABILIZER RUBBER).",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "febest.de lists only MAZDA D107-34-156 as OE; D061-34-156 and D031-34-156 come from gutap.am and trodo.com.",
+    "febest.de fitment is per model and market without modification (121 DB 1990-1999 GEN, 1993-1998 EU; Demio DW 1996-2002 JP, 1998-2002 EU, 1998-2007 GEN; Festiva Cargo DA 1986-1992 JP; Festiva D2 1992-1997 JP; Festiva DA 1985-1992 JP; Festiva Miniwagon DW 1996-2002 JP; Review DB 1990-1999 JP), stored as separate rows.",
+    "Engine codes differ: gutap.am gives \"B3 (16V)\" or \"B3 ME\", trodo.com gives B3C9 (121 DB) and B33L; B3 ME; B34P; B35J (Demio DW 63 hp), B33L; B34P; B35J (Demio DW 72 hp). Stored one code per row; Demio 72 hp row: gutap.am says \"B3 (16V)\". 121 DB 1.1 (B1) row is only on trodo.com.",
+    "Analogs from trodo.com OE searches: JAPANPARTS RU-3090, GOOM SS-0433, KAVO PARTS SBS-4536, JAPKO GOJ3090, ASHIKA GOM-3090 and A.B.S. 271603 share only D107-34-156; YAMATO J73009YMT and TEDGUM 00393410 share only D031-34-156. Their inner diameter was not checked; gutap.am lists different KAVO, JAPANPARTS, JAPKO, ASHIKA and STELLOX codes, so these may be another size."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MZSB121F/febest/",
+      "at": "2026-11-23T20:02:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MZSB-121F&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:02:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/stabiliser-mounting-febest-mzsb-121f",
+      "at": "2026-11-23T20:02:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MZSB-121F (Clear, code typed into the form, Total 1, code MZSB-121F), then https://febest.de/en/details/front_stabilizer_bar_bush_d24-mzsb_121f (time = details page read)",
+      "at": "2026-11-23T20:03:22Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?product_list_limit=48&product_list_order=price&q=D10734156",
+      "at": "2026-11-23T20:03:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?product_list_limit=48&product_list_order=price&q=D06134156",
+      "at": "2026-11-23T20:03:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?product_list_limit=48&product_list_order=price&q=D03134156",
+      "at": "2026-11-23T20:03:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/d10734156",
+      "at": "2026-11-23T20:03:59Z",
+      "useful": true
+    }
+  ]
+}

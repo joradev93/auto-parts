@@ -1,0 +1,804 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB083",
+    "code_norm": "NAB083",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "САЙЛЕНТБЛОК ЗАДНЕГО РЫЧАГА"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:18:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_arm_bushing-nab_083",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:16:50Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-083",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:16:08Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/NAB083/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:15:30Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/551b0al500",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:17:01Z",
+      "gave": [
+        "cross_refs",
+        "position"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/551b0al510",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:17:15Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=551B0AL500&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:17:19Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear arm bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle lower, inner",
+    "source_ids": [
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551B0-AL500",
+      "code_norm": "551B0AL500",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "551B0-AL510",
+      "code_norm": "551B0AL510",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-083",
+      "code_norm": "0201083",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516197",
+      "code_norm": "516197",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXauto",
+      "code": "C9757",
+      "code_norm": "C9757",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10230",
+      "code_norm": "PSE10230",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22106",
+      "code_norm": "BH22106",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-NS-050B",
+      "code_norm": "ZTTNS050B",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "37-28098",
+      "code_norm": "3728098",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "57-13678",
+      "code_norm": "5713678",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "NI-BS119",
+      "code_norm": "NIBS119",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516197",
+      "code_norm": "GSP516197",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33) coupe",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33) coupe",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "3.5 coupe",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "3.5 (BAZ33) coupe",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33) convertible",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33) convertible",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "modification": "3.5 (BAZ33) convertible",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G",
+      "chassis": null,
+      "modification": "35 sedan",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle lower, inner",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G35",
+      "chassis": "V35",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G35",
+      "chassis": "V35",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "market CA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "market US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2008,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "market AR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2009,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2009,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 7,
+      "year_to": 2009,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 7,
+      "year_to": 2009,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "FAIRLADY Z",
+      "chassis": "Z33",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "G35",
+      "chassis": "V35",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "SKYLINE",
+      "chassis": "V35",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "STAGEA",
+      "chassis": "AM35",
+      "modification": "IXIS350S, market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 6,
+      "year_to": 2004,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "STAGEA",
+      "chassis": "M35",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB083/1.jpg",
+      "sha256": "91303f04eaa930ec865bddb33e2d8ee70bb8e25275d952b6db6cf95b6ad20d31",
+      "bytes": 204082,
+      "image_url": "https://static.febest.de/images/big/t/t2dkm24_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB083/2.jpg",
+      "sha256": "2cf19f4e8eca2df21db6b0b0df5dbe75ae35421594281c59f8423ed6e1a72d88",
+      "bytes": 23958,
+      "image_url": "https://picture.new.by/images/4674/1b378ea537715ecb8f1de9f4e1f68e56e2ed6635.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NAB083/3.jpg",
+      "sha256": "f1fa7cfdf6f9c724f0e6f05a6385291a73b2b48ef77451ff8565aac8f0fc856b",
+      "bytes": 157673,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-083%2Fnab-083.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Dealer description (rear arm silent block) matches the sources: bushing of the rear lower link (trodo: Rear Axle Lower, inner).",
+    "Nissan 551B0-AL500 and 551B0-AL510 are ASSEMBLY numbers: the complete rear suspension lower rear link (amayama), febest.de marks 551B0-AL500 with # (assembled unit OE number). The bushing has no own OE number in the sources.",
+    "amayama lists FEBEST NAB-091 as a second aftermarket alternative for the same link assemblies (probably the other bushing of that link); it is not stored as an analog of NAB-083.",
+    "gutap.am (shop) and trodo.com (aggregator) fitment probably both come from TecDoc data.",
+    "Year conflicts gutap vs trodo are only month precision (gutap shows years only). gutap shows the Infiniti G 35 end year as 11.2026 (open end); trodo shows 0/0; year_to left null.",
+    "The 350Z coupe 3.5 VQ35DE 214 kW/291 PS (11/2004-01/2007) row is only on trodo, not on gutap.",
+    "ASVA 0201-083: gutap lists it as analog, trodo finds it by OE 551B0AL500 with fitting position Rear Axle, both sides (FEBEST NAB-083: Rear Axle Lower, inner).",
+    "Not stored as analogs: YAMATO J91012YMT, DELPHI TC5843 and TC5843-11B1 (gutap lists them as suspension arms, i.e. whole assemblies); gutap entry \"GSP-BR 516197\" (unclear brand, same code as GSP 516197).",
+    "febest.de fitment rows are per market (CA, US, GL, AR, GR, EL, ER, JP) without engine; stored as separate rows with the market in modification.",
+    "amayama lists Nissan Skyline and Stagea (VQ25DD, VQ25DET, VQ30DD, VQ35DE) as may-fit for the 551B0-AL510 assembly; not stored as fitment."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB083/febest/",
+      "at": "2026-11-23T20:15:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-083&product_list_limit=48&product_list_order=price (time read on the product page opened from it)",
+      "at": "2026-11-23T20:16:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-083",
+      "at": "2026-11-23T20:16:08Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search NAB-083 (form cleared, code typed, Total 1, article NAB-083 confirmed; time read on the details page opened from it)",
+      "at": "2026-11-23T20:16:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_arm_bushing-nab_083",
+      "at": "2026-11-23T20:16:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551b0al500",
+      "at": "2026-11-23T20:17:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551b0al510",
+      "at": "2026-11-23T20:17:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=551B0AL500&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:17:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=551B0AL510&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:17:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=516197&product_list_limit=48&product_list_order=price (no results shown)",
+      "at": "2026-11-23T20:17:35Z",
+      "useful": false
+    }
+  ]
+}

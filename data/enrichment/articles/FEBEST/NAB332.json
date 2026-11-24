@@ -1,0 +1,750 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB332",
+    "code_norm": "NAB332",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок подушки дифференциала"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:43:16Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NAB332/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:39:45Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/differential_mount_bushing-nab_332",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "fetched_at": "2026-11-23T20:40:54Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ],
+      "brand": "FEBEST"
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/mounting-differential-febest-nab-332",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:41:35Z",
+      "gave": [
+        "brand.country",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/54730wl000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:42:10Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/547300w000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:42:26Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/nissan/547200w000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:42:28Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/nissan/54731wl000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:42:30Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Differential mount bushing",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Опора, дифференциал",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Դիֆերենցիալի բարձիկի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": null,
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s3"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54730-WL000",
+      "code_norm": "54730WL000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54731-WL000",
+      "code_norm": "54731WL000",
+      "source_ids": [
+        "s1",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54730-0W000",
+      "code_norm": "547300W000",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54730-0W002",
+      "code_norm": "547300W002",
+      "source_ids": [
+        "s1",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54720-0W000",
+      "code_norm": "547200W000",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54720-0W002",
+      "code_norm": "547200W002",
+      "source_ids": [
+        "s1",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516559",
+      "code_norm": "516559",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9778",
+      "code_norm": "C9778",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYNAMATRIX",
+      "code": "DS13-0078",
+      "code_norm": "DS130078",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-01729-SX",
+      "code_norm": "7701729SX",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-R50RD1",
+      "code_norm": "0201R50RD1",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "58674",
+      "code_norm": "58674",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10040",
+      "code_norm": "PSE10040",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22018",
+      "code_norm": "BH22018",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "760490",
+      "code_norm": "760490",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0733",
+      "code_norm": "GV0733",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T458674",
+      "code_norm": "T458674",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516559",
+      "code_norm": "GSP516559",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "31492",
+      "code_norm": "31492",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P760490",
+      "code_norm": "P760490",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE-CO",
+      "code": "31492",
+      "code_norm": "31492",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE-RCH",
+      "code": "31492",
+      "code_norm": "31492",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": null,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": 2004,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": null,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1998,
+      "month_from": null,
+      "year_to": 2000,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX4",
+      "chassis": "JR50",
+      "modification": "3.3",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": null,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX4",
+      "chassis": "JR50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 7,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX4",
+      "chassis": "JR50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "AMB",
+      "chassis": "AE50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ELGRAND",
+      "chassis": "E50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ELGRAND",
+      "chassis": "E51",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO REGULUS",
+      "chassis": "JR50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": null,
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB332/1.jpg",
+      "image_url": "https://static.febest.de/images/big/k/k334psq_p0.jpg",
+      "source_id": "s2",
+      "sha256": "00beaf1e13893e350d7915e8ce3dab94e8aceafd33c7d21b560d2aa1e91145a8",
+      "bytes": 200449
+    },
+    {
+      "file": "photos/FEBEST/NAB332/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-332%2Fnab-332.jpg",
+      "source_id": "s3",
+      "sha256": "f676a1da75c9f8f2c0df4290d33823584c12d052e6e4f37654df57892222411f",
+      "bytes": 125999
+    },
+    {
+      "file": "photos/FEBEST/NAB332/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/c62842f187b3df92697173cc033ad37c5e9e36a2.jpg",
+      "source_id": "s1",
+      "sha256": "82970d5e6db5916b5a2b35495e2e8c7ce44a4b87be29eef6a95aaf1e6f780608",
+      "bytes": 6893
+    }
+  ],
+  "notes": [
+    "All NISSAN OE numbers are assembly numbers: amayama.com names each one \"Insulator assembly, differential mounting\" (1.35-1.43 kg) and febest.de marks 54730-WL000 with \"#\" (assembled unit OE number). FEBEST NAB-332 is only the bushing (trodo.com search result: inner diameter 14.3 mm, outer diameter 48.1 mm). amayama.com lists FEBEST NAB332 as an aftermarket alternative on all four OE pages.",
+    "amayama.com shows 54730-0W002 as the replacement of 54730-0W000 and 54720-0W002 as the replacement of 54720-0W000.",
+    "No source states the position (front/rear differential, left/right) of the part or of the 54720 vs 54730 numbers; position left null.",
+    "Analogs come only from the gutap.am analog list (unverified). gutap names most of them \"arm bushing\" (Сайлентблок рычага) or \"differential mount\". TATSUMI TEF1606 and TEF1608 (whole suspension arms) were left out.",
+    "gutap.am and trodo.com data probably both come from TecDoc. trodo.com shows no fitment table and no OE numbers for this product, only the summary \"INFINITI QX4. NISSAN PATHFINDER II (R50), TERRANO REGULUS (R50)\".",
+    "Year conflict INFINITI QX4: gutap.am 1997 to present; febest.de JR50 1996.09-2002.10 (markets CA and US).",
+    "febest.de market codes: PATHFINDER JPN R50 1995.12-2005.12 [GL], PATHFINDER R50 1995.09-2005.03 [AR], PATHFINDER R50 1995.10-2004.07 [CA, US], QX4 JR50 2001.01-2003.06 [GL], AMB AE50 1998.10- [JP], ELGRAND E50/E51 [JP], TERRANO R50 1995.09-2002.08 [JP], TERRANO R50 1997.10-2003.08 [EL], TERRANO REGULUS JR50 [JP].",
+    "Dealer description (differential mount bushing) matches the sources."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB332/febest/ (gutap.js)",
+      "at": "2026-11-23T20:39:45Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search form: Clear, typed \"NAB-332\", Find (result: NAB-332 DIFFERENTIAL MOUNT BUSHING, #54730-WL000)",
+      "at": "2026-11-23T20:40:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/differential_mount_bushing-nab_332",
+      "at": "2026-11-23T20:40:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-332&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:41:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/mounting-differential-febest-nab-332 (trodo.js; no fitment table, no OE numbers)",
+      "at": "2026-11-23T20:41:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54730wl000",
+      "at": "2026-11-23T20:42:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/547300w000",
+      "at": "2026-11-23T20:42:26Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/547200w000",
+      "at": "2026-11-23T20:42:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54731wl000",
+      "at": "2026-11-23T20:42:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54730WL000&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-23T20:42:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=547200W000&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-23T20:43:07Z",
+      "useful": false
+    }
+  ]
+}

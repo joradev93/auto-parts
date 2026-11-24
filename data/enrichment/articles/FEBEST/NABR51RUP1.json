@@ -1,0 +1,832 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NABR51RUP1",
+    "code_norm": "NABR51RUP1",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок передний заднего верхнего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-24T07:09:47Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_bushing_rear_upper_control_arm-nab_r51rup1",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-24T07:06:10Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NABR51RUP1/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-24T07:05:02Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-r51rup1",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:06:44Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55045EB30A&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:07:11Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55501EB300&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:07:32Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55502EB300&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:07:55Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55501EB31A&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:07:58Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/nissan/55501eb31a",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-24T07:08:11Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.amayama.com/en/part/nissan/55502eb300",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-24T07:08:12Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s10",
+      "url": "https://partsouq.com/en/search/all?q=55045EB30A",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-24T07:08:21Z",
+      "gave": [
+        "name.en",
+        "made_in",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front bushing, rear upper control arm",
+      "source_ids": [
+        "s1",
+        "s10"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի վերին լծակի առջևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, upper control arm, front bushing",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s10"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55045EB30A",
+      "code_norm": "55045EB30A",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s10"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-EB300",
+      "code_norm": "55501EB300",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501EB31A",
+      "code_norm": "55501EB31A",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502EB300",
+      "code_norm": "55502EB300",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502EB31A",
+      "code_norm": "55502EB31A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J51029AYMT",
+      "code_norm": "J51029AYMT",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-NS-036A",
+      "code_norm": "ZTTNS036A",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED64460",
+      "code_norm": "TED64460",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-R51RUP1",
+      "code_norm": "0201R51RUP1",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-R51RUB",
+      "code_norm": "0201R51RUB",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-6733",
+      "code_norm": "726733",
+      "source_ids": [
+        "s5",
+        "s6",
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516208",
+      "code_norm": "516208",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00387-SX",
+      "code_norm": "7700387SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXauto",
+      "code": "C9508",
+      "code_norm": "C9508",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MILES",
+      "code": "DB69205",
+      "code_norm": "DB69205",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10276",
+      "code_norm": "PSE10276",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5815",
+      "code_norm": "GM5815",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22178",
+      "code_norm": "BH22178",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516208",
+      "code_norm": "GSP516208",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "516208",
+      "code_norm": "516208",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF1342",
+      "code_norm": "TEF1342",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "37-34637",
+      "code_norm": "3734637",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-1678",
+      "code_norm": "23071678",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "57-25607",
+      "code_norm": "5725607",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "NI-BS185",
+      "code_norm": "NIBS185",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV1122",
+      "code_norm": "GV1122",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R51M",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2015,
+      "month_to": 7,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 1,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "2.5 dCi",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 1,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 126,
+      "power_hp": 171,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "2.5 dCi 4WD",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "3.0 dCi",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "4.0 4WD",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 198,
+      "power_hp": 269,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "4.0 4WD",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III",
+      "chassis": "R51",
+      "modification": "4.0",
+      "engine_code": "VQ40DE",
+      "engine_cc": 3954,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III Van",
+      "chassis": "R51M",
+      "modification": "2.5 dCi 4x4",
+      "engine_code": "YD25DDTi",
+      "engine_cc": 2488,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER III Van",
+      "chassis": "R51M",
+      "modification": "3.0 dCi 4x4",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2013,
+      "month_from": 3,
+      "year_to": 2014,
+      "month_to": 8,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "M",
+      "chassis": "Y51",
+      "modification": "30d",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "diesel",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, upper control arm, front bushing",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NABR51RUP1/1.jpg",
+      "sha256": "77da9a13454fc8cdd1695a834d673e592bcc241f3e478bb24278201f939f7f84",
+      "bytes": 199161,
+      "image_url": "https://static.febest.de/images/big/p/p2af503_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NABR51RUP1/2.jpg",
+      "sha256": "8ff95234d7adc635f27cdc7380cee8ce65baa6273534ef0bdad3dc9256c9dbd5",
+      "bytes": 130611,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-r51rup1%2Fnab-r51rup1.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NABR51RUP1/3.jpg",
+      "sha256": "8fcfa1b80fb4bf2734f0413bf9fbd95dc265269a94db38f16ff7943d04d411f8",
+      "bytes": 3612,
+      "image_url": "https://picture.new.by/images/4674/6c923e7ce3938e0210be89c7be412c3e8999333a.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as NAB-R51RUP1. The dealer description (front bushing of the rear upper arm) matches febest.de and trodo.com (Front, Rear Axle Upper).",
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "The bushing has no left/right side: it fits both rear upper arms, so OE numbers of both the right and left arm assemblies are kept.",
+    "Assembly numbers, not the bushing alone: 55501-EB300 and 55501EB31A are the rear upper arm assembly RH, 55502EB300 the arm assembly LH (febest.de marks 55501-EB300 with # = assembled unit; amayama names 55501EB31A ARM ASSY-REAR SUSPENSION,RH and 55502EB300 ARM ASSEMBLY-REAR SUSPENSION,LH). 55502EB31A is most likely the LH arm assembly too, but no source named it.",
+    "55045EB30A is the only OE number that is not an arm assembly; partsouq.com lists FEBEST NABR51RUP1 as a substitute for it.",
+    "MAXGEAR 72-6733 was found only on trodo.com search lists for the arm assembly numbers (fitting position Rear Axle Upper, Front); unverified. ASVA 0201-R51RUB is shown on trodo with fitting position Rear Axle only (no upper/front detail).",
+    "Year conflict: Pathfinder III 2.5 dCi 174 hp (4WD and 2WD) ends 01/2010 on trodo.com; gutap.am shows 2005-2010 for the 4WD and an open end for the 2WD version.",
+    "febest.de lists NISSAN PATHFINDER R51M by market: AR 2005.01-2013.06, EL 2005.01-2014.11, ER/GR 2005.01-2015.07, PATHFINDER SPN (GL) 2005.01-2015.07; stored as one row with the widest range.",
+    "Pathfinder 4.0 291 hp versions and Pathfinder III Van rows are only on trodo.com (unverified)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NABR51RUP1/febest/",
+      "at": "2026-11-24T07:05:02Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-R51RUP1 (form cleared and code typed; shows NAB-R51RUP1)",
+      "at": "2026-11-24T07:05:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_bushing_rear_upper_control_arm-nab_r51rup1",
+      "at": "2026-11-24T07:06:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-R51RUP1&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T07:09:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-r51rup1",
+      "at": "2026-11-24T07:06:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55045EB30A&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T07:07:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55501EB300&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T07:07:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55502EB300&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T07:07:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55501EB31A&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T07:07:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55045eb30a (Not found)",
+      "at": "2026-11-24T07:08:09Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55501eb31a",
+      "at": "2026-11-24T07:08:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55502eb300",
+      "at": "2026-11-24T07:08:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=55045EB30A",
+      "at": "2026-11-24T07:08:21Z",
+      "useful": true
+    }
+  ]
+}

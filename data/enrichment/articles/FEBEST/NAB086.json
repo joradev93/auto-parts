@@ -1,0 +1,2345 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB086",
+    "code_norm": "NAB086",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней продольной тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:21:00Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NAB086/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:17:51Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/rear_trailing_rod_bushing-nab_086",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:18:39Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-086",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:19:11Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/55110al510",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:19:39Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55149AL510&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:19:51Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55110AL510&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:19:53Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear trailing rod bushing",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի երկայնական ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, front bush of the trailing rod",
+    "source_ids": [
+      "s2",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-1CA0C",
+      "code_norm": "551101CA0C",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-JK000",
+      "code_norm": "55110JK000",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-1BA0B",
+      "code_norm": "551101BA0B",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-AL510",
+      "code_norm": "55110AL510",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s2",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-JK00C",
+      "code_norm": "55110JK00C",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-1CA0A",
+      "code_norm": "551101CA0A",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-EG000",
+      "code_norm": "55110EG000",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55149-AL510",
+      "code_norm": "55149AL510",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-1CA0B",
+      "code_norm": "551101CA0B",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55110-JF00B",
+      "code_norm": "55110JF00B",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516100",
+      "code_norm": "516100",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22108",
+      "code_norm": "BH22108",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXauto",
+      "code": "C9758",
+      "code_norm": "C9758",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10227",
+      "code_norm": "PSE10227",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF2168",
+      "code_norm": "TEF2168",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD2099W",
+      "code_norm": "TD2099W",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-7507",
+      "code_norm": "GM7507",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J51041DYMT",
+      "code_norm": "J51041DYMT",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-086",
+      "code_norm": "0201086",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2002,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "3.5 (BAZ33)",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 214,
+      "power_hp": 291,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "modification": "3.5 (AAZ33)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2004,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z Roadster",
+      "chassis": "Z33",
+      "modification": "3.5 (BAZ33)",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 230,
+      "power_hp": 313,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GT-R",
+      "chassis": "R35",
+      "modification": "V6",
+      "engine_code": "VR38DETT",
+      "engine_cc": 3799,
+      "power_kw": 357,
+      "power_hp": 486,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": 2010,
+      "month_to": 10,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GT-R",
+      "chassis": "R35",
+      "modification": "V6",
+      "engine_code": "VR38DETT",
+      "engine_cc": 3799,
+      "power_kw": 404,
+      "power_hp": 550,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2011,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GT-R",
+      "chassis": "R35",
+      "modification": "NISMO",
+      "engine_code": "VR38DETT",
+      "engine_cc": 3799,
+      "power_kw": 441,
+      "power_hp": 600,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GT-R",
+      "chassis": "R35",
+      "modification": "V6",
+      "engine_code": "VR38DETT",
+      "engine_cc": 3799,
+      "power_kw": 397,
+      "power_hp": 540,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2012,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GT-R",
+      "chassis": "R35",
+      "modification": "V6",
+      "engine_code": "VR38DETT",
+      "engine_cc": 3799,
+      "power_kw": 419,
+      "power_hp": 570,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2016,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GT-R",
+      "chassis": "R35",
+      "modification": "V6",
+      "engine_code": "VR38DETT",
+      "engine_cc": 3799,
+      "power_kw": 408,
+      "power_hp": 555,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2016,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GT-R",
+      "chassis": "R35",
+      "modification": "V6",
+      "engine_code": "VR38DETT",
+      "engine_cc": 3799,
+      "power_kw": 353,
+      "power_hp": 480,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GT-R",
+      "chassis": "R35",
+      "modification": "V6",
+      "engine_code": "VR38DETT",
+      "engine_cc": 3799,
+      "power_kw": 421,
+      "power_hp": 573,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2016,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "370Z Roadster",
+      "chassis": "Z34",
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": null,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2009,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "370Z Roadster",
+      "chassis": "Z34",
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": null,
+      "power_hp": 328,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline",
+      "chassis": "V36",
+      "modification": "370GT (KV36)",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 243,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35",
+      "chassis": null,
+      "modification": "3.5h",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": null,
+      "power_hp": 364,
+      "fuel": "hybrid",
+      "body": "sedan",
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35",
+      "chassis": null,
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35",
+      "chassis": null,
+      "modification": "3.5 X",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": null,
+      "modification": "35",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 221,
+      "power_hp": 301,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3694,
+      "power_kw": 228,
+      "power_hp": 310,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": null,
+      "modification": "30d",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": null,
+      "modification": "25",
+      "engine_code": "VQ25HR",
+      "engine_cc": 2495,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "EX",
+      "chassis": null,
+      "modification": "25 AWD",
+      "engine_code": "VQ25HR",
+      "engine_cc": 2495,
+      "power_kw": 163,
+      "power_hp": 222,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Sedan",
+      "chassis": null,
+      "modification": "25",
+      "engine_code": "VQ25HR",
+      "engine_cc": 2496,
+      "power_kw": 163,
+      "power_hp": 222,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Sedan",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3694,
+      "power_kw": 243,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Sedan",
+      "chassis": null,
+      "modification": "37 X",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Sedan",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Sedan",
+      "chassis": null,
+      "modification": "37 X",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2013,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Sedan",
+      "chassis": null,
+      "modification": "35 X",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 228,
+      "power_hp": 310,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Sedan",
+      "chassis": null,
+      "modification": "35",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 228,
+      "power_hp": 310,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Sedan",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 240,
+      "power_hp": 327,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Sedan (2002-)",
+      "chassis": null,
+      "modification": "35",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 191,
+      "power_hp": 260,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2002,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Coupe",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3694,
+      "power_kw": 243,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Coupe",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Coupe",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2008,
+      "month_from": 9,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Convertible",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Convertible",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Convertible",
+      "chassis": null,
+      "modification": "37",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 242,
+      "power_hp": 329,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2010,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "35 AWD",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 226,
+      "power_hp": 307,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2009,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "37 AWD",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "50 AWD",
+      "engine_code": "VK50VE",
+      "engine_cc": 5026,
+      "power_kw": 287,
+      "power_hp": 390,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "30d AWD",
+      "engine_code": "V9X",
+      "engine_cc": 2993,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 4,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "50 AWD",
+      "engine_code": "VK50VE",
+      "engine_cc": 5026,
+      "power_kw": 291,
+      "power_hp": 395,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "35",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 226,
+      "power_hp": 307,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "35 AWD",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 223,
+      "power_hp": 303,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "50 AWD",
+      "engine_code": "VK50VE",
+      "engine_cc": 5026,
+      "power_kw": 309,
+      "power_hp": 420,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2013,
+      "month_from": 6,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "37 AWD",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 242,
+      "power_hp": 329,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "35 AWD",
+      "engine_code": "VQ35HR",
+      "engine_cc": 3498,
+      "power_kw": 205,
+      "power_hp": 279,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2009,
+      "month_to": 5,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "37 AWD",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Convertible",
+      "chassis": null,
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Convertible",
+      "chassis": null,
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Convertible",
+      "chassis": null,
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 242,
+      "power_hp": 329,
+      "fuel": "petrol",
+      "body": "convertible",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Coupe",
+      "chassis": null,
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Coupe",
+      "chassis": null,
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 242,
+      "power_hp": 329,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60 Coupe",
+      "chassis": null,
+      "modification": "3.7",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 245,
+      "power_hp": 333,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 2013,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "G35",
+      "chassis": "V35",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G35/37/25 Sedan",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G37 Convertible",
+      "chassis": "HV36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 6,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G37 Coupe",
+      "chassis": "CV36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G37 Sedan",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 7,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "M35/45",
+      "chassis": "Y50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q40/G Sedan",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60/G Convertible",
+      "chassis": "HV36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60/G Coupe",
+      "chassis": "CV36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2016,
+      "month_to": 5,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX50/EX",
+      "chassis": "J50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX70/FX",
+      "chassis": "CLS51",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2016,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX70/FX",
+      "chassis": "S51",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "350Z",
+      "chassis": "Z33",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2009,
+      "month_to": 4,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "370Z",
+      "chassis": "Z34",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Fairlady Z",
+      "chassis": "Z33",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 7,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Fairlady Z",
+      "chassis": "Z34",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Fuga",
+      "chassis": "Y50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 10,
+      "year_to": 2009,
+      "month_to": 11,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "G35",
+      "chassis": "V35",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "G35/37/25 Sedan",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "GT-R",
+      "chassis": "R35",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "M35/45",
+      "chassis": "Y50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 5,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q60/G Convertible",
+      "chassis": "HV36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 3,
+      "year_to": 2016,
+      "month_to": 7,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q60/G Coupe",
+      "chassis": "CV36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2016,
+      "month_to": 10,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX50 (PRC make)",
+      "chassis": "J50Z",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 12,
+      "year_to": 2018,
+      "month_to": 4,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX50/EX",
+      "chassis": "J50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 11,
+      "year_to": 2018,
+      "month_to": 4,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX70/FX",
+      "chassis": "S51",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 5,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline Coupe",
+      "chassis": "CV36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline Crossover",
+      "chassis": "J50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2009,
+      "month_from": 7,
+      "year_to": 2016,
+      "month_to": 6,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline",
+      "chassis": "V35",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Stagea",
+      "chassis": "AM35",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 7,
+      "position": "rear axle, front bush",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB086/1.jpg",
+      "image_url": "https://static.febest.de/images/big/w/w5c41lc_p0.jpg",
+      "source_id": "s2",
+      "sha256": "34b417c9e54f4f27f688b827ad04387fa67c77ccfbba45f4fa859465cae6cafd",
+      "bytes": 65346
+    },
+    {
+      "file": "photos/FEBEST/NAB086/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/a31b5cab955b4758c9f972055547291ee0a57ae4.jpg",
+      "source_id": "s1",
+      "sha256": "109fd97ce623c8910af2927d83ed72dc54547a289cc24cf4fb48d7dc91de1078",
+      "bytes": 21353
+    },
+    {
+      "file": "photos/FEBEST/NAB086/3.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-086%2Fnab-086.jpg",
+      "source_id": "s3",
+      "sha256": "a1f0944f6f609a47db493b23655cc0b0da2fdb550564cba2df4efc3a71be0dc7",
+      "bytes": 117424
+    }
+  ],
+  "notes": [
+    "The dealer description (rear trailing rod bushing) matches febest.de \"REAR TRAILING ROD BUSHING\" and trodo \"Control Arm-/Trailing Arm Bush\", fitting position \"Rear Axle, Front\".",
+    "All 55110-xxxxx OE numbers are assembly numbers (rear radius rod / trailing rod complete; amayama names 55110-AL510 \"ROD COMPLETE, RADIUS\" and febest.de marks it \"#\" = assembled unit OE number). The bushing is sold by Nissan only as part of the rod.",
+    "55149-AL510 is shown by gutap.am and trodo.com, but amayama.com returned \"Product not found\" for it; its part type (bushing or rod) is not confirmed.",
+    "gutap.am and trodo.com OE lists and fitment probably both come from TecDoc data.",
+    "Analogs from gutap.am (shop only) and from trodo.com searches by OE number (YAMATO J51041DYMT via 55149AL510; ASVA 0201-086 via 55110AL510, position \"Rear Axle, both sides\") are unverified. Whole arms in the gutap.am analog list (DELPHI TC4065/TC6225/TC8098, KAVO SCA-10992, A.B.S. 212775, DYS, TEKNOROT, TALOSA, FEBI 1000896) are assemblies and were not stored. \"MDR GSP-516100\" and \"GSP-BR 516100\" on gutap.am look like duplicates of GSP 516100 and were not stored.",
+    "febest.de fitment rows: market variants (CA, US, EL, ER, GL, GR, AR, JP) of the same model and chassis were merged into one row with the earliest start and the latest end (open end = null).",
+    "gutap.am lists INFINITI M35 3.5h hybrid (364 hp, VQ35HR, 2010-), which is a later generation than the Y50 that febest.de lists; trodo.com does not show it. Kept as unverified gutap.am row.",
+    "trodo.com shows an empty NISSAN 370 group; NISSAN 370Z Roadster (Z34) rows come from gutap.am only, while febest.de lists NISSAN 370Z Z34 2008.10- .",
+    "gutap.am \"G седан\" rows were matched with trodo.com \"INFINITI G Saloon (07-)\" (V36 generation); trodo \"G Saloon (02-)\" 35 VQ35DE is a separate row."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB086/febest/",
+      "at": "2026-11-23T20:17:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=NAB-086 (Clear, typed NAB-086, result NAB-086 confirmed)",
+      "at": "2026-11-23T20:18:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_trailing_rod_bushing-nab_086",
+      "at": "2026-11-23T20:18:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-086&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:22:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-086",
+      "at": "2026-11-23T20:19:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55149al510",
+      "at": "2026-11-23T20:19:34Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55110al510",
+      "at": "2026-11-23T20:19:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55149AL510&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:19:51Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55110AL510&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:19:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=551101CA0A&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:20:09Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=516100&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:20:11Z",
+      "useful": false
+    }
+  ]
+}

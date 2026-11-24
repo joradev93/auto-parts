@@ -1,0 +1,513 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB121",
+    "code_norm": "MAB121",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:28:34Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_rod_bushing-mab_121",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:25:04Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/catalog?code=MAB-121",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:24:52Z",
+      "gave": [
+        "name.en",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/MAB121/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:24:24Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-121",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:26:06Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MN103500&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:27:39Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mn103500",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:27:42Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://partsouq.com/en/search/all?q=MN103744",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:26:41Z",
+      "gave": [
+        "cross_refs",
+        "made_in"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear rod bushing",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower",
+    "source_ids": [
+      "s1",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s7"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MN103500",
+      "code_norm": "MN103500",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MN103744",
+      "code_norm": "MN103744",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0401-121",
+      "code_norm": "0401121",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516388",
+      "code_norm": "516388",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J55025AYMT",
+      "code_norm": "J55025AYMT",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-01772-SX",
+      "code_norm": "7701772SX",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10254",
+      "code_norm": "PSE10254",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH23107",
+      "code_norm": "BH23107",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-MS-016A",
+      "code_norm": "ZTTMS016A",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516388",
+      "code_norm": "GSP516388",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "516388",
+      "code_norm": "516388",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.4 MIVEC (NA4W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.4 MIVEC (NA4W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.0 DI-D (NA8W)",
+      "engine_code": "BSY",
+      "engine_cc": 1968,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.0 DI-D (NA8W)",
+      "engine_code": "BWC",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "rear axle, lower",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W",
+      "modification": "Japan market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 3,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W",
+      "modification": "General export market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA4W/NA8W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": null,
+      "year_to": 2009,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NAD#",
+      "modification": "Europe market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "rear",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB121/1.jpg",
+      "image_url": "https://static.febest.de/images/big/z/z4lsfm5_p0.jpg",
+      "source_id": "s1",
+      "sha256": "45614bc70022fd395822cc40627290b7e0b10e2871abf1fadc7c1ea0cfeb3c41",
+      "bytes": 25143
+    },
+    {
+      "file": "photos/FEBEST/MAB121/2.jpg",
+      "image_url": "https://picture.new.by/images/4674/b15f401ce18cff75d1a41629934d55371e5edd85.jpg",
+      "source_id": "s3",
+      "sha256": "ee369c210919812ba25c1ffea59ee71d905d9fade8872728316930bf197a1800",
+      "bytes": 20973
+    },
+    {
+      "file": "photos/FEBEST/MAB121/3.jpg",
+      "image_url": "https://picture.new.by/images/4674/84a17fe18257b80c74c8d2dfc8c8ac5ec12b5cd6.jpg",
+      "source_id": "s3",
+      "sha256": "f4ce11273f7a7dd621b55f8691ee41a5c9d376607230630d70e8cddb08783f46",
+      "bytes": 28287
+    }
+  ],
+  "notes": [
+    "MITSUBISHI MN103500 is an assembly number: febest.de marks it \"#\" (assembled unit OE number) and amayama.com names it \"ROD,RR SUSP LATERAL\" (rear suspension lateral rod). MAB-121 is the bushing of this rod; the OE number is kept only to find the bushing.",
+    "MITSUBISHI MN103744: gutap.am and trodo.com list it as an OE number, and partsouq.com shows MAB121 as its substitution; amayama.com has no page for it (not found), so its exact part type is unknown.",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "Fitment rows from febest.de have chassis and market only, without engines; they are kept as separate rows. febest.de years start in 2003, gutap.am/trodo.com years start in 2004-2007.",
+    "Photo 3 is a FEBEST scheme drawing (position on the rear subframe), not a product photo.",
+    "Analogs MDR GSP-516388 and GSP-BR 516388 are written as gutap.am shows them; they look like GSP 516388 under other brand names.",
+    "The dealer description (rear rod bushing) matches the sources."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MAB121/febest/",
+      "at": "2026-11-23T20:24:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MAB-121 (form cleared, MAB-121 typed, shown code MAB-121)",
+      "at": "2026-11-23T20:24:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_rod_bushing-mab_121",
+      "at": "2026-11-23T20:25:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-121&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:25:32Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-121",
+      "at": "2026-11-23T20:26:06Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mn103744 (not found)",
+      "at": "2026-11-23T20:26:30Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=MN103744",
+      "at": "2026-11-23T20:26:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MN103744&product_list_limit=48&product_list_order=price (only FEBEST MAB-121)",
+      "at": "2026-11-23T20:27:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MN103500&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:27:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mn103500",
+      "at": "2026-11-23T20:27:42Z",
+      "useful": true
+    }
+  ]
+}

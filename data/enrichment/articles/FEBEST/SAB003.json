@@ -1,0 +1,3304 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "SAB003",
+    "code_norm": "SAB003",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего поперечного рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-24T07:04:28Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/bushing_rear_transverse_arm-sab_003",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:55:05Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/SAB003/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:54:31Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.amayama.com/en/part/subaru/20251aa000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:56:35Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/subaru/20251aa040",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:56:50Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/subaru/20250fe030",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:56:47Z",
+      "gave": [
+        "notes"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/subaru/20255aa311",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:56:49Z",
+      "gave": [
+        "notes"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/subaru/20250sa000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:56:52Z",
+      "gave": [
+        "notes"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://febest.de/en/imprint",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:57:12Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-sab-003",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:59:13Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s10",
+      "url": "https://www.trodo.com/catalogsearch/result?q=20251AA000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:00:24Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s11",
+      "url": "https://www.trodo.com/catalogsearch/result?q=20251AA040&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T07:00:00Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s12",
+      "url": "https://gutap.am/detail/SAB003/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-24T07:00:39Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear transverse arm",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լայնական լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s9"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s8"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20251-AA000",
+      "code_norm": "20251AA000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20251AA040",
+      "code_norm": "20251AA040",
+      "source_ids": [
+        "s2",
+        "s4",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVSU11",
+      "code_norm": "CVSU11",
+      "source_ids": [
+        "s3",
+        "s4",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20250FE030",
+      "code_norm": "20250FE030",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20255AA311",
+      "code_norm": "20255AA311",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20250SA070",
+      "code_norm": "20250SA070",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20255AA331",
+      "code_norm": "20255AA331",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20250AA012",
+      "code_norm": "20250AA012",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20255AA351",
+      "code_norm": "20255AA351",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20250AC110",
+      "code_norm": "20250AC110",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20250SA000",
+      "code_norm": "20250SA000",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUBARU",
+      "code": "20250SA010",
+      "code_norm": "20250SA010",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0430",
+      "code_norm": "GV0430",
+      "source_ids": [
+        "s9",
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOOG",
+      "code": "RK642902",
+      "code_norm": "RK642902",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "87-17006-SX",
+      "code_norm": "8717006SX",
+      "source_ids": [
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-SB-004A",
+      "code_norm": "ZTTSB004A",
+      "source_ids": [
+        "s10",
+        "s11",
+        "s12"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED53159",
+      "code_norm": "TED53159",
+      "source_ids": [
+        "s10",
+        "s11"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "TED93819",
+      "code_norm": "TED93819",
+      "source_ids": [
+        "s10",
+        "s11"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SCR-8040",
+      "code_norm": "SCR8040",
+      "source_ids": [
+        "s10",
+        "s11"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-5081",
+      "code_norm": "725081",
+      "source_ids": [
+        "s10",
+        "s11"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "50Z7002A-OYO",
+      "code_norm": "50Z7002AOYO",
+      "source_ids": [
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "483 529",
+      "code_norm": "483529",
+      "source_ids": [
+        "s10",
+        "s11"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "511478",
+      "code_norm": "511478",
+      "source_ids": [
+        "s10",
+        "s11"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S5497",
+      "code_norm": "MS5497",
+      "source_ids": [
+        "s10",
+        "s11"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J57007AYMT",
+      "code_norm": "J57007AYMT",
+      "source_ids": [
+        "s11"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "SUBARU",
+      "model": "ALCYONE SVX",
+      "chassis": "C11",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 3,
+      "year_to": 1996,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "S10",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 10,
+      "year_to": 2002,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "S10",
+      "modification": "market USA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 11,
+      "year_to": 2002,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "S10",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 7,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "S11",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "S11",
+      "modification": "market USA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2007,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "S11",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 2,
+      "year_to": 2007,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "G10",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 5,
+      "year_to": 2000,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "G10",
+      "modification": "market USA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "G10",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 1,
+      "year_to": 2000,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "G10",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 1,
+      "year_to": 2002,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "G11",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2007,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "G11",
+      "modification": "market USA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "G11",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY",
+      "chassis": "B10",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1988,
+      "month_from": 7,
+      "year_to": 1993,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY",
+      "chassis": "B10",
+      "modification": "market USA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1994,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY",
+      "chassis": "B10",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1989,
+      "month_from": 5,
+      "year_to": 1994,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY",
+      "chassis": "B10",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1989,
+      "month_from": 5,
+      "year_to": 1994,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY",
+      "chassis": "B11",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 5,
+      "year_to": 1998,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY",
+      "chassis": "B11",
+      "modification": "market USA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 10,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY",
+      "chassis": "B11",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 1,
+      "year_to": 1998,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY",
+      "chassis": "B11",
+      "modification": "market ER",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 1,
+      "year_to": 1999,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "SVX",
+      "chassis": "C11",
+      "modification": "market USA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1991,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "SVX",
+      "chassis": "C11",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1992,
+      "month_from": 3,
+      "year_to": 1994,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "SVX",
+      "chassis": "C12",
+      "modification": "market USA",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 8,
+      "year_to": 1996,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "SVX",
+      "chassis": "C12",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 9,
+      "year_to": 1996,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY/LEGACY OUTBACK",
+      "chassis": "B10",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1988,
+      "month_from": null,
+      "year_to": 1993,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY/LEGACY OUTBACK",
+      "chassis": "B11",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": null,
+      "year_to": 1998,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SF",
+      "modification": "2.0 AWD (SF5)",
+      "engine_code": "EJ202",
+      "engine_cc": 1994,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1997,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SF",
+      "modification": "2.0 S Turbo AWD (SF5)",
+      "engine_code": "EJ205",
+      "engine_cc": 1994,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2001,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SF",
+      "modification": "2.0 AWD (SF5)",
+      "engine_code": "EJ202",
+      "engine_cc": 1994,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SF",
+      "modification": "2.0 S Turbo AWD (SF5)",
+      "engine_code": "EJ205",
+      "engine_cc": 1994,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SF",
+      "modification": "2.5 AWD (SF9)",
+      "engine_code": "EJ25D",
+      "engine_cc": 2457,
+      "power_kw": 123,
+      "power_hp": 167,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1997,
+      "month_from": 7,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SG",
+      "modification": "2.0 AWD (SG5)",
+      "engine_code": "EJ201",
+      "engine_cc": 1994,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2005,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SG",
+      "modification": "2.0 S Turbo AWD (SG5)",
+      "engine_code": "EJ205",
+      "engine_cc": 1994,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SG",
+      "modification": "2.0 X AWD (SG5)",
+      "engine_code": "EJ204",
+      "engine_cc": 1994,
+      "power_kw": 116,
+      "power_hp": 158,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SG",
+      "modification": "2.5 AWD (SG9, S11SG, S12SH)",
+      "engine_code": "EJ255",
+      "engine_cc": 2457,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SG",
+      "modification": "2.5 AWD (SG9)",
+      "engine_code": "EJ253",
+      "engine_cc": 2457,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 6,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SG",
+      "modification": "2.5 Prodrive Performance Pack AWD",
+      "engine_code": "EJ255",
+      "engine_cc": 2457,
+      "power_kw": 188,
+      "power_hp": 256,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "FORESTER",
+      "chassis": "SG",
+      "modification": "2.5 AWD",
+      "engine_code": "EJ253",
+      "engine_cc": 2457,
+      "power_kw": 129,
+      "power_hp": 175,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "1.6 i AWD (GC4)",
+      "engine_code": "EJ16",
+      "engine_cc": 1597,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1992,
+      "month_from": 8,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "1.6 i (GC3)",
+      "engine_code": "EJ16",
+      "engine_cc": 1597,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1992,
+      "month_from": 8,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "1.6 i (GC3)",
+      "engine_code": "EJ161",
+      "engine_cc": 1597,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "1.6 i AWD (GC4)",
+      "engine_code": "EJ161",
+      "engine_cc": 1597,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "1.8 i AWD (GC6)",
+      "engine_code": "EJ18E, EJ18",
+      "engine_cc": 1820,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1992,
+      "month_from": 8,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "2.0 Turbo GT AWD (GC8)",
+      "engine_code": "EJ20 (Turbo), EJ20G",
+      "engine_cc": 1994,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1994,
+      "month_from": 3,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "2.0 i AWD (GC8)",
+      "engine_code": "EJ20E, EJ201",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "2.0 i AWD (GC8)",
+      "engine_code": "EJ201",
+      "engine_cc": 1994,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "2.0 Turbo GT AWD (GC8)",
+      "engine_code": "EJ205",
+      "engine_cc": 1994,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "2.0 AWD (GC8, GM8)",
+      "engine_code": "EJ207",
+      "engine_cc": 1994,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2000,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "1.8 i (GC5)",
+      "engine_code": "EJ18E",
+      "engine_cc": 1820,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "2.0 i (GC7)",
+      "engine_code": "EJ201",
+      "engine_cc": 1994,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1998,
+      "month_from": 9,
+      "year_to": 2000,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GC",
+      "modification": "2.0 i (GC7)",
+      "engine_code": "EJ20E",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1996,
+      "month_from": 7,
+      "year_to": 1998,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GFC",
+      "modification": "1.6 (GC4)",
+      "engine_code": "EJ161, EJ16E",
+      "engine_cc": 1597,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1996,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GFC",
+      "modification": "1.6 AWD (GC4)",
+      "engine_code": "EJ161",
+      "engine_cc": 1597,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1996,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GFC",
+      "modification": "1.8",
+      "engine_code": "EJ18",
+      "engine_cc": 1820,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1993,
+      "month_from": 1,
+      "year_to": 1995,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GFC",
+      "modification": "2.0 AWD (GC8)",
+      "engine_code": "EJ20E, EJ201",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1995,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GFC",
+      "modification": "2.0 Turbo AWD (GC8)",
+      "engine_code": "EJ20G",
+      "engine_cc": 1994,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1996,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "1.6 AWD (GD5)",
+      "engine_code": "EJ161",
+      "engine_cc": 1597,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.0 i AWD (GD9)",
+      "engine_code": "EJ201",
+      "engine_cc": 1994,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": 2009,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.0 WRX Turbo AWD (GDA)",
+      "engine_code": "EJ205",
+      "engine_cc": 1994,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.0 WRX STi AWD (GDB)",
+      "engine_code": "EJ207",
+      "engine_cc": 1994,
+      "power_kw": 195,
+      "power_hp": 265,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 11,
+      "year_to": 2005,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.0 WRX Turbo AWD (GDA)",
+      "engine_code": "EJ205",
+      "engine_cc": 1994,
+      "power_kw": 165,
+      "power_hp": 225,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.0 WRX STi AWD",
+      "engine_code": "EJ207",
+      "engine_cc": 1994,
+      "power_kw": 235,
+      "power_hp": 320,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.0 i R AWD (GD9)",
+      "engine_code": "EJ204",
+      "engine_cc": 1994,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.5 i WRX AWD (GDG)",
+      "engine_code": "EJ255",
+      "engine_cc": 2457,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.5 WRX STi AWD (GDF)",
+      "engine_code": "EJ257",
+      "engine_cc": 2457,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.5 AWD (GDF)",
+      "engine_code": "EJ257",
+      "engine_cc": 2457,
+      "power_kw": 221,
+      "power_hp": 300,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2005,
+      "month_from": 10,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "1.6",
+      "engine_code": "EJ16, EJ161",
+      "engine_cc": 1597,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.0 WRX STi Prodrive Performance Package AWD",
+      "engine_code": "EJ207",
+      "engine_cc": 1994,
+      "power_kw": 224,
+      "power_hp": 305,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.5 AWD (GDE)",
+      "engine_code": "EJ251",
+      "engine_cc": 2457,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GD",
+      "modification": "2.5 i AWD (GDE)",
+      "engine_code": "EJ251",
+      "engine_cc": 2457,
+      "power_kw": 112,
+      "power_hp": 152,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GG",
+      "modification": "1.6 AWD",
+      "engine_code": "EJ161",
+      "engine_cc": 1597,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GG",
+      "modification": "2.0 AWD (GG9)",
+      "engine_code": "EJ201",
+      "engine_cc": 1994,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GG",
+      "modification": "2.0 Turbo AWD (GGA)",
+      "engine_code": "EJ205",
+      "engine_cc": 1994,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GG",
+      "modification": "2.0 WRX Turbo AWD (GGA)",
+      "engine_code": "EJ205",
+      "engine_cc": 1994,
+      "power_kw": 165,
+      "power_hp": 225,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GG",
+      "modification": "2.0 i R AWD (GG9)",
+      "engine_code": "EJ20, EJ204",
+      "engine_cc": 1994,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": 2007,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GG",
+      "modification": "2.5 WRX AWD (GGG)",
+      "engine_code": "EJ255",
+      "engine_cc": 2457,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GG",
+      "modification": "1.6",
+      "engine_code": "EJ161",
+      "engine_cc": 1597,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 2000,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "1.6 i AWD (GF4)",
+      "engine_code": "EJ16",
+      "engine_cc": 1597,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1992,
+      "month_from": 8,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "1.6 i (GF3)",
+      "engine_code": "EJ161",
+      "engine_cc": 1597,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "1.6 i AWD (GF4)",
+      "engine_code": "EJ161",
+      "engine_cc": 1597,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "1.6 (GF3)",
+      "engine_code": "EJ161, EJ16E",
+      "engine_cc": 1597,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1993,
+      "month_from": 1,
+      "year_to": 1998,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "1.8 i AWD (GF6)",
+      "engine_code": "EJ18",
+      "engine_cc": 1820,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1992,
+      "month_from": 8,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "1.8 i (GF5)",
+      "engine_code": "EJ18E",
+      "engine_cc": 1820,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 1996,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "2.0 i Turbo AWD (GF8)",
+      "engine_code": "EJ20 (Turbo), EJ20G",
+      "engine_cc": 1994,
+      "power_kw": 155,
+      "power_hp": 211,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1994,
+      "month_from": 3,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "2.0 i 16V AWD (GF8)",
+      "engine_code": "EJ20E, EJ201",
+      "engine_cc": 1994,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "2.0 Turbo GT AWD (GF8)",
+      "engine_code": "EJ205",
+      "engine_cc": 1994,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "2.0 i AWD (GF8)",
+      "engine_code": "EJ20E, EJ201",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1995,
+      "month_from": 12,
+      "year_to": 2000,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "2.2 GX AWD",
+      "engine_code": "EJ22",
+      "engine_cc": 2212,
+      "power_kw": 97,
+      "power_hp": 132,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1995,
+      "month_from": 11,
+      "year_to": 1998,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "2.0 (GF8)",
+      "engine_code": "EJ20E",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 1998,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "IMPREZA",
+      "chassis": "GF",
+      "modification": "2.0 i (GF8)",
+      "engine_code": "EJ201",
+      "engine_cc": 1994,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1998,
+      "month_from": 9,
+      "year_to": 2000,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BD",
+      "modification": "2.0 i (BD4)",
+      "engine_code": "EJ20E",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 1999,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BD",
+      "modification": "2.0 i 4WD (BD5)",
+      "engine_code": "EJ20E, EJ201",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 1999,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BD",
+      "modification": "2.2 i 4WD (BD7)",
+      "engine_code": "EJ22 EMPI",
+      "engine_cc": 2212,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 1999,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BD",
+      "modification": "2.2 i 4WD (BD7)",
+      "engine_code": "EJ22 EMPI",
+      "engine_cc": 2212,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BD",
+      "modification": "2.5 i 4WD (BD9)",
+      "engine_code": "EJ25D",
+      "engine_cc": 2457,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 1999,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BD",
+      "modification": "2.2 (BD6)",
+      "engine_code": "EJ22",
+      "engine_cc": 2212,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 7,
+      "year_to": 1998,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC, BF, BJ",
+      "modification": "1800 4WD (BF3)",
+      "engine_code": "EJ18 SPI",
+      "engine_cc": 1820,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1994,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC, BF, BJ",
+      "modification": "1800 (BF2)",
+      "engine_code": "EJ18 SPI",
+      "engine_cc": 1820,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1994,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC, BF, BJ",
+      "modification": "2000 4WD (BF5)",
+      "engine_code": "EJ20 EMPI",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1991,
+      "month_from": 9,
+      "year_to": 1994,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC, BF, BJ",
+      "modification": "2000 Turbo Super 4WD (BF5)",
+      "engine_code": "EJ20-GN",
+      "engine_cc": 1994,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1992,
+      "month_from": 5,
+      "year_to": 1994,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC, BF, BJ",
+      "modification": "2000 (BF5)",
+      "engine_code": "EJ20 EMPI",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1991,
+      "month_from": 9,
+      "year_to": 1993,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC, BF, BJ",
+      "modification": "2200 Super 4WD (BF7)",
+      "engine_code": "EJ22 EMPI",
+      "engine_cc": 2212,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1994,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC, BF, BJ",
+      "modification": "2.2 (BF7)",
+      "engine_code": "EJ22",
+      "engine_cc": 2212,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1989,
+      "month_from": 5,
+      "year_to": 1991,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC, BF, BJ",
+      "modification": "1.6 GL",
+      "engine_code": "EJ16",
+      "engine_cc": 1597,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1989,
+      "month_from": 5,
+      "year_to": 1993,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC",
+      "modification": "1800 4WD (BC3)",
+      "engine_code": "EJ18 SPI",
+      "engine_cc": 1820,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1991,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC",
+      "modification": "1800 (BC2)",
+      "engine_code": "EJ18 SPI",
+      "engine_cc": 1820,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1993,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC",
+      "modification": "2000 4WD (BC5)",
+      "engine_code": "EJ20 EMPI",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1991,
+      "month_from": 8,
+      "year_to": 1994,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC",
+      "modification": "2000 Turbo 4WD (BC5)",
+      "engine_code": "EJ20-GN",
+      "engine_cc": 1994,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1992,
+      "month_from": 5,
+      "year_to": 1994,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC",
+      "modification": "2.0 (BC4)",
+      "engine_code": "EJ20E",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1991,
+      "month_from": 8,
+      "year_to": 1993,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC",
+      "modification": "2200 4WD (BC7)",
+      "engine_code": "EJ22 EMPI",
+      "engine_cc": 2212,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1989,
+      "month_from": 1,
+      "year_to": 1994,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY I",
+      "chassis": "BC",
+      "modification": "2.0 GL",
+      "engine_code": "EJ20E",
+      "engine_cc": 1994,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1991,
+      "month_from": 8,
+      "year_to": 1993,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BG",
+      "modification": "2.0 i (BG4)",
+      "engine_code": "EJ20 EMPI",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 1998,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BG",
+      "modification": "2.0 i 4WD (BG5)",
+      "engine_code": "EJ20E, EJ201",
+      "engine_cc": 1994,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 1998,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BG",
+      "modification": "2.2 i 4WD (BG7)",
+      "engine_code": "EJ22 EMPI",
+      "engine_cc": 2212,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1994,
+      "month_from": 2,
+      "year_to": 1998,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BG",
+      "modification": "2.2 i 4WD (BG7)",
+      "engine_code": "EJ22 EMPI",
+      "engine_cc": 2212,
+      "power_kw": 96,
+      "power_hp": 131,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 1998,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY II",
+      "chassis": "BG",
+      "modification": "2.5 i 4WD (BG9)",
+      "engine_code": "EJ25D",
+      "engine_cc": 2457,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1996,
+      "month_from": 6,
+      "year_to": 1998,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY III",
+      "chassis": "BE",
+      "modification": "2.0 AWD (BE5)",
+      "engine_code": "EJ201",
+      "engine_cc": 1994,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1999,
+      "month_from": 4,
+      "year_to": 2003,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY III",
+      "chassis": "BE",
+      "modification": "2.5 AWD (BE9)",
+      "engine_code": "EJ25",
+      "engine_cc": 2457,
+      "power_kw": 115,
+      "power_hp": 156,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1998,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEGACY OUTBACK",
+      "chassis": "BG",
+      "modification": "2.5 (BG9)",
+      "engine_code": "EJ25D",
+      "engine_cc": 2457,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "wagon",
+      "year_from": 1996,
+      "month_from": 1,
+      "year_to": 1999,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEONE III",
+      "chassis": null,
+      "modification": "1600 4WD",
+      "engine_code": "EA71",
+      "engine_cc": 1595,
+      "power_kw": 55,
+      "power_hp": 74,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1990,
+      "month_from": 1,
+      "year_to": 1994,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEONE III",
+      "chassis": null,
+      "modification": "1600 4WD",
+      "engine_code": "EA71",
+      "engine_cc": 1595,
+      "power_kw": 54,
+      "power_hp": 73,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 1990,
+      "month_from": 1,
+      "year_to": 1994,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "LEONE III",
+      "chassis": null,
+      "modification": "1800",
+      "engine_code": "EA82",
+      "engine_cc": 1782,
+      "power_kw": 72,
+      "power_hp": 98,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1984,
+      "month_from": 11,
+      "year_to": 1994,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    },
+    {
+      "make": "SUBARU",
+      "model": "SVX",
+      "chassis": "CX",
+      "modification": "3.3 i 24V 4WD (CXW)",
+      "engine_code": "EG33 DOHC",
+      "engine_cc": 3319,
+      "power_kw": 169,
+      "power_hp": 230,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1992,
+      "month_from": 9,
+      "year_to": 1994,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "SVX",
+      "chassis": "CX",
+      "modification": "3.3 i 24V 4WD (CXW)",
+      "engine_code": "EG33 DOHC",
+      "engine_cc": 3319,
+      "power_kw": 162,
+      "power_hp": 220,
+      "fuel": "petrol",
+      "body": "coupe",
+      "year_from": 1994,
+      "month_from": 9,
+      "year_to": 1997,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s9"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUBARU",
+      "model": "SVX",
+      "chassis": "CX",
+      "modification": "3.3 AWD",
+      "engine_code": "EG33 DOHC",
+      "engine_cc": 3319,
+      "power_kw": 171,
+      "power_hp": 233,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1993,
+      "month_from": 9,
+      "year_to": 1995,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s9"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/SAB003/1.jpg",
+      "sha256": "b19df8e9b28c754f3c28baaebd51392f2ced28ab1546cc1180f7b75962305bfa",
+      "bytes": 161962,
+      "image_url": "https://static.febest.de/images/big/x/x2djju3_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/SAB003/2.jpg",
+      "sha256": "9c588e9e05a0b0e06b57211e10cb05e13711c25046b87fe11882fdd0913df8d7",
+      "bytes": 8056,
+      "image_url": "https://picture.new.by/images/4674/47e1abd8b1199e7e768912c8f42440b6f539c224.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/SAB003/3.jpg",
+      "sha256": "74b74cd6bd6afad617fcc5753f414d18865c6b8e9eccda62b2ded96e6a26caf2",
+      "bytes": 95966,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fsab-003%2Fsab-003.jpg",
+      "source_id": "s9"
+    }
+  ],
+  "notes": [
+    "Subaru calls OE 20251AA000 / 20251AA040 \"Bushing A-Lateral Link\" (amayama s3, s4); both pages list FEBEST SAB003 as an aftermarket alternative. Lateral link = transverse arm, so the dealer description matches.",
+    "Assembly numbers: gutap.am lists Subaru 20250FE030, 20250SA070, 20250AA012, 20250AC110, 20250SA000, 20250SA010 and 20255AA311, 20255AA331, 20255AA351 as OE numbers. These are whole arm assemblies, not the bushing: amayama shows 20250FE030 and 20250SA000 as \"Lateral Link Assembly-Front\" (s5, s7) and 20255AA311 as \"Arm, Connecting\" (s6). Kept only as assembly OE numbers (unverified); the bushing alone is 20251AA000 / 20251AA040.",
+    "Fitment conflict: febest.de lists Alcyone SVX/SVX C11-C12, Forester S10-S11, Impreza G10-G11 and Legacy B10-B11. gutap.am (probably TecDoc data) also lists Legacy III (BE) 1998-2003 and Leone III, which febest.de does not list; gutap rows are unverified. FEBEST market codes (JP, USA, EL, ER) are kept in the modification field.",
+    "trodo.com (s9) lists FEBEST SAB-003 with fitting position \"Rear Axle, Centre, outer, inner\" and the same 11 Subaru OE numbers as gutap.am, plus CTR CVSU 11, CTR GV0430 and MOOG RK642902. gutap.am and trodo.com probably both come from TecDoc data.",
+    "Analogs come from trodo.com searches by OE 20251AA000 (s10) and 20251AA040 (s11); every stored analog is a control arm / trailing arm bush or mounting with a rear-axle fitting position in the trodo result list. Left out: TEDGUM TED44044 (\"Bearing Set, axle beam\", front and rear axle) and Metalcaucho 58064 (\"Mounting, axle beam\"), because their part type differs.",
+    "gutap.am analog list (s12) mixes bushings with whole arms (STELLOX 57-17005-SX, DELPHI TC7253, TEKNOROT SU-679, PATRON PS5795, LYNXAUTO B5056LR/B5057LR, FORMPART 3509039, METZGER 58164209, A.B.S. 212302) and a stabilizer link (ETS 26.LB.732); none of these were stored. Its bushings that trodo also shows for the same OE numbers (STELLOX 87-17006-SX, NTY ZTT-SB-004A) were stored. Its other bushings (JIKIU BH27004, BH27007, ORIGINAL IMPERIUM 7206, PATRON PSE1578, ZEKKERT GM-5832, RIDEX 251T0663, STARK SKTA-1060664) have only one weak source and no confirmed axle, so they were not stored; trodo.com has no product for BH27004, BH27007 or 251T0663.",
+    "Fitment from trodo.com (s9) is TecDoc-style per modification; rows that gutap.am (s2) also lists were merged and are verified. Forester SF, Impreza GC/GF/GD, Legacy I BC/BF, Legacy II BD and Leone 1800 come from trodo.com only (unverified) but match the FEBEST generations (Forester S10, Impreza G10/G11, Legacy B10/B11).",
+    "Fitment conflict: trodo.com lists Forester SG \"2.5 AWD EJ253 175 PS\" with years 01/2005-10/2012, longer than the SG generation (FEBEST: S11 to 11/2007); kept as trodo shows it."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/SAB003/febest/",
+      "at": "2026-11-23T20:54:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=SAB-003 (form code checked: SAB-003)",
+      "at": "2026-11-23T20:54:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_transverse_arm-sab_003",
+      "at": "2026-11-23T20:55:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=SAB-003",
+      "at": "2026-11-23T20:55:27Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=febest SAB003",
+      "at": "2026-11-23T20:55:41Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=20251AA000",
+      "at": "2026-11-23T20:55:43Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=20251-AA000",
+      "at": "2026-11-23T20:55:59Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/subaru/20251aa000",
+      "at": "2026-11-23T20:56:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/subaru/20250fe030",
+      "at": "2026-11-23T20:56:47Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/subaru/20255aa311",
+      "at": "2026-11-23T20:56:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/subaru/20251aa040",
+      "at": "2026-11-23T20:56:50Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/subaru/20250sa000",
+      "at": "2026-11-23T20:56:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/about",
+      "at": "2026-11-23T20:57:08Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/imprint",
+      "at": "2026-11-23T20:57:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=SAB-003&product_list_limit=48&product_list_order=price (trodo.js: FEBEST SAB-003 found)",
+      "at": "2026-11-24T06:58:47Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-sab-003 (trodo.js, 15 models loaded)",
+      "at": "2026-11-24T06:59:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=20251AA040&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T07:00:00Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=20251AA000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-24T07:00:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/SAB003/febest/ (analog list re-read)",
+      "at": "2026-11-24T07:00:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BH27004&product_list_limit=48&product_list_order=price (no products)",
+      "at": "2026-11-24T07:01:22Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BH27007&product_list_limit=48&product_list_order=price (no products)",
+      "at": "2026-11-24T07:01:27Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=251T0663&product_list_limit=48&product_list_order=price (no products)",
+      "at": "2026-11-24T07:01:37Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=PSE1578&product_list_limit=48&product_list_order=price (only a STELLOX product, no PATRON product)",
+      "at": "2026-11-24T07:03:40Z",
+      "useful": false
+    }
+  ]
+}

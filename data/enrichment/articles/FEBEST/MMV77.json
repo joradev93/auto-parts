@@ -1,0 +1,2226 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MMV77",
+    "code_norm": "MMV77",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Подушка переднего дифференциала"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:13:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/catalog?code=MM-V77",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:10:10Z",
+      "gave": [
+        "name.en",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/front_differential_mount-mm_v77",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:10:25Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/MMV77/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:10:55Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/mounting-differential-febest-mm-v77",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:11:32Z",
+      "gave": [
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr374569",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:11:51Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR374569&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:12:59Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front differential mount",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Опора дифференциала",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի դիֆերենցիալի բարձիկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s2",
+      "s5"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR374569",
+      "code_norm": "MR374569",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CORTECO",
+      "code": "49386482",
+      "code_norm": "49386482",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "I55033YMT",
+      "code_norm": "I55033YMT",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0412-V75D",
+      "code_norm": "0412V75D",
+      "source_ids": [
+        "s3",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "610409",
+      "code_norm": "610409",
+      "source_ids": [
+        "s6"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "514582",
+      "code_norm": "514582",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "56471",
+      "code_norm": "56471",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0414-V75D",
+      "code_norm": "0414V75D",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "MD23004",
+      "code_norm": "MD23004",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "752319",
+      "code_norm": "752319",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00442960",
+      "code_norm": "00442960",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T456471",
+      "code_norm": "T456471",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-514582",
+      "code_norm": "GSP514582",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "31497",
+      "code_norm": "31497",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P752319",
+      "code_norm": "P752319",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "514582",
+      "code_norm": "514582",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE-MX",
+      "code": "31497",
+      "code_norm": "31497",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE-CO",
+      "code": "31497",
+      "code_norm": "31497",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE-RCH",
+      "code": "31497",
+      "code_norm": "31497",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.5 V6 GDI (V65W, V75W)",
+      "engine_code": "6G74 (GDI)",
+      "engine_cc": 3497,
+      "power_kw": 149,
+      "power_hp": 203,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III Canvas Top",
+      "chassis": "V6_W, V7_W",
+      "modification": "3.0 (V73W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2001,
+      "month_from": 10,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO CLASSIC",
+      "chassis": "V2_W, V6_W, V7_W",
+      "modification": "3.8 All-wheel Drive (V77W)",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 160,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO CLASSIC",
+      "chassis": "V2_W, V6_W, V7_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.2 DI-D 4WD (V98W, V88W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.2 DI-D (V88W, V98W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.2 DI-D (V88W, V98W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.2 DI-D 4WD (V98W, V88W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.0 4WD (V83W, V93W)",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 131,
+      "power_hp": 178,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.8 V6 (V87W, V97W)",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 184,
+      "power_hp": 250,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.8 V6 (V87W)",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 182,
+      "power_hp": 248,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.2 4WD (V98W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 141,
+      "power_hp": 192,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2016,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.2 DI-D 4WD",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.5 V6 4WD",
+      "engine_code": null,
+      "engine_cc": 3497,
+      "power_kw": 139,
+      "power_hp": 189,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.0 4WD",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 128,
+      "power_hp": 174,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2014,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.0 4WD",
+      "engine_code": "6G72 (SOHC 24V)",
+      "engine_cc": 2972,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.8 i 4WD (V97W, V87W)",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 175,
+      "power_hp": 238,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.8 V6",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 180,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV",
+      "chassis": "V8_W, V9_W",
+      "modification": "3.8 4WD (V97W)",
+      "engine_code": "6G75",
+      "engine_cc": 3828,
+      "power_kw": 176,
+      "power_hp": 239,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2010,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV Van",
+      "chassis": "V9_, V8_, V8_V",
+      "modification": "3.2 DI-D",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV Van",
+      "chassis": "V9_, V8_, V8_V",
+      "modification": "3.2 TD 4WD (V88V, V98V)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV Van",
+      "chassis": "V9_, V8_, V8_V",
+      "modification": "3.2 DI-D 4WD (V88W, V98W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.5 (V65W, V75W)",
+      "engine_code": "6G74 (DOHC 24V)",
+      "engine_cc": 3497,
+      "power_kw": 149,
+      "power_hp": 203,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2007,
+      "month_to": 1,
+      "position": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "2.5 TDi (V64W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "2.5 TDi (V64W, V74W)",
+      "engine_code": "4D56-T",
+      "engine_cc": 2477,
+      "power_kw": 85,
+      "power_hp": 115,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.2 DI-D (V68W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 118,
+      "power_hp": 160,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III",
+      "chassis": "V7_W, V6_W",
+      "modification": "3.2 DI-D (V68W, V78W)",
+      "engine_code": "4M41",
+      "engine_cc": 3200,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2000,
+      "month_from": 4,
+      "year_to": 2006,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO",
+      "chassis": "V75,77W",
+      "modification": "[NA]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO",
+      "chassis": "V77W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2002,
+      "month_from": 12,
+      "year_to": 2006,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "MONTERO",
+      "chassis": "V97W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 9,
+      "year_to": 2018,
+      "month_to": 10,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "B80,90#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2021,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO III/MONTERO",
+      "chassis": "V65W/V75W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": 2006,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO IV/MONTERO",
+      "chassis": "V87W/V97W",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V60,70#",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2006,
+      "month_to": 7,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V60,70#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V63W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V65W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V67W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V73,77W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V73W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V73W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V75W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V76W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V77W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2005,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V77W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V78W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V8,9#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": 7,
+      "year_to": 2019,
+      "month_to": 11,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V80,90#",
+      "modification": "[JPN]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2019,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V87W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V88W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V90#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": 2013,
+      "month_to": 8,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V97W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V98W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO",
+      "chassis": "V98W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V60,70#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO",
+      "chassis": "V80,90#",
+      "modification": "[EUR]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2021,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V70#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V73W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V74W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V75W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V76W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V77W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V78W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V90#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2021,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V93W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V95W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V96W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V97W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V98V",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<LONG>",
+      "chassis": "V98W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V60#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V63W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V64W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V65W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V66W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V67W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V68W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2000,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V80#",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2021,
+      "month_to": 4,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V83W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V85W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V86W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V87W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO/MONTERO<SHORT>",
+      "chassis": "V88W",
+      "modification": "[GE]",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MMV77/1.jpg",
+      "sha256": "a19bb45058724b7fe05087e97566cf4706115838edb972efa203d3a78e471f2e",
+      "bytes": 85139,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmm-v77%2Fmm-v77.jpg",
+      "source_id": "s4"
+    },
+    {
+      "file": "photos/FEBEST/MMV77/2.jpg",
+      "sha256": "c4028d3b45df479d4af95c9706fa3eb37b1a013647202fd341faa098ff76b79e",
+      "bytes": 11489,
+      "image_url": "https://picture.new.by/images/4674/b598748a8efb2de51a0b62487ad81c3157781e8c.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MMV77/3.jpg",
+      "sha256": "4bb064940aff494b2c7f91d1c494244e9573a1ea9fdada0aede4453955e02c1a",
+      "bytes": 11497,
+      "image_url": "https://picture.new.by/images/4674/7d4747650f4a55e7798f4e30e59b3395f2691346.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code MM-V77. febest.de names it FRONT DIFFERENTIAL MOUNT; amayama names OE MR374569 \"INSULATOR,FR DIFF MOUNTING\" and lists FEBEST MMV77 as its aftermarket alternative. This matches the dealer description.",
+    "Position conflict: trodo.com shows Fitting Position \"Rear Axle\" for MM-V77, while febest.de (brand) and amayama (OE name) say front. Kept front axle; trodo-sourced fitment rows have position null.",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "febest.de fitment rows keep the market tag the site shows in brackets ([GE], [JPN], [EUR], [NA]) in modification; <LONG>/<SHORT> are kept in the model name as febest.de writes them.",
+    "febest.de MM-V77 page shows photo files named rbd5h21 (another code), so they were not downloaded.",
+    "ASVA 0412-V75D is named \"engine mounting\" by both gutap.am and trodo.com, though both list it under OE MR374569.",
+    "Not stored: NPS M400I38 (arm bushing) and PATRON PSE3537 (engine mount) from gutap.am analogs (part type does not match); STELLOX 77-01709-SX (rear axle beam bushing on trodo.com, other axle) and GOOM GM-0094 (manual transmission mount, rear fitting on trodo.com) from the MR374569 search.",
+    "amayama.com also lists FEBEST SAB011 (silentblock) and FEBEST TMBKLH12 (steel bush) as alternatives for MR374569; not stored as analogs, they may be components of the mount."
+  ],
+  "searched": [
+    {
+      "what": "https://febest.de/en/catalog?code=MM-V77 (form shows code MM-V77, Total 1)",
+      "at": "2026-11-23T20:10:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_differential_mount-mm_v77",
+      "at": "2026-11-23T20:10:25Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/MMV77/febest/",
+      "at": "2026-11-23T20:10:55Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search \"MM-V77\" then https://www.trodo.com/mounting-differential-febest-mm-v77",
+      "at": "2026-11-23T20:11:32Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search \"MR374569\" (first read before results loaded, 0 items)",
+      "at": "2026-11-23T20:11:46Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr374569",
+      "at": "2026-11-23T20:11:51Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search \"MR374569\" (7 items)",
+      "at": "2026-11-23T20:12:59Z",
+      "useful": true
+    }
+  ]
+}

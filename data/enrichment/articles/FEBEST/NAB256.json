@@ -1,0 +1,679 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB256",
+    "code_norm": "NAB256",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней цапфы"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:44:52Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/catalog?code=NAB-256",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:39:39Z",
+      "gave": [
+        "name.en",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/rear_knuckle_bushing-nab_256",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:40:01Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/NAB256/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:39:05Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/bush-control-arm-mounting-febest-nab-256",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:40:27Z",
+      "gave": [
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55157AR000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:43:44Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear knuckle bushing",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ցապֆայի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55157-AR000",
+      "code_norm": "55157AR000",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SAMSUNG",
+      "code": "42217-52000",
+      "code_norm": "4221752000",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-256",
+      "code_norm": "0201256",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00373-SX",
+      "code_norm": "7700373SX",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516148",
+      "code_norm": "516148",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22154",
+      "code_norm": "BH22154",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9771",
+      "code_norm": "C9771",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10279",
+      "code_norm": "PSE10279",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-NS-074D",
+      "code_norm": "ZTTNS074D",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "TD4760W",
+      "code_norm": "TD4760W",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "74-27596",
+      "code_norm": "7427596",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "64-13123",
+      "code_norm": "6413123",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516148",
+      "code_norm": "GSP516148",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAUTEK",
+      "code": "NI-BS106",
+      "code_norm": "NIBS106",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF2160",
+      "code_norm": "TEF2160",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-7519",
+      "code_norm": "GM7519",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "Q45",
+      "chassis": "F50",
+      "modification": "markets CA, US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2006,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Cima",
+      "chassis": "F50",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Maxima",
+      "chassis": "A34",
+      "modification": "markets CA, US",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "President",
+      "chassis": "PF50",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2010,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q45",
+      "chassis": "F50",
+      "modification": "market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 3,
+      "year_to": 2008,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Q45",
+      "chassis": "F50",
+      "modification": "market GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 4,
+      "year_to": 2005,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Teana",
+      "chassis": "J31",
+      "modification": "market JP",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Teana",
+      "chassis": "J31",
+      "modification": "markets AR, GR",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Teana",
+      "chassis": "J31",
+      "modification": "market EL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2006,
+      "month_from": 4,
+      "year_to": 2008,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Teana",
+      "chassis": "J31Z",
+      "modification": "PRC make, market GL",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q45",
+      "chassis": "F50",
+      "modification": "4.5",
+      "engine_code": "VK45DE",
+      "engine_cc": 4494,
+      "power_kw": 250,
+      "power_hp": 340,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2001,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Teana",
+      "chassis": "J31",
+      "modification": "2.0",
+      "engine_code": "QR20DE",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Teana",
+      "chassis": "J31",
+      "modification": "2.3",
+      "engine_code": "VQ23DE",
+      "engine_cc": 2349,
+      "power_kw": 127,
+      "power_hp": 173,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Teana",
+      "chassis": "J31",
+      "modification": "3.5 (PJ31)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 170,
+      "power_hp": 231,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2008,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Teana",
+      "chassis": "J31",
+      "modification": "3.5 (DFAC)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": null,
+      "power_hp": 245,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2004,
+      "month_from": null,
+      "year_to": 2008,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "Maxima",
+      "chassis": "A34",
+      "modification": "3.5",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 190,
+      "power_hp": 258,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2006,
+      "month_from": 9,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB256/1.jpg",
+      "image_url": "https://static.febest.de/images/big/j/j49xpj6_p0.jpg",
+      "source_id": "s2",
+      "sha256": "9a73543053af54e9489414922cf8ae29c58abde55f817d4f00cf2568fb284604",
+      "bytes": 224008
+    },
+    {
+      "file": "photos/FEBEST/NAB256/2.jpg",
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-256%2Fnab-256.jpg",
+      "source_id": "s4",
+      "sha256": "ef880a454c9f359270044dee13ffcb8f870216d84a44c325bc6ef53e9af4aeaf",
+      "bytes": 118177
+    }
+  ],
+  "notes": [
+    "Dealer description (rear knuckle bush) matches febest.de \"REAR KNUCKLE BUSHING\". gutap.am calls it \"Сайлентблок рычага\" and trodo.com \"Bush, control arm mounting\", fitting position \"behind the axle\".",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "amayama.com shows Nissan 55157AR000 as \"BUSH\" for Infiniti Q45, Nissan Cima, Maxima, President and Teana (same model list as febest.de); used only as a check, not as a fitment source.",
+    "SAMSUNG 42217-52000 (shown by gutap.am and trodo.com) is the Renault Samsung number; febest.de lists only NISSAN 55157-AR000.",
+    "Febest.de fitment rows are per chassis and market (no engine data); the modification rows come from gutap.am and trodo.com.",
+    "Year conflict: trodo.com gives Nissan Maxima VI (A34) 3.5 VQ35DE 09/2006-12/2008; febest.de gives Maxima A34 01/2003-05/2008. gutap.am gives Infiniti Q45 2001-2006, trodo.com 02/2001-06/2006, febest.de 01/2001-07/2006.",
+    "The 12 analogs other than ASVA and STELLOX are shown only by gutap.am (unverified). LYNXauto, DYS, TALOSA and KAUTEK are named \"floating bush\" there.",
+    "trodo.com search by 55157AR000 (s5) listed FEBEST NAB-256 (behind the axle), ASVA 0201-256 (rear axle, both sides) and STELLOX 77-00373-SX (rear axle). That list was read on a first load between 20:40:27Z and 20:41:19Z whose exact time was not captured; fetched_at is the time of a later reload of the same page, which did not render the list."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB256/febest/ (gutap.js)",
+      "at": "2026-11-23T20:39:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-256 (Clear, typed NAB-256, Total 1, code shown NAB-256)",
+      "at": "2026-11-23T20:39:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_knuckle_bushing-nab_256",
+      "at": "2026-11-23T20:40:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bush-control-arm-mounting-febest-nab-256 (trodo.js; opened from trodo.com search NAB-256, 1 result)",
+      "at": "2026-11-23T20:40:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55157ar000",
+      "at": "2026-11-23T20:41:19Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search 4221752000 (results list did not render)",
+      "at": "2026-11-23T20:42:32Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search 55157AR000 (reload; list did not render, earlier load listed 3 products)",
+      "at": "2026-11-23T20:43:44Z",
+      "useful": true
+    }
+  ]
+}

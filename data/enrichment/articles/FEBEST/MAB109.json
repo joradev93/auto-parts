@@ -1,0 +1,1018 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB109",
+    "code_norm": "MAB109",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок подушки дифференциала"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:23:40Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/differential_mount_bushing-mab_109",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:20:52Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/MAB109/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:20:09Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/mounting-differential-febest-mab-109",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:21:21Z",
+      "gave": [
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mb672106",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:21:55Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr961523",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:22:08Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MB672106&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:21:38Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR961523&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:21:41Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Differential mount bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора, дифференциал",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Դիֆերենցիալի հենարանի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front differential mounting",
+    "source_ids": [
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MB672106",
+      "code_norm": "MB672106",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR961523",
+      "code_norm": "MR961523",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-MS-014H",
+      "code_norm": "ZTTMS014H",
+      "source_ids": [
+        "s2",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J55022BYMT",
+      "code_norm": "J55022BYMT",
+      "source_ids": [
+        "s2",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-6540",
+      "code_norm": "726540",
+      "source_ids": [
+        "s2",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0401-109",
+      "code_norm": "0401109",
+      "source_ids": [
+        "s2",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516182",
+      "code_norm": "516182",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9731",
+      "code_norm": "C9731",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYNAMATRIX",
+      "code": "DS13-0052",
+      "code_norm": "DS130052",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-01751-SX",
+      "code_norm": "7701751SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5630",
+      "code_norm": "GM5630",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10262",
+      "code_norm": "PSE10262",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH23123",
+      "code_norm": "BH23123",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-516182",
+      "code_norm": "GSP516182",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP-BR",
+      "code": "516182",
+      "code_norm": "516182",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TATSUMI",
+      "code": "TEF2169",
+      "code_norm": "TEF2169",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 12,
+      "month_to": 8,
+      "position": null,
+      "model": "Minicab / Bravo",
+      "chassis": "U40#",
+      "year_from": 1990,
+      "year_to": 1999,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 11,
+      "month_to": 12,
+      "position": null,
+      "model": "Minicab / Town Box / Town Box Wide",
+      "chassis": "U60#",
+      "year_from": 1998,
+      "year_to": 2013,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": null,
+      "model": "Minicab / Bravo",
+      "chassis": "U61T-U66W",
+      "year_from": 1999,
+      "year_to": null,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 3,
+      "month_to": 6,
+      "position": null,
+      "model": "Pajero iO",
+      "chassis": "H60#, H70#",
+      "year_from": 1998,
+      "year_to": 2007,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 6,
+      "month_to": 8,
+      "position": null,
+      "model": "Pajero iO",
+      "chassis": "H65W, H76W",
+      "year_from": 1999,
+      "year_to": 2001,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 6,
+      "month_to": 8,
+      "position": null,
+      "model": "Pajero iO",
+      "chassis": "H65W",
+      "year_from": 1999,
+      "year_to": 2001,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 1,
+      "month_to": 8,
+      "position": null,
+      "model": "Pajero iO",
+      "chassis": "H76W",
+      "year_from": 1999,
+      "year_to": 2001,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 6,
+      "month_to": 8,
+      "position": null,
+      "model": "Pajero iO",
+      "chassis": "H76W",
+      "year_from": 1999,
+      "year_to": 2001,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 10,
+      "month_to": 4,
+      "position": null,
+      "model": "Pajero Junior",
+      "chassis": "H57A",
+      "year_from": 1995,
+      "year_to": 1998,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 10,
+      "month_to": 8,
+      "position": null,
+      "model": "Pajero Mini",
+      "chassis": "H51A, H56A",
+      "year_from": 1994,
+      "year_to": 1998,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 6,
+      "month_to": 8,
+      "position": null,
+      "model": "Pajero Mini",
+      "chassis": "H51A, H56A",
+      "year_from": 1996,
+      "year_to": 1998,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 6,
+      "month_to": 8,
+      "position": null,
+      "model": "Pajero Mini",
+      "chassis": "H51A",
+      "year_from": 1996,
+      "year_to": 1998,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": null,
+      "model": "Pajero Mini",
+      "chassis": "H51A/H56A",
+      "year_from": 1994,
+      "year_to": 1998,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "JPN market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 8,
+      "month_to": 6,
+      "position": null,
+      "model": "Pajero Mini",
+      "chassis": "H53A, H58A",
+      "year_from": 1998,
+      "year_to": 2012,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": null,
+      "model": "Pajero Mini",
+      "chassis": "H53A/H58A",
+      "year_from": 1998,
+      "year_to": 2012,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 6,
+      "month_to": 8,
+      "position": null,
+      "model": "Pajero Mini",
+      "chassis": "H56A",
+      "year_from": 1996,
+      "year_to": 1998,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": null,
+      "month_to": null,
+      "position": null,
+      "model": "Pajero Pinin / iO",
+      "chassis": "H61W-H77W",
+      "year_from": 1999,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "EUR market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 8,
+      "month_to": 2,
+      "position": null,
+      "model": "Pajero Pinin / Montero iO",
+      "chassis": "H60#, H70#",
+      "year_from": 1999,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 11,
+      "month_to": 3,
+      "position": null,
+      "model": "Pajero / Montero iO",
+      "chassis": "H60#, H70#",
+      "year_from": 1998,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 11,
+      "month_to": 3,
+      "position": null,
+      "model": "Pajero / Montero iO",
+      "chassis": "H65W",
+      "year_from": 1998,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 11,
+      "month_to": 3,
+      "position": null,
+      "model": "Pajero / Montero iO",
+      "chassis": "H66W",
+      "year_from": 1998,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 11,
+      "month_to": 3,
+      "position": null,
+      "model": "Pajero / Montero iO",
+      "chassis": "H67W",
+      "year_from": 1998,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 11,
+      "month_to": 3,
+      "position": null,
+      "model": "Pajero / Montero iO",
+      "chassis": "H76W",
+      "year_from": 1998,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "GE market",
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 11,
+      "month_to": 3,
+      "position": null,
+      "model": "Pajero / Montero iO",
+      "chassis": "H77W",
+      "year_from": 1998,
+      "year_to": 2005,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "1.8 GDI",
+      "engine_code": "4G93 (GDI)",
+      "engine_cc": 1834,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": null,
+      "month_from": 10,
+      "month_to": 10,
+      "position": null,
+      "model": "Pajero Pinin I",
+      "chassis": "H66W, H76W",
+      "year_from": 1999,
+      "year_to": 2001,
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "1.8",
+      "engine_code": "4G93 (SOHC 16V)",
+      "engine_cc": 1834,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "petrol",
+      "body": null,
+      "month_from": 11,
+      "month_to": 6,
+      "position": null,
+      "model": "Pajero Pinin I",
+      "chassis": "H66W, H76W",
+      "year_from": 2001,
+      "year_to": 2007,
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "2.0 GDI",
+      "engine_code": "4G94 (GDI)",
+      "engine_cc": 1999,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "petrol",
+      "body": null,
+      "month_from": 10,
+      "month_to": 6,
+      "position": null,
+      "model": "Pajero Pinin I",
+      "chassis": "H67W, H77W",
+      "year_from": 2000,
+      "year_to": 2007,
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "1.1 4WD",
+      "engine_code": "4A31",
+      "engine_cc": 1095,
+      "power_kw": 59,
+      "power_hp": 80,
+      "fuel": "petrol",
+      "body": "SUV",
+      "month_from": 10,
+      "month_to": 4,
+      "position": null,
+      "model": "Pajero Junior I",
+      "chassis": "H57A",
+      "year_from": 1995,
+      "year_to": 1998,
+      "source_ids": [
+        "s3",
+        "s2",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "0.7 4WD",
+      "engine_code": "4A30T",
+      "engine_cc": 659,
+      "power_kw": 47,
+      "power_hp": 64,
+      "fuel": "petrol",
+      "body": null,
+      "month_from": 10,
+      "month_to": 8,
+      "position": null,
+      "model": "Pajero Mini I",
+      "chassis": "H56A, H58A",
+      "year_from": 1994,
+      "year_to": 2012,
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "modification": "0.7 4WD",
+      "engine_code": "4A30",
+      "engine_cc": 659,
+      "power_kw": 38,
+      "power_hp": 52,
+      "fuel": "petrol",
+      "body": null,
+      "month_from": 10,
+      "month_to": 8,
+      "position": null,
+      "model": "Pajero Mini I",
+      "chassis": "H56A, H58A",
+      "year_from": 1994,
+      "year_to": 2012,
+      "source_ids": [
+        "s3",
+        "s1"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB109/1.jpg",
+      "sha256": "4c76112d19f441a0000cd9d302aa205a4a6438b1de7f2410bcb6db87d51ed809",
+      "bytes": 179719,
+      "image_url": "https://static.febest.de/images/big/q/q3wm7e4_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/MAB109/2.jpg",
+      "sha256": "a8652e588b1c3c0fdf25be6d915271dac7a3e91572dc44b8b781d8696b1d4883",
+      "bytes": 116443,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-109%2Fmab-109.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MAB109/3.jpg",
+      "sha256": "766ab6a2c325d012361d4701a6d945983b8b5f4d6d00cc412bde44016c6a1c61",
+      "bytes": 3739,
+      "image_url": "https://picture.new.by/images/4674/e2919713087be51332e5482accb2a9e56804cf7a.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Position conflict: amayama.com names both OE numbers MB672106 and MR961523 \"Insulator, FR diff mounting\" (front differential), while trodo.com gives the fitting position of MAB-109 as \"Rear, Rear Axle\". febest.de gives no axle. Position is stored from the OEM catalog; fitment rows leave position null.",
+    "Analog axle labels on trodo.com conflict too: NTY ZTT-MS-014H, YAMATO J55022BYMT and MAXGEAR 72-6540 are shown as rear axle, ASVA 0401-109 as a front axle control arm mounting. All four are listed by trodo.com under the same OE numbers MB672106 / MR961523 and by gutap.am as analogs, so they are kept.",
+    "febest.de lists only MB672106; MR961523 comes from gutap.am, trodo.com and amayama.com (amayama shows FEBEST MAB109 as an alternative for both numbers).",
+    "Analogs GSP 516182, STELLOX 77-01751-SX, ZEKKERT GM-5630, PATRON PSE10262, MDR GSP-516182 and GSP-BR 516182 are named \"arm bushing\" on gutap.am; they are seen only on gutap.am and stay unverified.",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "Year conflict: trodo.com gives Pajero Pinin 1.8 / 2.0 GDI up to 06/2007; febest.de gives Pajero Pinin / Montero iO up to 2005.",
+    "Dealer description matches the sources (differential mount bushing)."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MAB109/febest/",
+      "at": "2026-11-23T20:20:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/catalog?code=MAB-109 (form showed MAB-109, result MAB-109)",
+      "at": "2026-11-23T20:20:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/differential_mount_bushing-mab_109",
+      "at": "2026-11-23T20:20:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-109&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:21:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/mounting-differential-febest-mab-109",
+      "at": "2026-11-23T20:21:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MB672106&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:21:38Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR961523&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:21:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mb672106",
+      "at": "2026-11-23T20:21:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr961523",
+      "at": "2026-11-23T20:22:08Z",
+      "useful": true
+    }
+  ]
+}

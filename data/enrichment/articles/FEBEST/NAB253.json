@@ -1,0 +1,1248 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB253",
+    "code_norm": "NAB253",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:36:37Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/catalog?code=NAB-253",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:34:04Z",
+      "gave": [
+        "name.en",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/rear_rod_bushing-nab_253",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:34:33Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/NAB253/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:33:36Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=NAB-253&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:34:55Z",
+      "gave": [
+        "name.en",
+        "position"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-253",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:35:09Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/mazda/gs3l28500c",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:35:43Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.amayama.com/en/part/nissan/55120ve020",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:35:46Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.amayama.com/en/part/mazda/gs1d28500a",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:35:54Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://www.trodo.com/catalogsearch/result?q=GS3L28500B&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:36:13Z",
+      "gave": [
+        "position"
+      ]
+    },
+    {
+      "id": "s10",
+      "url": "https://www.trodo.com/catalogsearch/result?q=55120VE020&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:36:15Z",
+      "gave": [
+        "position"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear rod bushing",
+      "source_ids": [
+        "s1",
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի ձգանի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle, lower, outer",
+    "source_ids": [
+      "s4",
+      "s5",
+      "s9",
+      "s10"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "GS3L-28-500B",
+      "code_norm": "GS3L28500B",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "GS3L28500C",
+      "code_norm": "GS3L28500C",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "MAZDA",
+      "code": "GS1D28500A",
+      "code_norm": "GS1D28500A",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55157VE000",
+      "code_norm": "55157VE000",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120VE020",
+      "code_norm": "55120VE020",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55120VE021",
+      "code_norm": "55120VE021",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DYNAMATRIX",
+      "code": "DS13-0074",
+      "code_norm": "DS130074",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5775",
+      "code_norm": "GM5775",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MOBILAND",
+      "code": "142203310",
+      "code_norm": "142203310",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "58010",
+      "code_norm": "58010",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "RU-412",
+      "code_norm": "RU412",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22150",
+      "code_norm": "BH22150",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH25096",
+      "code_norm": "BH25096",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS1745",
+      "code_norm": "DSS1745",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-MZ-027A",
+      "code_norm": "ZTTMZ027A",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CAUTEX",
+      "code": "759458",
+      "code_norm": "759458",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STC",
+      "code": "T458010",
+      "code_norm": "T458010",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FARE SA",
+      "code": "26986",
+      "code_norm": "26986",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PLYOM",
+      "code": "P759458",
+      "code_norm": "P759458",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "37-10640",
+      "code_norm": "3710640",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "57-17567",
+      "code_norm": "5717567",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV1144",
+      "code_norm": "GV1144",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MAZDA",
+      "model": "6 Hatchback",
+      "chassis": "GH",
+      "modification": "2.0 MZR-CD (GH14)",
+      "engine_code": "RF7J",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 10,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Hatchback",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Hatchback",
+      "chassis": "GH",
+      "modification": "2.2 D (GH10)",
+      "engine_code": "R2BF",
+      "engine_cc": 2184,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Hatchback",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Hatchback",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Hatchback",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2BF",
+      "engine_cc": 2184,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": "hatchback",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Hatchback",
+      "chassis": "GH",
+      "modification": "1.8 MZR",
+      "engine_code": "L8-DE; L813",
+      "engine_cc": 1798,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Hatchback",
+      "chassis": "GH",
+      "modification": "2.0 MZR (GHEFS)",
+      "engine_code": "LF-DE",
+      "engine_cc": 1999,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Hatchback",
+      "chassis": "GH",
+      "modification": "2.0 MZR (GHEFS)",
+      "engine_code": "LF-VE; LF17",
+      "engine_cc": 1999,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Hatchback",
+      "chassis": "GH",
+      "modification": "2.5 MZR (GH5FS)",
+      "engine_code": "L5-VE",
+      "engine_cc": 2488,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GH",
+      "modification": "1.8 MZR",
+      "engine_code": "L8-DE; L813",
+      "engine_cc": 1798,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GH",
+      "modification": "2.0 MZR (GHEFP, GH10F)",
+      "engine_code": "LFYA; LFYB; LF-VE; LF4J; LF4K",
+      "engine_cc": 1999,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GH",
+      "modification": "2.0 MZR (GHEFP)",
+      "engine_code": "LF-DE",
+      "engine_cc": 1999,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GH",
+      "modification": "2.5 MZR (GH5FS, GH5FP)",
+      "engine_code": "L5-VE",
+      "engine_cc": 2488,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GH",
+      "modification": "2.0 MZR-CD (GH14)",
+      "engine_code": "RF7J",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2007,
+      "month_from": 8,
+      "year_to": 2010,
+      "month_to": 10,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2BF",
+      "engine_cc": 2184,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GH",
+      "modification": "2.2 D (GH10)",
+      "engine_code": "R2BF",
+      "engine_cc": 2184,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Saloon",
+      "chassis": "GH",
+      "modification": "2.2 D (GH10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2183,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Estate",
+      "chassis": "GH",
+      "modification": "1.8 MZR",
+      "engine_code": "L8-DE; L813",
+      "engine_cc": 1798,
+      "power_kw": 88,
+      "power_hp": 120,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Estate",
+      "chassis": "GH",
+      "modification": "2.0 MZR (GHEFW)",
+      "engine_code": "LF-DE",
+      "engine_cc": 1999,
+      "power_kw": 114,
+      "power_hp": 155,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Estate",
+      "chassis": "GH",
+      "modification": "2.0 MZR (GHEFW, GH10F)",
+      "engine_code": "LF-VE; LF17",
+      "engine_cc": 1999,
+      "power_kw": 108,
+      "power_hp": 147,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Estate",
+      "chassis": "GH",
+      "modification": "2.5 MZR (GH5FW)",
+      "engine_code": "L5-VE",
+      "engine_cc": 2488,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2008,
+      "month_from": 2,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Estate",
+      "chassis": "GH",
+      "modification": "2.0 MZR-CD (GH14)",
+      "engine_code": "RF7J",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2007,
+      "month_from": 12,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Estate",
+      "chassis": "GH",
+      "modification": "2.2 D (GH10)",
+      "engine_code": "R2BF",
+      "engine_cc": 2184,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Estate",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2183,
+      "power_kw": 132,
+      "power_hp": 180,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2010,
+      "month_from": 1,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Estate",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2BF",
+      "engine_cc": 2184,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2009,
+      "month_from": 1,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Estate",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 120,
+      "power_hp": 163,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 7,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Estate",
+      "chassis": "GH",
+      "modification": "2.2 MZR-CD (GH10)",
+      "engine_code": "R2AA",
+      "engine_cc": 2184,
+      "power_kw": 136,
+      "power_hp": 185,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2008,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle, lower, outer",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "6 Ultra",
+      "chassis": "GH",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2008,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "Atenza Sedan & Sport",
+      "chassis": "GH",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MAZDA",
+      "model": "Atenza Sport Wagon",
+      "chassis": "GH",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "estate",
+      "year_from": 2007,
+      "month_from": null,
+      "year_to": 2010,
+      "month_to": null,
+      "position": "rear",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Elgrand",
+      "chassis": "E50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 5,
+      "position": "rear",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB253/1.jpg",
+      "sha256": "a5fdeb341c5f152870812c760f836325231e768cb468a0b577b33c29de5e9b6a",
+      "bytes": 182085,
+      "image_url": "https://static.febest.de/images/big/j/j2jhaf3_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NAB253/2.jpg",
+      "sha256": "629f8f8a04f51794cfa78889451612c516a61da3fc6f5af14669e1f17ce3db75",
+      "bytes": 132807,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-253%2Fnab-253.jpg",
+      "source_id": "s5"
+    },
+    {
+      "file": "photos/FEBEST/NAB253/3.jpg",
+      "sha256": "705b0a31cf86e368eb76ac306068ae5839ac4c1b8929e346a37a5328a889cbcb",
+      "bytes": 3584,
+      "image_url": "https://picture.new.by/images/4674/1796ce40d9e72c431059361e947dee68f5a4cea1.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "Dealer description (rear rod bushing) matches febest.de \"REAR ROD BUSHING\" and trodo \"Control Arm-/Trailing Arm Bush\", rear axle lower, outer.",
+    "All OE numbers are ASSEMBLY numbers of the link/arm, not of the bushing alone: febest.de marks GS3L-28-500B with \"#\" (assembled unit OE number); amayama names GS3L28500C \"LINK,LATERAL\", GS1D28500A \"LATERAL FRONT LINK\" and Nissan 55120VE020 \"ROD COMPLETE, CONTROL\" (55120VE021 is its replacement). 55157VE000 was not found on amayama; its part type is unknown.",
+    "trodo shows NAB-253 as the OUTER bush; FEBEST NAB-252 and GSP 516215 (same OE 55120VE020 on trodo) are shown as the INNER bush. gutap lists NAB-252, GSP 516215 and MDR GSP-516215 as analogs of NAB-253; they were left out as the other (inner) bushing. STELLOX 57-71085A-SX (gutap analog list) is a whole arm and was left out.",
+    "The remaining gutap analogs are unverified and their inner/outer position was not checked; gutap mixes inner and outer bushings in its list (it lists two JIKIU bushings), so some of them may be the inner bushing.",
+    "gutap.am and trodo.com data probably both come from TecDoc. gutap shows only Mazda 6 Estate (GH); trodo also shows Hatchback and Saloon. febest.de gives model-level fitment (MAZDA 6 GH 2007-2012 EU, 2007-2011 GEN; 6 Wagon GH 2007-2012 EU, 2007-2011 GEN); trodo years run to 07/2013 for some rows.",
+    "febest.de also lists NISSAN ELGRAND E50 1997.05-2002.05 [JP]; this matches the Nissan OE numbers (amayama shows 55120VE020 for Nissan Elgrand and lists FEBEST NAB253 as an aftermarket alternative).",
+    "Brand country not stored: no opened source stated it."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB253/febest/",
+      "at": "2026-11-23T20:33:36Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-253 (form cleared, NAB-253 typed, result code checked)",
+      "at": "2026-11-23T20:34:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_rod_bushing-nab_253",
+      "at": "2026-11-23T20:34:33Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-253&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:34:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-253",
+      "at": "2026-11-23T20:35:09Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/gs3l28500b (not found)",
+      "at": "2026-11-23T20:35:36Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/gs3l28500c",
+      "at": "2026-11-23T20:35:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55157ve000 (not found)",
+      "at": "2026-11-23T20:35:44Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55120ve020",
+      "at": "2026-11-23T20:35:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mazda/gs1d28500a",
+      "at": "2026-11-23T20:35:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=GS3L28500B&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:36:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55120VE020&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:36:15Z",
+      "useful": true
+    }
+  ]
+}

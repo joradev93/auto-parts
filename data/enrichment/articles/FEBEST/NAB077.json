@@ -1,0 +1,680 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB077",
+    "code_norm": "NAB077",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней продольной тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:14:48Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_trailing_rod_bushing-nab_077",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:12:40Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NAB077/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:10:17Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-077",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:11:52Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=550460W001&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:14:02Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/550460w001",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:13:05Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear trailing rod bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի երկայնական ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55046-0W001",
+      "code_norm": "550460W001",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55046-0W000",
+      "code_norm": "550460W000",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "CVN 1",
+      "code_norm": "CVN1",
+      "source_ids": [
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "CTR",
+      "code": "GV0392",
+      "code_norm": "GV0392",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516024",
+      "code_norm": "516024",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SCR-6548",
+      "code_norm": "SCR6548",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00462366",
+      "code_norm": "00462366",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-071",
+      "code_norm": "0201071",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-077",
+      "code_norm": "0201077",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ZZVF",
+      "code": "ZV0W001",
+      "code_norm": "ZV0W001",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-NS-013A",
+      "code_norm": "ZTTNS013A",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "7217",
+      "code_norm": "7217",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "CAS-0258",
+      "code_norm": "CAS0258",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "50Z1041A-OYO",
+      "code_norm": "50Z1041AOYO",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "GOJ1131",
+      "code_norm": "GOJ1131",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "GOM-1131",
+      "code_norm": "GOM1131",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9335",
+      "code_norm": "C9335",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FSK7572",
+      "code_norm": "FSK7572",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BSK7572",
+      "code_norm": "BSK7572",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "87-74128-SX",
+      "code_norm": "8774128SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "51404",
+      "code_norm": "51404",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "51522",
+      "code_norm": "51522",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "50634",
+      "code_norm": "50634",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE1755",
+      "code_norm": "PSE1755",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5747",
+      "code_norm": "GM5747",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "37-10596",
+      "code_norm": "3710596",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TALOSA",
+      "code": "57-17525",
+      "code_norm": "5717525",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "QX4",
+      "chassis": "JR50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX4",
+      "chassis": "JR50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2003,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO REGULUS",
+      "chassis": "JR50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1998,
+      "month_from": 3,
+      "year_to": 2000,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX4",
+      "chassis": null,
+      "modification": "3.3",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO REGULUS",
+      "chassis": "R50",
+      "modification": "3.5 4WD",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 186,
+      "power_hp": 253,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB077/1.jpg",
+      "sha256": "26774e417298fe275c7396fba2f82361f0c7f911a7e01319c1a4653e2c56f655",
+      "bytes": 172220,
+      "image_url": "https://static.febest.de/images/big/m/m22fb43_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB077/2.jpg",
+      "sha256": "87e5c592f53a74eb5cf912c9009f6277b09e63616dabbdc8700bb6d23ab62653",
+      "bytes": 115318,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-077%2Fnab-077.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NAB077/3.jpg",
+      "sha256": "3e3018a69daa912d459e0774b6217ee60bb3df90f9f9a5eaa39a80ebc6c6c601",
+      "bytes": 4628,
+      "image_url": "https://picture.new.by/images/4674/f8bd00657dccba3b60bd44c58029effbfb2f8381.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "Dealer description (rear trailing rod bushing) matches febest.de \"REAR TRAILING ROD BUSHING\"; Amayama names OE 55046-0W001 \"Bush, rear suspension link\"; trodo: control arm/trailing arm bush, rear axle. No side given.",
+    "gutap.am and trodo.com data probably both come from TecDoc.",
+    "febest.de chassis-level fitment rows merge several markets: Pathfinder R50 1995.12-2005.12 [GL], 1995.09-2005.03 [AR], 1995.10-2004.07 [CA/US]; Infiniti QX4 JR50 1996.09-2002.10 [CA/US]; Terrano R50 1995.09-2002.08 [JP], 1997.10-2003.08 [EL]. Stored with the widest range.",
+    "Year conflict: Infiniti QX4 is open-ended from 1997 on gutap.am/trodo.com, but febest.de lists QX4 JR50 only to 2002.10.",
+    "febest.de calls the Terrano Regulus chassis JR50; trodo.com lists it as R50 (3.5 VQ35DE, 186 kW/253 PS as shown).",
+    "trodo.com OE search positions differ in detail: ASVA 0201-071 \"inner\", ORIGINAL IMPERIUM 7217 and NTY ZTT-NS-013A \"outer\", GSP/ZZVF/NTY/KAVO \"upper\"; the R50 rear link may carry more than one bushing with the same OE number. Check the size before substituting.",
+    "Amayama lists other FEBEST items (NAB-41G, NAB-249, NAB-076, SABB-12R1) and CTR CVT39 as alternatives to 55046-0W001; not stored because no other source confirms them.",
+    "trodo.com OE list shows CTR \"CVN 1\" and \"GV0392\" (CTR old and new numbering); Amayama shows CTR CVN1."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB077/febest/ (gutap.js)",
+      "at": "2026-11-23T20:10:17Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-077&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:10:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-077 (trodo.js)",
+      "at": "2026-11-23T20:11:52Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-077 (Clear, typed NAB-077, result NAB-077 confirmed)",
+      "at": "2026-11-23T20:12:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_trailing_rod_bushing-nab_077",
+      "at": "2026-11-23T20:12:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/550460w001",
+      "at": "2026-11-23T20:13:05Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=550460W001&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:14:02Z",
+      "useful": true
+    }
+  ]
+}

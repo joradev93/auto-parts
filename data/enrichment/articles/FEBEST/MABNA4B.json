@@ -1,0 +1,521 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MABNA4B",
+    "code_norm": "MABNA4B",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задний переднего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:07:30Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/MABNA4B/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:05:36Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/rear_bushing_front_control_arm-mab_na4b",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:06:04Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-na4b",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:06:25Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=MR594320&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:06:37Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr594320",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:07:06Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear bushing, front control arm",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի ստորին լծակի հետևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower control arm, rear bushing",
+    "source_ids": [
+      "s2",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR594320",
+      "code_norm": "MR594320",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516095",
+      "code_norm": "516095",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SCR-5522",
+      "code_norm": "SCR5522",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J45043BYMT",
+      "code_norm": "J45043BYMT",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "77-00650-SX",
+      "code_norm": "7700650SX",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0401-NA4B",
+      "code_norm": "0401NA4B",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "270415",
+      "code_norm": "270415",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTP-MS-043B",
+      "code_norm": "ZTPMS043B",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00445109",
+      "code_norm": "00445109",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "Oyodo",
+      "code": "40Z5021B-OYO",
+      "code_norm": "40Z5021BOYO",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MERTZ",
+      "code": "M-S5869",
+      "code_norm": "MS5869",
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH23053",
+      "code_norm": "BH23053",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXauto",
+      "code": "C9979",
+      "code_norm": "C9979",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FSK7532",
+      "code_norm": "FSK7532",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BSK7532",
+      "code_norm": "BSK7532",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYNAMATRIX",
+      "code": "DS13-0382",
+      "code_norm": "DS130382",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PROFIT",
+      "code": "2307-0748",
+      "code_norm": "23070748",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MASUMA",
+      "code": "RU-574",
+      "code_norm": "RU574",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PATRON",
+      "code": "PSE10253",
+      "code_norm": "PSE10253",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "WXQP",
+      "code": "53295",
+      "code_norm": "53295",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "GM-5656",
+      "code_norm": "GM5656",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DAYCO",
+      "code": "DSS2157",
+      "code_norm": "DSS2157",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "72-5066",
+      "code_norm": "725066",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DYS",
+      "code": "37-27318",
+      "code_norm": "3727318",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.4 MIVEC (NA4W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower control arm, rear bushing",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.4 MIVEC (NA4W)",
+      "engine_code": "4G69",
+      "engine_cc": 2378,
+      "power_kw": 130,
+      "power_hp": 177,
+      "fuel": "petrol",
+      "body": "van",
+      "year_from": 2004,
+      "month_from": 4,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "front axle, lower control arm, rear bushing",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.0 DI-D (NA8W)",
+      "engine_code": "BSY",
+      "engine_cc": 1968,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2005,
+      "month_from": 9,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "front axle, lower control arm, rear bushing",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "GRANDIS",
+      "chassis": "NA_W",
+      "modification": "2.0 DI-D (NA8W)",
+      "engine_code": "BWC",
+      "engine_cc": 1968,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "diesel",
+      "body": "van",
+      "year_from": 2007,
+      "month_from": 2,
+      "year_to": 2010,
+      "month_to": 3,
+      "position": "front axle, lower control arm, rear bushing",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MABNA4B/1.jpg",
+      "sha256": "ee6bb16e7784c9df2d3f71d055fefe7e2f39e3c77e703f08e796dd2c4f95a91b",
+      "bytes": 176693,
+      "image_url": "https://static.febest.de/images/big/z/z6ea1ga_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/MABNA4B/2.jpg",
+      "sha256": "777d49f0bc018d534e4acd4161a99f961ffde9e703087c6a13f602e86ecee9d1",
+      "bytes": 138303,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-na4b%2Fmab-na4b.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MABNA4B/3.jpg",
+      "sha256": "51d541795592e3d7e886996f14a2ed143b4855c6e60f72f56b6081f3be09190a",
+      "bytes": 6845,
+      "image_url": "https://picture.new.by/images/4674/f157fa4eeb28e0d7fc738d6f75b9f1635060b088.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "gutap.am and trodo.com probably both use TecDoc data, so their agreement is weaker than two truly independent sources.",
+    "Dealer description matches the sources: rear bushing of the front lower control arm (FEBEST code MAB-NA4B).",
+    "FEBEST.de lists fitment only by chassis and market: GRANDIS NA4W 2003.03-2009.03 [JPN], NA4W 2003.03-2010.12 / 2004.02-2010.12 / 2004.11-2008.10 / 2006.05-2010.03 [GE], NA4W/NA8W 2003-2009, NAD# 2004.01-2010.11 [EUR]; it is cited on the per-engine rows from gutap.am/trodo.com.",
+    "Year conflict: gutap.am and trodo.com give the 2.4 MIVEC (NA4W) up to 2011 (trodo 12/2011); febest.de gives NA4W only up to 2010.12 at the latest.",
+    "Amayama names OE MR594320 \"Bushing, Fr Susp Lwr Arm\" for Mitsubishi Grandis.",
+    "Analog fitting positions on trodo.com search by MR594320 vary (e.g. ASVA 0401-NA4B \"Front Axle, both sides\", YAMATO J45043BYMT \"Lower, Front Axle Left/Right\", A.B.S. 270415 \"behind the axle\"); all are listed under the same OE number and none is for the rear axle."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MABNA4B/febest/",
+      "at": "2026-11-23T20:05:36Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search form: MAB-NA4B (after Clear), Total 1",
+      "at": "2026-11-23T20:05:58Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_bushing_front_control_arm-mab_na4b",
+      "at": "2026-11-23T20:06:04Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-NA4B&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:06:13Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-na4b",
+      "at": "2026-11-23T20:06:25Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR594320&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:06:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr594320",
+      "at": "2026-11-23T20:07:06Z",
+      "useful": true
+    }
+  ]
+}

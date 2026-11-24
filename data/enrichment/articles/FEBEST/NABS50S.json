@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NABS50S",
+    "code_norm": "NABS50S",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "ВТУЛКА РЫЧАГА"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:43:36Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NABS50S/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:39:57Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/details/front_bushing_front_control_arm-nab_s50s",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:40:41Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-s50s",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:41:27Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/54500cg200",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:42:54Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front bushing, front control arm",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի լծակի առջևի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, lower control arm, front bushing",
+    "source_ids": [
+      "s2",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-CG200",
+      "code_norm": "54500CG200",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-CG200",
+      "code_norm": "54501CG200",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54500-CG000",
+      "code_norm": "54500CG000",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54501-CG000",
+      "code_norm": "54501CG000",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "35 AWD",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle, lower control arm",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "35",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 206,
+      "power_hp": 280,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle, lower control arm",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "45 AWD",
+      "engine_code": "VK45DE",
+      "engine_cc": 4494,
+      "power_kw": 232,
+      "power_hp": 316,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle, lower control arm",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": "S50",
+      "modification": "45",
+      "engine_code": "VK45DE",
+      "engine_cc": 4494,
+      "power_kw": 232,
+      "power_hp": 316,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 2,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "front axle, lower control arm",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "FX",
+      "chassis": null,
+      "modification": "45 AWD",
+      "engine_code": "VK45DE",
+      "engine_cc": 4494,
+      "power_kw": 241,
+      "power_hp": 328,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2008,
+      "month_from": 10,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle, lower control arm",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NABS50S/1.jpg",
+      "sha256": "b8d29499b628cea59fd8bbf9aee60ed5abab611054a89d23e4cbe1816740d32a",
+      "bytes": 209083,
+      "image_url": "https://static.febest.de/images/big/y/ygt6j81_p0.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NABS50S/2.jpg",
+      "sha256": "3c5bfbaea7dea3a68bc3af72cf129c92fa92cfce1e1668d5e10c07d1d7d4ab77",
+      "bytes": 97995,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-s50s%2Fnab-s50s.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NABS50S/3.jpg",
+      "sha256": "9b00c38838ac7e3a19ef59c6f4b11ffcd13d0747f5a86ce3716ae7f4d95dc204",
+      "bytes": 8714,
+      "image_url": "https://picture.new.by/images/4674/8d66e1ce6b7381a01a0c94c40af8b6c4ce542143.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "All four NISSAN OE numbers are assembly numbers: the complete front lower transverse link (control arm). febest.de marks 54500-CG200 as an assembled unit OE number; amayama names 54500-CG200 LINK COMPL-TRANSVERSE,RH and lists FEBEST NABS50S as its alternative. The bushing itself has no OE number in the sources. 54500 (RH) and 54501 numbers are both kept because the bushing has no side.",
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "Fitment years differ: febest.de lists INFINITI FX45/35 S50 2002.11-2008.03 (CA, US markets), 2006.07-2008.08 (EL), and NISSAN FX45/35 S50 2003.03-2008.06 (GL); trodo.com gives 01/2003 or 02/2003 to 12/2008 per modification. The S50 rows keep the trodo dates.",
+    "Doubt: gutap.am and trodo.com (TecDoc) also list the later INFINITI FX 45 AWD (from 10/2008, 328 hp, probably S51), but febest.de lists only the S50 chassis. Chassis is left null on that row.",
+    "gutap.am analog list was not stored: it shows control arm assemblies and bushings for other cars (e.g. FEBEST KAB-K5S, which febest.de lists for Hyundai/Kia OE 54551-L1100, and TEKNOROT HY-159 / MOOG HY-SB-19413 Hyundai codes), so it does not match this Infiniti part.",
+    "trodo.com search by 54500CG200 and 54500-CG200 returned no products, so no analogs were found there."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NABS50S/febest/",
+      "at": "2026-11-23T20:39:57Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search NAB-S50S (Clear, typed code; result NAB-S50S)",
+      "at": "2026-11-23T20:40:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_bushing_front_control_arm-nab_s50s",
+      "at": "2026-11-23T20:40:41Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search NAB-S50S, then product page https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-s50s",
+      "at": "2026-11-23T20:41:27Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search 54500CG200",
+      "at": "2026-11-23T20:41:48Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search 54500-CG200",
+      "at": "2026-11-23T20:42:19Z",
+      "useful": false
+    },
+    {
+      "what": "febest.de catalog search KAB-K5S (checking a gutap.am analog)",
+      "at": "2026-11-23T20:42:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54500cg200",
+      "at": "2026-11-23T20:42:54Z",
+      "useful": true
+    }
+  ]
+}

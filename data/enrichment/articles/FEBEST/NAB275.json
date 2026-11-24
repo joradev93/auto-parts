@@ -1,0 +1,675 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB275",
+    "code_norm": "NAB275",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:48:57Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_differential_bushing-nab_275",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:46:15Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NAB275/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:45:34Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.amayama.com/en/part/nissan/554008h700",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:47:45Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/mounting-differential-febest-nab-275",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:59:08Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear differential bushing",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Опора, дифференциал",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի դիֆերենցիալի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s4"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55400-8H700",
+      "code_norm": "554008H700",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55400ES50A",
+      "code_norm": "55400ES50A",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55400EQ300",
+      "code_norm": "55400EQ300",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55400ES50B",
+      "code_norm": "55400ES50B",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55400EQ700",
+      "code_norm": "55400EQ700",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "554008H300",
+      "code_norm": "554008H300",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55400EQ701",
+      "code_norm": "55400EQ701",
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 10,
+      "month_to": 8,
+      "position": "rear axle",
+      "modification": "Market: JP",
+      "engine_code": null,
+      "year_from": 2000,
+      "year_to": 2007,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 6,
+      "month_to": 1,
+      "position": "rear axle",
+      "modification": "Market: EL",
+      "engine_code": null,
+      "year_from": 2001,
+      "year_to": 2013,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 6,
+      "month_to": 1,
+      "position": "rear axle",
+      "modification": "Market: ER",
+      "engine_code": null,
+      "year_from": 2001,
+      "year_to": 2013,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 8,
+      "month_to": 7,
+      "position": "rear axle",
+      "modification": "Market: GR",
+      "engine_code": null,
+      "year_from": 2001,
+      "year_to": 2013,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 9,
+      "month_to": 9,
+      "position": "rear axle",
+      "modification": "Market: AR",
+      "engine_code": null,
+      "year_from": 2001,
+      "year_to": 2007,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 9,
+      "month_to": 7,
+      "position": "rear axle",
+      "modification": "Market: GL",
+      "engine_code": null,
+      "year_from": 2001,
+      "year_to": 2013,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "month_from": 3,
+      "month_to": 12,
+      "position": "rear axle",
+      "modification": "Market: CA",
+      "engine_code": null,
+      "year_from": 2004,
+      "year_to": 2006,
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "month_from": 7,
+      "month_to": 1,
+      "position": "rear axle",
+      "modification": "2.0 4x4",
+      "engine_code": "QR20DE",
+      "year_from": 2001,
+      "year_to": 2013,
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 2184,
+      "power_kw": 84,
+      "power_hp": 114,
+      "fuel": "diesel",
+      "body": "SUV",
+      "month_from": 7,
+      "month_to": 10,
+      "position": "rear axle",
+      "modification": "2.2 Di 4x4",
+      "engine_code": "YD22DDTi, YD22ETI",
+      "year_from": 2001,
+      "year_to": 2005,
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 2488,
+      "power_kw": 121,
+      "power_hp": 165,
+      "fuel": "petrol",
+      "body": "SUV",
+      "month_from": 9,
+      "month_to": 1,
+      "position": "rear axle",
+      "modification": "2.5 4x4",
+      "engine_code": "QR25DE",
+      "year_from": 2002,
+      "year_to": 2013,
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 2184,
+      "power_kw": 100,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "SUV",
+      "month_from": 6,
+      "month_to": 12,
+      "position": "rear axle",
+      "modification": "2.2 dCi 4x4",
+      "engine_code": "YD22DDTi, YD22ETI",
+      "year_from": 2001,
+      "year_to": 2008,
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 1998,
+      "power_kw": 103,
+      "power_hp": 140,
+      "fuel": "petrol",
+      "body": "SUV",
+      "month_from": 7,
+      "month_to": 1,
+      "position": "rear axle",
+      "modification": "2.0",
+      "engine_code": "QR20DE",
+      "year_from": 2001,
+      "year_to": 2013,
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 2184,
+      "power_kw": null,
+      "power_hp": 136,
+      "fuel": "diesel",
+      "body": "SUV",
+      "month_from": null,
+      "month_to": null,
+      "position": "rear axle",
+      "modification": "2.2 dCi",
+      "engine_code": "YD22DDTi, YD22ETI",
+      "year_from": 2003,
+      "year_to": 2013,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "month_from": 9,
+      "month_to": 1,
+      "position": "rear axle",
+      "modification": "2.0",
+      "engine_code": "QR20DE",
+      "year_from": 2001,
+      "year_to": 2013,
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 2488,
+      "power_kw": 132,
+      "power_hp": 179,
+      "fuel": "petrol",
+      "body": "SUV",
+      "month_from": 11,
+      "month_to": 1,
+      "position": "rear axle",
+      "modification": "2.5 4x4",
+      "engine_code": "QR25DE",
+      "year_from": 2002,
+      "year_to": 2013,
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 1998,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "month_from": 9,
+      "month_to": 1,
+      "position": "rear axle",
+      "modification": "2.0 4x4",
+      "engine_code": "QR20DE",
+      "year_from": 2001,
+      "year_to": 2013,
+      "source_ids": [
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 2184,
+      "power_kw": null,
+      "power_hp": 114,
+      "fuel": "diesel",
+      "body": "SUV",
+      "month_from": null,
+      "month_to": null,
+      "position": "rear axle",
+      "modification": "2.2 DCi",
+      "engine_code": "YD22DDTi, YD22ETI",
+      "year_from": 2004,
+      "year_to": 2013,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 2184,
+      "power_kw": null,
+      "power_hp": 114,
+      "fuel": "diesel",
+      "body": "SUV",
+      "month_from": null,
+      "month_to": null,
+      "position": "rear axle",
+      "modification": "2.2 DCi FWD",
+      "engine_code": "YD22ETI",
+      "year_from": 2001,
+      "year_to": 2004,
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "X-Trail",
+      "chassis": "T30",
+      "engine_cc": 2488,
+      "power_kw": 134,
+      "power_hp": 182,
+      "fuel": "petrol",
+      "body": null,
+      "month_from": 9,
+      "month_to": 2,
+      "position": "rear axle",
+      "modification": "2.5 4x4",
+      "engine_code": "QR25DE",
+      "year_from": 2001,
+      "year_to": 2007,
+      "source_ids": [
+        "s4"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB275/1.jpg",
+      "sha256": "fc7ef62fb8e360d16face60f102a1224f1122de895cf9037cc1f0552f0c6f689",
+      "bytes": 164838,
+      "image_url": "https://static.febest.de/images/big/n/n5w31wd_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB275/2.jpg",
+      "sha256": "92ce52bc3120f94d667dc8ed5ed0b0fe8b502fff854ceca5557c5728951e92f7",
+      "bytes": 3348,
+      "image_url": "https://picture.new.by/images/4674/f6e09153d51378476418f001ed02f8081f6d9d18.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/NAB275/3.jpg",
+      "sha256": "562ead8440889b0f7730596ba231e5892f194af51f23b0529bbc203265bf1361",
+      "bytes": 3650,
+      "image_url": "https://picture.new.by/images/4674/8f83de51ef7a6652049a6fc54200b92e67210bed.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "FEBEST writes the code as NAB-275. Dealer description \"Сайлентблок\" (bushing) matches: febest.de names it a rear differential bushing; gutap.am calls it a differential mount.",
+    "All OE numbers are assembly numbers: febest.de marks 55400-8H700 with \"#\" (assembled unit OE number), and amayama.com names 55400-8H700 \"member complete, rear suspension\" (rear subframe, 16.54 kg) for Nissan X-Trail. The bushing is a component of that subframe; the same OE numbers also lead to other bushings of the subframe (e.g. FEBEST NAB-273, NAB-274), so a search by these numbers is not specific to this bushing.",
+    "The other OE numbers (55400ES50A, 55400EQ300, 55400ES50B, 55400EQ700, 554008H300, 55400EQ701) come from gutap.am and trodo.com (both probably from TecDoc data); febest.de lists only 55400-8H700. amayama.com shows 55400ES50B as the original replacement of 55400-8H700. They are assembly numbers like 55400-8H700, so trodo.com was not searched by them for analogs.",
+    "amayama.com lists FEBEST NAB275 as an aftermarket alternative to 55400-8H700, but with the wrong name \"PULLEY, TENSIONING\"; only the cross-reference is taken from it.",
+    "Analogs not stored: the gutap.am analog list is built from the shared subframe assembly number and mixes beam/arm bushings (GSP 516312, 516317, 516324, FENOX, YAMATO, PATRON, NTY, SATO TECH, JIKIU YF22184/YF22185, LYNXauto C9347/C9348) with differential mounts (JIKIU BH22190, LYNXauto C9774, ZEKKERT GM-5788). No second source confirmed which differential mount is this one (front or rear of the differential).",
+    "febest.de fitment rows are per market region code shown by febest.de (JP, EL, ER, GR, AR, GL, CA), without engine data. gutap.am and trodo.com rows are per modification (X-TRAIL I (T30)); both probably come from TecDoc data. trodo.com confirms 8 of the 11 gutap.am rows; the gutap.am rows 2.2 dCi 136 hp (2003-2013), 2.2 DCi 114 hp (2004-2013) and 2.2 DCi FWD (2001-2004) are not on trodo.com; trodo.com adds 2.5 4x4 QR25DE 134 kW/182 hp (09/2001-02/2007), which gutap.am does not show.",
+    "trodo.com (2026-11-24) names the product \"Mounting, differential\" with fitting position \"Rear, Rear Axle\" and lists the same 7 NISSAN OE numbers as gutap.am. Searches on trodo.com on 2026-11-23 did not load (temporary block); the 2026-11-24 search for NAB-275 found the product. The file already has 3 photos, so the trodo.com photo was not downloaded."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB275/febest/",
+      "at": "2026-11-23T20:45:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_differential_bushing-nab_275 (opened from https://febest.de/catalog?code=NAB-275; the form showed NAB-275 and the result NAB-275 REAR DIFFERENTIAL BUSHING)",
+      "at": "2026-11-23T20:46:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-275&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:46:23Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB275&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:46:41Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=554008H700&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:46:43Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST%20NAB-275&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:47:04Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BH22190&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:47:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=516312&product_list_limit=48&product_list_order=price (control search)",
+      "at": "2026-11-23T20:47:36Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/554008h700",
+      "at": "2026-11-23T20:47:45Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-275&product_list_limit=48&product_list_order=price (1 result: Mounting, differential FEBEST NAB-275; Rear, Rear Axle)",
+      "at": "2026-11-24T06:58:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/mounting-differential-febest-nab-275",
+      "at": "2026-11-24T06:59:08Z",
+      "useful": true
+    }
+  ]
+}

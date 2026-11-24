@@ -1,0 +1,574 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NSBV36F",
+    "code_norm": "NSBV36F",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Втулка переднего стабилизатора"
+  },
+  "status": "done",
+  "researched_at": "2026-11-24T07:02:18Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/front_stabilizer_bar_bush_d23-nsb_v36f",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:51:56Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://febest.de/en/contacts",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:53:10Z",
+      "gave": [
+        "brand.country"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://gutap.am/detail/NSBV36F/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:50:37Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/54613jk05b",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:52:07Z",
+      "gave": [
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/54613jk05a",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:52:27Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://partsouq.com/en/search/all?q=54613JK05B",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:53:55Z",
+      "gave": [
+        "name.en",
+        "position",
+        "made_in",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/bearing-bush-stabiliser-febest-nsb-v36f",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-24T06:58:08Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://gutap.am/detail/sbs3079/kavo-parts/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-24T07:01:01Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s9",
+      "url": "https://gutap.am/detail/BL22093/jikiu/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-24T07:01:21Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s10",
+      "url": "https://gutap.am/detail/7900984SX/stellox/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-24T07:01:24Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Front stabilizer bar bush D23",
+      "source_ids": [
+        "s1",
+        "s6"
+      ]
+    },
+    "ru": {
+      "value": "Втулка стабилизатора",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "hy": {
+      "value": "Առջևի կայունացուցիչի վտուլկա D23",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle",
+    "source_ids": [
+      "s1",
+      "s6",
+      "s7"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s6"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54613-JK05B",
+      "code_norm": "54613JK05B",
+      "source_ids": [
+        "s1",
+        "s3",
+        "s4",
+        "s6",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54613-JK05A",
+      "code_norm": "54613JK05A",
+      "source_ids": [
+        "s3",
+        "s5",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "54613JK050",
+      "code_norm": "54613JK050",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "79-00984-SX",
+      "code_norm": "7900984SX",
+      "source_ids": [
+        "s3",
+        "s10"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAVO PARTS",
+      "code": "SBS-3079",
+      "code_norm": "SBS3079",
+      "source_ids": [
+        "s3",
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BL22093",
+      "code_norm": "BL22093",
+      "source_ids": [
+        "s3",
+        "s9"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "INFINITI",
+      "model": "G35/37/25 Sedan",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 12,
+      "year_to": 2013,
+      "month_to": 6,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q40/G Sedan",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2015,
+      "month_to": 2,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "Q60/G Coupe",
+      "chassis": "CV36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "coupe",
+      "year_from": 2007,
+      "month_from": 6,
+      "year_to": 2016,
+      "month_to": 5,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "G35/37/25 Sedan",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 8,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline",
+      "chassis": "V36",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": "sedan",
+      "year_from": 2006,
+      "month_from": 11,
+      "year_to": 2014,
+      "month_to": 3,
+      "position": "front axle",
+      "source_ids": [
+        "s1",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "G Sedan",
+      "chassis": null,
+      "modification": "25",
+      "engine_code": "VQ25HR",
+      "engine_cc": 2496,
+      "power_kw": 163,
+      "power_hp": 222,
+      "fuel": "petrol",
+      "body": "sedan",
+      "year_from": 2011,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "front axle",
+      "source_ids": [
+        "s3",
+        "s7"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Skyline",
+      "chassis": "V36",
+      "modification": "370GT (KV36)",
+      "engine_code": "VQ37VHR",
+      "engine_cc": 3696,
+      "power_kw": 243,
+      "power_hp": 330,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2008,
+      "month_from": 12,
+      "year_to": 2014,
+      "month_to": 12,
+      "position": "front axle",
+      "source_ids": [
+        "s7",
+        "s4"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NSBV36F/1.jpg",
+      "sha256": "686f03ec194b7eb04ffbf1eeb0112b67a30569c2393e02aa9b300a26b04a756e",
+      "bytes": 152224,
+      "image_url": "https://static.febest.de/images/big/v/v5fz407_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NSBV36F/2.jpg",
+      "sha256": "56f1eec63b05fcbeab60d01c0086e84c91c16e95540d55bb8245741c55ee4acd",
+      "bytes": 19899,
+      "image_url": "https://picture.new.by/images/4674/7f2d6bfe0d1bf927203782920e960d7d2aa7a961.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NSBV36F/3.jpg",
+      "sha256": "3557e9f6fbbb8e461f211fe56aa5d7af98d40502bb805640fee9f9661cb3bdb0",
+      "bytes": 16428,
+      "image_url": "https://picture.new.by/images/4674/b977755047c434d889a1716b06a3496f866ed54e.jpg",
+      "source_id": "s3"
+    }
+  ],
+  "notes": [
+    "Dealer description (front stabilizer bush) matches febest.de and partsouq.com (front stabilizer bush, inner diameter 23 mm).",
+    "febest.de lists the models by market: INFINITI G35/37/25 Sedan V36 [EL, Europe], INFINITI Q40/G Sedan V36 [US], INFINITI Q60/G Coupe CV36 [CA], NISSAN G35/37/25 Sedan V36 [GL], NISSAN Skyline V36 [JP]; no engines or drive type are given.",
+    "amayama.com lists FEBEST NSBV36F as an aftermarket alternative to both NISSAN 54613-JK05B and 54613-JK05A; it shows them for Infiniti G35/37/25 Sedan and Nissan Skyline with engines VQ25HR, VQ35HR, VQ37VHR (JK05B) and VQ25HR, VQ35HR (JK05A), without frame or years.",
+    "NISSAN 54613JK050 is shown only by gutap.am; amayama.com has no page for it.",
+    "It is not shown whether the bush also fits all-wheel-drive (x) versions of the V36/CV36.",
+    "gutap.am shows one fitment row (INFINITI G Sedan 25, VQ25HR, rear-wheel drive, from 2011); trodo.com shows the same row (INFINITI G Saloon 25 VQ25HR, 163 kW / 222 PS, 2496 ccm, from 01/2011, end date 0/0, so year_to is left empty). Both probably come from TecDoc data.",
+    "trodo.com (2026-11-24) shows FEBEST NSB-V36F with fitting position Front Axle, OE numbers NISSAN 54613 JK05A, 54613 JK05B, 54613 JK050, and a second vehicle: NISSAN SKYLINE (V36) 370GT (KV36), VQ37VHR, 243 kW / 330 PS, 3696 ccm, 12/2008-12/2014. amayama.com also lists the Skyline with VQ37VHR for 54613-JK05B (no frame or years), so the row cites both.",
+    "trodo.com searches by 54613JK05B, 54613JK05A and 54613JK050 found only FEBEST NSB-V36F; the analogs SBS-3079 / SBS3079, BL22093, 79-00984-SX / 7900984SX are not on trodo.com, so the analogs stay unverified (gutap.am only).",
+    "Analog axle check (gutap.am analog pages): KAVO PARTS SBS-3079 OE INFINITI 54613JK05B; JIKIU BL22093 front axle left and right, OE NISSAN 54613JK05A / 54613JK05B; STELLOX 79-00984-SX front axle left and right, inner diameter 23, OE NISSAN 54613JK05B / 54613JK05A. All are front-axle parts with the same OE numbers."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NSBV36F/febest/",
+      "at": "2026-11-23T20:50:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSB-V36F (no results)",
+      "at": "2026-11-23T20:50:51Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSBV36F (no results)",
+      "at": "2026-11-23T20:51:14Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613-JK05B (no results)",
+      "at": "2026-11-23T20:51:16Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613-JK050 (no results)",
+      "at": "2026-11-23T20:51:18Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/catalog?code=NSB-V36F (form checked: shows NSB-V36F, FRONT STABILIZER BAR BUSH D23, 54613-JK05B)",
+      "at": "2026-11-23T20:51:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/front_stabilizer_bar_bush_d23-nsb_v36f",
+      "at": "2026-11-23T20:51:56Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613jk05b",
+      "at": "2026-11-23T20:52:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613jk050 (not found)",
+      "at": "2026-11-23T20:52:23Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/54613jk05a",
+      "at": "2026-11-23T20:52:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/about",
+      "at": "2026-11-23T20:52:55Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=SBS-3079 (no results)",
+      "at": "2026-11-23T20:53:00Z",
+      "useful": false
+    },
+    {
+      "what": "https://febest.de/en/contacts",
+      "at": "2026-11-23T20:53:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=FEBEST NSB-V36F (no results)",
+      "at": "2026-11-23T20:53:22Z",
+      "useful": false
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=54613JK05B",
+      "at": "2026-11-23T20:53:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NSB-V36F&product_list_limit=48&product_list_order=price (1 result: FEBEST NSB-V36F, Front Axle)",
+      "at": "2026-11-24T06:57:43Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/bearing-bush-stabiliser-febest-nsb-v36f (trodo.js)",
+      "at": "2026-11-24T06:58:08Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613JK05B&product_list_limit=48&product_list_order=price (only FEBEST NSB-V36F)",
+      "at": "2026-11-24T06:59:28Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613JK05A&product_list_limit=48&product_list_order=price (only FEBEST NSB-V36F)",
+      "at": "2026-11-24T06:59:37Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=SBS-3079&product_list_limit=48&product_list_order=price (unrelated fuzzy results)",
+      "at": "2026-11-24T07:00:00Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=BL22093&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-24T07:00:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=79-00984-SX&product_list_limit=48&product_list_order=price (unrelated fuzzy results)",
+      "at": "2026-11-24T07:00:20Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=SBS3079&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-24T07:00:41Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=7900984SX&product_list_limit=48&product_list_order=price (no results)",
+      "at": "2026-11-24T07:00:50Z",
+      "useful": false
+    },
+    {
+      "what": "https://gutap.am/detail/sbs3079/kavo-parts/",
+      "at": "2026-11-24T07:01:01Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/BL22093/jikiu/",
+      "at": "2026-11-24T07:01:21Z",
+      "useful": true
+    },
+    {
+      "what": "https://gutap.am/detail/7900984SX/stellox/",
+      "at": "2026-11-24T07:01:24Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=54613JK050&product_list_limit=48&product_list_order=price (only FEBEST NSB-V36F)",
+      "at": "2026-11-24T07:01:54Z",
+      "useful": true
+    }
+  ]
+}

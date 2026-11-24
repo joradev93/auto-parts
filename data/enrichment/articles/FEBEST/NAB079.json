@@ -1,0 +1,1165 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB079",
+    "code_norm": "NAB079",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "ВТУЛКА РЫЧАГА"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:17:11Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/NAB079/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:13:23Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-079",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:15:06Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/bushing_rear_transverse_arm-nab_079",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:15:54Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/551350w000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:16:07Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/nissan/5513588g00",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:16:14Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://www.amayama.com/en/part/nissan/551300f500",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:16:16Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s7",
+      "url": "https://www.trodo.com/catalogsearch/result?q=551350W000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:16:33Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s8",
+      "url": "https://www.trodo.com/catalogsearch/result?q=5513588G00&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:16:36Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bushing, rear transverse arm",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լայնական լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s3",
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55135-0W000",
+      "code_norm": "551350W000",
+      "source_ids": [
+        "s3",
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55135-88G00",
+      "code_norm": "5513588G00",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s5"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55130-0F500",
+      "code_norm": "551300F500",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s6"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZTT-NS-066B",
+      "code_norm": "ZTTNS066B",
+      "source_ids": [
+        "s1",
+        "s7",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00467427",
+      "code_norm": "00467427",
+      "source_ids": [
+        "s1",
+        "s8"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-079",
+      "code_norm": "0201079",
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "516298",
+      "code_norm": "516298",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MPBS",
+      "code": "43041100B-00/90SHA",
+      "code_norm": "43041100B0090SHA",
+      "source_ids": [
+        "s7",
+        "s8"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "YAMATO",
+      "code": "J51059AYMT",
+      "code_norm": "J51059AYMT",
+      "source_ids": [
+        "s7"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEDGUM",
+      "code": "00225411",
+      "code_norm": "00225411",
+      "source_ids": [
+        "s8"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "TERRANO I",
+      "chassis": "WD21",
+      "modification": "2.4 i 4WD",
+      "engine_code": "Z24i",
+      "engine_cc": 2389,
+      "power_kw": 76,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1987,
+      "month_from": 10,
+      "year_to": 1993,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO I",
+      "chassis": "WD21",
+      "modification": "2.7 TD 4WD (LBYD21)",
+      "engine_code": "TD27T",
+      "engine_cc": 2664,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1989,
+      "month_from": 2,
+      "year_to": 1996,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO I",
+      "chassis": "WD21",
+      "modification": "3.0 i 4WD",
+      "engine_code": "VG30E",
+      "engine_cc": 2960,
+      "power_kw": 109,
+      "power_hp": 148,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1990,
+      "month_from": 1,
+      "year_to": 1995,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO I",
+      "chassis": "WD21",
+      "modification": "2.4",
+      "engine_code": "Z24i",
+      "engine_cc": 2389,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1986,
+      "month_from": 7,
+      "year_to": 1995,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "2.7 TD 4WD",
+      "engine_code": "TD27T",
+      "engine_cc": 2664,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 2002,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "2.4 i 12V 4WD",
+      "engine_code": "KA24E",
+      "engine_cc": 2389,
+      "power_kw": 91,
+      "power_hp": 124,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 1997,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "2.4 4WD",
+      "engine_code": "KA24E",
+      "engine_cc": 2389,
+      "power_kw": 85,
+      "power_hp": 116,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 2002,
+      "month_to": 1,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "2.4 4WD",
+      "engine_code": "KA24E",
+      "engine_cc": 2389,
+      "power_kw": 87,
+      "power_hp": 118,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "2.7 TDi 4WD",
+      "engine_code": "TD27TI",
+      "engine_cc": 2664,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 1996,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": "3.0 Di 4WD",
+      "engine_code": "ZD30",
+      "engine_cc": 2953,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "diesel",
+      "body": "SUV",
+      "year_from": 2002,
+      "month_from": 5,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PICK UP",
+      "chassis": "D21",
+      "modification": "2.4 4WD",
+      "engine_code": "Z24i",
+      "engine_cc": 2389,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "pickup",
+      "year_from": 1986,
+      "month_from": 3,
+      "year_to": 1992,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PICK UP",
+      "chassis": "D21",
+      "modification": "2.7 D 4WD",
+      "engine_code": "TD27",
+      "engine_cc": 2664,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": "pickup",
+      "year_from": 1987,
+      "month_from": 8,
+      "year_to": 1998,
+      "month_to": 2,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 110,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1998,
+      "month_from": 3,
+      "year_to": 2000,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER I",
+      "chassis": "WD21",
+      "modification": "3.0 4WD",
+      "engine_code": "VG30E; VG30I",
+      "engine_cc": 2960,
+      "power_kw": 95,
+      "power_hp": 129,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1986,
+      "month_from": 7,
+      "year_to": 1995,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER I",
+      "chassis": "WD21",
+      "modification": "2.4",
+      "engine_code": "Z24i",
+      "engine_cc": 2389,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1986,
+      "month_from": 7,
+      "year_to": 1989,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER I",
+      "chassis": "WD21",
+      "modification": "2.4 4WD",
+      "engine_code": "Z24i",
+      "engine_cc": 2389,
+      "power_kw": 74,
+      "power_hp": 101,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1986,
+      "month_from": 7,
+      "year_to": 1995,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX4",
+      "chassis": null,
+      "modification": "3.3",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1997,
+      "month_from": 1,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PICK UP",
+      "chassis": "D21",
+      "modification": "2.7 D 4WD",
+      "engine_code": "TD27",
+      "engine_cc": 2664,
+      "power_kw": 58,
+      "power_hp": 79,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1987,
+      "month_from": 9,
+      "year_to": 1991,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PICK UP",
+      "chassis": "D21",
+      "modification": "2.7 TD 4WD",
+      "engine_code": "TD27T",
+      "engine_cc": 2664,
+      "power_kw": 73,
+      "power_hp": 99,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1987,
+      "month_from": 9,
+      "year_to": 1996,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": 125,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1999,
+      "month_from": 5,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER I",
+      "chassis": "WD21",
+      "modification": "3.0 4WD",
+      "engine_code": "VG30E",
+      "engine_cc": 2960,
+      "power_kw": 109,
+      "power_hp": 148,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1986,
+      "month_from": 7,
+      "year_to": 1995,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II Van",
+      "chassis": "R20",
+      "modification": "2.7 TDi 4WD",
+      "engine_code": "TD27TI",
+      "engine_cc": 2664,
+      "power_kw": 92,
+      "power_hp": 125,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 1998,
+      "month_from": 6,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II Van",
+      "chassis": "R20",
+      "modification": "3.0 Di 4WD",
+      "engine_code": "ZD30Ti; ZD30",
+      "engine_cc": 2953,
+      "power_kw": 113,
+      "power_hp": 154,
+      "fuel": "diesel",
+      "body": null,
+      "year_from": 2003,
+      "month_from": 4,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO REGULUS",
+      "chassis": "R50",
+      "modification": "3.5 4WD (R50)",
+      "engine_code": "VQ35DE",
+      "engine_cc": 3498,
+      "power_kw": 186,
+      "power_hp": 253,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 2000,
+      "month_from": 7,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "INFINITI",
+      "model": "QX4",
+      "chassis": "JR50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 10,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "MISTRAL",
+      "chassis": "R20",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1994,
+      "month_from": 2,
+      "year_to": 1997,
+      "month_to": 5,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 12,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER",
+      "chassis": "WD21",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1986,
+      "month_from": 7,
+      "year_to": 1995,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "QX4",
+      "chassis": "JR50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2001,
+      "month_from": 1,
+      "year_to": 2003,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1995,
+      "month_from": 9,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO",
+      "chassis": "R50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1997,
+      "month_from": 10,
+      "year_to": 2003,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO REGULUS",
+      "chassis": "JR50",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 8,
+      "year_to": 2002,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1993,
+      "month_from": 2,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1996,
+      "month_from": 11,
+      "year_to": 1998,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "TERRANO II",
+      "chassis": "R20",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 1998,
+      "month_from": 7,
+      "year_to": 2006,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB079/1.jpg",
+      "sha256": "b835cb083608992ad91c530df9ce2356870d2a2ea8a9365c1fdde9dae11ffe5d",
+      "bytes": 156838,
+      "image_url": "https://static.febest.de/images/big/b/bk62zew_p0.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NAB079/3.jpg",
+      "sha256": "338a6d7973313e5e27bc2cbbb706d61e8a969c9dc0bd4ea2d371c82397b23f5d",
+      "bytes": 39945,
+      "image_url": "https://picture.new.by/images/4674/2e6db649faf9896ac0e9394f0653cea0fed8bcf7.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "Part identity: febest.de names it \"Bushing, rear transverse arm\"; amayama.com names OE 55135-0W000 and 55135-88G00 \"Bush, panhard rod\". The FEBEST scheme (photo 3.jpg, from gutap.am) shows NAB-079 at the body end of the rear lateral (panhard) rod; NAB-078 sits at the other end. Dealer description \"ВТУЛКА РЫЧАГА\" matches.",
+    "Nissan 55130-0F500 is an assembly number (complete panhard rod, 4.25 kg on amayama.com), not the bushing alone. amayama.com lists FEBEST NAB079, NAB078 and NAB268 as alternatives for this assembly. Kept only as an assembly reference.",
+    "trodo.com gives the fitting position \"Rear Axle Right, behind the axle, outer\". This most likely describes where the panhard rod end sits, not a left/right pair: no left-side version was found. Position stored as \"rear axle\".",
+    "gutap.am and trodo.com probably both come from TecDoc data.",
+    "Analogs: only codes shown by trodo.com searches by OE 55135-0W000 / 55135-88G00 are stored. The gutap.am analog list mixes in analogs of other bushings of the same rod (FEBEST NAB-078, NAB-268, ASVA 0201-078, GSP 516268, YAMATO J51057AYMT) and stabilizer bushings (DYS 75-28139, TALOSA 65-13719, KAUTEK NI-BS117), so its codes not confirmed by trodo.com (also LYNXAUTO C9773, ZEKKERT GM-5748, PATRON PSE10983, JIKIU BH22102/BH22162, NTY ZTT-CH-005B, NTY ZTT-NS-065A, ASHIKA GOM-1255, JAPKO GOJ1255, JAPANPARTS RU-1255) were left out.",
+    "febest.de lists only frame + years per market (no engines); its rows are stored separately. febest.de does not list PICK UP (D21) and TERRANO I (WD21), which gutap.am and trodo.com list. Infiniti QX4 has no end year on gutap.am/trodo.com; febest.de gives 1996.09-2002.10 for JR50."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB079/febest/",
+      "at": "2026-11-23T20:13:23Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search NAB-079 (1 result) and its product page (first load was empty, reloaded)",
+      "at": "2026-11-23T20:13:59Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-079",
+      "at": "2026-11-23T20:15:06Z",
+      "useful": true
+    },
+    {
+      "what": "febest.de catalog search NAB-079 (Clear, typed code, Total 1, article NAB-079 confirmed)",
+      "at": "2026-11-23T20:15:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/bushing_rear_transverse_arm-nab_079",
+      "at": "2026-11-23T20:15:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551350w000",
+      "at": "2026-11-23T20:16:07Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/5513588g00",
+      "at": "2026-11-23T20:16:14Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/551300f500",
+      "at": "2026-11-23T20:16:16Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search 551350W000",
+      "at": "2026-11-23T20:16:33Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search 5513588G00",
+      "at": "2026-11-23T20:16:36Z",
+      "useful": true
+    }
+  ]
+}

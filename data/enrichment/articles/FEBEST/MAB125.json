@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "MAB125",
+    "code_norm": "MAB125",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок задней поперечной тяги"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:30:04Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://gutap.am/detail/MAB125/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:27:10Z",
+      "gave": [
+        "name.ru",
+        "brand.country",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-125",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:27:40Z",
+      "gave": [
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://febest.de/en/details/rear_transverse_rod_bushing-mab_125",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:28:39Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://partsouq.com/en/search/all?q=MR151935",
+      "site": "partsouq.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:29:19Z",
+      "gave": [
+        "made_in",
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/mitsubishi/mr151935",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:28:53Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear transverse rod bushing",
+      "source_ids": [
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լայնական ձողի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s3",
+      "s2"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": {
+      "value": "Germany",
+      "source_ids": [
+        "s1"
+      ]
+    }
+  },
+  "made_in": {
+    "value": "China",
+    "source_ids": [
+      "s4"
+    ]
+  },
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "MITSUBISHI",
+      "code": "MR151935",
+      "code_norm": "MR151935",
+      "source_ids": [
+        "s3",
+        "s1",
+        "s2",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LYNXAUTO",
+      "code": "C9966",
+      "code_norm": "C9966",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO JUNIOR",
+      "chassis": "H57A",
+      "modification": "1.1 4WD",
+      "engine_code": "4A31",
+      "engine_cc": 1095,
+      "power_kw": 59,
+      "power_hp": 80,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 1995,
+      "month_from": 10,
+      "year_to": 1998,
+      "month_to": 4,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO MINI",
+      "chassis": "H51A, H53A",
+      "modification": "0.7",
+      "engine_code": "4A30",
+      "engine_cc": 659,
+      "power_kw": 38,
+      "power_hp": 52,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO MINI",
+      "chassis": "H56A, H58A",
+      "modification": "0.7 4WD",
+      "engine_code": "4A30T",
+      "engine_cc": 659,
+      "power_kw": 47,
+      "power_hp": 64,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "MITSUBISHI",
+      "model": "PAJERO MINI",
+      "chassis": "H56A, H58A",
+      "modification": "0.7 4WD",
+      "engine_code": "4A30",
+      "engine_cc": 659,
+      "power_kw": 38,
+      "power_hp": 52,
+      "fuel": "petrol",
+      "body": null,
+      "year_from": 1994,
+      "month_from": 10,
+      "year_to": 2012,
+      "month_to": 8,
+      "position": "rear axle",
+      "source_ids": [
+        "s3",
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/MAB125/1.jpg",
+      "sha256": "deb10ff55e2ce6acbc9f924962142375461aa31a25586eab572da2695ef5eb7a",
+      "bytes": 99864,
+      "image_url": "https://static.febest.de/images/big/e/e28gnb3_p0.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/MAB125/2.jpg",
+      "sha256": "ba41e16f1b4f81a48a9ab35281d54d1b9debd358218b3b3ac8ad1fa1515d7e75",
+      "bytes": 142016,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fmab-125%2Fmab-125.jpg",
+      "source_id": "s2"
+    },
+    {
+      "file": "photos/FEBEST/MAB125/3.jpg",
+      "sha256": "ef001e3279bc95d42cf309166892be7db1b839faeaae67ce56fa18f9b706f9b9",
+      "bytes": 3190,
+      "image_url": "https://picture.new.by/images/4674/220472060a64f4def9227915e5a028f9218f22ae.jpg",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "FEBEST (febest.de) names it REAR TRANSVERSE ROD BUSHING; partsouq lists FEBEST MAB125 as ARM BUSH FOR REAR TRACK CONTROL ROD. This matches the dealer description (rear lateral rod bushing).",
+    "The Mitsubishi catalogs (amayama.com, partsouq.com) name OE MR151935 BUSHING,RR SWAY BAR. The OE number is the same in all sources; only the genuine part name differs.",
+    "trodo.com gives the fitting position as: behind the axle, rear axle, inner. trodo names the part Control Arm-/Trailing Arm Bush.",
+    "febest.de lists frames and years: Pajero Jr H57A 1995.10-1998.04 [JPN]; Pajero Mini H51,56A 1994.10-1998.08 [JPN] and 1996.06-1998.08 [GE]; H51A and H56A 1996.06-1998.08 [GE]; H53,58A 1998.08-2012.06 [JPN]. trodo.com ends Pajero Mini at 08/2012, febest.de at 2012.06. Engine, power and cc in fitment rows come from trodo.com (Pajero Junior also from gutap.am).",
+    "Pajero Mini fitment rows combine febest.de frames with trodo.com modifications (trodo groups H51A/H53A and H56A/H58A).",
+    "gutap.am and trodo.com probably both use TecDoc data.",
+    "Analog LYNXAUTO C9966 is shown only by gutap.am; a trodo.com search for C9966 found nothing.",
+    "Brand country Germany: gutap.am shows the manufacturer address FEBEST GmbH, Lautzenhausen."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/MAB125/febest/",
+      "at": "2026-11-23T20:27:10Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MAB-125&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:27:20Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-mab-125",
+      "at": "2026-11-23T20:27:40Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=MAB-125 (form cleared, code typed, result MAB-125 checked)",
+      "at": "2026-11-23T20:28:12Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_transverse_rod_bushing-mab_125",
+      "at": "2026-11-23T20:28:39Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=MR151935&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:28:51Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/mitsubishi/mr151935",
+      "at": "2026-11-23T20:28:53Z",
+      "useful": true
+    },
+    {
+      "what": "https://partsouq.com/en/search/all?q=MR151935",
+      "at": "2026-11-23T20:29:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=C9966&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:29:56Z",
+      "useful": false
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "FEBEST",
+    "code_raw": "NAB342",
+    "code_norm": "NAB342",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Сайлентблок заднего рычага"
+  },
+  "status": "done",
+  "researched_at": "2026-11-23T20:44:33Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://febest.de/en/details/rear_arm_bushing-nab_342",
+      "site": "febest.de",
+      "kind": "brand_catalog",
+      "brand": "FEBEST",
+      "fetched_at": "2026-11-23T20:40:46Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/NAB342/febest/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-23T20:39:44Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-342",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-23T20:41:31Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.amayama.com/en/part/nissan/555021kd0a",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-23T20:41:54Z",
+      "gave": [
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Rear arm bushing",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Сайлентблок рычага",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Հետևի լծակի սայլենտբլոկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s1",
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "FEBEST",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-1KD0A",
+      "code_norm": "555021KD0A",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-1KD0A",
+      "code_norm": "555011KD0A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-CY10A",
+      "code_norm": "55502CY10A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-CY10A",
+      "code_norm": "55501CY10A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55502-EN10A",
+      "code_norm": "55502EN10A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55501-EN10A",
+      "code_norm": "55501EN10A",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "55045-EN103",
+      "code_norm": "55045EN103",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JIKIU",
+      "code": "BH22188",
+      "code_norm": "BH22188",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASVA",
+      "code": "0201-F15R1",
+      "code_norm": "0201F15R1",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZWT-NS-017",
+      "code_norm": "ZWTNS017",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NTY",
+      "code": "ZWT-NS-018",
+      "code_norm": "ZWTNS018",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "535614",
+      "code_norm": "535614",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "GSP-535614",
+      "code_norm": "GSP535614",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OYODO",
+      "code": "50Z1052-OYO",
+      "code_norm": "50Z1052OYO",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZENTPARTS",
+      "code": "Z25880",
+      "code_norm": "Z25880",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "Juke",
+      "chassis": "F15",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "ESQ",
+      "chassis": "JF15",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2014,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Lafesta",
+      "chassis": "B30",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2004,
+      "month_from": 12,
+      "year_to": 2012,
+      "month_to": 6,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Serena",
+      "chassis": "C25",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2005,
+      "month_from": 5,
+      "year_to": 2010,
+      "month_to": 11,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Serena",
+      "chassis": "C26",
+      "modification": null,
+      "engine_code": null,
+      "engine_cc": null,
+      "power_kw": null,
+      "power_hp": null,
+      "fuel": null,
+      "body": null,
+      "year_from": 2010,
+      "month_from": 11,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Juke",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T 4x4",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 140,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": 6,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Juke",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO 4x4",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 147,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": 11,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Juke",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO RS 4x4",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": 157,
+      "power_hp": 214,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": 8,
+      "year_to": 2019,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "Juke",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T (FWD)",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": null,
+      "power_hp": 190,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2010,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "Juke",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO (FWD)",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": null,
+      "power_hp": 200,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2012,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "NISSAN",
+      "model": "Juke",
+      "chassis": "F15",
+      "modification": "1.6 DIG-T NISMO RS (FWD)",
+      "engine_code": "MR16DDT",
+      "engine_cc": 1618,
+      "power_kw": null,
+      "power_hp": 218,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2014,
+      "month_from": null,
+      "year_to": 2019,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/FEBEST/NAB342/1.jpg",
+      "sha256": "9f0544459cf5d55503351c827d8974104f83d8038cab85e6a2f564ac4fe3c96b",
+      "bytes": 182647,
+      "image_url": "https://static.febest.de/images/big/g/g1x78f1_p0.jpg",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/FEBEST/NAB342/2.jpg",
+      "sha256": "7ae4f805a580259bad4916af07835f66ea1b58d4383d45254a684fc9e14061a6",
+      "bytes": 146622,
+      "image_url": "https://picdn.trodo.com/media/m2_catalog_cache/960x960%2FVendor%2Ffebest%2Fnab-342%2Fnab-342.jpg",
+      "source_id": "s3"
+    },
+    {
+      "file": "photos/FEBEST/NAB342/3.jpg",
+      "sha256": "09411925f20c6034f3701cd64501efd834ae847608695bb8813dc95d70b82e80",
+      "bytes": 24677,
+      "image_url": "https://picture.new.by/images/4674/a6e30480711c69257d80e75eed17821b5cac1d28.jpg",
+      "source_id": "s2"
+    }
+  ],
+  "notes": [
+    "All NISSAN OE numbers are arm assembly numbers, not the bushing alone: febest.de marks 55502-1KD0A with \"#\" (assembled unit OE number), and amayama names 55502-1KD0A \"ARM ASSY-REAR SUSPENSION, LH\". gutap.am and trodo.com list both 55501-xxxx and 55502-xxxx (both sides) for this bushing; the bushing itself has no side, so both are kept. 55045-EN103 was not found on amayama.com; its meaning is unchecked.",
+    "Analogs come only from the gutap.am list (unverified). Whole suspension arms in that list (POLCAR 271338-7, KLOKKERHOLM 1618827/1618828, DIEDERICHS 6075419/6075519, YAMATO J91031YMT/J91032YMT, A.Z. MEISTERTEILE AZMT-54-010-1093/1094, AMITY AP 40-CA-0006, PROFESSIONAL PARTS 1618828, GSP S064379) are assemblies and were not stored as analogs. NTY lists two codes (ZWT-NS-017, ZWT-NS-018); it is not checked whether both are the same bushing.",
+    "trodo.com gives fitting position \"Front, Rear Axle Upper\" and lists only Juke F15 4x4 versions; gutap.am also lists front-wheel-drive Juke F15 versions (stored unverified). The Juke F15 FWD normally has a torsion beam rear axle, so the FWD rows are doubtful. gutap.am and trodo.com probably both come from TecDoc data.",
+    "febest.de lists the compatible models without engines or years end for Juke F15, ESQ JF15 and Serena C26; market tags shown there: Juke F15 [JP, CA, US, EL, ER, GL], ESQ [GL], Lafesta B30 [JP], Serena C25/C26 [JP].",
+    "trodo.com searches by the OE numbers (555021KD0A, 55502-1KD0A, 55045EN103) and by analog codes (535614, ZWT-NS-017, ZWT-NS-018) returned no products."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/NAB342/febest/",
+      "at": "2026-11-23T20:39:44Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/catalog?code=NAB-342 (Clear pressed, NAB-342 typed into the form; result row NAB-342 REAR ARM BUSHING)",
+      "at": "2026-11-23T20:40:18Z",
+      "useful": true
+    },
+    {
+      "what": "https://febest.de/en/details/rear_arm_bushing-nab_342",
+      "at": "2026-11-23T20:40:46Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=NAB-342&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:41:15Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/control-arm-trailing-arm-bush-febest-nab-342",
+      "at": "2026-11-23T20:41:31Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/555021kd0a",
+      "at": "2026-11-23T20:41:54Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=555021KD0A&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:42:22Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55502-1KD0A&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:42:45Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=55045EN103&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:42:49Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=535614&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:43:06Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=ZWT-NS-017&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:43:10Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=ZWT-NS-018&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-23T20:43:14Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/55045en103 (Not found)",
+      "at": "2026-11-23T20:43:48Z",
+      "useful": false
+    }
+  ]
+}
