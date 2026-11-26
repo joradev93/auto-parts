@@ -1,0 +1,239 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "KAVO",
+    "code_raw": "EEM6527",
+    "code_norm": "EEM6527",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Подушка двигателя"
+  },
+  "status": "done",
+  "researched_at": "2026-11-26T08:30:42Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ecat.kavoparts.com/en_GB/products/motorsteun-74d26069-d1f8-f011-910a-d8f2ca3c9bd6",
+      "site": "ecat.kavoparts.com",
+      "kind": "brand_catalog",
+      "brand": "KAVO",
+      "fetched_at": "2026-11-26T08:28:11Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/EEM6527/kavo-parts/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-26T08:25:59Z",
+      "gave": [
+        "name.ru",
+        "brand.country",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.amayama.com/en/part/nissan/113201w410",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-26T08:28:48Z",
+      "gave": [
+        "position",
+        "cross_refs"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Engine mount",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Подушка двигателя",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Շարժիչի բարձիկ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear",
+    "source_ids": [
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "KAVO PARTS",
+    "is_car_maker": false,
+    "country": {
+      "value": "Netherlands",
+      "source_ids": [
+        "s2"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "NISSAN",
+      "code": "11320-1W410",
+      "code_norm": "113201W410",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "WILMINK GROUP",
+      "code": "WG2533204",
+      "code_norm": "WG2533204",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": null,
+      "power_hp": 170,
+      "fuel": "petrol",
+      "body": "SUV (closed off-road vehicle)",
+      "year_from": 1997,
+      "month_from": 9,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "make": "NISSAN",
+      "model": "PATHFINDER II",
+      "chassis": "R50",
+      "modification": "3.3 V6 4WD",
+      "engine_code": "VG33E",
+      "engine_cc": 3275,
+      "power_kw": null,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV (closed off-road vehicle)",
+      "year_from": 1998,
+      "month_from": 3,
+      "year_to": 2000,
+      "month_to": 10,
+      "position": null,
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/KAVO/EEM6527/1.jpg",
+      "sha256": "b5c0402fe14d629bcaaef0a086382811f5799342b9219e20f129c6b68b1945e5",
+      "bytes": 27210,
+      "image_url": "https://ecat.kavoparts.com/tecdoc_image/845520166918996/2",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "KAVO catalog (ecat.kavoparts.com) names the part \"Engine mount\" on the page, but the page title says \"Mounting, automatic transmission\". Nissan names OE 11320-1W410 \"Insulator, engine mounting rear\" (amayama). So this is the rear engine mount that sits under the automatic transmission; the dealer description \"Подушка двигателя\" fits.",
+    "Position \"rear\" comes from the Nissan OE name of 11320-1W410 (amayama), not from the KAVO catalog.",
+    "Fitment rows: KAVO catalog shows TecDoc types 9549 (170 hp, 1997-09 to 2004-12) and 17642 (150 hp, 1998-03 to 2000-10) for Pathfinder II (R50) closed off-road vehicle; gutap.am shows the same two rows with 3.3 V6 4WD, VG33E, 3275 cc, petrol, all-wheel drive, years 1997-2004 and 1998-2000. gutap.am probably uses TecDoc data, like the KAVO catalog.",
+    "amayama says Nissan 11320-1W410 may also fit Infiniti QX4, Nissan Terrano and Terrano Regulus (engines TD27TI, VG33E) and is discontinued; KAVO lists only Pathfinder II (R50), so those cars are not stored as fitment.",
+    "Analog WILMINK GROUP WG2533204 is shown only by gutap.am (named there \"Подушка автоматической коробки передач\"); not confirmed by a second source.",
+    "Brand country: gutap.am shows the KAVO address in Apeldoorn (7324 AP, phone +31), i.e. the Netherlands.",
+    "trodo.com has no product for EEM-6527 or OE 11320-1W410.",
+    "The gutap.am photo (picture.new.by/images/201/f5629b46e4fe76d53900bd382d9368bb4ee19261.jpg) is the same image as the KAVO catalog photo, so only the KAVO photo is kept."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/EEM6527/kavo/ (empty page, wrong slug)",
+      "at": "2026-11-26T08:25:08Z",
+      "useful": false
+    },
+    {
+      "what": "https://gutap.am/detail/EEM6527/kavo-parts/",
+      "at": "2026-11-26T08:25:59Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search \"EEM-6527\" (no exact match)",
+      "at": "2026-11-26T08:26:57Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search \"KAVO EEM6527\" (no exact match)",
+      "at": "2026-11-26T08:26:57Z",
+      "useful": false
+    },
+    {
+      "what": "trodo.com search \"113201W410\" (no products found)",
+      "at": "2026-11-26T08:27:08Z",
+      "useful": false
+    },
+    {
+      "what": "https://kavoparts.com/robots.txt (no rules against bots)",
+      "at": "2026-11-26T08:27:30Z",
+      "useful": true
+    },
+    {
+      "what": "https://ecat.kavoparts.com/robots.txt (User-agent: *, nothing disallowed)",
+      "at": "2026-11-26T08:27:30Z",
+      "useful": true
+    },
+    {
+      "what": "ecat.kavoparts.com search \"EEM-6527\" (1 result: Engine mount)",
+      "at": "2026-11-26T08:28:11Z",
+      "useful": true
+    },
+    {
+      "what": "https://ecat.kavoparts.com/en_GB/products/motorsteun-74d26069-d1f8-f011-910a-d8f2ca3c9bd6",
+      "at": "2026-11-26T08:28:34Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/nissan/113201w410",
+      "at": "2026-11-26T08:28:48Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search \"11320-1W410\" (no exact match, unrelated products)",
+      "at": "2026-11-26T08:29:36Z",
+      "useful": false
+    },
+    {
+      "what": "https://kavoparts.com/wp-content/uploads/2025/09/General-Terms-and-Conditions-2023.pdf (sales terms, no bot ban)",
+      "at": "2026-11-26T08:29:36Z",
+      "useful": true
+    }
+  ]
+}

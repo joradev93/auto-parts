@@ -1,0 +1,1553 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "KAVO",
+    "code_raw": "KBP1007",
+    "code_norm": "KBP1007",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Комплект тормозных колодок"
+  },
+  "status": "done",
+  "researched_at": "2026-11-26T08:36:45Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ecat.kavoparts.com/en_GB/products/kavo-parts-remblok-73a46069-d1f8-f011-910a-d8f2ca3c9bd6",
+      "site": "ecat.kavoparts.com",
+      "kind": "brand_catalog",
+      "brand": "KAVO",
+      "fetched_at": "2026-11-26T08:32:10Z",
+      "gave": [
+        "name.en",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/KBP1007/kavo-parts/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-26T08:31:35Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/brake-pad-set-disc-brake-kavo-parts-kbp-1007",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-26T08:34:19Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Brake Pad Set, disc brake",
+      "source_ids": [
+        "s1",
+        "s3"
+      ]
+    },
+    "ru": {
+      "value": "Тормозные колодки",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Արգելակային կոճղակների հավաքածու, սկավառակային արգելակ",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "rear axle",
+    "source_ids": [
+      "s3"
+    ]
+  },
+  "brand": {
+    "name": "KAVO",
+    "is_car_maker": false,
+    "country": null
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "CHEVROLET",
+      "code": "96405131",
+      "code_norm": "96405131",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "DAEWOO",
+      "code": "96405131",
+      "code_norm": "96405131",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "SUZUKI",
+      "code": "5550085Z00",
+      "code_norm": "5550085Z00",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HELLA",
+      "code": "8DB 355 011-451",
+      "code_norm": "8DB355011451",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HELLA PAGID",
+      "code": "8DB 355 011-451",
+      "code_norm": "8DB355011451",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "QUINTON HAZELL",
+      "code": "BP1443",
+      "code_norm": "BP1443",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "BREMBO",
+      "code": "P 10 001",
+      "code_norm": "P10001",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "MINTEX",
+      "code": "MDB2611",
+      "code_norm": "MDB2611",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "DELPHI",
+      "code": "LP1910",
+      "code_norm": "LP1910",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "HELLA",
+      "code": "8DB 355 028-251",
+      "code_norm": "8DB355028251",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HELLA PAGID",
+      "code": "8DB 355 028-251",
+      "code_norm": "8DB355028251",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METELLI",
+      "code": "22-0511-0",
+      "code_norm": "2205110",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ICER",
+      "code": "181727",
+      "code_norm": "181727",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FRI.TECH.",
+      "code": "527.0",
+      "code_norm": "5270",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CIFAM",
+      "code": "822-511-0",
+      "code_norm": "8225110",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "1059 000-SX",
+      "code_norm": "1059000SX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "STELLOX",
+      "code": "1059 000B-SX",
+      "code_norm": "1059000BSX",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "DON",
+      "code": "PCP1149",
+      "code_norm": "PCP1149",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CWORKS",
+      "code": "C12NR0013",
+      "code_norm": "C12NR0013",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "RMPD22NS",
+      "code_norm": "RMPD22NS",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZENTPARTS",
+      "code": "Z07650",
+      "code_norm": "Z07650",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "MBF01CR0451",
+      "code_norm": "MBF01CR0451",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MANDO",
+      "code": "MBF01CRK0382",
+      "code_norm": "MBF01CRK0382",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "A.B.S.",
+      "code": "37461",
+      "code_norm": "37461",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "51 0W W02",
+      "code_norm": "510WW02",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ASHUKI by Palidium",
+      "code": "1083 3090",
+      "code_norm": "10833090",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ATE",
+      "code": "605739",
+      "code_norm": "605739",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ATE",
+      "code": "130460 57392",
+      "code_norm": "13046057392",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BENDIX",
+      "code": "573216B",
+      "code_norm": "573216B",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BENDIX",
+      "code": "BPD2088",
+      "code_norm": "BPD2088",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADG04280",
+      "code_norm": "ADG04280",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BOSCH",
+      "code": "0986494133",
+      "code_norm": "0986494133",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "ADB01191",
+      "code_norm": "ADB01191",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "COMLINE",
+      "code": "CBP01191",
+      "code_norm": "CBP01191",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "1001 J200R",
+      "code_norm": "1001J200R",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FERODO",
+      "code": "FDB1889",
+      "code_norm": "FDB1889",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GIRLING",
+      "code": "6133489",
+      "code_norm": "6133489",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HERTH+BUSS JAKOPARTS",
+      "code": "J3610903",
+      "code_norm": "J3610903",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "PP W02AF",
+      "code_norm": "PPW02AF",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "51W02",
+      "code_norm": "51W02",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "KAWE",
+      "code": "104800",
+      "code_norm": "104800",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "LPR",
+      "code": "05P1199",
+      "code_norm": "05P1199",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAPCO",
+      "code": "6812",
+      "code_norm": "6812",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MDR",
+      "code": "MRP 2W02",
+      "code_norm": "MRP2W02",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MEYLE",
+      "code": "0252407114",
+      "code_norm": "0252407114",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MK Kashiyama",
+      "code": "BP 1010",
+      "code_norm": "BP1010",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NIPPARTS",
+      "code": "J3610903",
+      "code_norm": "J3610903",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "D361O05",
+      "code_norm": "D361O05",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "OPEN PARTS",
+      "code": "BPA104800",
+      "code_norm": "BPA104800",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "PAGID",
+      "code": "T1458",
+      "code_norm": "T1458",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "REMSA",
+      "code": "104800",
+      "code_norm": "104800",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ROADHOUSE",
+      "code": "2104800",
+      "code_norm": "2104800",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TEXTAR",
+      "code": "2407101",
+      "code_norm": "2407101",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "TRW",
+      "code": "GDB3348",
+      "code_norm": "GDB3348",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VALEO",
+      "code": "598874",
+      "code_norm": "598874",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "VALEO",
+      "code": "301874",
+      "code_norm": "301874",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI",
+      "chassis": "J200",
+      "modification": "1.4 16V",
+      "engine_code": "L14 (85CUL4)",
+      "engine_cc": 1399,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI",
+      "chassis": "J200",
+      "modification": "1.6",
+      "engine_code": "LXT; L44 (96CUL4)",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI",
+      "chassis": "J200",
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI",
+      "chassis": "J200",
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 89,
+      "power_hp": 121,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI",
+      "chassis": "J200",
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 67,
+      "power_hp": 91,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI",
+      "chassis": "J200",
+      "modification": "1.4 LPG",
+      "engine_code": "L14 (85CUL4)",
+      "engine_cc": 1399,
+      "power_kw": 69,
+      "power_hp": 94,
+      "fuel": "petrol/LPG",
+      "body": "hatchback",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2012,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI Estate",
+      "chassis": "J200",
+      "modification": "1.6",
+      "engine_code": "LXT; L44 (96CUL4)",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI Estate",
+      "chassis": "J200",
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI Estate",
+      "chassis": "J200",
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 89,
+      "power_hp": 121,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI Saloon",
+      "chassis": "J200",
+      "modification": "1.6",
+      "engine_code": "LXT; L44 (96CUL4)",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI Saloon",
+      "chassis": "J200",
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI Saloon",
+      "chassis": "J200",
+      "modification": "1.4",
+      "engine_code": "L14 (85CUL4)",
+      "engine_cc": 1399,
+      "power_kw": 69,
+      "power_hp": 94,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2013,
+      "month_to": 3,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "LACETTI Saloon",
+      "chassis": "J200",
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 66,
+      "power_hp": 90,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "NUBIRA Saloon",
+      "chassis": null,
+      "modification": "1.4",
+      "engine_code": "L14 (85CUL4)",
+      "engine_cc": 1399,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2008,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "NUBIRA Saloon",
+      "chassis": null,
+      "modification": "1.4",
+      "engine_code": "L14 (85CUL4)",
+      "engine_cc": 1399,
+      "power_kw": 69,
+      "power_hp": 94,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "NUBIRA Saloon",
+      "chassis": null,
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "NUBIRA Saloon",
+      "chassis": null,
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 89,
+      "power_hp": 121,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2006,
+      "month_from": 1,
+      "year_to": 2007,
+      "month_to": 9,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "NUBIRA Saloon",
+      "chassis": null,
+      "modification": "2.0 D",
+      "engine_code": "LMN",
+      "engine_cc": 1991,
+      "power_kw": 89,
+      "power_hp": 121,
+      "fuel": "diesel",
+      "body": "saloon",
+      "year_from": 2005,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "NUBIRA Estate",
+      "chassis": null,
+      "modification": "1.6",
+      "engine_code": "LXT; L44 (96CUL4)",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "NUBIRA Estate",
+      "chassis": null,
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2009,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "NUBIRA Estate",
+      "chassis": null,
+      "modification": "1.8",
+      "engine_code": "LDA",
+      "engine_cc": 1796,
+      "power_kw": 89,
+      "power_hp": 121,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 8,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "NUBIRA Estate",
+      "chassis": null,
+      "modification": "2.0 D",
+      "engine_code": "LMN",
+      "engine_cc": 1991,
+      "power_kw": 89,
+      "power_hp": 121,
+      "fuel": "diesel",
+      "body": "estate",
+      "year_from": 2007,
+      "month_from": 1,
+      "year_to": 2011,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "CHEVROLET",
+      "model": "NUBIRA Estate",
+      "chassis": null,
+      "modification": "1.6 LPG",
+      "engine_code": "LXT; L44 (96CUL4)",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol/LPG",
+      "body": "estate",
+      "year_from": 2005,
+      "month_from": 3,
+      "year_to": 2010,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "LACETTI Hatchback",
+      "chassis": "KLAN",
+      "modification": "1.4",
+      "engine_code": "F14D3",
+      "engine_cc": 1399,
+      "power_kw": 70,
+      "power_hp": 95,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "LACETTI Hatchback",
+      "chassis": "KLAN",
+      "modification": "1.6",
+      "engine_code": "F16D3",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "LACETTI Hatchback",
+      "chassis": "KLAN",
+      "modification": "1.8",
+      "engine_code": "T18SED",
+      "engine_cc": 1799,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2004,
+      "month_from": 2,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "LACETTI Hatchback",
+      "chassis": "KLAN",
+      "modification": "1.4",
+      "engine_code": "F14D3",
+      "engine_cc": 1399,
+      "power_kw": 69,
+      "power_hp": 94,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 6,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "LACETTI Saloon",
+      "chassis": null,
+      "modification": "1.6",
+      "engine_code": "A16DMS",
+      "engine_cc": 1598,
+      "power_kw": 78,
+      "power_hp": 106,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 1999,
+      "month_from": 6,
+      "year_to": 2003,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "NUBIRA",
+      "chassis": "J100",
+      "modification": "2.0 CDX",
+      "engine_code": "T20SED",
+      "engine_cc": 1998,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "hatchback",
+      "year_from": 2002,
+      "month_from": 8,
+      "year_to": 2003,
+      "month_to": 7,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "NUBIRA Wagon",
+      "chassis": "J100",
+      "modification": "2.0 16V",
+      "engine_code": "T20SED",
+      "engine_cc": 1998,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "NUBIRA Wagon",
+      "chassis": "J100",
+      "modification": "1.6 16V",
+      "engine_code": "A16DMS",
+      "engine_cc": 1598,
+      "power_kw": null,
+      "power_hp": 103,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2000,
+      "month_from": null,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "make": "DAEWOO",
+      "model": "NUBIRA Saloon",
+      "chassis": "J100",
+      "modification": "2.0 16V",
+      "engine_code": "T20SED",
+      "engine_cc": 1998,
+      "power_kw": 93,
+      "power_hp": 126,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2000,
+      "month_from": 12,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "NUBIRA Saloon",
+      "chassis": "J200",
+      "modification": "1.6",
+      "engine_code": "F16D3",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2003,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "NUBIRA Saloon",
+      "chassis": "J200",
+      "modification": "1.8",
+      "engine_code": "T18SED",
+      "engine_cc": 1799,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2003,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "NUBIRA Saloon",
+      "chassis": "J200",
+      "modification": "1.4",
+      "engine_code": "F14D3",
+      "engine_cc": 1399,
+      "power_kw": 69,
+      "power_hp": 94,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2003,
+      "month_from": 10,
+      "year_to": 2004,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "NUBIRA Wagon",
+      "chassis": "J200",
+      "modification": "1.6",
+      "engine_code": "F16D3",
+      "engine_cc": 1598,
+      "power_kw": 80,
+      "power_hp": 109,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "DAEWOO",
+      "model": "NUBIRA Wagon",
+      "chassis": "J200",
+      "modification": "1.8",
+      "engine_code": "T18SED",
+      "engine_cc": 1799,
+      "power_kw": 90,
+      "power_hp": 122,
+      "fuel": "petrol",
+      "body": "estate",
+      "year_from": 2003,
+      "month_from": 7,
+      "year_to": null,
+      "month_to": null,
+      "position": "rear axle",
+      "source_ids": [
+        "s1",
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "make": "SUZUKI",
+      "model": "FORENZA Saloon",
+      "chassis": null,
+      "modification": "2.0",
+      "engine_code": "L34",
+      "engine_cc": 1995,
+      "power_kw": 94,
+      "power_hp": 128,
+      "fuel": "petrol",
+      "body": "saloon",
+      "year_from": 2003,
+      "month_from": 9,
+      "year_to": 2005,
+      "month_to": 12,
+      "position": "rear axle",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/KAVO/KBP1007/1.jpg",
+      "sha256": "6a9d7a4e5a87983e6fb4ca54633041f991631924d99090fccd2371c7dd32288f",
+      "bytes": 12064,
+      "image_url": "https://ecat.kavoparts.com/tecdoc_image/845520166912785/2",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/KAVO/KBP1007/2.jpg",
+      "sha256": "21c1c01e319e107707e2d30aa01a5ecb81e7e8a86124264bdcefa3cd228c148b",
+      "bytes": 11907,
+      "image_url": "https://ecat.kavoparts.com/tecdoc_image/845520166912786/2",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/KAVO/KBP1007/3.jpg",
+      "sha256": "bb4ef2eeb0a02cafc96cb8070e17e6460ee02710571be2d56166a86b7f2e3ff0",
+      "bytes": 12864,
+      "image_url": "https://ecat.kavoparts.com/tecdoc_image/845520166912787/2",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "Rear axle brake pad set (trodo.com: Fitting Position Rear Axle; FEBEST cross-ref 1001-J200R also marks rear). KAVO e-catalogue does not state the axle. Dimensions per KAVO e-catalogue and trodo: width 105 mm, height 39 mm, thickness 14.5 mm, no wear warning, test mark R90; EAN 8715616150071 (trodo).",
+    "gutap.am and trodo.com probably both come from TecDoc data; the KAVO e-catalogue also shows TecDoc IDs.",
+    "KAVO e-catalogue fitment lists only model, body, years and hp (no engine codes); engine codes, cc and kW come from trodo.com/gutap.am. Rows were matched to KAVO rows by model, hp and years.",
+    "Fitment only on trodo/gutap, not in the KAVO e-catalogue: Chevrolet Lacetti J200 1.8 91 hp, Lacetti Estate 1.8 121/122 hp, Lacetti Saloon 1.4/1.8, Daewoo Lacetti Saloon (99-03) 1.6 A16DMS, Daewoo Nubira Wagon J100 1.6 16V 103 hp (gutap only), Suzuki Forenza 2.0 (trodo only).",
+    "Year conflict: gutap.am shows Chevrolet Lacetti Saloon J200 1.8 122 hp and Lacetti Saloon 1.4 from 2005 (no month); trodo shows 03/2005 or 08/2005. Open end dates on trodo (0/0) and KAVO (Present) are stored as year_to null.",
+    "Analogs listed only by gutap.am (e.g. HELLA 8DB 355 028-251, MANDO, STELLOX) or only by trodo.com (OE numbers block) are unverified."
+  ],
+  "searched": [
+    {
+      "what": "https://gutap.am/detail/KBP1007/kavo-parts/ (gutap.js)",
+      "at": "2026-11-26T08:31:35Z",
+      "useful": true
+    },
+    {
+      "what": "https://ecat.kavoparts.com/en_GB/onderdelen/zoekresultaten/KBP-1007 (KAVO e-catalogue search, 14 results, KBP-1007 first)",
+      "at": "2026-11-26T08:31:55Z",
+      "useful": true
+    },
+    {
+      "what": "https://ecat.kavoparts.com/en_GB/products/kavo-parts-remblok-73a46069-d1f8-f011-910a-d8f2ca3c9bd6 (specs, OEM numbers, application details expanded)",
+      "at": "2026-11-26T08:32:21Z",
+      "useful": true
+    },
+    {
+      "what": "trodo.com search KBP-1007 (sorted by price, limit 48), then product page https://www.trodo.com/brake-pad-set-disc-brake-kavo-parts-kbp-1007 (trodo.js)",
+      "at": "2026-11-26T08:34:19Z",
+      "useful": true
+    }
+  ]
+}

@@ -58,6 +58,8 @@ Allowed:
 | emex.ru | aggregator | 2026-11-17 | robots allows `/products/`; buyer offer has no bot ban |
 | apex.ru | shop | 2026-11-17 | robots allows `/autoparts`; offer has no bot ban |
 | metaco.parts | brand_catalog | 2026-11-17 | METACO catalog; no robots.txt, no terms found |
+| ecat.kavoparts.com | brand_catalog | 2026-11-26 | KAVO PARTS e-catalogue; robots.txt has no Disallow rules; OE numbers, fitment, product photos |
+| kavoparts.com | brand_catalog | 2026-11-26 | robots allows all except admin/export paths; General Terms (PDF) are a sales contract with no bot ban |
 | agroteh26.ru | shop | 2026-11-17 | robots allows product pages; no bot ban |
 | inter-agro.com.ua | shop | 2026-11-17 | robots open; offer has no bot ban; same platform as mtz.in.ua |
 | mtz.in.ua | shop | 2026-11-17 | robots allows product pages |

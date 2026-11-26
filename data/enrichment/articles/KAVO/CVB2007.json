@@ -1,0 +1,584 @@
+{
+  "schema_version": 1,
+  "article": {
+    "brand": "KAVO",
+    "code_raw": "CVB2007",
+    "code_norm": "CVB2007",
+    "dealer": "AUTOGO",
+    "dealer_description_ru": "Комплект пылника, приводной вал"
+  },
+  "status": "done",
+  "researched_at": "2026-11-26T08:30:19Z",
+  "researched_by": "claude-code/claude-opus-5-5",
+  "sources": [
+    {
+      "id": "s1",
+      "url": "https://ecat.kavoparts.com/en_GB/products/ashoezenset-2dbf6069-d1f8-f011-910a-d8f2ca3c9bd6",
+      "site": "ecat.kavoparts.com",
+      "kind": "brand_catalog",
+      "brand": "KAVO",
+      "fetched_at": "2026-11-26T08:27:27Z",
+      "gave": [
+        "name.en",
+        "position",
+        "cross_refs",
+        "fitment",
+        "photos"
+      ]
+    },
+    {
+      "id": "s2",
+      "url": "https://gutap.am/detail/CVB2007/kavo-parts/",
+      "site": "gutap.am",
+      "kind": "shop",
+      "fetched_at": "2026-11-26T08:25:19Z",
+      "gave": [
+        "name.ru",
+        "cross_refs",
+        "fitment"
+      ]
+    },
+    {
+      "id": "s3",
+      "url": "https://www.trodo.com/catalogsearch/result?q=44018S9A000&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-26T08:28:06Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s4",
+      "url": "https://www.trodo.com/catalogsearch/result?q=44018SCAE00&product_list_limit=48&product_list_order=price",
+      "site": "trodo.com",
+      "kind": "aggregator",
+      "fetched_at": "2026-11-26T08:29:31Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s5",
+      "url": "https://www.amayama.com/en/part/honda/44018s9a000",
+      "site": "amayama.com",
+      "kind": "oem_catalog",
+      "fetched_at": "2026-11-26T08:28:49Z",
+      "gave": [
+        "cross_refs"
+      ]
+    },
+    {
+      "id": "s6",
+      "url": "https://kavoparts.com/about-us/",
+      "site": "kavoparts.com",
+      "kind": "brand_catalog",
+      "brand": "KAVO",
+      "fetched_at": "2026-11-26T08:28:41Z",
+      "gave": [
+        "brand.country"
+      ]
+    }
+  ],
+  "name": {
+    "en": {
+      "value": "Bellow kit, drive shaft",
+      "source_ids": [
+        "s1"
+      ]
+    },
+    "ru": {
+      "value": "Пыльник ШРУСа",
+      "source_ids": [
+        "s2"
+      ]
+    },
+    "hy": {
+      "value": "Կիսառանցքի փոշեպաշտպանի հավաքածու (ՇՌՈՒՍ-ի պիլնիկ)",
+      "translated_from": "en"
+    }
+  },
+  "position": {
+    "value": "front axle, wheel side",
+    "source_ids": [
+      "s1"
+    ]
+  },
+  "brand": {
+    "name": "KAVO PARTS",
+    "is_car_maker": false,
+    "country": {
+      "value": "Netherlands",
+      "source_ids": [
+        "s6"
+      ]
+    }
+  },
+  "made_in": null,
+  "cross_refs": [
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "44018S9A000",
+      "code_norm": "44018S9A000",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "44018SCAE00",
+      "code_norm": "44018SCAE00",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "44018SCAE01",
+      "code_norm": "44018SCAE01",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "44018SX0C20",
+      "code_norm": "44018SX0C20",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    },
+    {
+      "type": "oem",
+      "brand": "HONDA",
+      "code": "44018S9A020",
+      "code_norm": "44018S9A020",
+      "source_ids": [
+        "s5"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BLUE PRINT",
+      "code": "ADH28120",
+      "code_norm": "ADH28120",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "SPIDAN",
+      "code": "23672",
+      "code_norm": "23672",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "LÖBRO",
+      "code": "304309",
+      "code_norm": "304309",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "OPTIMAL",
+      "code": "CVB-10640TPE",
+      "code_norm": "CVB10640TPE",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPANPARTS",
+      "code": "KB-401",
+      "code_norm": "KB401",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ASHIKA",
+      "code": "63-04-401",
+      "code_norm": "6304401",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "GSP",
+      "code": "780217",
+      "code_norm": "780217",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "JAPKO",
+      "code": "63401",
+      "code_norm": "63401",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "FEBEST",
+      "code": "0317P-057",
+      "code_norm": "0317P057",
+      "source_ids": [
+        "s2",
+        "s3",
+        "s4"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "70477/TE",
+      "code_norm": "70477TE",
+      "source_ids": [
+        "s2",
+        "s3"
+      ],
+      "verified": true
+    },
+    {
+      "type": "analog",
+      "brand": "TRISCAN",
+      "code": "8540 40814",
+      "code_norm": "854040814",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METELLI",
+      "code": "13-0453",
+      "code_norm": "130453",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CIFAM",
+      "code": "613-453",
+      "code_norm": "613453",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "FIRST LINE",
+      "code": "FCB2377",
+      "code_norm": "FCB2377",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "NPS",
+      "code": "M282I01",
+      "code_norm": "M282I01",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "BORG & BECK",
+      "code": "BCB2377",
+      "code_norm": "BCB2377",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "10117",
+      "code_norm": "10117",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "METALCAUCHO",
+      "code": "11117",
+      "code_norm": "11117",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "CEVAM",
+      "code": "1538",
+      "code_norm": "1538",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ZEKKERT",
+      "code": "SM-1093S",
+      "code_norm": "SM1093S",
+      "source_ids": [
+        "s2"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "SKF",
+      "code": "VKJP 1242",
+      "code_norm": "VKJP1242",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "AUTOFREN SEINSA",
+      "code": "D8334T",
+      "code_norm": "D8334T",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "MAXGEAR",
+      "code": "49-1419",
+      "code_norm": "491419",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "GOOM",
+      "code": "CB-0333",
+      "code_norm": "CB0333",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "HART",
+      "code": "B83 737",
+      "code_norm": "B83737",
+      "source_ids": [
+        "s3",
+        "s4"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "JPN",
+      "code": "50P4015-JPN",
+      "code_norm": "50P4015JPN",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "39045",
+      "code_norm": "39045",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    },
+    {
+      "type": "analog",
+      "brand": "ORIGINAL IMPERIUM",
+      "code": "39045/TE",
+      "code_norm": "39045TE",
+      "source_ids": [
+        "s3"
+      ],
+      "verified": false
+    }
+  ],
+  "fitment": [
+    {
+      "make": "HONDA",
+      "model": "CR-V II",
+      "chassis": "RD_",
+      "modification": "2.0 (RD5)",
+      "engine_code": "K20A4",
+      "engine_cc": 1998,
+      "power_kw": null,
+      "power_hp": 150,
+      "fuel": "petrol",
+      "body": "SUV",
+      "year_from": 2001,
+      "month_from": 9,
+      "year_to": 2007,
+      "month_to": 3,
+      "position": "front axle, wheel side",
+      "source_ids": [
+        "s1",
+        "s2"
+      ],
+      "verified": true
+    }
+  ],
+  "photos": [
+    {
+      "file": "photos/KAVO/CVB2007/1.jpg",
+      "sha256": "a4345991dbbcbe4f340638f001a36db2646e7babb3cd15fadc3efba55b9245bb",
+      "bytes": 16301,
+      "image_url": "https://ecat.kavoparts.com/tecdoc_image/845520166897568/2",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/KAVO/CVB2007/2.jpg",
+      "sha256": "62cabaafd5e4231ffed4d795effe0123b7c5dd23214369396eea66a4cfb97b59",
+      "bytes": 12593,
+      "image_url": "https://ecat.kavoparts.com/tecdoc_image/845520166897569/2",
+      "source_id": "s1"
+    },
+    {
+      "file": "photos/KAVO/CVB2007/3.jpg",
+      "sha256": "c7b37018bc626bdf0ff2bc53e9526edc9b17edc73c106993103f0134e2b9d875",
+      "bytes": 12541,
+      "image_url": "https://ecat.kavoparts.com/tecdoc_image/845520166897570/2",
+      "source_id": "s1"
+    }
+  ],
+  "notes": [
+    "KAVO PARTS e-catalogue (ecat.kavoparts.com) shows the code as CVB-2007, type \"CV-Boot\": fitting position front axle, wheel side; length 127 mm, inner diameter 1 = 27 mm, inner diameter 2 = 87 mm. The kit photos show the boot, two clamps, two circlips, a grease sachet and an axle nut.",
+    "Fitment: the KAVO catalogue lists only HONDA CR-V II (RD_) SUV, 150 hp, 2001-09 to 2007-03; gutap.am shows the same car as 2.0 (RD5), K20A4, 1998 cc, AWD, 2001-2007. Both gutap.am and the KAVO e-catalogue probably come from TecDoc data.",
+    "trodo.com does not list KAVO PARTS CVB-2007 (searches \"CVB-2007\" and \"KAVO CVB2007\"). Analogs cited only by trodo.com (s3, s4) come from trodo searches by the Honda OE numbers 44018S9A000 / 44018SCAE00, filtered to wheel-side boot kits; universal kits (Bailcast, FEBEST BT-UN, NK 529301) and STELLOX 13-00275-SX (no wheel side shown) were left out.",
+    "ORIGINAL IMPERIUM 70477/TE is listed by gutap.am as an analog, but trodo.com shows it for \"Front Axle Left\" only; the KAVO kit fits both front sides.",
+    "amayama.com names Honda 44018S9A000 \"Boot set, outboard\", out of production, replaced by 44018S9A020 (stored as an OE cross-ref from amayama only). amayama lists many Honda models for the OE number \"for reference only\"; they are not stored as fitment of this article.",
+    "Brand country: kavoparts.com \"About us\" names the Netherlands (logistics center) and the footer names Kavo B.V."
+  ],
+  "searched": [
+    {
+      "what": "web search: \"KAVO PARTS CVB-2007 boot kit drive shaft\"",
+      "at": "2026-11-26T08:24:46Z",
+      "useful": false
+    },
+    {
+      "what": "https://gutap.am/detail/CVB2007/kavo-parts/",
+      "at": "2026-11-26T08:25:19Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=CVB-2007&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-26T08:25:45Z",
+      "useful": false
+    },
+    {
+      "what": "https://ecat.kavoparts.com/en_GB/onderdelen/zoekresultaten/CVB-2007 (KAVO e-catalogue search)",
+      "at": "2026-11-26T08:27:27Z",
+      "useful": true
+    },
+    {
+      "what": "https://ecat.kavoparts.com/en_GB/products/ashoezenset-2dbf6069-d1f8-f011-910a-d8f2ca3c9bd6 (application details expanded)",
+      "at": "2026-11-26T08:27:42Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=44018S9A000&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-26T08:28:06Z",
+      "useful": true
+    },
+    {
+      "what": "https://kavoparts.com/about-us/",
+      "at": "2026-11-26T08:28:41Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.amayama.com/en/part/honda/44018s9a000",
+      "at": "2026-11-26T08:28:49Z",
+      "useful": true
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=KAVO+CVB2007&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-26T08:29:20Z",
+      "useful": false
+    },
+    {
+      "what": "https://www.trodo.com/catalogsearch/result?q=44018SCAE00&product_list_limit=48&product_list_order=price",
+      "at": "2026-11-26T08:29:31Z",
+      "useful": true
+    }
+  ]
+}
