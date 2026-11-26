@@ -60,6 +60,7 @@ function fakeApi(opts: { failPhoto?: boolean; failFileIds?: string[]; cachedErro
   const api: CardApi = {
     sendMessage: async (chatId, text, other) => {
       calls.push({ method: 'sendMessage', chatId, body: text, other });
+      return { message_id: 901 };
     },
     sendPhoto: async (chatId, photo, other) => {
       calls.push({ method: 'sendPhoto', chatId, body: photo, other });
@@ -67,7 +68,7 @@ function fakeApi(opts: { failPhoto?: boolean; failFileIds?: string[]; cachedErro
       if (typeof photo === 'string' && opts.failFileIds?.includes(photo)) {
         throw opts.cachedError ?? tgError(400, 'Bad Request: wrong file identifier/HTTP URL specified');
       }
-      return { photo: [{ file_id: 'small' }, { file_id: 'big' }] };
+      return { message_id: 902, photo: [{ file_id: 'small' }, { file_id: 'big' }] };
     },
   };
   return { api, calls };
@@ -301,3 +302,22 @@ for (const [name, error] of [
     assert.equal(await cachedId(BOT, hash), 'F1');
   });
 }
+
+const shownCards = async () => {
+  const [rows] = await conn.query<RowDataPacket[]>(
+    'SELECT message_id, offer_id FROM card_messages WHERE telegram_chat_id = -999401 ORDER BY message_id',
+  );
+  return rows.map((r) => [r.message_id, r.offer_id]);
+};
+
+test('a sent card is remembered with its message id and offer', async () => {
+  const { api } = fakeApi();
+  await sendOfferCard({ api, db: conn, photoRoot: root, botId: () => 1, render: async () => Buffer.from('png') }, -999401, analog(null), 'ru', null);
+  assert.deepEqual(await shownCards(), [[902, 7]]);
+});
+
+test('a text fallback card is remembered too', async () => {
+  const { api } = fakeApi({ failPhoto: true });
+  await sendOfferCard(fallbackDeps(api), -999401, analog(null), 'ru', null);
+  assert.deepEqual(await shownCards(), [[901, 7]]);
+});

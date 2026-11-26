@@ -76,3 +76,44 @@ test('belt pulleys are not belts', () => {
   assert.equal(partTypeOf(null, 'Ролик натяжной ремня ГРМ'), 'belt pulley');
   assert.equal(partTypeOf('Timing belt', null), null);
 });
+
+// The 34 names `npm run enrich:load` listed without a type (2026-11-26).
+const NEW_NAMES: [string, string][] = [
+  ['Rear shock absorber mounting', 'shock absorber mount'],
+  ['Front shock absorber mounting', 'shock absorber mount'],
+  ['Bushing, rear shock absorber', 'shock absorber bushing'],
+  ['Differential mount bushing', 'differential mount'],
+  ['Rear differential bushing', 'differential mount'],
+  ['Front differential mount', 'differential mount'],
+  ['Front differential mount bushing', 'differential mount'],
+  ['Engine mount', 'engine mount'],
+  ['Front brake caliper piston, diameter 59.9 mm', 'brake caliper piston'],
+  ['Front caliper piston D57', 'brake caliper piston'],
+  ['Rear brake caliper slide pin', 'brake caliper guide pin'],
+  ['Front wheel bearing 35x77x42', 'wheel bearing'],
+  ['Rear wheel bearing 42x80x38', 'wheel bearing'],
+  ['Rear wheel bearing repair kit 49x84x50', 'wheel bearing'],
+  ['Drive shaft bearing 36x67x23', 'drive shaft bearing'],
+  ['Propshaft universal joint (cross shaft joint) 20x31/53', 'universal joint'],
+  ['Rear leaf spring bushing, rear', 'leaf spring bushing'],
+  ['Front stabilizer bar link bush kit', 'stabilizer link bushing'],
+  ['Tension pulley, V-ribbed belt', 'belt pulley'],
+  ['Balance shaft belt tension pulley', 'belt pulley'],
+  ['V-ribbed belt (Multi-V belt) 7PK1043', 'v-ribbed belt'],
+];
+
+test('the new types cover the names that had none', () => {
+  for (const [name, type] of NEW_NAMES) assert.equal(partTypeOf(name, null), type, name);
+});
+
+test('Russian names of the new types', () => {
+  assert.equal(partTypeOf(null, 'Опора амортизатора'), 'shock absorber mount');
+  assert.equal(partTypeOf(null, 'Опора, дифференциал'), 'differential mount');
+  assert.equal(partTypeOf(null, 'Подушка двигателя'), 'engine mount');
+  assert.equal(partTypeOf(null, 'Поликлиновой ремень генератора'), 'v-ribbed belt');
+  assert.equal(partTypeOf(null, 'Натяжной ролик ремня генератора'), 'belt pulley');
+});
+
+test('the new types do not change the old names', () => {
+  for (const name of CURRENT_NAMES) assert.ok(!NEW_NAMES.some(([, t]) => t === partTypeOf(name, null) && t !== 'belt pulley'), name);
+});

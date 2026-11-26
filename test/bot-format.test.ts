@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { cardTitle, codeCandidate, formatAmd, formatCard, hasDigit, isSingleWord } from '../src/bot/format.ts';
+import { cardTitle, codeCandidate, formatAmd, formatCard, hasDigit, isSingleWord, repliedNote } from '../src/bot/format.ts';
 import { TEXTS } from '../src/bot/texts.ts';
 import { searchResult } from './fixtures/search-result.ts';
 import { countryName } from '../src/lib/countries.ts';
@@ -101,4 +101,13 @@ test('vehicle card has no code line', () => {
     priceAmd: 1050,
   });
   assert.equal(formatCard(r, 'ru'), 'Опора шаровая\nFEBEST · Япония\n1 050 ֏ · в наличии');
+});
+
+test('repliedNote: our message as one line, prices dropped, long text cut', () => {
+  assert.equal(repliedNote('FEBEST\nՍայլենտբլոկ\n3 680 ֏ · առկա է'), '[The customer replied to our message: "FEBEST / Սայլենտբլոկ"]\n');
+  assert.equal(repliedNote('3 680 ֏ · առկա է'), '');
+  assert.equal(repliedNote(''), '');
+  assert.equal(repliedNote('a "quoted" word'), '[The customer replied to our message: "a \'quoted\' word"]\n');
+  const long = repliedNote('x'.repeat(500));
+  assert.ok(long.length < 260);
 });

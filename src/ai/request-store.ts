@@ -69,7 +69,8 @@ export async function logSearch(
   db: Queryable,
   e: {
     chatId: number;
-    source: 'direct' | 'ai' | 'vehicle';
+    /** fit: a check_fit call (counted against the search limit like a search). */
+    source: 'direct' | 'ai' | 'vehicle' | 'fit';
     query: string;
     codeNorm: string;
     resultsCount: number;

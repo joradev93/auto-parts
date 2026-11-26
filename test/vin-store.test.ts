@@ -144,6 +144,14 @@ test('customers may replace vpic_none and customers', async () => {
   assert.equal((await getPattern(conn, p))?.car.model, 'B');
 });
 
+test('chat vehicle: a dropped newest row hides the chat car, older rows too', async () => {
+  const base = { chatId: CHAT, pattern: 'ZZZZZZZZZZ', ...car(), source: 'vpic' as const, pendingText: null, rejected: null };
+  await createChatVehicle(conn, { ...base, vin: 'ZZZZZZZZ1ZZ000001', status: 'confirmed' }, T0);
+  const second = await createChatVehicle(conn, { ...base, vin: 'ZZZZZZZZ1ZZ000002', status: 'confirmed' }, new Date(T0.getTime() + 60_000));
+  await updateChatVehicle(conn, second, { status: 'dropped' }, T0);
+  assert.equal(await getChatVehicle(conn, CHAT, new Date(T0.getTime() + 120_000)), null);
+});
+
 test('a cached customers row is used without vPIC', async () => {
   await savePattern(conn, '4T1BF1FKCU', car({ make: 'TOYOTA', model: 'Camry Hybrid' }), 'customers', T0);
   const r = await decode(CAMRY_A);

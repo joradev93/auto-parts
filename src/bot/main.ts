@@ -18,6 +18,7 @@ import { createSearchGuard } from '../search/search-guard.ts';
 import { createVinService } from '../vin/service.ts';
 import { createBot, isNotModifiedError } from './bot.ts';
 import { sendOfferCard, type CardSenderDeps } from './card-sender.ts';
+import { repliedCardNote } from '../cards/card-messages.ts';
 import { setBotMenu } from './commands.ts';
 
 const REMINDER_CHECK_MS = 60_000;
@@ -94,6 +95,7 @@ const bot: Bot = createBot({
   sendCard: (chatId, r, lang, searchLogId) => sendOfferCard(cards, chatId, r, lang, searchLogId),
   allowSearch: (chatId, who) => searchGuard.allow(chatId, who),
   closeConversations: (chatId) => closeConversations(pool, chatId, new Date()),
+  repliedCard: (chatId, messageId, lang) => repliedCardNote(pool, chatId, messageId, lang),
   runAiTurn: async (chatId, text, hooks) => {
     const conn = await pool.getConnection();
     try {

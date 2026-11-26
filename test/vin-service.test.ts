@@ -290,3 +290,16 @@ test('no language hint for a known car or without the client language', async ()
   await vin.onVin(chat(), 'LGXCE4CB1R2065480', '');
   assert.doesNotMatch(await vin.aiText(CHAT, 'Yuan Plus'), /We asked for the model/);
 });
+
+test('the same VIN after the customer dropped the car: decoded and asked again', async () => {
+  await vin.onVin(chat(), CAMRY, '');
+  const row = await getChatVehicle(conn, CHAT, clock);
+  await conn.query("UPDATE chat_vehicles SET status = 'dropped' WHERE id = ?", [row!.id]);
+  later(60);
+  assert.equal(await vin.aiText(CHAT, 'kalodka'), 'kalodka');
+  const r = await vin.onVin(chat(), CAMRY, '');
+  assert.equal(r.text, fill(TEXTS.vinConfirm.ru, { car: 'Toyota Camry 2012, 2AR-FE' }));
+  const again = await getChatVehicle(conn, CHAT, clock);
+  assert.notEqual(again?.id, row!.id);
+  assert.equal(again?.status, 'asked');
+});

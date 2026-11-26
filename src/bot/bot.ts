@@ -6,14 +6,14 @@ import type { InlineKeyboardButton } from 'grammy/types';
 import type { AiTurnHooks, AiTurnResult } from '../ai/turn.ts';
 import { NOOP_DATA, mainButton } from '../cart/messages.ts';
 import type { CartService } from '../cart/service.ts';
-import { ORDER_TEXTS, STAFF_TEXTS, fill, inCartMarkup } from '../orders/messages.ts';
+import { ORDER_TEXTS, STAFF_TEXTS, addedCardMarkup, fill } from '../orders/messages.ts';
 import type { ChatInfo, MessageInput, OrderService } from '../orders/service.ts';
 import type { StaffReply } from '../orders/staff.ts';
 import type { CodeSearchResult } from '../search/search-by-code.ts';
 import { findVin } from '../vin/vin.ts';
 import type { VinService } from '../vin/service.ts';
 import { createDraftStreamer } from './draft.ts';
-import { codeCandidate, hasDigit, isSingleWord } from './format.ts';
+import { codeCandidate, hasDigit, isSingleWord, repliedNote } from './format.ts';
 import { fallbackText, splitForTelegram } from './reply.ts';
 import { TEXTS, clientLang, type Lang } from './texts.ts';
 
@@ -28,6 +28,8 @@ export interface BotDeps {
   sendCard: (chatId: number, r: CodeSearchResult, lang: Lang, searchLogId: number | null) => Promise<void>;
   /** One AI turn; `hooks` stream its text into the Telegram draft. */
   runAiTurn: (chatId: number, text: string, hooks?: AiTurnHooks) => Promise<AiTurnResult>;
+  /** The AI line for a reply to one of our cards (its part and safe details); null when the message is no card. */
+  repliedCard?: (chatId: number, messageId: number, lang: Lang) => Promise<string | null>;
   closeConversations: (chatId: number) => Promise<void>;
   orders: OrderService;
   cart: CartService;
@@ -241,8 +243,13 @@ export function createBot(deps: BotDeps): Bot {
         }
       }
 
-      // Everything else is understood by the AI, with the car note of the chat's VIN.
-      await aiTurn(ctx, chatId, lang, await deps.vin.aiText(chatId, text, undefined, lang));
+      // Everything else is understood by the AI, with the car note of the chat's VIN
+      // and, for a reply to one of our messages (a card), what that message showed.
+      const replied = ctx.message.reply_to_message;
+      const fromUs = replied?.from?.id === ctx.me.id;
+      const cardNote = fromUs ? await deps.repliedCard?.(chatId, replied.message_id, lang) : null;
+      const note = cardNote ?? (fromUs ? repliedNote(replied.caption ?? replied.text ?? '') : '');
+      await aiTurn(ctx, chatId, lang, await deps.vin.aiText(chatId, note + text, undefined, lang));
     } catch (err) {
       console.error(`Failed to handle message in chat ${chatId}:`, err);
       await ctx.reply(TEXTS.aiUnavailable[lang]).catch(() => undefined);
@@ -312,10 +319,12 @@ export function createBot(deps: BotDeps): Bot {
     orderCallback(ctx, async () => {
       const lang = (ctx.match[2] as Lang | undefined) ?? clientLang(ctx);
       const searchLogId = ctx.match[3] === undefined ? null : Number(ctx.match[3]);
-      const res = await cart.add(chatInfo(ctx), Number(ctx.match[1]), lang, searchLogId);
+      const offerId = Number(ctx.match[1]);
+      const res = await cart.add(chatInfo(ctx), offerId, lang, searchLogId);
       if (res.added) {
-        // The card's button becomes "In cart · Open" (works on photo cards too).
-        await ctx.editMessageReplyMarkup({ reply_markup: inCartMarkup(lang) }).catch((err) => {
+        // "Add to cart" stays; "In cart · Open" appears below it (works on photo cards too).
+        // Old "Order" buttons become the new "Add to cart" button here.
+        await ctx.editMessageReplyMarkup({ reply_markup: addedCardMarkup(offerId, lang, searchLogId) }).catch((err) => {
           if (!isNotModifiedError(err)) console.error('Failed to update the card button:', err);
         });
       }

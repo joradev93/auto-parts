@@ -9,7 +9,7 @@ import { createBot, type BotDeps } from '../src/bot/bot.ts';
 import { DRAFT_PLACEHOLDER, DRAFT_THROTTLE_MS } from '../src/bot/draft.ts';
 import { TEXTS, type Lang } from '../src/bot/texts.ts';
 import { mainKeyboard } from '../src/cart/messages.ts';
-import { ORDER_TEXTS, STAFF_TEXTS, fill, inCartMarkup } from '../src/orders/messages.ts';
+import { ORDER_TEXTS, STAFF_TEXTS, addedCardMarkup, fill } from '../src/orders/messages.ts';
 import type { OrderService } from '../src/orders/service.ts';
 import type { StaffReply } from '../src/orders/staff.ts';
 import type { CartService } from '../src/cart/service.ts';
@@ -244,6 +244,46 @@ test('plain words: not logged as a code search, answered by the AI', async () =>
   assert.deepEqual(seen.ai, ['barev']);
 });
 
+test('a reply to a bot card: the AI gets the card text without the price line', async () => {
+  const { bot, seen } = setup();
+  const replied = {
+    message_id: 5,
+    date: 0,
+    chat: { id: 100, type: 'private' as const, first_name: 'C' },
+    from: { id: 1, is_bot: true, first_name: 'Test' },
+    photo: [],
+    caption: 'Դիֆերենցիալի բարձիկի սայլենտբլոկ\n3 680 ֏ · առկա է',
+  };
+  await bot.handleUpdate({
+    update_id: ++updateId,
+    message: { ...base(100, 'hy'), text: 'urish inch avtoi vraya esi yngnum ?', reply_to_message: replied },
+  } as unknown as Update);
+  assert.deepEqual(seen.ai, [
+    '[The customer replied to our message: "Դիֆերենցիալի բարձիկի սայլենտբլոկ"]\nurish inch avtoi vraya esi yngnum ?',
+  ]);
+});
+
+test('a reply to a remembered card: the AI gets the card note instead of the caption', async () => {
+  const { bot, seen, deps } = setup();
+  deps.repliedCard = async (_chatId, messageId) => (messageId === 5 ? '[card note]\n' : null);
+  const replied = {
+    message_id: 5,
+    date: 0,
+    chat: { id: 100, type: 'private' as const, first_name: 'C' },
+    from: { id: 1, is_bot: true, first_name: 'Test' },
+    caption: 'Սայլենտբլոկ',
+  };
+  await bot.handleUpdate({ update_id: ++updateId, message: { ...base(100, 'hy'), text: 'vor erkrum?', reply_to_message: replied } } as unknown as Update);
+  assert.deepEqual(seen.ai, ['[card note]\nvor erkrum?']);
+});
+
+test('a reply to the customer\'s own message: no reply line', async () => {
+  const { bot, seen } = setup();
+  const replied = { ...base(100, 'hy'), text: 'kalodka' };
+  await bot.handleUpdate({ update_id: ++updateId, message: { ...base(100, 'hy'), text: 'barev', reply_to_message: replied } } as unknown as Update);
+  assert.deepEqual(seen.ai, ['barev']);
+});
+
 test('Armenian text skips the code search', async () => {
   const { bot, seen } = setup();
   await bot.handleUpdate(textUpdate('արգելակային թիթեղներ'));
@@ -312,12 +352,12 @@ const CHAT_INFO_NO_LAST = { chatId: 100, lang: 'ru', name: 'C', username: null }
 
 const answered = (calls: ApiCall[]) => calls.find((c) => c.method === 'answerCallbackQuery');
 
-test('"Add to cart" adds, turns the card button into "In cart · Open" and answers with the toast', async () => {
+test('"Add to cart" adds, keeps the button, adds "In cart · Open" below it and answers with the toast', async () => {
   const { bot, calls, seen } = setup();
   await bot.handleUpdate(callbackUpdate('ca:7:hy:55'));
   assert.deepEqual(seen.cart, [['add', CHAT_INFO, 7, 'hy', 55]]);
   const edit = calls.find((c) => c.method === 'editMessageReplyMarkup');
-  assert.deepEqual(edit?.payload.reply_markup, inCartMarkup('hy'));
+  assert.deepEqual(edit?.payload.reply_markup, addedCardMarkup(7, 'hy', 55));
   assert.equal(answered(calls)?.payload.text, 'Добавлено');
   assert.deepEqual(seen.orders, []);
 });

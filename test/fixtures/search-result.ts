@@ -12,6 +12,7 @@ export function searchResult(overrides: Partial<CodeSearchResult> = {}): CodeSea
     dealerTitle: null,
     brandCountry: null,
     madeIn: null,
+    position: null,
     photo: null,
     priceAmd: 5250,
     ...overrides,

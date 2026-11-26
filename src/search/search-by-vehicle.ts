@@ -156,6 +156,21 @@ async function fittingProducts(db: Queryable, q: VehicleQuery): Promise<{ ids: n
   return { ids: [...positions.keys()], positions, dropped };
 }
 
+/**
+ * Whether one product fits a car by our fitment data: 'unknown' when the
+ * product has no fitment rows at all. The same matching as searchByVehicle.
+ */
+export async function productFitsCar(
+  db: Queryable,
+  productId: number,
+  car: Pick<VehicleQuery, 'make' | 'model' | 'year' | 'engine' | 'chassis'>,
+): Promise<'yes' | 'no' | 'unknown'> {
+  const [rows] = await db.query<RowDataPacket[]>('SELECT 1 FROM product_fitment WHERE product_id = ? LIMIT 1', [productId]);
+  if (rows.length === 0) return 'unknown';
+  const { ids } = await fittingProducts(db, { ...car, partType: null });
+  return ids.includes(productId) ? 'yes' : 'no';
+}
+
 /** Finds parts for a car. See VehicleSearch for what comes back. */
 export async function searchByVehicle(db: Queryable, q: VehicleQuery, defaultMarkupPercent: number): Promise<VehicleSearch> {
   const { ids, positions, dropped } = await fittingProducts(db, q);

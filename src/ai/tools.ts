@@ -1,9 +1,11 @@
 import type Anthropic from '@anthropic-ai/sdk';
+import type { RowDataPacket } from 'mysql2/promise';
 import { normalizeCode } from '../lib/normalize.ts';
 import { PART_TYPE_NAMES } from '../enrichment/part-types.ts';
 import { searchByCode, type CodeSearchResult, type Queryable } from '../search/search-by-code.ts';
-import { VEHICLE_PAGE_SIZE, offersForProducts, searchByVehicle } from '../search/search-by-vehicle.ts';
-import { cardTitle } from '../bot/format.ts';
+import { VEHICLE_PAGE_SIZE, offersForProducts, productFitsCar, searchByVehicle } from '../search/search-by-vehicle.ts';
+import { wasShown } from '../cards/card-messages.ts';
+import { partItem, partRef } from '../bot/format.ts';
 import type { Lang } from '../bot/texts.ts';
 import { logSearch, saveRequest, type RequestFields } from './request-store.ts';
 import { carLabel, vehicleMatchesCar } from '../vin/car-note.ts';
@@ -99,6 +101,33 @@ export const TOOLS: Anthropic.Messages.Tool[] = [
         year: { type: 'integer', description: 'Model year: the customer\'s if written, else the one from the line.' },
       },
       required: ['make', 'model', 'year'],
+      additionalProperties: false,
+    },
+  },
+  {
+    name: 'clear_car',
+    description:
+      'Forget the car from the customer\'s VIN (the line in square brackets) when the customer asks to forget it or ' +
+      'says it is not their car any more. Later messages come without that line. The result says whether a car was cleared.',
+    strict: true,
+    input_schema: { type: 'object', properties: {}, required: [], additionalProperties: false },
+  },
+  {
+    name: 'check_fit',
+    description:
+      'Check whether one part shown to the customer (its ref "p..." from a search result or from the line about the card ' +
+      'they replied to) fits the car the customer named. Answers yes, no or unknown by our catalog data. Counts as a search.',
+    strict: true,
+    input_schema: {
+      type: 'object',
+      properties: {
+        part_ref: { type: 'string', description: 'Ref of the shown part, like "p123".' },
+        make: { type: 'string', description: 'Car make in Latin letters.' },
+        model: { type: 'string', description: 'Car model in Latin letters, without the make.' },
+        year: { type: 'integer', description: 'Model year.' },
+        engine: { type: 'string', description: 'Engine as the customer wrote it, or "" when not given.' },
+      },
+      required: ['part_ref', 'make', 'model', 'year', 'engine'],
       additionalProperties: false,
     },
   },
@@ -259,7 +288,7 @@ async function searchTool(input: Input, ctx: ToolContext, cards: TurnCards): Pro
   // and no dealer description exist in this result at all.
   return JSON.stringify({
     found: results.length,
-    items: results.map((r) => ({ code: r.displayCode, brand: r.brand, title: cardTitle(r, replyLanguage), match: r.match })),
+    items: results.map((r) => ({ ref: partRef(r), code: r.displayCode, ...partItem(r, replyLanguage) })),
     note: 'Shown to the customer as cards. Do not repeat prices. Never write a part code the customer did not write.',
   });
 }
@@ -358,7 +387,7 @@ async function vehicleTool(input: Input, ctx: ToolContext, cards: TurnCards): Pr
       found: found.offers.length,
       shown: pageOffers.length,
       more,
-      items: pageOffers.map((r) => ({ brand: r.brand, title: cardTitle(r, replyLanguage), match: r.match })),
+      items: pageOffers.map((r) => ({ ref: partRef(r), ...partItem(r, replyLanguage) })),
       ...dropped,
       note: byVin ? SHOWN_BY_VIN_NOTE : SHOWN_NOTE,
     });
@@ -401,7 +430,7 @@ async function showPartsTool(input: Input, ctx: ToolContext, cards: TurnCards): 
   if (results.length > 0) cards.vehicle = { more: 0, byVin: cards.lastVehicleByVin };
   return JSON.stringify({
     shown: results.length,
-    items: results.map((r) => ({ brand: r.brand, title: cardTitle(r, replyLanguage), match: r.match })),
+    items: results.map((r) => ({ ref: partRef(r), ...partItem(r, replyLanguage) })),
     note: cards.lastVehicleByVin ? SHOWN_BY_VIN_NOTE : SHOWN_NOTE,
   });
 }
@@ -442,6 +471,50 @@ async function setCarTool(input: Input, ctx: ToolContext): Promise<string> {
   return JSON.stringify({ saved: true, car: carLabel(after), note: 'If no part was named yet in this conversation, ask which part they need.' });
 }
 
+/** The customer asked to forget their VIN car: the row is dropped, the turn goes on without it. */
+async function clearCarTool(ctx: ToolContext): Promise<string> {
+  const car = ctx.chatCar ?? null;
+  if (!car) return JSON.stringify({ cleared: false, note: 'There is no car from a VIN in this chat.' });
+  await updateChatVehicle(ctx.db, car.id, { status: 'dropped' }, new Date());
+  ctx.chatCar = null;
+  return JSON.stringify({ cleared: true, note: 'Ask for the car make, model and year, or the part code, if they are needed.' });
+}
+
+const FIT_NOTES: Record<'yes' | 'no' | 'unknown', string> = {
+  yes: 'By our catalog data this part fits this car. Say so and add that we check the part by the VIN or the part code before sending.',
+  no: 'By our catalog data this part does not fit this car. Say so; offer to look for this part for their car (search_by_vehicle).',
+  unknown: 'We have no car data for this part. Say that we cannot check it here; ask for the car VIN or the original part code.',
+};
+
+/** Does a part shown to this chat fit the car the customer named? Never lists cars. */
+async function checkFitTool(input: Input, ctx: ToolContext, cards: TurnCards): Promise<string> {
+  const ref = str(input, 'part_ref').trim();
+  const m = /^p(\d+)$/.exec(ref);
+  if (!m) throw new ToolInputError('part_ref must be a ref like "p123" from a search result or the replied card');
+  const offerId = Number(m[1]);
+  const make = str(input, 'make').trim().slice(0, 64);
+  const model = str(input, 'model').trim().slice(0, 128);
+  const year = intOrNull(input, 'year');
+  if (make === '' || model === '') throw new ToolInputError('make and model must not be empty');
+  if (year === null || year < MIN_YEAR || year > MAX_YEAR) throw new ToolInputError(`year must be ${MIN_YEAR}-${MAX_YEAR}`);
+  // Only parts this customer was shown: a ref is no key to the whole catalog.
+  const shown = cards.offers.some((o) => o.result.offerId === offerId) || (await wasShown(ctx.db, ctx.chatId, offerId));
+  if (!shown) return JSON.stringify({ checked: false, note: 'Unknown part: only parts shown to this customer can be checked.' });
+  if (ctx.allowSearch && !(await ctx.allowSearch(ctx.chatId))) return LIMIT_REACHED;
+
+  const [rows] = await ctx.db.query<RowDataPacket[]>('SELECT product_id FROM offers WHERE id = ?', [offerId]);
+  if (!rows[0]) return JSON.stringify({ checked: false, note: 'This part is no longer in our stock.' });
+  const fits = await productFitsCar(ctx.db, rows[0].product_id as number, { make, model, year, engine: strOrNull(input, 'engine', 64) });
+  await logSearch(ctx.db, {
+    chatId: ctx.chatId,
+    source: 'fit',
+    query: `${make.toUpperCase()} ${model.toUpperCase()} ${year} · ${ref}`.slice(0, MAX_QUERY_LENGTH),
+    codeNorm: '',
+    resultsCount: fits === 'yes' ? 1 : 0,
+  });
+  return JSON.stringify({ fits, note: FIT_NOTES[fits] });
+}
+
 /** Runs one tool call. Never throws: failures become is_error results. */
 export async function runTool(
   block: Anthropic.Messages.ToolUseBlock,
@@ -464,6 +537,10 @@ export async function runTool(
         return result(await vehicleTool(input, ctx, cards));
       case 'set_car':
         return result(await setCarTool(input, ctx));
+      case 'clear_car':
+        return result(await clearCarTool(ctx));
+      case 'check_fit':
+        return result(await checkFitTool(input, ctx, cards));
       case 'show_parts':
         return result(await showPartsTool(input, ctx, cards));
       case 'save_request':

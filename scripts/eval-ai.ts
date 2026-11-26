@@ -24,7 +24,7 @@ interface EvalCase {
    * not ask for the VIN again.
    */
   chatCar?: { make: string | null; model: string | null; year: number | null; status: 'asked' | 'confirmed' | 'need_model' };
-  expect: { lang: Script; tool?: 'search_by_code' | 'save_request' | 'search_by_vehicle' };
+  expect: { lang: Script; tool?: 'search_by_code' | 'save_request' | 'search_by_vehicle' | 'set_car' | 'clear_car' | 'check_fit' };
 }
 
 const { values: args } = parseArgs({ options: { thinking: { type: 'string' } } });

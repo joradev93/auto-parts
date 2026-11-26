@@ -7,8 +7,11 @@ import type { DecodedCar } from './vpic.ts';
 
 export type PatternSource = 'vpic' | 'admin' | 'customers' | 'vpic_none';
 export type CarSource = 'vpic' | 'admin' | 'customers' | 'customer' | 'local';
-/** need_model: the model is unknown, or the customer said the decoded car is wrong. */
-export type ChatVehicleStatus = 'asked' | 'confirmed' | 'need_model';
+/**
+ * need_model: the model is unknown, or the customer said the decoded car is wrong.
+ * dropped: the customer asked to forget the car (the AI tool clear_car).
+ */
+export type ChatVehicleStatus = 'asked' | 'confirmed' | 'need_model' | 'dropped';
 
 export interface ChatVehicle extends DecodedCar {
   id: number;
@@ -121,7 +124,10 @@ export async function createChatVehicle(
   return res.insertId;
 }
 
-/** The chat's newest VIN row of the last 24 hours, whatever its status. */
+/**
+ * The chat's newest VIN row of the last 24 hours, whatever its status, or null
+ * when that row was dropped (older rows are not used again either).
+ */
 export async function getChatVehicle(db: Queryable, chatId: number, now: Date): Promise<ChatVehicle | null> {
   const [rows] = await db.query<RowDataPacket[]>(
     // No upper bound: DATETIME rounds to the second, so a row made a moment ago can look newer than `now`.
@@ -129,7 +135,7 @@ export async function getChatVehicle(db: Queryable, chatId: number, now: Date): 
       ORDER BY created_at DESC, id DESC LIMIT 1`,
     [chatId, new Date(now.getTime() - CHAT_VEHICLE_WINDOW_MS)],
   );
-  return rows[0] ? toChatVehicle(rows[0]) : null;
+  return rows[0] && rows[0].status !== 'dropped' ? toChatVehicle(rows[0]) : null;
 }
 
 export async function getChatVehicleById(db: Queryable, id: number): Promise<ChatVehicle | null> {

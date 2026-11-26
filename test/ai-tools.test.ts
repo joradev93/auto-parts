@@ -11,6 +11,7 @@ const SYSTEM_PROMPT = systemPrompt(null);
 import { TOOLS, newTurnCards, runTool, type ToolContext, type TurnCards } from '../src/ai/tools.ts';
 import { refreshDerived } from '../src/enrichment/load.ts';
 import { createChatVehicle, getChatVehicle, getChatVehicleById, type ChatVehicle } from '../src/vin/vin-store.ts';
+import { rememberCard } from '../src/cards/card-messages.ts';
 
 const CHAT = -999002;
 let conn: PoolConnection;
@@ -76,7 +77,7 @@ const contentOf = (r: Anthropic.Messages.ToolResultBlockParam) => r.content as s
 test('TOOLS are strict and closed', () => {
   assert.deepEqual(
     TOOLS.map((t) => t.name),
-    ['search_by_code', 'search_by_vehicle', 'set_car', 'show_parts', 'save_request'],
+    ['search_by_code', 'search_by_vehicle', 'set_car', 'clear_car', 'check_fit', 'show_parts', 'save_request'],
   );
   for (const t of TOOLS) {
     assert.equal(t.strict, true, t.name);
@@ -90,7 +91,8 @@ test('search_by_code adds cards and hides prices', async () => {
   assert.equal(r.tool_use_id, 'toolu_search_by_code');
   const body = JSON.parse(contentOf(r));
   assert.equal(body.found, 1);
-  assert.deepEqual(body.items, [{ code: 'ZZT-001', brand: 'ZZTEST', title: 'Колодки', match: 'exact' }]);
+  const ref = `p${cards.offers[0]!.result.offerId}`;
+  assert.deepEqual(body.items, [{ ref, code: 'ZZT-001', brand: 'ZZTEST', title: 'Колодки', match: 'exact' }]);
   assert.doesNotMatch(contentOf(r), /priceAmd|price_amd|840|800/); // no price data (the note may say "prices")
   assert.equal(cards.offers.length, 1);
   assert.equal(cards.offers[0]?.result.priceAmd, 840);
@@ -193,6 +195,17 @@ async function addAnalog(): Promise<void> {
   );
 }
 
+test('tool items carry the safe part details: position, brand country, made in; never cross-refs', async () => {
+  await addAnalog();
+  await conn.query(
+    "UPDATE product_info i JOIN products p ON p.id = i.product_id SET i.position = 'front axle', i.brand_country = 'Germany', i.made_in = 'China' WHERE p.brand = 'ZZTEST'",
+  );
+  const r = await runTool(toolUse('search_by_code', { code: 'ZZ330-09295', brand: null, reply_language: 'ru' }), ctx, cards);
+  const item = JSON.parse(contentOf(r)).items[0];
+  assert.deepEqual([item.position, item.brand_country, item.made_in], ['front axle', 'Germany', 'China']);
+  assert.doesNotMatch(contentOf(r), /TOYOTA/);
+});
+
 test('search_by_code input has a nullable brand, required as strict tools need', () => {
   const schema = TOOLS[0]!.input_schema as { properties: Record<string, unknown>; required: string[] };
   assert.ok(schema.properties.brand);
@@ -203,7 +216,8 @@ test('tool result for an analog has the customer code and no dealer code or desc
   await addAnalog();
   const r = await runTool(toolUse('search_by_code', { code: 'ZZ330-09295', brand: null, reply_language: 'ru' }), ctx, cards);
   const body = JSON.parse(contentOf(r));
-  assert.deepEqual(body.items, [{ code: 'ZZ330-09295', brand: 'ZZTEST', title: 'Опора шаровая', match: 'analog' }]);
+  const ref = `p${cards.offers[0]!.result.offerId}`;
+  assert.deepEqual(body.items, [{ ref, code: 'ZZ330-09295', brand: 'ZZTEST', title: 'Опора шаровая', match: 'analog' }]);
   assert.doesNotMatch(contentOf(r), /ZZT-?003/);
   assert.match(body.note, /Never write a part code the customer did not write/);
 });
@@ -567,6 +581,130 @@ test('set_car is a strict tool with make, model and year only', () => {
 
 test('SYSTEM_PROMPT: a model-only answer for a model-unknown VIN car calls set_car', () => {
   assert.match(SYSTEM_PROMPT, /names the model but no part -> call set_car/);
+});
+
+test('clear_car: drops the chat car, so the rest of the turn and later turns have no VIN car', async () => {
+  ctx.chatCar = await chatCar();
+  const id = ctx.chatCar.id;
+  const body = JSON.parse(contentOf(await runTool(toolUse('clear_car', {}), ctx, cards)));
+  assert.equal(body.cleared, true);
+  assert.equal(ctx.chatCar, null);
+  assert.equal((await getChatVehicleById(conn, id))?.status, 'dropped');
+  assert.equal(await getChatVehicle(conn, CHAT, new Date()), null);
+  // The next search is not for the VIN car and may ask for the VIN.
+  const none = JSON.parse(contentOf(await runTool(toolUse('search_by_vehicle', vehicleInput({ model: 'nothing here' })), ctx, cards)));
+  assert.match(none.note, /part code or the VIN/);
+});
+
+test('clear_car without a chat car: nothing to clear', async () => {
+  const body = JSON.parse(contentOf(await runTool(toolUse('clear_car', {}), ctx, cards)));
+  assert.equal(body.cleared, false);
+});
+
+test('clear_car is a strict tool without input', () => {
+  const tool = TOOLS.find((t) => t.name === 'clear_car');
+  assert.ok(tool);
+  assert.equal(tool.strict, true);
+  assert.deepEqual(tool.input_schema.required, []);
+  assert.deepEqual(tool.input_schema.properties, {});
+});
+
+test('SYSTEM_PROMPT: asking to forget the VIN car calls clear_car; no promises without a tool', () => {
+  assert.match(SYSTEM_PROMPT, /call clear_car/);
+  assert.match(SYSTEM_PROMPT, /Never promise anything that no tool does/);
+});
+
+test('SYSTEM_PROMPT: "nothing found" means not in stock, never "code/type not found"', () => {
+  assert.match(SYSTEM_PROMPT, /Nothing found means we do not have this part for this car now/);
+});
+
+test('SYSTEM_PROMPT: the bot is in Telegram, no website', () => {
+  assert.match(SYSTEM_PROMPT, /never mention a website/);
+});
+
+test('SYSTEM_PROMPT: Armenian part names use the common words, like vtulka', () => {
+  assert.match(SYSTEM_PROMPT, /ստաբիլիզատորի վտուլկա \(втулка стабилизатора\)/);
+  assert.match(SYSTEM_PROMPT, /Do not make up Armenian words for parts/);
+});
+
+test('SYSTEM_PROMPT: "which cars does it fit" gets no car list, but an offer to check their car', () => {
+  assert.match(SYSTEM_PROMPT, /which cars a part fits/);
+  assert.match(SYSTEM_PROMPT, /\[The customer replied to our message/);
+});
+
+// --- check_fit ---------------------------------------------------------------
+
+const fitInput = (ref: string, over: Record<string, unknown> = {}) => ({ part_ref: ref, make: 'ZZMake', model: 'zz runner', year: 2012, engine: '', ...over });
+const checkFit = async (ref: string, over: Record<string, unknown> = {}, c: ToolContext = ctx, t: TurnCards = cards) =>
+  JSON.parse(contentOf(await runTool(toolUse('check_fit', fitInput(ref, over)), c, t)));
+const fitLogs = async () => {
+  const [rows] = await conn.query<RowDataPacket[]>("SELECT query, results_count FROM search_log WHERE telegram_chat_id = ? AND source = 'fit'", [CHAT]);
+  return rows.map((r) => [r.query, r.results_count]);
+};
+
+test('check_fit: a part shown in this turn fits a car of its fitment, not another year', async () => {
+  await addCarParts(1);
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  const ref = `p${cards.offers[0]!.result.offerId}`;
+  assert.equal((await checkFit(ref)).fits, 'yes');
+  assert.equal((await checkFit(ref, { year: 2020 })).fits, 'no');
+  assert.deepEqual(await fitLogs(), [
+    [`ZZMAKE ZZ RUNNER 2012 · ${ref}`, 1],
+    [`ZZMAKE ZZ RUNNER 2020 · ${ref}`, 0],
+  ]);
+});
+
+test('check_fit: a part shown in an earlier turn (a remembered card) can be checked', async () => {
+  await addCarParts(1);
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  const offerId = cards.offers[0]!.result.offerId;
+  await rememberCard(conn, CHAT, 77, offerId);
+  assert.equal((await checkFit(`p${offerId}`, {}, ctx, newTurnCards())).fits, 'yes');
+});
+
+test('check_fit: a part without car data is unknown', async () => {
+  await runTool(toolUse('search_by_code', { code: 'zzt-001', brand: null, reply_language: 'ru' }), ctx, cards);
+  assert.equal((await checkFit(`p${cards.offers[0]!.result.offerId}`)).fits, 'unknown');
+});
+
+test('check_fit: a part never shown to this chat is not checked and not logged', async () => {
+  await addCarParts(1);
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  const ref = `p${cards.offers[0]!.result.offerId}`;
+  const body = await checkFit(ref, {}, ctx, newTurnCards());
+  assert.equal(body.checked, false);
+  assert.equal(body.fits, undefined);
+  assert.deepEqual(await fitLogs(), []);
+});
+
+test('check_fit: counts against the search limit', async () => {
+  await addCarParts(1);
+  await runTool(toolUse('search_by_vehicle', vehicleInput()), ctx, cards);
+  const limited: ToolContext = { ...ctx, allowSearch: async () => false };
+  assert.equal((await checkFit(`p${cards.offers[0]!.result.offerId}`, {}, limited)).limit_reached, true);
+});
+
+test('check_fit: a bad ref is an input error', async () => {
+  const r = await runTool(toolUse('check_fit', fitInput('ZZT-001')), ctx, cards);
+  assert.equal(r.is_error, true);
+});
+
+test('check_fit is a strict tool', () => {
+  const tool = TOOLS.find((t) => t.name === 'check_fit');
+  assert.ok(tool);
+  assert.equal(tool.strict, true);
+  assert.deepEqual(tool.input_schema.required, ['part_ref', 'make', 'model', 'year', 'engine']);
+});
+
+test('SYSTEM_PROMPT: details of a shown part may be told; a fit question goes to check_fit', () => {
+  assert.match(SYSTEM_PROMPT, /call check_fit/);
+  assert.match(SYSTEM_PROMPT, /unless check_fit said "yes"/);
+  assert.match(SYSTEM_PROMPT, /made_in/);
+});
+
+test('SYSTEM_PROMPT slang: apora / opora / podushka mean a mount', () => {
+  assert.match(SYSTEM_PROMPT, /apora, opora, podushka -> mount/);
+  assert.match(SYSTEM_PROMPT, /amortizatori apora = shock absorber mount/);
 });
 
 test('SYSTEM_PROMPT: no greeting unless the customer greets', () => {

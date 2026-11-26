@@ -8,6 +8,7 @@ import { GrammyError, InputFile, type InlineKeyboard } from 'grammy';
 import { cardMarkup } from '../orders/messages.ts';
 import type { CodeSearchResult, Queryable } from '../search/search-by-code.ts';
 import { deleteCardFileId, getCardFileId, storeCardFileId } from '../cards/card-cache.ts';
+import { rememberCard } from '../cards/card-messages.ts';
 import { renderCardPng } from '../cards/render.ts';
 import { cardCaption, cardHash, cardView, type CardView } from '../cards/view.ts';
 import { formatCard } from './format.ts';
@@ -15,12 +16,17 @@ import type { Lang } from './texts.ts';
 
 /** The two Bot API calls a card needs (bot.api fits; tests use a fake). */
 export interface CardApi {
-  sendMessage(chatId: number, text: string, other?: { reply_markup?: InlineKeyboard }): Promise<unknown>;
+  sendMessage(chatId: number, text: string, other?: { reply_markup?: InlineKeyboard }): Promise<{ message_id?: number } | undefined>;
   sendPhoto(
     chatId: number,
     photo: string | InputFile,
     other?: { caption?: string; parse_mode?: 'HTML'; reply_markup?: InlineKeyboard },
-  ): Promise<{ photo?: { file_id: string }[] }>;
+  ): Promise<{ message_id?: number; photo?: { file_id: string }[] }>;
+}
+
+/** A sent card message; Telegram always gives the id, fakes may not. */
+interface Sent {
+  messageId: number | undefined;
 }
 
 export interface CardSenderDeps {
@@ -53,7 +59,8 @@ async function withExistingPhoto(view: CardView, photoRoot: string): Promise<Car
  * Sends the card image: by the cached file_id, or rendered and uploaded.
  * A cached file_id that Telegram rejects (400) is dropped and the image
  * uploaded again once; any other error goes to the plain card.
- * False when the image could not be made or sent.
+ * Sent: the message (its id, if Telegram gave one). Null when the image could
+ * not be made or sent.
  */
 async function sendImageCard(
   deps: CardSenderDeps,
@@ -61,7 +68,7 @@ async function sendImageCard(
   r: CodeSearchResult,
   lang: Lang,
   markup: InlineKeyboard,
-): Promise<boolean> {
+): Promise<Sent | null> {
   const view = await withExistingPhoto(cardView(r, lang), deps.photoRoot);
   const hash = cardHash(view);
   const botId = deps.botId();
@@ -70,8 +77,7 @@ async function sendImageCard(
     const cached = await getCardFileId(deps.db, botId, hash);
     if (cached) {
       try {
-        await deps.api.sendPhoto(chatId, cached, other);
-        return true;
+        return { messageId: (await deps.api.sendPhoto(chatId, cached, other)).message_id };
       } catch (err) {
         // Only a 400 says the file_id itself is bad. A blocked bot, a rate
         // limit or a network error says nothing about it: keep the row.
@@ -89,10 +95,10 @@ async function sendImageCard(
         console.error(`Failed to store the card image file_id (offer ${r.offerId}):`, err),
       );
     }
-    return true;
+    return { messageId: sent.message_id };
   } catch (err) {
     console.error(`Failed to send the card image (offer ${r.offerId}), sending the plain card:`, err);
-    return false;
+    return null;
   }
 }
 
@@ -102,17 +108,16 @@ async function sendPhotoCard(
   photo: NonNullable<CodeSearchResult['photo']>,
   caption: string,
   markup: InlineKeyboard,
-): Promise<boolean> {
+): Promise<Sent | null> {
   if (photo.telegramFileId) {
-    await deps.api.sendPhoto(chatId, photo.telegramFileId, { caption, reply_markup: markup });
-    return true;
+    return { messageId: (await deps.api.sendPhoto(chatId, photo.telegramFileId, { caption, reply_markup: markup })).message_id };
   }
   const abs = path.join(deps.photoRoot, photo.file);
   try {
     await access(abs);
   } catch {
     console.error(`Card photo file is missing: ${photo.file}`);
-    return false;
+    return null;
   }
   // The folder names carry the dealer article: send a neutral file name.
   const upload = new InputFile(abs, `photo${path.extname(photo.file).toLowerCase()}`);
@@ -126,7 +131,7 @@ async function sendPhotoCard(
       console.error(`Failed to store the Telegram file_id of photo ${photo.id}:`, err);
     }
   }
-  return true;
+  return { messageId: sent.message_id };
 }
 
 /** Sends one card with its "Order" button. Throws only if the text card cannot be sent. */
@@ -138,14 +143,20 @@ export async function sendOfferCard(
   searchLogId: number | null,
 ): Promise<void> {
   const markup = cardMarkup(r.offerId, lang, searchLogId);
-  if (await sendImageCard(deps, chatId, r, lang, markup)) return;
+  let sent = await sendImageCard(deps, chatId, r, lang, markup);
   const text = formatCard(r, lang);
-  if (r.photo) {
+  if (!sent && r.photo) {
     try {
-      if (await sendPhotoCard(deps, chatId, r.photo, text, markup)) return;
+      sent = await sendPhotoCard(deps, chatId, r.photo, text, markup);
     } catch (err) {
       console.error(`Failed to send the card photo ${r.photo.id}, sending text instead:`, err);
     }
   }
-  await deps.api.sendMessage(chatId, text, { reply_markup: markup });
+  if (!sent) sent = { messageId: (await deps.api.sendMessage(chatId, text, { reply_markup: markup }))?.message_id };
+  if (sent.messageId !== undefined) {
+    // The card is already sent; a failed store only means a reply to it carries less.
+    await rememberCard(deps.db, chatId, sent.messageId, r.offerId).catch((err) =>
+      console.error(`Failed to remember card message ${sent.messageId} (offer ${r.offerId}):`, err),
+    );
+  }
 }

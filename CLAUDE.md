@@ -81,7 +81,11 @@ the bot as a free catalog. The bot uses them to FIND parts, never to SHOW them:
   brand only — never the dealer's article code, never the dealer's description
   (it may contain the code), never the cross-ref list. The AI tool result follows
   the same rule. Unverified cross-refs are shown with a warning badge.
-- No fitment list ("fits these cars") in the customer chat.
+- No fitment list ("fits these cars") in the customer chat. A yes/no check for the car the
+  customer names is fine (check_fit): only for parts shown in that chat (`card_messages`),
+  and it counts against the search limit.
+- About a shown part the AI may tell what its card shows plus position, brand country and
+  made-in (the tool result items); never OEM numbers, cross-refs or fitment.
 - The dealer and Jora see the real dealer article in orders.
 - Code searches are limited per chat (`SEARCH_LIMIT_PER_HOUR`=10,
   `SEARCH_LIMIT_PER_DAY`=30); admin chats are not limited.
@@ -97,7 +101,9 @@ Sync into our DB on a schedule (e.g. hourly); never query dealer systems per use
 1. Telegram bot: Node.js + grammY, long polling (runs on local machine, no domain needed).
 2. AI layer: Claude API with tools: search_by_code (code + the brand the customer wrote),
    search_by_vehicle (+ show_parts for candidates without a part type),
-   set_car (the model the customer named for a VIN car without a model), save_request
+   set_car (the model the customer named for a VIN car without a model), clear_car (forget
+   the VIN car when the customer asks), check_fit (yes/no/unknown: does a part shown in this chat
+   fit the car the customer named; counts as a search), save_request
    (orders are a plain bot flow, not an AI tool). Part types come from a keyword dictionary
    (src/enrichment/part-types.ts); `npm run enrich:load` lists names without a type.
    VIN decoding lives in src/vin/ (no AI); `npm run vin:decode -- <VIN>` shows each step.

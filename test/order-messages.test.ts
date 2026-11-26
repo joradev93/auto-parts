@@ -13,7 +13,7 @@ import {
   customerPartLines,
   cutText,
   fill,
-  inCartMarkup,
+  addedCardMarkup,
   isCancelText,
   promptMessage,
   rejectedLine,
@@ -150,10 +150,13 @@ test('card button: "add to cart", green, carries the offer, language and search'
   assert.deepEqual(buttonData(cardMarkup(7, 'hy', null)), ['ca:7:hy']);
 });
 
-test('card button after adding opens the cart', () => {
-  const kb = inCartMarkup('ru');
-  assert.deepEqual(buttonData(kb), ['co:ru']);
-  assert.equal((kb.inline_keyboard[0]?.[0] as Button).text, '✅ В корзине · Открыть');
+test('card buttons after adding: "add to cart" stays (adds one more), "in cart · open" below it', () => {
+  const kb = addedCardMarkup(7, 'ru', 55);
+  assert.deepEqual(styles(kb), [['ca:7:ru:55', 'success'], ['co:ru', undefined]]);
+  assert.equal(kb.inline_keyboard.length, 2);
+  assert.equal((kb.inline_keyboard[0]?.[0] as Button).text, '🛒 В корзину');
+  assert.equal((kb.inline_keyboard[1]?.[0] as Button).text, '✅ В корзине · Открыть');
+  assert.deepEqual(buttonData(addedCardMarkup(7, 'hy', null)), ['ca:7:hy', 'co:hy']);
 });
 
 // --- checkout summary ----------------------------------------------------------
@@ -293,7 +296,7 @@ test('callback data fits Telegram', () => {
   const big: CartLineView[] = LINES.map((l) => ({ ...l, item: { ...l.item, id: max, offerId: max } }));
   const all = [
     ...buttonData(cardMarkup(max, 'hy', max)),
-    ...buttonData(inCartMarkup('hy')),
+    ...buttonData(addedCardMarkup(max, 'hy', max)),
     customerData(max, 'bk'),
     ...buttonData(promptMessage('summary', { ...HEADER, id: max }, big).markup),
     ...buttonData(promptMessage('editMenu', { ...HEADER, id: max }, big).markup),

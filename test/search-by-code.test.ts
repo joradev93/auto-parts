@@ -112,6 +112,7 @@ test('result has no dealer fields', async () => {
     'names',
     'offerId',
     'photo',
+    'position',
     'priceAmd',
     'productId',
   ]);

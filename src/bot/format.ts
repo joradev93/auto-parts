@@ -69,3 +69,42 @@ export function formatCard(r: CodeSearchResult, lang: Lang): string {
   lines.push(`${formatAmd(r.priceAmd)} · ${TEXTS.inStock[lang]}`);
   return lines.join('\n');
 }
+
+const REPLIED_MAX = 200;
+
+/**
+ * The line for the AI when the customer replied to one of our messages (a card
+ * or a text): what they saw there, on one line. Only text the customer already
+ * sees, so no dealer article or fitment can leak. Price lines are dropped: the
+ * AI must not repeat prices. Ends with a newline; '' when nothing is left.
+ */
+export function repliedNote(text: string): string {
+  const seen = text
+    .split('\n')
+    .map((l) => l.trim())
+    .filter((l) => l !== '' && !l.includes('֏'))
+    .join(' / ')
+    .replace(/"/g, "'");
+  if (seen === '') return '';
+  const cut = seen.length > REPLIED_MAX ? `${seen.slice(0, REPLIED_MAX)}…` : seen;
+  return `[The customer replied to our message: "${cut}"]\n`;
+}
+
+/** The AI's handle for a shown part ("p" + offer id), for check_fit. */
+export const partRef = (r: Pick<CodeSearchResult, 'offerId'>): string => `p${r.offerId}`;
+
+/**
+ * What the AI may tell about a found part: what its card shows (no price) plus
+ * where on the car it goes. Never the dealer article of an analog, the dealer
+ * description, cross-references or fitment (CLAUDE.md "Protect our data").
+ */
+export function partItem(r: CodeSearchResult, lang: Lang): Record<string, string> {
+  const item: Record<string, string> = { brand: r.brand };
+  const title = cardTitle(r, lang);
+  if (title) item.title = title;
+  item.match = r.match;
+  if (r.position) item.position = r.position;
+  if (r.brandCountry) item.brand_country = r.brandCountry;
+  if (r.madeIn) item.made_in = r.madeIn;
+  return item;
+}

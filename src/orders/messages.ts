@@ -347,9 +347,12 @@ export function cardMarkup(offerId: number, lang: Lang, searchLogId: number | nu
   return new InlineKeyboard().text(TEXTS.cartButton[lang], `ca:${offerId}:${lang}${search}`).success();
 }
 
-/** The card button after adding: opens the cart. */
-export function inCartMarkup(lang: Lang): InlineKeyboard {
-  return new InlineKeyboard().text(TEXTS.inCartButton[lang], `co:${lang}`);
+/**
+ * The card buttons after adding: "Add to cart" stays (it adds one more, and
+ * adds the part again after it was removed or ordered), "In cart · Open" below.
+ */
+export function addedCardMarkup(offerId: number, lang: Lang, searchLogId: number | null): InlineKeyboard {
+  return cardMarkup(offerId, lang, searchLogId).row().text(TEXTS.inCartButton[lang], `co:${lang}`);
 }
 
 export function customerData(orderId: number, a: CheckoutAction): string {
